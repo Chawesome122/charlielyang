@@ -1,0 +1,6 @@
+stage,claim_id,reported_episode,info_public_date,event_date_upper,independently_linked_lot_id,accepted_stock_quantity,operating_yield,qualified_magnet_delivery,recurring_route_capacity
+contract_and_metal_source,EMT:senri_agreement,Senri contract and SRE Vietnam metal source,2026-07-07,2026-07-07,,,,,
+reported_origin,EMT:issuer_feedstock_origin,issuer describes ore-to-metal sourcing,2026-07-22,2026-07-22,,,,,
+received_metal,EMT:trial_mass_note,South Korean trial receipt with conflicting mass presentations,2026-08-17,2026-07-22,,,,,
+intended_conversion,EMT:intended_conversion,future alloy and magnet conversion in South Korea,2026-07-22,,,,,,
+reported_output_qualification,EMT:six_grade_quality_claim,six issuer-reported grades without linkage to trial feed,2026-09-10,2026-09-10,,,,,

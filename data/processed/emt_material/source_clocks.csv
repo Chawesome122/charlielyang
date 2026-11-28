@@ -1,0 +1,10 @@
+source_id,info_public_date,public_clock_source_id,public_clock_sha256,publication_basis,public_clock_locator,original_at_vintage_bytes_certified
+EMT-AGREEMENT-INDEX,2026-07-07,EMT-AGREEMENT-INDEX,bea71685c9125eabc353d19601476a6dc427b7f378a8139ce9bfac61563fff41,sec_index_dateline,"EDGAR index, Filing Date; Accepted 2026-07-07 16:45:16",False
+EMT-AGREEMENT-EX99,2026-07-07,EMT-AGREEMENT-INDEX,bea71685c9125eabc353d19601476a6dc427b7f378a8139ce9bfac61563fff41,sec_filing_index,"EDGAR index, Filing Date; Accepted 2026-07-07 16:45:16",False
+EMT-RECEIPT-INDEX,2026-07-22,EMT-RECEIPT-INDEX,cba3b76a55935362f4be4fa6c827d693f00130a8a2d94e447488143358fed871,sec_index_dateline,"EDGAR index, Filing Date; Accepted 2026-07-22 09:29:26",False
+EMT-RECEIPT-8K,2026-07-22,EMT-RECEIPT-INDEX,cba3b76a55935362f4be4fa6c827d693f00130a8a2d94e447488143358fed871,sec_filing_index,"EDGAR index, Filing Date; Accepted 2026-07-22 09:29:26",False
+EMT-RECEIPT-EX99,2026-07-22,EMT-RECEIPT-INDEX,cba3b76a55935362f4be4fa6c827d693f00130a8a2d94e447488143358fed871,sec_filing_index,"EDGAR index, Filing Date; Accepted 2026-07-22 09:29:26",False
+EMT-Q2-INDEX,2026-08-17,EMT-Q2-INDEX,f82b14adb0260f5af844c6c32ecf8ec49e8f0f5c551799ac68a5ae8750592762,sec_index_dateline,"EDGAR index, Filing Date; Accepted 2026-08-17 06:03:12",False
+EMT-Q2-10Q,2026-08-17,EMT-Q2-INDEX,f82b14adb0260f5af844c6c32ecf8ec49e8f0f5c551799ac68a5ae8750592762,sec_filing_index,"EDGAR index, Filing Date; Accepted 2026-08-17 06:03:12",False
+EMT-OUTLOOK-INDEX,2026-09-10,EMT-OUTLOOK-INDEX,282e3882853ea6b1c39b63afcaa19e2df9f9319c1f6c45b0e7e6277fd3a81689,sec_index_dateline,"EDGAR index, Filing Date; Accepted 2026-09-10 09:16:01",False
+EMT-OUTLOOK-EX99,2026-09-10,EMT-OUTLOOK-INDEX,282e3882853ea6b1c39b63afcaa19e2df9f9319c1f6c45b0e7e6277fd3a81689,sec_filing_index,"EDGAR index, Filing Date; Accepted 2026-09-10 09:16:01",False

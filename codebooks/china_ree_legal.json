@@ -1,0 +1,287 @@
+{
+  "freeze": "2026-10-11",
+  "index_source_id": "MOFCOM-2025-INDEX",
+  "catalog_source_id": "MOFCOM-2026-LICENSE-CATALOG",
+  "catalog_link_title": "2026年度《两用物项和技术进出口许可证管理目录》.pdf",
+  "notices": [
+    {
+      "source_id": "MOFCOM-2025-18",
+      "notice_number": 18,
+      "native_title": "商务部 海关总署公告2025年第18号 公布对部分中重稀土相关物项实施出口管制的决定",
+      "english_scope": "seven medium/heavy rare-earth item families",
+      "clauses": [
+        {
+          "ordinal": 87,
+          "role": "alloy_forms",
+          "quote": "1. 1C902.a.2、1C903.a.2、1C904.a.2、1C905.a.2、1C906.a.2、1C907.a.2、1C908.a.2项所管制的合金包括锭、块、条、丝、片、棒、板、管、颗粒、粉末等形态。"
+        },
+        {
+          "ordinal": 88,
+          "role": "target_forms",
+          "quote": "2. 1C902.a.3、1C903.a.3、1C904.a.3、1C905.a.3、1C906.a.3、1C907.a.3、1C908.a.3项所管制的靶材包括片、管等形态。"
+        },
+        {
+          "ordinal": 89,
+          "role": "magnet_and_powder_scope",
+          "quote": "3. 1C902.a.4、1C904.a.4、1C905.a.4项所管制的永磁材料包括磁体或磁粉。"
+        },
+        {
+          "ordinal": 90,
+          "role": "oxide_and_compound_forms",
+          "quote": "4. 1C902.b、1C902.c、1C903.b、1C903.c、1C904.b、1C904.c、1C905.b、1C905.c、1C906.b、1C906.c、1C907.b、1C907.c、1C908.b、1C908.c项所管制的氧化物、化合物及其混合物包括但不限于粉末等形态。"
+        },
+        {
+          "ordinal": 91,
+          "role": "license_application",
+          "quote": "出口经营者出口上述物项应当依照《中华人民共和国出口管制法》《中华人民共和国两用物项出口管制条例》的相关规定向国务院商务主管部门申请许可。"
+        },
+        {
+          "ordinal": 92,
+          "role": "customs_declaration_and_hold",
+          "quote": "出口经营者应加强物项识别，报关时应在备注栏中注明是否属于管制物项，属于管制物项的应列明两用物项出口管制编码。对上述填报信息存有疑议的，海关将依法质疑，质疑期间出口货物不予放行。"
+        },
+        {
+          "ordinal": 93,
+          "role": "effective_on_publication",
+          "quote": "本公告自发布之日起正式实施。《中华人民共和国两用物项出口管制清单》同步予以更新。"
+        }
+      ]
+    },
+    {
+      "source_id": "MOFCOM-2025-55",
+      "notice_number": 55,
+      "native_title": "商务部 海关总署公告2025年第55号 公布对超硬材料相关物项实施出口管制的决定",
+      "english_scope": "specified superhard materials",
+      "clauses": [
+        {
+          "ordinal": 15,
+          "role": "license_application",
+          "quote": "出口经营者出口上述物项应当依照《中华人民共和国出口管制法》《中华人民共和国两用物项出口管制条例》的相关规定向国务院商务主管部门申请许可。"
+        },
+        {
+          "ordinal": 17,
+          "role": "delayed_effect",
+          "quote": "本公告自2025年11月8日起正式实施。《中华人民共和国两用物项出口管制清单》同步予以更新。"
+        }
+      ]
+    },
+    {
+      "source_id": "MOFCOM-2025-56",
+      "notice_number": 56,
+      "native_title": "商务部 海关总署公告2025年第56号 公布对部分稀土设备和原辅料相关物项实施出口管制的决定",
+      "english_scope": "specified rare-earth equipment and inputs",
+      "clauses": [
+        {
+          "ordinal": 100,
+          "role": "license_application",
+          "quote": "出口经营者出口上述物项应当依照《中华人民共和国出口管制法》《中华人民共和国两用物项出口管制条例》的相关规定向国务院商务主管部门申请许可。"
+        },
+        {
+          "ordinal": 102,
+          "role": "delayed_effect",
+          "quote": "本公告自2025年11月8日起正式实施。《中华人民共和国两用物项出口管制清单》同步予以更新。"
+        }
+      ]
+    },
+    {
+      "source_id": "MOFCOM-2025-57",
+      "notice_number": 57,
+      "native_title": "商务部 海关总署公告2025年第57号 公布对部分中重稀土相关物项实施出口管制的决定",
+      "english_scope": "five additional medium/heavy rare-earth item families",
+      "clauses": [
+        {
+          "ordinal": 75,
+          "role": "license_application",
+          "quote": "出口经营者出口上述物项应当依照《中华人民共和国出口管制法》《中华人民共和国两用物项出口管制条例》的相关规定向国务院商务主管部门申请许可。"
+        },
+        {
+          "ordinal": 77,
+          "role": "delayed_effect",
+          "quote": "本公告自2025年11月8日起正式实施。《中华人民共和国两用物项出口管制清单》同步予以更新。"
+        }
+      ]
+    },
+    {
+      "source_id": "MOFCOM-2025-58",
+      "notice_number": 58,
+      "native_title": "商务部 海关总署公告2025年第58号 公布对锂电池和人造石墨负极材料相关物项实施出口管制的决定",
+      "english_scope": "specified lithium batteries and artificial-graphite anode items",
+      "clauses": [
+        {
+          "ordinal": 42,
+          "role": "license_application",
+          "quote": "出口经营者出口上述物项应当依照《中华人民共和国出口管制法》《中华人民共和国两用物项出口管制条例》的相关规定向国务院商务主管部门申请许可。"
+        },
+        {
+          "ordinal": 44,
+          "role": "delayed_effect",
+          "quote": "本公告自2025年11月8日起正式实施。《中华人民共和国两用物项出口管制清单》同步予以更新。"
+        }
+      ]
+    },
+    {
+      "source_id": "MOFCOM-2025-61",
+      "notice_number": 61,
+      "native_title": "商务部公告2025第61号 公布对境外相关稀土物项实施出口管制的决定",
+      "english_scope": "specified overseas rare-earth item exports",
+      "clauses": [
+        {
+          "ordinal": 2,
+          "role": "foreign_export_license_application",
+          "quote": "一、境外组织和个人（以下称“境外特定出口经营者”）在向中国以外的其他国家和地区出口以下物项前，必须获得中国商务部颁发的两用物项出口许可证件:"
+        },
+        {
+          "ordinal": 3,
+          "role": "china_origin_content_threshold",
+          "quote": "（一）含有、集成或者混有原产于中国的本公告附件1第一部分所列物项在境外制造的本公告附件1第二部分所列物项，且附件1第一部分所列物项占境外制造的附件1第二部分所列物项的价值比例达到0.1%及以上的；"
+        },
+        {
+          "ordinal": 4,
+          "role": "china_origin_technology",
+          "quote": "（二）使用原产于中国的稀土开采、冶炼分离、金属冶炼、磁材制造、稀土二次资源回收利用相关技术在境外生产的本公告附件1所列物项；"
+        },
+        {
+          "ordinal": 5,
+          "role": "china_origin_listed_items",
+          "quote": "（三）原产于中国的本公告附件1所列物项。"
+        },
+        {
+          "ordinal": 6,
+          "role": "named_status_review",
+          "quote": "二、对向境外军事用户的出口申请，以及向出口管制管控名单和关注名单所列的进口商和最终用户（包括其控股50%及以上的子公司、分公司等分支机构）的出口申请，原则上不予许可。"
+        },
+        {
+          "ordinal": 7,
+          "role": "end_use_review",
+          "quote": "三、用于或者可能用于以下最终用途的出口申请，原则上不予许可："
+        },
+        {
+          "ordinal": 11,
+          "role": "advanced_end_use_case_by_case",
+          "quote": "四、最终用途为研发、生产14纳米及以下逻辑芯片或者256层及以上存储芯片，以及制造上述制程半导体的生产设备、测试设备和材料，或者研发具有潜在军事用途的人工智能的出口申请，逐案审批。"
+        },
+        {
+          "ordinal": 12,
+          "role": "humanitarian_exception",
+          "quote": "五、最终用途为紧急医疗、应对公共卫生突发事件、自然灾害救助等人道主义救援的出口申请，境外出口经营者无需申请两用物项出口许可证件，但应当在不晚于出口后10个工作日通过电子邮件（jingwaibaogao@mofcom.gov.cn）报告中国商务部，并承诺相关物项不会用于危害中国国家安全和利益的用途。"
+        },
+        {
+          "ordinal": 16,
+          "role": "domestic_exporter_declaration_and_notice",
+          "quote": "七、境内出口经营者出口本公告附件1第一部分所列两用物项，应当在出口报关时按照要求填报最终目的国或者地区，并按照本公告所附合规指引，向境外进口商、最终用户出具《合规告知书》。"
+        },
+        {
+          "ordinal": 17,
+          "role": "downstream_notice",
+          "quote": "境外出口经营者应当按照本公告所附合规指引要求，在转移或者出口受本公告管制的物项时，向下一个接收方出具《合规告知书》。"
+        },
+        {
+          "ordinal": 18,
+          "role": "split_effect",
+          "quote": "八、本公告“一（一）”和“一（二）”部分自2025年12月1日起实施。本公告“一（三）”部分自公布之日起实施。"
+        }
+      ]
+    },
+    {
+      "source_id": "MOFCOM-2025-62",
+      "notice_number": 62,
+      "native_title": "商务部公告2025第62号 公布对稀土相关技术实施出口管制的决定",
+      "english_scope": "specific rare-earth technologies and support",
+      "clauses": [
+        {
+          "ordinal": 2,
+          "role": "technology_license_application",
+          "quote": "一、以下物项未经许可不得出口："
+        },
+        {
+          "ordinal": 3,
+          "role": "technology_carriers",
+          "quote": "（一）稀土开采、冶炼分离、金属冶炼、磁材制造、稀土二次资源回收利用相关技术及其载体；（管制编码：1E902.a）"
+        },
+        {
+          "ordinal": 4,
+          "role": "technology_services",
+          "quote": "（二）稀土开采、冶炼分离、金属冶炼、磁材制造、稀土二次资源回收利用相关生产线装配、调试、维护、维修、升级等技术。（管制编码：1E902.b）"
+        },
+        {
+          "ordinal": 5,
+          "role": "known_downstream_use",
+          "quote": "出口非管制的货物、技术或者服务，出口经营者明知其用于或者实质性有助于境外稀土开采、冶炼分离、金属冶炼、磁材制造、稀土二次资源回收利用活动的，按照《中华人民共和国出口管制法》第十二条和《中华人民共和国两用物项出口管制条例》第十四条规定，应当在出口前向商务部申请两用物项出口许可。未经许可，不得提供。"
+        },
+        {
+          "ordinal": 13,
+          "role": "outside_scope_public_basic_patent",
+          "quote": "六、已经进入公共领域的技术、基础科学研究中的技术或者普通专利申请所必需的技术不受本公告管辖。自本公告生效之日起，未经许可向不特定对象公开本公告管制的未进入公共领域的技术，按照《中华人民共和国出口管制法》第三十四条进行处罚。"
+        },
+        {
+          "ordinal": 14,
+          "role": "material_overseas_support",
+          "quote": "七、中国公民、法人、非法人组织未经许可不得为境外稀土开采、冶炼分离、金属冶炼、磁材制造、稀土二次资源回收利用活动提供任何实质性帮助和支持，违反本公告要求的，按照《中华人民共和国出口管制法》《中华人民共和国两用物项出口管制条例》有关规定进行处罚。"
+        },
+        {
+          "ordinal": 15,
+          "role": "effective_on_publication",
+          "quote": "八、本公告自发布之日起实施。《中华人民共和国两用物项出口管制清单》同步予以更新。"
+        }
+      ]
+    },
+    {
+      "source_id": "MOFCOM-2025-70",
+      "notice_number": 70,
+      "native_title": "商务部、海关总署公告2025年第70号 公布暂停实施商务部、海关总署公告2025年第55号、56号、57号、58号及商务部公告2025年第61号、62号的决定",
+      "english_scope": "suspension of six enumerated October instruments",
+      "clauses": [
+        {
+          "ordinal": 1,
+          "role": "enumerated_suspension",
+          "quote": "经批准，自即日起至2026年11月10日，商务部、海关总署公告2025年第55号、56号、57号、58号，及商务部公告2025年第61号、62号暂停实施。"
+        }
+      ]
+    },
+    {
+      "source_id": "MOFCOM-2025-91",
+      "notice_number": 91,
+      "native_title": "商务部 海关总署公布2026年度《两用物项和技术进出口许可证管理目录》",
+      "english_scope": "2026 dual-use licensing reference catalog",
+      "clauses": [
+        {
+          "ordinal": 1,
+          "role": "catalog_publication",
+          "quote": "根据《中华人民共和国出口管制法》《中华人民共和国两用物项出口管制条例》和商务部、海关总署2005年第29号令（《两用物项和技术进出口许可证管理办法》），以及《中华人民共和国两用物项出口管制清单》、2026年《中华人民共和国进出口税则》，商务部、海关总署对《两用物项和技术进出口许可证管理目录》进行了调整，现将调整后的《两用物项和技术进出口许可证管理目录》予以公布。"
+        },
+        {
+          "ordinal": 3,
+          "role": "catalog_effect_and_predecessor_repeal",
+          "quote": "本公告自2026年1月1日起正式实施，商务部、海关总署2024年第67号公告（《两用物项和技术进出口许可证管理目录》）同时废止。"
+        }
+      ]
+    }
+  ],
+  "no18_elements": {
+    "1C902": "Sm",
+    "1C903": "Gd",
+    "1C904": "Tb",
+    "1C905": "Dy",
+    "1C906": "Lu",
+    "1C907": "Sc",
+    "1C908": "Y"
+  },
+  "phase_origins": [
+    "2025-04-03",
+    "2025-04-04",
+    "2025-10-08",
+    "2025-10-09",
+    "2025-11-06",
+    "2025-11-07",
+    "2025-11-08",
+    "2025-11-30",
+    "2025-12-01",
+    "2025-12-31",
+    "2026-01-01",
+    "2026-10-11"
+  ],
+  "catalog_pdf_pages": [
+    55,
+    56
+  ]
+}

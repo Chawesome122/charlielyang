@@ -1,0 +1,15 @@
+[
+  {
+    "source_id": "LYNAS-JARE-2026-03-10",
+    "archive_path": "data/raw/lynas_heavy_supply/de9d44f3bcead530fc4d57734e51256d09c3c3118a1d5bd2e2e0cb4bcd415059.pdf",
+    "sha256": "de9d44f3bcead530fc4d57734e51256d09c3c3118a1d5bd2e2e0cb4bcd415059",
+    "source_url": "https://wcsecure.weblink.com.au/pdf/LYC/03066669.pdf",
+    "retrieved_utc": "2026-11-28T04:38:08+00:00",
+    "byte_count": 165134,
+    "info_public_date": "2026-03-10",
+    "publication_basis": "exchange_announcement_dateline",
+    "public_clock_source_id": "LYNAS-JARE-2026-03-10",
+    "dateline": "10 March 2026",
+    "original_at_vintage_bytes_certified": false
+  }
+]

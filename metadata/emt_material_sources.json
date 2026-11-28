@@ -1,0 +1,110 @@
+[
+  {
+    "source_id": "EMT-AGREEMENT-INDEX",
+    "archive_path": "data/raw/emt_material/bea71685c9125eabc353d19601476a6dc427b7f378a8139ce9bfac61563fff41.html",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026076002/0001213900-26-076002-index.htm",
+    "retrieved_utc": "2026-11-28T04:37:01+00:00",
+    "sha256": "bea71685c9125eabc353d19601476a6dc427b7f378a8139ce9bfac61563fff41",
+    "byte_count": 10409,
+    "info_public_date": "2026-07-07",
+    "publication_basis": "sec_index_dateline",
+    "public_clock_source_id": "EMT-AGREEMENT-INDEX",
+    "original_at_vintage_bytes_certified": false
+  },
+  {
+    "source_id": "EMT-AGREEMENT-EX99",
+    "archive_path": "data/raw/emt_material/99dc34fb9c48a1e8fb3b2632fff4f5a47eed5a9a04b1e7e12919726c70b872c9.html",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026076002/ea029727101ex99-1.htm",
+    "retrieved_utc": "2026-11-28T04:37:01+00:00",
+    "sha256": "99dc34fb9c48a1e8fb3b2632fff4f5a47eed5a9a04b1e7e12919726c70b872c9",
+    "byte_count": 16526,
+    "info_public_date": "2026-07-07",
+    "publication_basis": "sec_filing_index",
+    "public_clock_source_id": "EMT-AGREEMENT-INDEX",
+    "original_at_vintage_bytes_certified": false
+  },
+  {
+    "source_id": "EMT-RECEIPT-INDEX",
+    "archive_path": "data/raw/emt_material/cba3b76a55935362f4be4fa6c827d693f00130a8a2d94e447488143358fed871.html",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026080223/0001213900-26-080223-index.htm",
+    "retrieved_utc": "2026-11-28T04:36:25+00:00",
+    "sha256": "cba3b76a55935362f4be4fa6c827d693f00130a8a2d94e447488143358fed871",
+    "byte_count": 10385,
+    "info_public_date": "2026-07-22",
+    "publication_basis": "sec_index_dateline",
+    "public_clock_source_id": "EMT-RECEIPT-INDEX",
+    "original_at_vintage_bytes_certified": false
+  },
+  {
+    "source_id": "EMT-RECEIPT-8K",
+    "archive_path": "data/raw/emt_material/334fbfb51872d78a5352cb68c8705a7e6320a8fab9cdfa1fa2fc4d80f285d345.html",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026080223/ea0298857-8k_evolution.htm",
+    "retrieved_utc": "2026-11-28T04:36:25+00:00",
+    "sha256": "334fbfb51872d78a5352cb68c8705a7e6320a8fab9cdfa1fa2fc4d80f285d345",
+    "byte_count": 28158,
+    "info_public_date": "2026-07-22",
+    "publication_basis": "sec_filing_index",
+    "public_clock_source_id": "EMT-RECEIPT-INDEX",
+    "original_at_vintage_bytes_certified": false
+  },
+  {
+    "source_id": "EMT-RECEIPT-EX99",
+    "archive_path": "data/raw/emt_material/dc669fe9d65b34af543fed6f1b98bccb96f23892f8d81a441c57fee514f061e7.html",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026080223/ea0298857-8kex99i_evolution.htm",
+    "retrieved_utc": "2026-11-28T04:36:25+00:00",
+    "sha256": "dc669fe9d65b34af543fed6f1b98bccb96f23892f8d81a441c57fee514f061e7",
+    "byte_count": 17863,
+    "info_public_date": "2026-07-22",
+    "publication_basis": "sec_filing_index",
+    "public_clock_source_id": "EMT-RECEIPT-INDEX",
+    "original_at_vintage_bytes_certified": false
+  },
+  {
+    "source_id": "EMT-Q2-INDEX",
+    "archive_path": "data/raw/emt_material/f82b14adb0260f5af844c6c32ecf8ec49e8f0f5c551799ac68a5ae8750592762.html",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026090427/0001213900-26-090427-index.htm",
+    "retrieved_utc": "2026-11-28T04:36:25+00:00",
+    "sha256": "f82b14adb0260f5af844c6c32ecf8ec49e8f0f5c551799ac68a5ae8750592762",
+    "byte_count": 11247,
+    "info_public_date": "2026-08-17",
+    "publication_basis": "sec_index_dateline",
+    "public_clock_source_id": "EMT-Q2-INDEX",
+    "original_at_vintage_bytes_certified": false
+  },
+  {
+    "source_id": "EMT-Q2-10Q",
+    "archive_path": "data/raw/emt_material/312c2b5e9b01d0bb251f0a39269b6470e5d38a4b6a1edf66d676e2231267914c.html",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026090427/ea0301338-10q_evolution.htm",
+    "retrieved_utc": "2026-11-28T04:36:25+00:00",
+    "sha256": "312c2b5e9b01d0bb251f0a39269b6470e5d38a4b6a1edf66d676e2231267914c",
+    "byte_count": 2113359,
+    "info_public_date": "2026-08-17",
+    "publication_basis": "sec_filing_index",
+    "public_clock_source_id": "EMT-Q2-INDEX",
+    "original_at_vintage_bytes_certified": false
+  },
+  {
+    "source_id": "EMT-OUTLOOK-INDEX",
+    "archive_path": "data/raw/emt_material/282e3882853ea6b1c39b63afcaa19e2df9f9319c1f6c45b0e7e6277fd3a81689.html",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026098601/0001213900-26-098601-index.htm",
+    "retrieved_utc": "2026-11-28T04:37:01+00:00",
+    "sha256": "282e3882853ea6b1c39b63afcaa19e2df9f9319c1f6c45b0e7e6277fd3a81689",
+    "byte_count": 10415,
+    "info_public_date": "2026-09-10",
+    "publication_basis": "sec_index_dateline",
+    "public_clock_source_id": "EMT-OUTLOOK-INDEX",
+    "original_at_vintage_bytes_certified": false
+  },
+  {
+    "source_id": "EMT-OUTLOOK-EX99",
+    "archive_path": "data/raw/emt_material/a9a729565ea9ade7a2f0581041725efea4cea961d89a56a02377f155bf5d18fa.html",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026098601/ea030508801ex99-1.htm",
+    "retrieved_utc": "2026-11-28T04:37:01+00:00",
+    "sha256": "a9a729565ea9ade7a2f0581041725efea4cea961d89a56a02377f155bf5d18fa",
+    "byte_count": 15774,
+    "info_public_date": "2026-09-10",
+    "publication_basis": "sec_filing_index",
+    "public_clock_source_id": "EMT-OUTLOOK-INDEX",
+    "original_at_vintage_bytes_certified": false
+  }
+]

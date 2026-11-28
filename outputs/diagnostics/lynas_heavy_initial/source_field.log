@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/charlielyang/scripts/build_lynas_heavy_supply.py", line 115, in <module>
+    main()
+  File "/workspace/charlielyang/scripts/build_lynas_heavy_supply.py", line 38, in main
+    pdf_page=page, source_url=source.resolved_url, retrieved_utc=source.retrieval_timestamp,
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/charlielyang/.venv/lib/python3.12/site-packages/pandas/core/generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Series' object has no attribute 'resolved_url'

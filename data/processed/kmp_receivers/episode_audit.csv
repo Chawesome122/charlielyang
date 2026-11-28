@@ -1,0 +1,8 @@
+episode_id,producer_claim_ids,producer_evidence_public_by,customer_or_recipient,operator_claim_id,operator_evidence_public_by,identity_scope,has_separate_supplier_reported_receipt,operator_matched_input_receipt,lot_to_magnet_link,qualified_magnet_delivery_mass_from_episode
+noveon_2025_june_alloy,KMP:noveon_q2_25,2025-07-23,Noveon Magnetics,,,no_operator_milestone_selected,False,False,False,
+vac_2025_june_alloy,KMP:vac_dispatch_q2_25;KMP:vac_receipt_q3_25,2025-07-23,Vacuumschmelze,KMR:sumter_commercial,2026-07-16,corporate_group_only,True,False,False,
+usare_2025_q2_sample,KMP:usare_sample_q2_25,2025-07-23,USA Rare Earth,KMR:stillwater_commissioning,2026-03-26,corporate_group_only,False,False,False,
+gkn_2025_june_sample,KMP:gkn_sample_q2_25,2025-07-23,GKN,,,no_operator_milestone_selected,True,False,False,
+magnequench_2025_completed_metal_order,KMP:magnequench_order_completed,2025-07-23,Magnequench,KMR:narva_commercial,2026-09-14,corporate_group_only,False,False,False,
+neo_2025_q3_hre_shipment,KMP:narva_tb_dispatch;KMP:narva_dy_dispatch,2025-10-27,"Magnequench / Neo Narva, Estonia",KMR:narva_commercial,2026-09-14,supplier_names_operator_site,False,False,False,
+neo_2025_december_dy_delivery,KMP:neo_dy_delivery_q4_25,2026-01-30,Neo Performance Materials,KMR:narva_commercial,2026-09-14,corporate_group_only,True,False,False,

@@ -1,6 +1,6 @@
 {
   "exit_code": 0,
-  "tag": "weaponized-research-kmp-evidence",
+  "tag": "weaponized-research-nov28-evidence",
   "target": "research",
   "existing_proxy_forwarded": {
     "http": true,
@@ -10,5 +10,5 @@
   "platform_public_ca_used": true,
   "tls_verification_disabled": false,
   "log": "outputs/diagnostics/docker_build.log",
-  "image_id": "sha256:d801a703c7c3077d035e4cdbeb1e1c9d34d1b3c65b19e1fc5ea4688161bb3acf"
+  "image_id": "sha256:69194e7acd2f40a4f3a35f50a21e0013cc6489f655c750db0dd0a67ac5e5f147"
 }

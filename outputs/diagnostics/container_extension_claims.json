@@ -165,7 +165,7 @@
     "claim": "Legacy quotes and quarterly cells rechecked against immutable hash-verified original byte snapshots with PDF page enforcement",
     "classification": "original_source_integrity_audit",
     "evidence": "data/processed/source_integrity/original_quote_audit.csv",
-    "sha256": "c5a5f706b7105ff2d52e6667b6423dc5738d71112d5e2da8f6fd8d8b7ff74b40"
+    "sha256": "721f4b5ece77f49fd53062d04b74740499218fd281b3ac656541ab3a19cb6539"
   },
   {
     "claim": "White Mesa source versions distinguish bulk feed, contained TREO, separated forms and in-process stocks; the 2024 run's oxalate/oxide descriptions require adjudication",
@@ -255,7 +255,7 @@
     "claim": "Finite-grid candidates do not certify a continuum MPE; negative beta fine grids failed",
     "classification": "numerical_scenario",
     "evidence": "outputs/scenario/game/independent_saved_candidate_audit.json",
-    "sha256": "170db481685f8fadc3622910468c0e317f21f534174894b8728ad4232add9517"
+    "sha256": "aa5feba46de59a94fba64e4132cecb2677704a6306bce7038eb43dcd2f738453"
   },
   {
     "claim": "White Mesa reported by July 29 that Phase 1 heavy-circuit construction was underway. August prose and table retain different Tb and Dy design figures, and the prior July combined NdPr differs from the August table.",
@@ -292,5 +292,41 @@
     "classification": "vintaged_issuer_permit_and_customer_acceptance",
     "evidence": "data/processed/rare_earth_followup/qualification_and_export_vintages.csv",
     "sha256": "1dc33ae970db121ad517a64353bec8fc4f66ec1d284886fd2483cd2fad2ab956"
+  },
+  {
+    "claim": "Four Lynas FY2026 quarters sum to 62 reported tonnes of combined sale-ready Dy and Tb. Dashes and earlier source versions remain distinct.",
+    "classification": "source_native_quarterly_measurements",
+    "evidence": "data/processed/lynas_heavy_supply/production_versions.csv",
+    "sha256": "96c050377b31111c39c64b881d2ba425a275005da8cab8c2bf74bc679de7af35"
+  },
+  {
+    "claim": "Lynas and JARE published firm and conditional availability terms with different quantities and scopes. No customer dispatch allocation follows.",
+    "classification": "documented_contract_terms",
+    "evidence": "data/processed/lynas_heavy_supply/jare_contract_terms.csv",
+    "sha256": "c18cd9b29ef1214b36b9583a9468c078e7ede8122189da496ef93c1c2be56ae5"
+  },
+  {
+    "claim": "The EM&T first NdPr receipt has printed five-metric-ton and four-metric-ton descriptions. The archive preserves both and their separate clocks.",
+    "classification": "conflicting_source_native_shipment_mass",
+    "evidence": "data/processed/emt_material/mass_versions.csv",
+    "sha256": "a061ef2d26cd4746ff1ffcabee2da43982406c2aed5183bbed0fc186576d7c87"
+  },
+  {
+    "claim": "Neo reports commercial Narva magnet deliveries. The receiver-side review finds no matched KMP input lot through final magnet deliveries.",
+    "classification": "producer_and_receiver_scope_audit",
+    "evidence": "data/processed/kmp_receivers/episode_audit.csv",
+    "sha256": "5d76945f15c16c57afb8570ffd5890508c9771d1d3e47dc8a5d86c72fe93f3f2"
+  },
+  {
+    "claim": "Three DOE releases identify 16 selections for negotiations, including two with explicit project-level rare-earth scope.",
+    "classification": "bounded_admin_discovery_stratum",
+    "evidence": "data/processed/project_population/selection_rows.csv",
+    "sha256": "c025bfc761b9bcb02b755215493a970a4b52a2395aab443d953c567c51a8e890"
+  },
+  {
+    "claim": "Within the selected China instruments, the No.70 suspension preserves the No.18 distinction and intervenes before five delayed phases and after two immediate phases.",
+    "classification": "selected_issued_legal_chronology",
+    "evidence": "data/processed/china_ree_legal/phase_replay.csv",
+    "sha256": "883cc9631a9c93825d29314f55c75f688c7bb89a62ca458342ebfd576361c499"
   }
 ]

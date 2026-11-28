@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "source_clocks": 9,
+  "source_claims": 16,
+  "named_kmp_episodes_screened": 7,
+  "origin_replay_rows": 58,
+  "calendar_origins": 19,
+  "same_site_supplier_scope_matches": 1,
+  "operator_matched_input_receipts": 0,
+  "lot_to_magnet_matches": 0,
+  "narva_commercial_delivery_public_by": "2026-09-14",
+  "narva_earliest_selected_sample_release_to_commercial_release_days": 357,
+  "narva_latest_selected_sample_release_to_commercial_release_days": 34,
+  "observed_magnet_delivery_mass_identified": false,
+  "empirical_service_identified": false,
+  "representative_first_exit_identified": false
+}

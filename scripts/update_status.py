@@ -143,6 +143,29 @@ def main():
             ";docs/kmp_shipments_review.md;data/processed/kmp_shipments"
             ";outputs/diagnostics/kmp_shipments_validation.json"
         )
+    evidence = summary["new_primary_evidence"]
+    additions = {
+        "lynas_heavy_supply": (["14-04", "C01", "C02"], "lynas_heavy_supply_review",
+            f"Four Lynas quarterlies yield {evidence['lynas_heavy_supply']['fiscal_year_sum_native_tonnes']} native combined sale-ready Dy/Tb tonnes in FY2026. JARE terms preserve firm and conditional quantities without implying delivery."),
+        "emt_material": (["14-04", "14-08", "C01", "C02"], "emt_material_review",
+            "The first EM&T NdPr receipt has conflicting explicitly metric quantities across issuer originals. No opening stock or qualified finished route is inferred."),
+        "kmp_receivers": (["14-04", "14-21", "C02"], "kmp_receivers_review",
+            "Neo reports first Narva commercial deliveries. Receiver-side review found no matched KMP input or input-to-magnet lot."),
+        "project_population": (["14-07", "14-08", "C04", "C05"], "project_population_review",
+            f"DOE source lists identify {evidence['project_population']['named_selection_rows']} bounded selection rows, of which two explicitly describe rare earths. Zero first-exit spells or award commitments admitted."),
+        "china_ree_legal": (["14-03", "14-10", "14-21"], "china_ree_legal_review",
+            f"{evidence['china_ree_legal']['issued_phase_count']} selected Chinese legal phases separate operative, delayed and suspended rules through the freeze. Actual licences and full current law remain open."),
+    }
+    for module, (requirements, review, description) in additions.items():
+        label = f" Evidence from {review}:"
+        paths = [f"docs/{review}.md", f"data/processed/{module}", f"outputs/diagnostics/{module}_validation.json"]
+        for requirement in requirements:
+            idx = audit.index[audit.requirement_id.eq(requirement)][0]
+            previous = str(audit.loc[idx, "executed_evidence"])
+            if label not in previous:
+                audit.loc[idx, "executed_evidence"] = previous + label + " " + description
+            previous_paths = str(audit.loc[idx, "evidence_paths"]).split(";")
+            audit.loc[idx, "evidence_paths"] = ";".join(dict.fromkeys(previous_paths + paths))
     audit.to_csv(ROOT/"audit/blueprint_requirements.csv",index=False)
     counts=audit.status.value_counts().to_dict()
     text=f"""# Research status — resumable execution ledger
@@ -150,6 +173,8 @@ def main():
 Information freeze: **2026-10-11**. Research execution date: {execution_date} (UTC). Methodological attachment:49pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
 
 ## Implemented and executed
+
+- New operating and legal evidence adds four Lynas heavy-output quarters, EM&T mass versions, downstream receiver milestones, a 16-row DOE discovery stratum and nine selected Chinese legal phases. The physical panel still has no complete lot-linked route or matched grade demand. The DOE rows add no at-risk observations. See `docs/paper_readiness.md` for the writing boundary and `audit/remaining_requirements.md` for the exact blockers.
 
 - KMP physical disclosures add **{kmp['source_claims']} source claims from {kmp['source_quarterly_reports']} archived ASX releases** and **{kmp['distinct_route_episodes']} named shipment or receipt episodes**. The July 2026 filing reports about 36 tonnes of alloy and about nine tonnes of mixed Nd and NdPr metal dispatched in Q2. Changes in dispatch mix, customer receipts and purchase orders have separate clocks. See `docs/kmp_shipments_review.md`.
 
@@ -258,7 +283,7 @@ No action is required simply to prompt another continuation. All eleven requeste
 
 ## Exact next milestone
 
-1. Read `docs/kmp_shipments_review.md` and `docs/rare_earth_followup_review.md`. Link KMP shipments to input lots, assays, measured recovery and qualified destination use. Seek White Mesa batch-form confirmation, circuit schedules and an NdPr stock-flow bridge, Upton acceptance and end-to-end processing records, and the Donald FID, permit instrument and actual shipments. Representative surveillance and matched grade demand are required before hazards or service can be estimated. Annual-report release clocks and original-at-vintage evidence remain separate gaps.
+1. Read `docs/paper_readiness.md`, `docs/kmp_receivers_review.md` and `docs/emt_material_review.md`. Reconcile the first EM&T shipment documents and link KMP shipments to input lots, assays, measured recovery and qualified destination use. Seek White Mesa batch-form confirmation, circuit schedules and an NdPr stock-flow bridge, Upton acceptance and end-to-end processing records, and the Donald FID, permit instrument and actual shipments. Representative surveillance and matched grade demand are required before hazards or service can be estimated. Annual-report release clocks and original-at-vintage evidence remain separate gaps.
 2.Obtain engineering review and qualified semiconductor z/f observations; finish primary legal consolidation.
 3.Establish opacity obligations and blinded independent coding before estimating project associations.
 4.Fit empirical transitions/state laws only when these gates pass; continue negative-beta solver work with truthful failure labels.

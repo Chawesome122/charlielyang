@@ -14,6 +14,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from weaponized.reporting.manifest import write_manifest
 from weaponized.io.archive import sha256_file
+from weaponized.reporting.research_evidence import CLAIM_TABLES, research_sources
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -87,6 +88,8 @@ def source_registry():
         normalized[source["source_id"]] = source | dict(
             group="kmp_shipments", publication_date=source["info_public_date"]
         )
+    for source in research_sources(ROOT):
+        normalized[source["source_id"]] = source
     (ROOT/"metadata/source_registry.json").write_text(json.dumps(list(normalized.values()),indent=2))
     trace=[]
     for row in pd.read_csv(ROOT/"data/processed/rare_earths/observations.csv").to_dict("records"):
@@ -148,6 +151,16 @@ def source_registry():
             public_clock_source_id=row["public_clock_source_id"],
             public_clock_source_sha256=row["public_clock_sha256"],
         ))
+    for module, tables in CLAIM_TABLES.items():
+        for table in tables:
+            file = f"data/processed/{module}/{table}.csv"
+            for row in pd.read_csv(ROOT / file, keep_default_na=False).to_dict("records"):
+                trace.append(dict(
+                    claim_id=row["claim_id"], evidence_class=row.get("evidence_role", module),
+                    source_id=row["source_id"], sha256=row["source_sha256"], locator=row["locator"], table=file,
+                    public_clock_source_id=row.get("public_clock_source_id", row.get("parent_source_id")),
+                    public_clock_source_sha256=row.get("public_clock_sha256", row.get("parent_source_sha256")),
+                ))
     pd.DataFrame(trace).to_csv(ROOT/"metadata/claims_to_sources.csv",index=False)
 
 
@@ -251,6 +264,9 @@ def summary_and_tables():
     result.update(donald_source_claims=donald['source_claims'],donald_finite_feed_LP_checks=donald['finite_feed_LP_checks'],donald_vintage_checks=donald['vintage_checks'],donald_missed_FID_lower_bound_days=donald['missed_initial_FID_target_lower_bound_days'])
     result["rare_earth_followup"] = followup
     result["kmp_shipments"] = read("outputs/diagnostics/kmp_shipments_validation.json")
+    result["new_primary_evidence"] = {
+        module: read(f"outputs/diagnostics/{module}_validation.json") for module in CLAIM_TABLES
+    }
     (ROOT/"outputs/research_summary.json").write_text(json.dumps(result,indent=2))
     macros={"TestCount":test_count,"RareObs":rare["versioned_observations"],"LynasObs":len(lynas),"ProjectCount":projects.project_id.nunique(),"ActivityCount":projects.activity_id.nunique(),"LegalRows":semiconductor["verified_legal_event_rows"],"FinancialRows":len(financial),"GameCandidates":game["claimed_candidate_count"],"GameFailures":game["not_solved_count"],"BenchmarkRoot":f"{benchmark['policy']:.10f}"}
     macros.update(ProjectRecords=len(projects), PublicClockActivities=coverage["documentation_counts"]["public_clock_eligible"],
@@ -386,6 +402,20 @@ def summary_and_tables():
         classification="vintaged_issuer_permit_and_customer_acceptance",
         evidence="data/processed/rare_earth_followup/qualification_and_export_vintages.csv",
     ))
+    claims.extend([
+        dict(claim="Four Lynas FY2026 quarters sum to 62 reported tonnes of combined sale-ready Dy and Tb. Dashes and earlier source versions remain distinct.",
+             classification="source_native_quarterly_measurements", evidence="data/processed/lynas_heavy_supply/production_versions.csv"),
+        dict(claim="Lynas and JARE published firm and conditional availability terms with different quantities and scopes. No customer dispatch allocation follows.",
+             classification="documented_contract_terms", evidence="data/processed/lynas_heavy_supply/jare_contract_terms.csv"),
+        dict(claim="The EM&T first NdPr receipt has printed five-metric-ton and four-metric-ton descriptions. The archive preserves both and their separate clocks.",
+             classification="conflicting_source_native_shipment_mass", evidence="data/processed/emt_material/mass_versions.csv"),
+        dict(claim="Neo reports commercial Narva magnet deliveries. The receiver-side review finds no matched KMP input lot through final magnet deliveries.",
+             classification="producer_and_receiver_scope_audit", evidence="data/processed/kmp_receivers/episode_audit.csv"),
+        dict(claim="Three DOE releases identify 16 selections for negotiations, including two with explicit project-level rare-earth scope.",
+             classification="bounded_admin_discovery_stratum", evidence="data/processed/project_population/selection_rows.csv"),
+        dict(claim="Within the selected China instruments, the No.70 suspension preserves the No.18 distinction and intervenes before five delayed phases and after two immediate phases.",
+             classification="selected_issued_legal_chronology", evidence="data/processed/china_ree_legal/phase_replay.csv"),
+    ])
     for claim in claims:claim["sha256"]=sha256_file(ROOT/claim["evidence"])
     (ROOT/"manuscript/claims.json").write_text(json.dumps(claims,indent=2))
     return result

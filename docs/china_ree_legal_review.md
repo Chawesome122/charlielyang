@@ -1,0 +1,9 @@
+# Selected Chinese rare-earth export instruments at the freeze
+
+The native source panel uses nine MOFCOM notices, their official public index and the first linked 2026 licensing catalog PDF. It binds every notice to its exact archive, matching title, indexed date, visible public timestamp and signature date. Internal CMS timestamps are retained separately. The catalog uses the named attachment link and its logged redirect to the verified PDF. Other same-title attachment responses have matching extracted text and separate recorded bytes.
+
+April 4, 2025 announcement No.18 lists seven element families, including terbium and dysprosium. The panel preserves 21 code buckets and three explicit magnet-material subclauses. Listed items require an export licence. The January 2026 licensing catalog identifies 16 printed rows for the Tb and Dy families. The rows provide documentary coverage of the selected codes.
+
+November 7, 2025 announcement No.70 names Nos.55, 56, 57, 58, 61 and 62 for suspension through November 10, 2026. The April No.18 measure stands outside that enumerated list. Four October notices and the delayed branch of No.61 were suspended before their printed start dates. The immediate branch of No.61 and No.62 were suspended after their October 9 start. The replay exposes the suspension source only after its publication. The two operative entries in the selected October 11, 2026 replay are the April measure and the 2026 catalog. Cross-checks use selected instruments and preserve the printed legal clocks.
+
+The release adds original rule coverage. License grants and denials, enforcement practice, trade access, effects on projects, and full current-law consolidation remain separate. Run `uv run python scripts/build_china_ree_legal.py`. The clauses, codes, and replay are under `data/processed/china_ree_legal/`. See `metadata/china_ree_legal_sources.csv` for original links and hashes.

@@ -1,0 +1,192 @@
+[
+  {
+    "claim_id": "EMT:senri_agreement",
+    "source_id": "EMT-AGREEMENT-EX99",
+    "locator": "Exhibit 99.1, opening paragraph",
+    "evidence_role": "observed_reported_agreement",
+    "event_date_lower": null,
+    "event_date_upper": "2026-07-07",
+    "native_unit": null,
+    "pattern": "has executed an agreement with Senri Trading Co[.], Ltd[.] [(]“Senri”[)] to purchase bulk quantities of NdPr metal from SRE Vietnam [(]“SRE”[)], a wholly-owned subsidiary of Tokai Trading Co[.], Ltd[.]"
+  },
+  {
+    "claim_id": "EMT:sre_processing_expansion",
+    "source_id": "EMT-AGREEMENT-EX99",
+    "locator": "Exhibit 99.1, opening paragraph",
+    "evidence_role": "reported_capacity_expansion",
+    "event_date_lower": null,
+    "event_date_upper": null,
+    "native_unit": "metric_tons_per_year",
+    "pattern": "began tripling its rare earth processing capacity of mid-stream materials to (?P<value>3,929) metric tons per annum"
+  },
+  {
+    "claim_id": "EMT:first_receipt",
+    "source_id": "EMT-RECEIPT-8K",
+    "locator": "Form 8-K, Item 7.01",
+    "evidence_role": "observed_reported_receipt",
+    "event_date_lower": null,
+    "event_date_upper": "2026-07-22",
+    "native_unit": null,
+    "pattern": "announcing that it has received its first shipment of neodymium-praseodymium [(]NdPr[)] metal under its previously executed supply agreement with Senri Trading Co[.], Ltd[.]"
+  },
+  {
+    "claim_id": "EMT:press_metric_mass",
+    "source_id": "EMT-RECEIPT-EX99",
+    "locator": "Exhibit 99.1, opening paragraph",
+    "evidence_role": "observed_reported_shipment_mass",
+    "event_date_lower": null,
+    "event_date_upper": "2026-07-22",
+    "native_unit": "metric_tons",
+    "pattern": "has taken delivery of the first shipment of (?P<value>five) metric tons of NdPr metals"
+  },
+  {
+    "claim_id": "EMT:press_unspecified_tons",
+    "source_id": "EMT-RECEIPT-EX99",
+    "locator": "Exhibit 99.1, capacity paragraph",
+    "evidence_role": "observed_reported_shipment_mass",
+    "event_date_lower": null,
+    "event_date_upper": "2026-07-22",
+    "native_unit": "tons_unspecified",
+    "pattern": "initial delivery of (?P<value>five) tons of NdPr metals is the first stage of an agreement"
+  },
+  {
+    "claim_id": "EMT:issuer_feedstock_origin",
+    "source_id": "EMT-RECEIPT-EX99",
+    "locator": "Exhibit 99.1, chief executive statement",
+    "evidence_role": "observed_issuer_origin_claim",
+    "event_date_lower": null,
+    "event_date_upper": "2026-07-22",
+    "native_unit": null,
+    "pattern": "rare earth metals EM&T has procured from SRE are produced entirely from non-China materials, starting from ore to oxide to metal refining[.]"
+  },
+  {
+    "claim_id": "EMT:intended_conversion",
+    "source_id": "EMT-RECEIPT-EX99",
+    "locator": "Exhibit 99.1, chief executive statement",
+    "evidence_role": "intended_downstream_conversion",
+    "event_date_lower": null,
+    "event_date_upper": null,
+    "native_unit": null,
+    "pattern": "Evolution will be converting NdPr metals into alloys and ultimately into magnets at our commercial facilities in South Korea"
+  },
+  {
+    "claim_id": "EMT:trial_mass_note",
+    "source_id": "EMT-Q2-10Q",
+    "locator": "Form 10-Q, Note 21, Subsequent Events, F-46, Senri NdPr Metal Purchase Arrangement",
+    "evidence_role": "observed_reported_shipment_mass",
+    "event_date_lower": "2026-07-22",
+    "event_date_upper": "2026-07-22",
+    "native_unit": "metric_tons",
+    "pattern": "On July 22, 2026, EM LLC [(]KR[)] received a (?P<value>4) metric ton trial shipment of NdPr metal"
+  },
+  {
+    "claim_id": "EMT:trial_payment_note",
+    "source_id": "EMT-Q2-10Q",
+    "locator": "Form 10-Q, Note 21, Subsequent Events, F-46, Senri NdPr Metal Purchase Arrangement",
+    "evidence_role": "observed_reported_transaction_value",
+    "event_date_lower": "2026-07-22",
+    "event_date_upper": "2026-07-22",
+    "native_unit": "USD",
+    "pattern": "On July 22, 2026, EM LLC [(]KR[)] received a 4 metric ton trial shipment of NdPr metal for [$] (?P<value>555,520)"
+  },
+  {
+    "claim_id": "EMT:trial_mass_mdna",
+    "source_id": "EMT-Q2-10Q",
+    "locator": "Form 10-Q, MD&A, Senri arrangement",
+    "evidence_role": "observed_reported_shipment_mass",
+    "event_date_lower": null,
+    "event_date_upper": "2026-07-22",
+    "native_unit": "metric_tons",
+    "pattern": "As of July 22, 2026, the Company has taken delivery of the first shipment of (?P<value>4) metric tons of NdPr metals from SRE"
+  },
+  {
+    "claim_id": "EMT:q2_unspecified_tons",
+    "source_id": "EMT-Q2-10Q",
+    "locator": "Form 10-Q, MD&A, Senri arrangement",
+    "evidence_role": "observed_reported_shipment_mass",
+    "event_date_lower": null,
+    "event_date_upper": "2026-07-22",
+    "native_unit": "tons_unspecified",
+    "pattern": "initial delivery of (?P<value>five) tons of NdPr metals is the first stage of an agreement"
+  },
+  {
+    "claim_id": "EMT:trial_mass_liquidity",
+    "source_id": "EMT-Q2-10Q",
+    "locator": "Form 10-Q, MD&A, liquidity",
+    "evidence_role": "observed_reported_shipment_mass",
+    "event_date_lower": "2026-07-22",
+    "event_date_upper": "2026-07-22",
+    "native_unit": "metric_tons",
+    "pattern": "received an initial shipment of (?P<value>4) metric tons of NdPr metal from SRE on July 22, 2026[.]"
+  },
+  {
+    "claim_id": "EMT:indicative_monthly_purchases",
+    "source_id": "EMT-Q2-10Q",
+    "locator": "Form 10-Q, purchase commitments, Senri",
+    "evidence_role": "indicative_purchase_plan",
+    "event_date_lower": null,
+    "event_date_upper": null,
+    "native_unit": "metric_tons_per_month",
+    "pattern": "completed an initial trial shipment of 4 metric tons of NdPr metal under the arrangement[.] Following the trial shipment, the Company’s current indicative purchasing plan contemplates purchases of approximately (?P<value>12) metric tons of NdPr metal per month"
+  },
+  {
+    "claim_id": "EMT:no_fixed_purchase_commitment",
+    "source_id": "EMT-Q2-10Q",
+    "locator": "Form 10-Q, purchase commitments, Senri",
+    "evidence_role": "observed_reported_contract_scope",
+    "event_date_lower": null,
+    "event_date_upper": "2026-08-17",
+    "native_unit": null,
+    "pattern": "the Company does not have a fixed aggregate purchase commitment under the current arrangement[.]"
+  },
+  {
+    "claim_id": "EMT:later_receipt_confirmation",
+    "source_id": "EMT-OUTLOOK-EX99",
+    "locator": "Exhibit 99.1, basis of guidance",
+    "evidence_role": "observed_reported_receipt",
+    "event_date_lower": null,
+    "event_date_upper": "2026-09-10",
+    "native_unit": null,
+    "pattern": "under its agreement with Senri Trading Co[.], Ltd[.], sourced from SRE Vietnam, and has taken delivery of its first shipment under that arrangement[.]"
+  },
+  {
+    "claim_id": "EMT:pohang_base_capacity",
+    "source_id": "EMT-OUTLOOK-EX99",
+    "locator": "Exhibit 99.1, Pohang expansion and equipment schedule",
+    "evidence_role": "reported_existing_capacity",
+    "event_date_lower": null,
+    "event_date_upper": null,
+    "native_unit": "metric_tons_per_year",
+    "pattern": "approximately (?P<value>1,000) metric tons to approximately 10,000 metric tons, including approximately 6,000 metric tons of high-performance sintered magnets[.]"
+  },
+  {
+    "claim_id": "EMT:pohang_total_target",
+    "source_id": "EMT-OUTLOOK-EX99",
+    "locator": "Exhibit 99.1, Pohang expansion and equipment schedule",
+    "evidence_role": "reported_target_capacity",
+    "event_date_lower": null,
+    "event_date_upper": null,
+    "native_unit": "metric_tons_per_year",
+    "pattern": "approximately 1,000 metric tons to approximately (?P<value>10,000) metric tons, including approximately 6,000 metric tons of high-performance sintered magnets[.]"
+  },
+  {
+    "claim_id": "EMT:pohang_sintered_subset",
+    "source_id": "EMT-OUTLOOK-EX99",
+    "locator": "Exhibit 99.1, Pohang expansion and equipment schedule",
+    "evidence_role": "reported_subset_capacity",
+    "event_date_lower": null,
+    "event_date_upper": null,
+    "native_unit": "metric_tons_per_year",
+    "pattern": "approximately 1,000 metric tons to approximately 10,000 metric tons, including approximately (?P<value>6,000) metric tons of high-performance sintered magnets[.]"
+  },
+  {
+    "claim_id": "EMT:six_grade_quality_claim",
+    "source_id": "EMT-OUTLOOK-EX99",
+    "locator": "Exhibit 99.1, basis of guidance",
+    "evidence_role": "observed_issuer_qualification_claim",
+    "event_date_lower": null,
+    "event_date_upper": "2026-09-10",
+    "native_unit": "grades",
+    "pattern": "has also announced Tier-1 OEM quality certifications across (?P<value>six) grades of high-performance sintered NdFeB magnets"
+  }
+]

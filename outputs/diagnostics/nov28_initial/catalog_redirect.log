@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/charlielyang/scripts/build_china_ree_legal.py", line 94, in <module>
+    print(json.dumps(build(), indent=2))
+                     ^^^^^^^
+  File "/workspace/charlielyang/scripts/build_china_ree_legal.py", line 49, in build
+    catalog = catalog_rows(root, sources[book["catalog_source_id"]], page_91, common_91,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/charlielyang/src/weaponized/rare_earths/china_ree_legal.py", line 236, in catalog_rows
+    raise ValueError("Catalog PDF lacks exact original No.91 attachment link")
+ValueError: Catalog PDF lacks exact original No.91 attachment link

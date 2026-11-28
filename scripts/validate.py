@@ -160,6 +160,11 @@ def main():
         ("veu_extension_validation.json", ["primary_quote_checks","rule_clock_checks","link_checks","origin_phase_checks"]),
         ("source_request_readiness.json", ["immutable_submission_pointer_checks"]),
         ("supplied_evidence_validation.json", ["source_identity_clock_checks","claims","smic_native_cells","legal_pdf_checks"]),
+        ("lynas_heavy_supply_validation.json", ["native_cells", "production_vintage_rows"]),
+        ("emt_material_validation.json", ["mass_versions", "information_origins", "capacity_scope_checks", "source_local_cost_checks"]),
+        ("kmp_receivers_validation.json", ["source_clocks", "named_kmp_episodes_screened", "origin_replay_rows"]),
+        ("project_population_validation.json", ["selection_groups", "information_origins"]),
+        ("china_ree_legal_validation.json", ["source_clocks", "phase_replay_checks"]),
         ("kmp_shipments_validation.json", ["source_quarterly_reports", "native_comparisons", "origin_replay_rows", "named_route_observations"]),
         ("rare_earth_followup_validation.json", ["source_clocks", "capacity_native_cells", "capacity_identity_checks", "donald_vintage_checks", "stock_origin_checks", "qualification_and_export_origin_checks", "december_design_comparisons"]),
         ("donald_validation.json", ["source_claims","numerical_checks","finite_feed_LP_checks","vintage_checks","route_readiness_records","cross_report_comparisons"]),
@@ -195,6 +200,16 @@ def main():
         "operating_recovery_identified", "stable_route_capacity_identified", "representative_first_exit_identified",
     )):
         failures.append("KMP shipments or finite orders exceed the evidence")
+    for module, unidentified in {
+        "lynas_heavy_supply": ("independent_grade_split_identified", "empirical_service_identified", "actual_customer_dispatch_identified", "contract_allocation_identified"),
+        "emt_material": ("empirical_service_identified", "linked_input_lots_identified", "opening_stock_admitted", "qualified_magnet_delivery_identified"),
+        "kmp_receivers": ("operator_matched_input_receipts", "lot_to_magnet_matches", "empirical_service_identified", "observed_magnet_delivery_mass_identified"),
+        "project_population": ("industry_population_identified", "eligible_first_exit_spells", "award_commitments_verified"),
+        "china_ree_legal": ("license_outcome_observed", "actual_access_identified", "complete_current_law_verified", "spoi_coverage_or_scores_changed"),
+    }.items():
+        result = json.loads((ROOT / f"outputs/diagnostics/{module}_validation.json").read_text())
+        if any(result[key] for key in unidentified):
+            failures.append(f"Evidence promoted beyond its verified scope: {module}")
     donald=json.loads((ROOT/'outputs/diagnostics/donald_validation.json').read_text())
     if any(donald[k] for k in ['actual_FID_date_identified','first_exit_risk_spell_identified','empirical_inventory_identified','operating_recovery_estimated','empirical_service_identified','forecast_probabilities_produced','source_bytes_at_freeze_certified','independent_engineering_review']):
         failures.append('Donald conditional design/target evidence promoted to unidentified empirical claim')

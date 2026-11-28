@@ -1,0 +1,10 @@
+origin,reported_receipt_visible,metric_reported_values,explicit_metric_conflict,unspecified_tons_statements,visible_mass_claims,selected_empirical_mass,independently_linked_lot_id,output_delivery
+2026-07-06,False,,False,0,,,,
+2026-07-07,False,,False,0,,,,
+2026-07-21,False,,False,0,,,,
+2026-07-22,True,5,False,1,EMT:press_metric_mass|EMT:press_unspecified_tons,,,
+2026-08-16,True,5,False,1,EMT:press_metric_mass|EMT:press_unspecified_tons,,,
+2026-08-17,True,4|5,True,2,EMT:press_metric_mass|EMT:press_unspecified_tons|EMT:trial_mass_note|EMT:trial_mass_mdna|EMT:q2_unspecified_tons|EMT:trial_mass_liquidity,,,
+2026-09-09,True,4|5,True,2,EMT:press_metric_mass|EMT:press_unspecified_tons|EMT:trial_mass_note|EMT:trial_mass_mdna|EMT:q2_unspecified_tons|EMT:trial_mass_liquidity,,,
+2026-09-10,True,4|5,True,2,EMT:press_metric_mass|EMT:press_unspecified_tons|EMT:trial_mass_note|EMT:trial_mass_mdna|EMT:q2_unspecified_tons|EMT:trial_mass_liquidity,,,
+2026-10-11,True,4|5,True,2,EMT:press_metric_mass|EMT:press_unspecified_tons|EMT:trial_mass_note|EMT:trial_mass_mdna|EMT:q2_unspecified_tons|EMT:trial_mass_liquidity,,,

@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import subprocess
 import sys
+from weaponized.reporting.research_evidence import DATA_TABLES
 from weaponized.reporting.claim_comparison import claim_payloads, compare_claim_manifests
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -113,6 +114,10 @@ def main():
         "source_clocks", "claims", "dispatch_asof_freeze", "origin_replay", "native_comparisons", "route_episodes",
     )]
     paths += ["outputs/diagnostics/kmp_shipments_validation.json", "manuscript/kmp_shipments_table.tex"]
+    for module, tables in DATA_TABLES.items():
+        paths += [f"data/processed/{module}/{name}.csv" for name in tables]
+        paths.append(f"outputs/diagnostics/{module}_validation.json")
+    paths.append("manuscript/lynas_heavy_supply_table.tex")
     paths += ['metadata/parameter_registry.csv','metadata/claims_to_sources.csv']
     before = {path: hashlib.sha256((ROOT/path).read_bytes()).hexdigest() for path in paths}
     claims_before=json.loads((ROOT/'manuscript/claims.json').read_text())
@@ -133,7 +138,7 @@ def main():
                   current_numerical_core_comparison="outputs/diagnostics/scientific_code_comparison.json")
     current = json.loads((ROOT/"outputs/research_summary.json").read_text())
     report["test_results"] = {key:current[key] for key in ["tests", "test_failures"]}
-    report["extension_scope"] = "KMP operating disclosures and named route episodes; Donald final supplied source, four-element partial finite-feed process, missed target, routes and ownership; all eleven requested document identities; MP operating origin/ownership/routing and VEU facility/item permissions/removals; independently recomputed fixed-opponent dynamic deviations and request readiness; " + "Nine reciprocal constant-commitment scenario solves with analytic bounds and exact/full-payoff checks; three additional saved 17^4 negative-beta failures independently re-audited; nine Entity List original schedules: printed party/address versions, exact review conditions, source notes/instructions, filing/effective/publication clocks and XML quality flags; prior SMIC, MP, White Mesa, engineering/legal, vintage and scenario modules"
+    report["extension_scope"] = "Lynas heavy output/JARE terms, EM&T shipment versions, buyer milestones, bounded DOE selections and selected Chinese export rules; KMP operating disclosures and named route episodes; Donald final supplied source, four-element partial finite-feed process, missed target, routes and ownership; all eleven requested document identities; MP operating origin/ownership/routing and VEU facility/item permissions/removals; independently recomputed fixed-opponent dynamic deviations and request readiness; " + "Nine reciprocal constant-commitment scenario solves with analytic bounds and exact/full-payoff checks; three additional saved 17^4 negative-beta failures independently re-audited; nine Entity List original schedules: printed party/address versions, exact review conditions, source notes/instructions, filing/effective/publication clocks and XML quality flags; prior SMIC, MP, White Mesa, engineering/legal, vintage and scenario modules"
     report["executed_script_sha256"] = {str(path.relative_to(ROOT)):hashlib.sha256(path.read_bytes()).hexdigest()
                                        for path in sorted((ROOT/"scripts").glob("*.py"))}
     (ROOT/"outputs/diagnostics/container_extension_validation.json").write_text(json.dumps(report, indent=2))

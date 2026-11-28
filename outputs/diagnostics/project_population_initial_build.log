@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/charlielyang/scripts/build_project_population_evidence.py", line 83, in <module>
+    main()
+  File "/workspace/charlielyang/scripts/build_project_population_evidence.py", line 37, in main
+    rows = selection_group(article, clock, spec)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/charlielyang/src/weaponized/rare_earths/project_population.py", line 60, in selection_group
+    raise ValueError(f"Missing named call: {call}")
+ValueError: Missing named call: Mines & Metals Capacity Expansion – Piloting Byproduct Critical Minerals and Materials Recovery at Domestic Industrial Facilities

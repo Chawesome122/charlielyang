@@ -1,0 +1,42 @@
+[
+  {
+    "source": "doe_demo_selection",
+    "call": "Rare Earth Elements Demonstration Facility Program",
+    "group": "REE demonstrations",
+    "list_heading": "The following projects have been selected for award negotiations:",
+    "named_selection_count": 2,
+    "announcement_framing": "rare earth demonstration",
+    "group_id": "demo",
+    "call_name_as_reported": "Rare Earth Elements Demonstration Facility Program"
+  },
+  {
+    "source": "doe_coal_selection",
+    "call": "Mines & Metals Capacity Expansion – Piloting Byproduct Critical Minerals and Materials",
+    "group": "Topic Area 1 coal-based industry",
+    "list_heading": "DOE’s National Energy Technology Laboratory will manage the five selected projects under Topic Area 1: Mines & Metals Pilots—Coal-Based Industry:",
+    "named_selection_count": 5,
+    "announcement_framing": "coal-based feedstock, multiple critical materials",
+    "group_id": "coal",
+    "call_name_as_reported": "Mines & Metals Capacity Expansion – Piloting Byproduct Critical Minerals and Materials Recovery at Domestic Industrial Facilities"
+  },
+  {
+    "source": "doe_industrial_selection",
+    "call": "Mines & Metals Capacity Expansion – Piloting Byproduct Critical Minerals and Materials",
+    "group": "Topic Area 2a prior bench-scale facilities",
+    "list_heading": "DOE selected four projects for Topic Area 2a: Mines & Metals Pilots—All Industries—Prior Bench-Scale Facilities:",
+    "named_selection_count": 4,
+    "announcement_framing": "industrial feedstock, multiple critical materials",
+    "group_id": "industrial-a",
+    "call_name_as_reported": "Mines & Metals Capacity Expansion – Piloting Byproduct Critical Minerals and Materials at Domestic Industrial Facilities"
+  },
+  {
+    "source": "doe_industrial_selection",
+    "call": "Mines & Metals Capacity Expansion – Piloting Byproduct Critical Minerals and Materials",
+    "group": "Topic Area 2b prior pilot-scale facilities",
+    "list_heading": "DOE selected five projects for Topic Area 2b: Mines & Metals Pilots—All Industries—Prior Pilot-Scale Facilities:",
+    "named_selection_count": 5,
+    "announcement_framing": "industrial feedstock, multiple critical materials",
+    "group_id": "industrial-b",
+    "call_name_as_reported": "Mines & Metals Capacity Expansion – Piloting Byproduct Critical Minerals and Materials at Domestic Industrial Facilities"
+  }
+]

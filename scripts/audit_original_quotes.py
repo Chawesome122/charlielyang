@@ -1,6 +1,7 @@
 """Recheck legacy quotations and quarterly KPI cells against original bytes."""
 import json
 import hashlib
+from decimal import Decimal
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
@@ -8,6 +9,8 @@ import pandas as pd
 
 from weaponized.io.original_text import evidence_pdf_page, verified_original_text, verify_original_quote
 from weaponized.rare_earths.reported_output import parse_lynas_quarterly_front_page
+from weaponized.rare_earths.lynas_heavy_supply import parse_dy_tb_table
+from weaponized.reporting.research_evidence import CLAIM_TABLES, research_sources
 from weaponized.rare_earths.producer_measurement import parse_mp_tables
 from weaponized.semiconductors.operations import parse_smic_operations
 from weaponized.semiconductors.entity_schedules import parse_entity_schedule, reported_filing_date, adjudicate_entry_actions
@@ -32,6 +35,8 @@ def main():
         sources[row["source_id"]] = row
     for row in json.loads((ROOT / "metadata/kmp_shipments_sources.json").read_text()):
         sources[row["source_id"]] = row
+    for row in research_sources(ROOT):
+        sources[row["source_id"]] = row
     tables = [
         "data/processed/rare_earths/observations.csv",
         "data/processed/rare_earths/project_state_evidence.csv",
@@ -51,6 +56,9 @@ def main():
         "data/processed/kmp_shipments/claims.csv",
         "data/processed/supplied_evidence/smic_quarterly_versions.csv",
     ]
+    tables += [f"data/processed/{module}/{table}.csv"
+               for module, names in CLAIM_TABLES.items() for table in names
+               if table != "production_versions"]
     checks = []
     for table in tables:
         for number, row in enumerate(pd.read_csv(ROOT/table).fillna("").to_dict("records")):
@@ -76,6 +84,25 @@ def main():
                            source_sha256=source["sha256"], pdf_page=1,
                            method="reparse original three-column quarterly KPI header and cells",
                            passed=len(matches) == 1 and row["source_sha256"] == source["sha256"]))
+    table = "data/processed/lynas_heavy_supply/production_versions.csv"
+    parsed = {}
+    for number, row in enumerate(pd.read_csv(ROOT / table, keep_default_na=False).to_dict("records")):
+        source = sources[row["source_id"]]
+        page = evidence_pdf_page(row)
+        key = row["source_id"], page
+        if key not in parsed:
+            text = verified_original_text(ROOT / source["archive_path"], source["sha256"])
+            parsed[key] = parse_dy_tb_table(text.split("\f")[page - 1], row["report_period_end"])
+        keys = ("period_end", "fiscal_quarter", "cell_status", "native_cell_token", "header_quote",
+                "quote", "native_unit", "product_basis", "comparative", "report_period_end")
+        observed_quantity = None if row["native_quantity"] == "" else Decimal(str(row["native_quantity"]))
+        matches = [item for item in parsed[key] if all(item[field] == row[field] for field in keys)
+                   and item["native_quantity"] == observed_quantity]
+        checks.append(dict(table=table, row_index=number, source_id=row["source_id"],
+                           source_sha256=source["sha256"], pdf_page=page,
+                           method="reparse combined Dy/Tb row, native token and aligned fiscal-quarter header",
+                           passed=len(matches) == 1 and source["sha256"] == row["source_sha256"]
+                           and source["publication_date"] == row["info_public_date"]))
     table = "data/processed/mp_measurement/native_cell_versions.csv"
     parsed = {}
     for number, row in enumerate(pd.read_csv(ROOT/table,keep_default_na=False).to_dict("records")):
@@ -164,7 +191,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     pd.DataFrame(checks).to_csv(out/"original_quote_audit.csv", index=False)
     result = dict(passed=all(row["passed"] for row in checks), checks=len(checks),
-                  tables=len(tables)+3+5+1, original_sources=len({row["source_id"] for row in checks}),
+                  tables=len(tables)+4+5+1, original_sources=len({row["source_id"] for row in checks}),
                   failures=[row for row in checks if not row["passed"]],
                   editable_text_aids_used=False, independent_production_measurement=False,
                   historical_source_byte_vintage_certified=False,

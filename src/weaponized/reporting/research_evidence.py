@@ -1,0 +1,48 @@
+"""Registries shared by current primary-source extraction and release checks."""
+
+import csv
+import json
+
+CLAIM_TABLES = {
+    "lynas_heavy_supply": ("jare_contract_terms", "production_versions"),
+    "emt_material": ("claims",),
+    "kmp_receivers": ("claims",),
+    "project_population": ("selection_rows",),
+    "china_ree_legal": ("clauses",),
+}
+
+DATA_TABLES = {
+    "lynas_heavy_supply": ("production_versions", "production_asof_freeze", "production_vintages", "jare_contract_terms"),
+    "emt_material": ("source_clocks", "claims", "mass_versions", "origin_replay", "measurement_checks", "route_episodes"),
+    "kmp_receivers": ("source_clocks", "claims", "episode_audit", "origin_replay"),
+    "project_population": ("selection_rows", "selection_groups", "selection_vintages"),
+    "china_ree_legal": ("clauses", "no18_code_buckets", "source_clocks", "phases", "phase_replay", "catalog_tb_dy_rows"),
+}
+
+
+def research_sources(root):
+    """Expose captured source locators through the release's shared registry."""
+    for module in ("lynas_heavy_supply", "emt_material", "kmp_receivers"):
+        path = root / f"metadata/{module}_sources.json"
+        for row in json.loads(path.read_text()):
+            yield row | dict(group=module, publication_date=row["info_public_date"])
+
+    path = root / "metadata/project_population_acquisitions.jsonl"
+    for row in map(json.loads, path.read_text().splitlines()):
+        if row["disposition"] == "admitted_current_official_html_snapshot":
+            yield row | dict(
+                group="project_population", source_id=row["source"], source_url=row["resolved_url"],
+                publication_date=row["info_public_date"],
+            )
+
+    clocks_path = root / "data/processed/china_ree_legal/source_clocks.csv"
+    with clocks_path.open(newline="") as stream:
+        clocks = {row["source_id"]: row["info_public_date"] for row in csv.DictReader(stream)}
+    path = root / "metadata/china_ree_legal_sources.csv"
+    with path.open(newline="") as stream:
+        for row in csv.DictReader(stream):
+            clock_id = "MOFCOM-2025-91" if row["source_role"] == "linked_licensing_catalog" else row["source_id"]
+            yield row | dict(
+                group="china_ree_legal", archive_path=row["source_path"], sha256=row["source_sha256"],
+                publication_date=clocks.get(clock_id),
+            )
