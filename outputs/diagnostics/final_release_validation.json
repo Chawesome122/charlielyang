@@ -23,33 +23,33 @@
     "manuscript_builds_converged": true,
     "source_and_document_whitespace": true
   },
-  "execution_timestamp": "2026-11-29T06:06:09.416724+00:00",
+  "execution_timestamp": "2026-11-29T21:49:34.185248+00:00",
   "freeze": "2026-10-11",
   "tests": {
-    "tests": 538,
+    "tests": 541,
     "failures": 0,
     "errors": 0,
     "skipped": 0
   },
-  "provenance_checks": 11529,
-  "compared_artifacts": 237,
-  "code_and_configuration_files_compared": 267,
+  "provenance_checks": 11639,
+  "compared_artifacts": 247,
+  "code_and_configuration_files_compared": 271,
   "test_files_included": true,
   "code_mismatches": [],
   "artifact_mismatches": [],
   "core_mismatches": [],
-  "manuscript_pages": 65,
-  "container_manuscript_pages": 65,
+  "manuscript_pages": 66,
+  "container_manuscript_pages": 66,
   "manuscript_extracted_text_identical": true,
   "host_container_manuscript_bytes_identical": false,
   "manuscript_pdf_byte_identity_required": false,
-  "container_seconds": 481.187148343015,
+  "container_seconds": 460.61974352999823,
   "independent_machine": false,
   "large_hjb_recomputed": false,
   "original_at_vintage_source_bytes_independently_certified": false,
   "publication_ready": false,
   "remaining_requirements": "audit/remaining_requirements.md",
-  "original_quote_checks": 3259,
+  "original_quote_checks": 3289,
   "mp_native_cell_versions": 174,
   "mp_definition_claims": 19,
   "mp_baseline_origin_metric_pairs": 9,
@@ -389,13 +389,70 @@
       "observed_commercial_finished_magnet_tonnes": false,
       "grade_demand_matched": false,
       "empirical_service_identified": false
+    },
+    "mp_separation_ramp": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "source_documents": 24,
+      "native_cells": 30,
+      "quarter_observations": 12,
+      "prefreeze_comparative_checks": 8,
+      "exact_full_year_quarter_checks": 2,
+      "candidate_origins": 8,
+      "eligible_origins": 7,
+      "predictions": 35,
+      "scores": [
+        {
+          "method": "last_observed",
+          "origins": 7,
+          "mae": 143.857143,
+          "rmse": 148.259907
+        },
+        {
+          "method": "historical_mean_step",
+          "origins": 7,
+          "mae": 391.877551,
+          "rmse": 400.188505
+        },
+        {
+          "method": "nonnegative_linear",
+          "origins": 7,
+          "mae": 44.075881,
+          "rmse": 50.69726
+        },
+        {
+          "method": "exponential",
+          "origins": 7,
+          "mae": 48.412349,
+          "rmse": 58.308062
+        },
+        {
+          "method": "logistic",
+          "origins": 7,
+          "mae": 237.378824,
+          "rmse": 329.315696
+        }
+      ],
+      "omission_lowest_mae_count": {
+        "exponential": 2,
+        "historical_mean_step": 0,
+        "last_observed": 0,
+        "logistic": 0,
+        "nonnegative_linear": 5
+      },
+      "nonlinear_boundary_fits": 9,
+      "stable_qualified_capacity_identified": false,
+      "production_probability_estimated": false,
+      "statistical_superiority_established": false,
+      "empirical_service_identified": false,
+      "commissioning_hazard_identified": false
     }
   },
   "claim_manifest_comparison": {
     "passed": true,
-    "claims": 63,
-    "distinct_evidence_files": 63,
-    "per_environment_exact_SHA256_checks": 126,
+    "claims": 66,
+    "distinct_evidence_files": 66,
+    "per_environment_exact_SHA256_checks": 132,
     "raw_claim_manifests_identical": false,
     "scientific_claims_exactly_identical": true,
     "numerical_acceptance_tolerances_changed": false,
@@ -409,17 +466,17 @@
           "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
           "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
         ],
-        "before_sha256": "f3dad264adead21ac2b3f5f48979701fd688cd56217ec9b64648e164f6e2673a",
-        "after_sha256": "87c74eca28718ce52ea5dff26d2d35ec55da954530d653b4f5faa18a1c3d6d2c",
+        "before_sha256": "067e9bbfecb17a6d29aee46d5c5112829b63a43325c85de55e819169453c1e77",
+        "after_sha256": "b4ef0687fa570dcf88f9706ae40cc1ef95cbebe30d143fc02c13f4d1260e49f5",
         "scientific_fields_exactly_identical": true
       }
     ]
   },
   "host_container_claim_comparison": {
     "passed": true,
-    "claims": 63,
-    "distinct_evidence_files": 63,
-    "per_environment_exact_SHA256_checks": 126,
+    "claims": 66,
+    "distinct_evidence_files": 66,
+    "per_environment_exact_SHA256_checks": 132,
     "raw_claim_manifests_identical": false,
     "scientific_claims_exactly_identical": true,
     "numerical_acceptance_tolerances_changed": false,
@@ -433,8 +490,8 @@
           "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
           "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
         ],
-        "before_sha256": "f3dad264adead21ac2b3f5f48979701fd688cd56217ec9b64648e164f6e2673a",
-        "after_sha256": "87c74eca28718ce52ea5dff26d2d35ec55da954530d653b4f5faa18a1c3d6d2c",
+        "before_sha256": "067e9bbfecb17a6d29aee46d5c5112829b63a43325c85de55e819169453c1e77",
+        "after_sha256": "b4ef0687fa570dcf88f9706ae40cc1ef95cbebe30d143fc02c13f4d1260e49f5",
         "scientific_fields_exactly_identical": true
       }
     ]

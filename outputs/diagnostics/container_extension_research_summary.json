@@ -1,6 +1,6 @@
 {
   "freeze": "2026-10-11",
-  "tests": 538,
+  "tests": 541,
   "test_failures": 0,
   "rare_earth_versioned_observations": 87,
   "rare_earth_latest_observations": 53,
@@ -24,7 +24,7 @@
   "engineering_conditional_constraints": 4,
   "selected_legal_provisions": 41,
   "structured_legal_bounds": 24,
-  "original_quote_checks": 3259,
+  "original_quote_checks": 3289,
   "rejected_auxiliary_date_candidates": 18,
   "white_mesa_claims": 49,
   "white_mesa_stock_checks": 20,
@@ -40,8 +40,8 @@
   "smic_operating_source_clocks": 4,
   "smic_operating_identity_checks": 8,
   "smic_definition_wording_changes": 2,
-  "original_quote_tables": 45,
-  "original_quote_sources": 167,
+  "original_quote_tables": 46,
+  "original_quote_sources": 179,
   "documentary_coverage": {
     "public_clock_eligible": 35,
     "native_capacity_documented": 10,
@@ -422,6 +422,63 @@
       "observed_commercial_finished_magnet_tonnes": false,
       "grade_demand_matched": false,
       "empirical_service_identified": false
+    },
+    "mp_separation_ramp": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "source_documents": 24,
+      "native_cells": 30,
+      "quarter_observations": 12,
+      "prefreeze_comparative_checks": 8,
+      "exact_full_year_quarter_checks": 2,
+      "candidate_origins": 8,
+      "eligible_origins": 7,
+      "predictions": 35,
+      "scores": [
+        {
+          "method": "last_observed",
+          "origins": 7,
+          "mae": 143.857143,
+          "rmse": 148.259907
+        },
+        {
+          "method": "historical_mean_step",
+          "origins": 7,
+          "mae": 391.877551,
+          "rmse": 400.188505
+        },
+        {
+          "method": "nonnegative_linear",
+          "origins": 7,
+          "mae": 44.075881,
+          "rmse": 50.69726
+        },
+        {
+          "method": "exponential",
+          "origins": 7,
+          "mae": 48.412349,
+          "rmse": 58.308062
+        },
+        {
+          "method": "logistic",
+          "origins": 7,
+          "mae": 237.378824,
+          "rmse": 329.315696
+        }
+      ],
+      "omission_lowest_mae_count": {
+        "exponential": 2,
+        "historical_mean_step": 0,
+        "last_observed": 0,
+        "logistic": 0,
+        "nonnegative_linear": 5
+      },
+      "nonlinear_boundary_fits": 9,
+      "stable_qualified_capacity_identified": false,
+      "production_probability_estimated": false,
+      "statistical_superiority_established": false,
+      "empirical_service_identified": false,
+      "commissioning_hazard_identified": false
     }
   }
 }

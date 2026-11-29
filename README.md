@@ -23,6 +23,8 @@ The full-paper measurement continuation adds original Mountain Pass monthly flow
 
 The Independence route continuation follows the Mountain Pass internal oxide link, recognized NdPr precursor sales to GM, and magnet qualification deliveries through original filing clocks. It reconciles the precursor prepayment and preserves the physical custody and grade coverage limits. [Independence route evidence](docs/independence_route_review.md).
 
+The Mountain Pass separation-output extension verifies twelve contemporary quarterly SEC results and compares five methods on seven held-out quarters. The code preserves the reporting lag at every origin and reports sensitivity to model shape and omitted targets. [Output and evaluation review](docs/mp_separation_ramp_review.md).
+
 ## Reproduce
 
 Requirements: Python 3.12, uv **0.12.23**, `pdftotext` (Poppler), and `latexmk`/pdfLaTeX with standard LaTeX recommended/extra packages. The resolved Python dependency versions and artifact hashes are in `uv.lock`. Install uv from its official package if absent: `python -m pip install uv==0.12.23` in an appropriate isolated environment.
@@ -170,7 +172,7 @@ Use this isolated checkout; do not create a worktree. Begin with `RESEARCH_STATU
 
 The MP producer-measurement continuation retains native production/sales and monetary inventory cells, missing states and source definitions. See [the review](docs/mp_measurement_review.md), [the versioned data](data/processed/mp_measurement/native_cell_versions.csv), and `outputs/empirical/rare_earths/mp_quarterly_baseline_scores.csv`. Its small quarterly baseline comparisons are not system-service forecasts.
 
-After copying the paired host/container evidence to the standard diagnostic paths, run `uv run python scripts/verify_release.py --container-name weaponized-independence-evidence-check` to audit code, tests, data digests, original sources, normalized manuscript agreement and disconnected container identity. Independent second-machine replication remains open.
+After copying the paired host/container evidence to the standard diagnostic paths, run `uv run python scripts/verify_release.py --container-name weaponized-separation-ramp-check` to audit code, tests, data digests, original sources, normalized manuscript agreement and disconnected container identity. Independent second-machine replication remains open.
 
 The semiconductor operating-scale extension is documented in [the SMIC review](docs/smic_operations_review.md). [Versioned operating data](data/processed/smic_operations/observations.csv), source definitions and release clocks preserve measured reporting units. Nominal revenue decompositions and figures in `outputs/empirical/semiconductors/` do not assign target-capability or access scores.
 

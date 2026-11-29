@@ -16,6 +16,7 @@ CLAIM_TABLES = {
     "opacity_disclosure": ("claims",),
     "white_mesa_bridge": ("claims",),
     "independence_route": ("claims",),
+    "mp_separation_ramp": ("claims",),
 }
 
 DATA_TABLES = {
@@ -35,6 +36,8 @@ DATA_TABLES = {
                           "stock_disclosure_screen", "emt_october_crosscheck"),
     "independence_route": ("claims", "revenue_vintages", "contract_balance", "dollar_rollup_checks",
                            "qualification_scope", "origin_replay"),
+    "mp_separation_ramp": ("claims", "archived_quarters", "comparative_checks", "annual_checks", "rolling_origin_audit",
+                           "predictions", "scores", "leave_one_target_out"),
 }
 
 

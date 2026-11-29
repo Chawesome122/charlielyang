@@ -169,6 +169,8 @@ def main():
             "White Mesa's original 2025 quarter-end separated stock statements and POSCO sampling quantities support three reported-disclosure comparisons. Native basis differences and missing physical movements preclude a freeze stock or route ledger."),
         "independence_route": (["14-04", "14-08", "14-21", "C01", "C02", "C03"], "independence_route_review",
             "Independence reported NdPr metal sales to GM and later qualification deliveries. An internal oxide link, three prepayment reconciliation snapshots and two rounded changes are verified. Physical receipts, operating grade tonnes and grade-matched demand remain unmeasured."),
+        "mp_separation_ramp": (["14-07", "14-08", "14-21", "C10", "C34"], "mp_separation_ramp_review",
+            "Twelve contemporary finished oxide observations yield seven held-out origins for a fixed five-method output comparison. Grid boundary and target-omission diagnostics bound the interpretation. Population completion and service forecast requirements remain open."),
     }
     for module, (requirements, review, description) in additions.items():
         label = f" Evidence from {review}:"
@@ -187,6 +189,8 @@ def main():
 Information freeze: **2026-10-11**. Research execution date: {execution_date} (UTC). Methodological attachment:49pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
 
 ## Implemented and executed
+
+- Mountain Pass separation now has **{evidence['mp_separation_ramp']['quarter_observations']} contemporary quarterly releases** and **{evidence['mp_separation_ramp']['eligible_origins']} common held-out quarters**. The linear and exponential ramp comparisons evaluate reported finished oxide, with no inferred qualified capacity, physical first-exit or service probabilities. See `docs/mp_separation_ramp_review.md`.
 
 - The Independence route continuation verifies **{evidence['independence_route']['original_claims']} original-source observations** and three precursor contract snapshots. GM is named for precursor sales. Bill-and-hold custody, internal Mountain Pass oxide supply, manufacturing and qualification deliveries stay separate. Zero finished grade quantities are admitted. See `docs/independence_route_review.md`.
 

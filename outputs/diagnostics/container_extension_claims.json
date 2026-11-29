@@ -165,7 +165,7 @@
     "claim": "Legacy quotes and quarterly cells rechecked against immutable hash-verified original byte snapshots with PDF page enforcement",
     "classification": "original_source_integrity_audit",
     "evidence": "data/processed/source_integrity/original_quote_audit.csv",
-    "sha256": "85b8821c8f5652d095c0ce902096fa9dbba0654d63d694d43eb13f97472c1a4d"
+    "sha256": "1eaaf68bb238877687c2408107f841df328e568c9ad9f00642aa7b8572bca318"
   },
   {
     "claim": "White Mesa source versions distinguish bulk feed, contained TREO, separated forms and in-process stocks; the 2024 run's oxalate/oxide descriptions require adjudication",
@@ -255,7 +255,7 @@
     "claim": "Finite-grid candidates do not certify a continuum MPE; negative beta fine grids failed",
     "classification": "numerical_scenario",
     "evidence": "outputs/scenario/game/independent_saved_candidate_audit.json",
-    "sha256": "87c74eca28718ce52ea5dff26d2d35ec55da954530d653b4f5faa18a1c3d6d2c"
+    "sha256": "b4ef0687fa570dcf88f9706ae40cc1ef95cbebe30d143fc02c13f4d1260e49f5"
   },
   {
     "claim": "White Mesa reported by July 29 that Phase 1 heavy-circuit construction was underway. August prose and table retain different Tb and Dy design figures, and the prior July combined NdPr differs from the August table.",
@@ -376,5 +376,23 @@
     "classification": "issuer_reported_monetary_reconciliation",
     "evidence": "data/processed/independence_route/contract_balance.csv",
     "sha256": "903e4c53b9cea9c824df3fdbe56408219b6746543a0cdded33fb9f5a45219435"
+  },
+  {
+    "claim": "Twelve original contemporary quarterly releases establish the selected Mountain Pass finished oxide output panel without borrowing later annual clocks.",
+    "classification": "contemporaneous_reported_stage_output",
+    "evidence": "data/processed/mp_separation_ramp/archived_quarters.csv",
+    "sha256": "c84c93425c0b6103b950b356779357bb5e78fbbe95b186b0db51b768fabfe827"
+  },
+  {
+    "claim": "Seven common release-safe output forecasts compare five methods for one activity. Linear and exponential mean absolute errors are close.",
+    "classification": "descriptive_one_activity_quarterly_hindcast",
+    "evidence": "data/processed/mp_separation_ramp/scores.csv",
+    "sha256": "6307b18a26bb6e211128f1d813245468decbaf53f9e22f331647f718c76a2aec"
+  },
+  {
+    "claim": "The lowest mean absolute error shifts from linear to exponential in two target-omission comparisons.",
+    "classification": "descriptive_target_sample_sensitivity",
+    "evidence": "data/processed/mp_separation_ramp/leave_one_target_out.csv",
+    "sha256": "b231db5bc2a8c336bcc377ec40e97282e6fa746de550b9b288728cee7c224b23"
   }
 ]

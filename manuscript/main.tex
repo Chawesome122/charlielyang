@@ -402,6 +402,15 @@ The MP quarterly extension evaluates three naive methods on common numerical sup
 \caption{MP quarterly naive-baseline MAE in each KPI's native metric tonnes. Counts are one to three dependent origins per metric; methods share the same within-metric support. These are descriptive comparisons, not a hypothesis test or a system-service evaluation.}\label{tab:mpbaselines}
 \end{table}
 
+A separate Mountain Pass separation-output experiment verifies the 12 contemporary quarterly releases from 2023Q3 through 2026Q2 and their SEC accession clocks. The printed series begins at 50 tonnes of finished NdPr oxide and ends at 840 tonnes, after 917 in the previous quarter \citep{MPSeparationQ32023,MPSeparationQ42025,MPAugust2026Qualification}. Eight same-period comparisons and the 2024 and 2025 annual rollups agree. At each quarter-end origin, unreleased output is excluded from training. The last known output is two quarters before each target in the seven eligible comparisons.
+
+Table~\ref{tab:mpseparationramp} compares fitted linear, step, exponential and logistic paths with the last published observation. The first observed positive quarter indexes the ramp, without an assigned commercial commissioning date. Nine of the 14 nonlinear fits touch a grid boundary. A descriptive omission check changes the lowest-MAE method from linear to exponential for two of the seven omissions. These results use the same product and native units throughout. They leave utilization, stable qualified capacity and the project completion distribution unmeasured. Forecast scoring uses one issuer's reported oxide output and establishes no inference about finished-magnet service.
+
+\begin{table}[htbp]\centering
+\input{mp_separation_ramp_table.tex}
+\caption{Mountain Pass finished NdPr oxide quarterly errors, in issuer metric tonnes. All methods use seven common quarters and information available by each preceding quarter end.}\label{tab:mpseparationramp}
+\end{table}
+
 \section{Semiconductor-control results}
 The original-rule chronology yields \LegalRows{} reviewed legal-event phases with publication, effect, jurisdiction, classification and licensing fields. The corpus includes adjustments and authorizations as well as additional restrictions. It is deliberately not transformed into a physical percentage loss or treated as a complete current-law consolidation.
 

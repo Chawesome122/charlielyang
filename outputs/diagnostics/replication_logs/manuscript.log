@@ -128,30 +128,8 @@ For additional information on amsmath, use the `?' option.
 ts/empirical/rare_earths/mp_native_quarterly_production.pdf>]
 [14 <../outputs/empirical/rare_earths/mountain_pass_concentrator_flows.pdf>]
 (./operating_origin_extension_table.tex)
-
-Package natbib Warning: Citation `MPGM2021' on page 15 undefined on input line 
-200.
-
-
-Package natbib Warning: Citation `MPIndependence2021' on page 15 undefined on i
-nput line 200.
-
-
-Package natbib Warning: Citation `MPQ12025Independence' on page 15 undefined on
- input line 202.
-
-
-Package natbib Warning: Citation `MPAugust2026Qualification' on page 15 undefin
-ed on input line 202.
-
-
 [15 <../outputs/empirical/rare_earths/operating_origin_extension/ownership_and_
 documentary_clocks.pdf>]
-
-Package natbib Warning: Citation `MPQ12026Independence' on page 16 undefined on
- input line 204.
-
-
 [16] (./white_mesa_followup_table.tex)
 [17 <../outputs/empirical/rare_earths/white_mesa_native_flows.pdf>]
 [18 <../outputs/empirical/rare_earths/white_mesa_capacity_components.pdf>]
@@ -169,31 +147,46 @@ Package natbib Warning: Citation `MPQ12026Independence' on page 16 undefined on
 [29 <../outputs/empirical/rare_earths/evidence_coverage.pdf>]
 (./mp_baselines.tex)
 [30 <../outputs/empirical/rare_earths/lynas_quarterly_baselines.pdf>]
-[31] (./entity_schedules_table.tex)
-[32]
-[33 <../outputs/empirical/semiconductors/entity_review_policies.pdf>]
-[34 <../outputs/empirical/semiconductors/entity_publication_clocks.pdf>]
+
+Package natbib Warning: Citation `MPSeparationQ32023' on page 31 undefined on i
+nput line 405.
+
+
+Package natbib Warning: Citation `MPSeparationQ42025' on page 31 undefined on i
+nput line 405.
+
+
+LaTeX Warning: Reference `tab:mpseparationramp' on page 31 undefined on input l
+ine 407.
+
+(./mp_separation_ramp_table.tex)
+[31]
+[32] (./entity_schedules_table.tex)
+[33]
+[34 <../outputs/empirical/semiconductors/entity_review_policies.pdf> <../output
+s/empirical/semiconductors/entity_publication_clocks.pdf>]
 (../outputs/empirical/semiconductors/veu_extension/scope_table.tex)
-[35 <../outputs/empirical/semiconductors/veu_extension/document_clocks.pdf>]
-[36 <../outputs/empirical/semiconductors/smic_reported_inputs.pdf>]
+[35]
+[36 <../outputs/empirical/semiconductors/veu_extension/document_clocks.pdf> <..
+/outputs/empirical/semiconductors/smic_reported_inputs.pdf>]
 [37 <../outputs/empirical/semiconductors/smic_operating_scale.pdf>]
 (./supplied_smic_changes.tex) (./smic_operating_changes.tex)
 [38]
 [39 <../outputs/empirical/semiconductors/smic_revenue_decomposition.pdf>]
 [40] (./game_table.tex)
 [41] (./negative_extension_table.tex)
-[42 <../outputs/scenario/negative_beta_extension/solver_diagnostics.pdf>]
-(../outputs/scenario/safeguarded_analysis/scenario_table.tex)
-[43] (../outputs/scenario/dynamic_deviation_audit/table.tex)
+[42] (../outputs/scenario/safeguarded_analysis/scenario_table.tex)
+[43 <../outputs/scenario/negative_beta_extension/solver_diagnostics.pdf>]
+(../outputs/scenario/dynamic_deviation_audit/table.tex)
 [44 <../outputs/scenario/safeguarded_analysis/convergence.pdf>]
-(./constant_controls_table.tex)
 [45 <../outputs/scenario/dynamic_deviation_audit/value_bounds.pdf>]
-[46 <../outputs/scenario/constant_controls/scenario_controls.pdf>]
-[47 <../outputs/scenario/constant_controls/commitment_payoffs.pdf>]
-[48 <../outputs/scenario/game/constant_control_benchmark.pdf> <../outputs/scena
-rio/game/adaptation_positive_n21_trajectories.pdf>]
-[49] (./main.bbl
-[50]
+(./constant_controls_table.tex)
+[46]
+[47 <../outputs/scenario/constant_controls/scenario_controls.pdf> <../outputs/s
+cenario/constant_controls/commitment_payoffs.pdf>]
+[48 <../outputs/scenario/game/constant_control_benchmark.pdf>]
+[49 <../outputs/scenario/game/adaptation_positive_n21_trajectories.pdf>]
+[50] (./main.bbl
 [51]
 [52]
 [53]
@@ -203,23 +196,22 @@ rio/game/adaptation_positive_n21_trajectories.pdf>]
 [57]
 [58]
 [59]
-[60])
-[61]
+[60]
+[61])
 [62]
 [63]
 [64]
+[65]
 
 Package natbib Warning: There were undefined citations.
 
 
-[65] (./main.aux)
+[66] (./main.aux)
+
+LaTeX Warning: There were undefined references.
+
 
 LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
-
-Package rerunfilecheck Warning: File `main.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
 
  ) </tmp/texfonts/pk/ljfour/jknappen/ec/tcrm1000.600pk></usr/share/texlive/texm
 f-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist
@@ -238,13 +230,12 @@ s/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type
 1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
 c/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsf
 onts/cm/cmtt10.pfb>
-Output written on main.pdf (65 pages, 1005266 bytes).
+Output written on main.pdf (66 pages, 1010199 bytes).
 Transcript written on main.log.
 Latexmk: Getting log file 'main.log'
 Latexmk: Examining 'main.fls'
 Latexmk: Examining 'main.log'
 Latexmk: Found input bbl file 'main.bbl'
-Latexmk: References changed.
 Latexmk: References changed.
 Latexmk: Log file says output to 'main.pdf'
 Latexmk: Found bibliography file(s):
@@ -271,7 +262,6 @@ Rule 'pdflatex':  Reasons for rerun
 Changed files or newly in use/created:
   main.aux
   main.bbl
-  main.out
   main.toc
 
 ------------
@@ -374,30 +364,8 @@ For additional information on amsmath, use the `?' option.
 ts/empirical/rare_earths/mp_native_quarterly_production.pdf>]
 [14 <../outputs/empirical/rare_earths/mountain_pass_concentrator_flows.pdf>]
 (./operating_origin_extension_table.tex)
-
-Package natbib Warning: Citation `MPGM2021' on page 15 undefined on input line 
-200.
-
-
-Package natbib Warning: Citation `MPIndependence2021' on page 15 undefined on i
-nput line 200.
-
-
-Package natbib Warning: Citation `MPQ12025Independence' on page 15 undefined on
- input line 202.
-
-
-Package natbib Warning: Citation `MPAugust2026Qualification' on page 15 undefin
-ed on input line 202.
-
-
 [15 <../outputs/empirical/rare_earths/operating_origin_extension/ownership_and_
 documentary_clocks.pdf>]
-
-Package natbib Warning: Citation `MPQ12026Independence' on page 16 undefined on
- input line 204.
-
-
 [16] (./white_mesa_followup_table.tex)
 [17 <../outputs/empirical/rare_earths/white_mesa_native_flows.pdf>]
 [18 <../outputs/empirical/rare_earths/white_mesa_capacity_components.pdf>]
@@ -415,31 +383,42 @@ Package natbib Warning: Citation `MPQ12026Independence' on page 16 undefined on
 [29 <../outputs/empirical/rare_earths/evidence_coverage.pdf>]
 (./mp_baselines.tex)
 [30 <../outputs/empirical/rare_earths/lynas_quarterly_baselines.pdf>]
-[31] (./entity_schedules_table.tex)
-[32]
-[33 <../outputs/empirical/semiconductors/entity_review_policies.pdf>]
-[34 <../outputs/empirical/semiconductors/entity_publication_clocks.pdf>]
+
+Package natbib Warning: Citation `MPSeparationQ32023' on page 31 undefined on i
+nput line 405.
+
+
+Package natbib Warning: Citation `MPSeparationQ42025' on page 31 undefined on i
+nput line 405.
+
+(./mp_separation_ramp_table.tex)
+[31]
+[32] (./entity_schedules_table.tex)
+[33]
+[34 <../outputs/empirical/semiconductors/entity_review_policies.pdf> <../output
+s/empirical/semiconductors/entity_publication_clocks.pdf>]
 (../outputs/empirical/semiconductors/veu_extension/scope_table.tex)
-[35 <../outputs/empirical/semiconductors/veu_extension/document_clocks.pdf>]
-[36 <../outputs/empirical/semiconductors/smic_reported_inputs.pdf>]
+[35]
+[36 <../outputs/empirical/semiconductors/veu_extension/document_clocks.pdf> <..
+/outputs/empirical/semiconductors/smic_reported_inputs.pdf>]
 [37 <../outputs/empirical/semiconductors/smic_operating_scale.pdf>]
 (./supplied_smic_changes.tex) (./smic_operating_changes.tex)
 [38]
 [39 <../outputs/empirical/semiconductors/smic_revenue_decomposition.pdf>]
 [40] (./game_table.tex)
 [41] (./negative_extension_table.tex)
-[42 <../outputs/scenario/negative_beta_extension/solver_diagnostics.pdf>]
-(../outputs/scenario/safeguarded_analysis/scenario_table.tex)
-[43] (../outputs/scenario/dynamic_deviation_audit/table.tex)
+[42] (../outputs/scenario/safeguarded_analysis/scenario_table.tex)
+[43 <../outputs/scenario/negative_beta_extension/solver_diagnostics.pdf>]
+(../outputs/scenario/dynamic_deviation_audit/table.tex)
 [44 <../outputs/scenario/safeguarded_analysis/convergence.pdf>]
-(./constant_controls_table.tex)
 [45 <../outputs/scenario/dynamic_deviation_audit/value_bounds.pdf>]
-[46 <../outputs/scenario/constant_controls/scenario_controls.pdf>]
-[47 <../outputs/scenario/constant_controls/commitment_payoffs.pdf>]
-[48 <../outputs/scenario/game/constant_control_benchmark.pdf> <../outputs/scena
-rio/game/adaptation_positive_n21_trajectories.pdf>]
-[49] (./main.bbl
-[50]
+(./constant_controls_table.tex)
+[46]
+[47 <../outputs/scenario/constant_controls/scenario_controls.pdf> <../outputs/s
+cenario/constant_controls/commitment_payoffs.pdf>]
+[48 <../outputs/scenario/game/constant_control_benchmark.pdf>]
+[49 <../outputs/scenario/game/adaptation_positive_n21_trajectories.pdf>]
+[50] (./main.bbl
 [51]
 [52]
 [53]
@@ -449,16 +428,17 @@ rio/game/adaptation_positive_n21_trajectories.pdf>]
 [57]
 [58]
 [59]
-[60])
-[61]
+[60]
+[61])
 [62]
 [63]
 [64]
+[65]
 
 Package natbib Warning: There were undefined citations.
 
 
-[65] (./main.aux
+[66] (./main.aux
 
 Package natbib Warning: Citation(s) may have changed.
 (natbib)                Rerun to get citations correct.
@@ -480,7 +460,7 @@ ts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/typ
 e1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
 ic/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
 fonts/cm/cmtt10.pfb>
-Output written on main.pdf (65 pages, 1007959 bytes).
+Output written on main.pdf (66 pages, 1010721 bytes).
 Transcript written on main.log.
 Latexmk: Getting log file 'main.log'
 Latexmk: Examining 'main.fls'
@@ -631,31 +611,34 @@ documentary_clocks.pdf>]
 [29 <../outputs/empirical/rare_earths/evidence_coverage.pdf>]
 (./mp_baselines.tex)
 [30 <../outputs/empirical/rare_earths/lynas_quarterly_baselines.pdf>]
-[31] (./entity_schedules_table.tex)
-[32]
-[33 <../outputs/empirical/semiconductors/entity_review_policies.pdf>]
-[34 <../outputs/empirical/semiconductors/entity_publication_clocks.pdf>]
+(./mp_separation_ramp_table.tex)
+[31]
+[32] (./entity_schedules_table.tex)
+[33]
+[34 <../outputs/empirical/semiconductors/entity_review_policies.pdf> <../output
+s/empirical/semiconductors/entity_publication_clocks.pdf>]
 (../outputs/empirical/semiconductors/veu_extension/scope_table.tex)
-[35 <../outputs/empirical/semiconductors/veu_extension/document_clocks.pdf>]
-[36 <../outputs/empirical/semiconductors/smic_reported_inputs.pdf>]
+[35]
+[36 <../outputs/empirical/semiconductors/veu_extension/document_clocks.pdf> <..
+/outputs/empirical/semiconductors/smic_reported_inputs.pdf>]
 [37 <../outputs/empirical/semiconductors/smic_operating_scale.pdf>]
 (./supplied_smic_changes.tex) (./smic_operating_changes.tex)
 [38]
 [39 <../outputs/empirical/semiconductors/smic_revenue_decomposition.pdf>]
 [40] (./game_table.tex)
 [41] (./negative_extension_table.tex)
-[42 <../outputs/scenario/negative_beta_extension/solver_diagnostics.pdf>]
-(../outputs/scenario/safeguarded_analysis/scenario_table.tex)
-[43] (../outputs/scenario/dynamic_deviation_audit/table.tex)
+[42] (../outputs/scenario/safeguarded_analysis/scenario_table.tex)
+[43 <../outputs/scenario/negative_beta_extension/solver_diagnostics.pdf>]
+(../outputs/scenario/dynamic_deviation_audit/table.tex)
 [44 <../outputs/scenario/safeguarded_analysis/convergence.pdf>]
-(./constant_controls_table.tex)
 [45 <../outputs/scenario/dynamic_deviation_audit/value_bounds.pdf>]
-[46 <../outputs/scenario/constant_controls/scenario_controls.pdf>]
-[47 <../outputs/scenario/constant_controls/commitment_payoffs.pdf>]
-[48 <../outputs/scenario/game/constant_control_benchmark.pdf> <../outputs/scena
-rio/game/adaptation_positive_n21_trajectories.pdf>]
-[49] (./main.bbl
-[50]
+(./constant_controls_table.tex)
+[46]
+[47 <../outputs/scenario/constant_controls/scenario_controls.pdf> <../outputs/s
+cenario/constant_controls/commitment_payoffs.pdf>]
+[48 <../outputs/scenario/game/constant_control_benchmark.pdf>]
+[49 <../outputs/scenario/game/adaptation_positive_n21_trajectories.pdf>]
+[50] (./main.bbl
 [51]
 [52]
 [53]
@@ -665,12 +648,13 @@ rio/game/adaptation_positive_n21_trajectories.pdf>]
 [57]
 [58]
 [59]
-[60])
-[61]
+[60]
+[61])
 [62]
 [63]
 [64]
-[65] (./main.aux) ) </tmp/texfonts/pk/ljfour/jknappen/ec/tcrm1000.600pk></usr/s
+[65]
+[66] (./main.aux) ) </tmp/texfonts/pk/ljfour/jknappen/ec/tcrm1000.600pk></usr/s
 hare/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/t
 exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive
 /texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf
@@ -687,7 +671,7 @@ e/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texm
 f-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/
 fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/
 type1/public/amsfonts/cm/cmtt10.pfb>
-Output written on main.pdf (65 pages, 1008061 bytes).
+Output written on main.pdf (66 pages, 1010722 bytes).
 Transcript written on main.log.
 Latexmk: Getting log file 'main.log'
 Latexmk: Examining 'main.fls'
@@ -812,31 +796,34 @@ documentary_clocks.pdf>]
 [29 <../outputs/empirical/rare_earths/evidence_coverage.pdf>]
 (./mp_baselines.tex)
 [30 <../outputs/empirical/rare_earths/lynas_quarterly_baselines.pdf>]
-[31] (./entity_schedules_table.tex)
-[32]
-[33 <../outputs/empirical/semiconductors/entity_review_policies.pdf>]
-[34 <../outputs/empirical/semiconductors/entity_publication_clocks.pdf>]
+(./mp_separation_ramp_table.tex)
+[31]
+[32] (./entity_schedules_table.tex)
+[33]
+[34 <../outputs/empirical/semiconductors/entity_review_policies.pdf> <../output
+s/empirical/semiconductors/entity_publication_clocks.pdf>]
 (../outputs/empirical/semiconductors/veu_extension/scope_table.tex)
-[35 <../outputs/empirical/semiconductors/veu_extension/document_clocks.pdf>]
-[36 <../outputs/empirical/semiconductors/smic_reported_inputs.pdf>]
+[35]
+[36 <../outputs/empirical/semiconductors/veu_extension/document_clocks.pdf> <..
+/outputs/empirical/semiconductors/smic_reported_inputs.pdf>]
 [37 <../outputs/empirical/semiconductors/smic_operating_scale.pdf>]
 (./supplied_smic_changes.tex) (./smic_operating_changes.tex)
 [38]
 [39 <../outputs/empirical/semiconductors/smic_revenue_decomposition.pdf>]
 [40] (./game_table.tex)
 [41] (./negative_extension_table.tex)
-[42 <../outputs/scenario/negative_beta_extension/solver_diagnostics.pdf>]
-(../outputs/scenario/safeguarded_analysis/scenario_table.tex)
-[43] (../outputs/scenario/dynamic_deviation_audit/table.tex)
+[42] (../outputs/scenario/safeguarded_analysis/scenario_table.tex)
+[43 <../outputs/scenario/negative_beta_extension/solver_diagnostics.pdf>]
+(../outputs/scenario/dynamic_deviation_audit/table.tex)
 [44 <../outputs/scenario/safeguarded_analysis/convergence.pdf>]
-(./constant_controls_table.tex)
 [45 <../outputs/scenario/dynamic_deviation_audit/value_bounds.pdf>]
-[46 <../outputs/scenario/constant_controls/scenario_controls.pdf>]
-[47 <../outputs/scenario/constant_controls/commitment_payoffs.pdf>]
-[48 <../outputs/scenario/game/constant_control_benchmark.pdf> <../outputs/scena
-rio/game/adaptation_positive_n21_trajectories.pdf>]
-[49] (./main.bbl
-[50]
+(./constant_controls_table.tex)
+[46]
+[47 <../outputs/scenario/constant_controls/scenario_controls.pdf> <../outputs/s
+cenario/constant_controls/commitment_payoffs.pdf>]
+[48 <../outputs/scenario/game/constant_control_benchmark.pdf>]
+[49 <../outputs/scenario/game/adaptation_positive_n21_trajectories.pdf>]
+[50] (./main.bbl
 [51]
 [52]
 [53]
@@ -846,12 +833,13 @@ rio/game/adaptation_positive_n21_trajectories.pdf>]
 [57]
 [58]
 [59]
-[60])
-[61]
+[60]
+[61])
 [62]
 [63]
 [64]
-[65] (./main.aux) ) </tmp/texfonts/pk/ljfour/jknappen/ec/tcrm1000.600pk></usr/s
+[65]
+[66] (./main.aux) ) </tmp/texfonts/pk/ljfour/jknappen/ec/tcrm1000.600pk></usr/s
 hare/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/t
 exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive
 /texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf
@@ -868,5 +856,5 @@ e/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texm
 f-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/
 fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/
 type1/public/amsfonts/cm/cmtt10.pfb>
-Output written on main.pdf (65 pages, 1008061 bytes).
+Output written on main.pdf (66 pages, 1010722 bytes).
 Transcript written on main.log.

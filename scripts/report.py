@@ -431,6 +431,12 @@ def summary_and_tables():
              classification="source_vintaged_upstream_and_downstream_route_scope", evidence="data/processed/independence_route/qualification_scope.csv"),
         dict(claim="GM precursor sales and remaining obligations reconcile to the published USD 150 million prepayment. Rounded endpoint changes are compatible with the separate quarterly revenue rows.",
              classification="issuer_reported_monetary_reconciliation", evidence="data/processed/independence_route/contract_balance.csv"),
+        dict(claim="Twelve original contemporary quarterly releases establish the selected Mountain Pass finished oxide output panel without borrowing later annual clocks.",
+             classification="contemporaneous_reported_stage_output", evidence="data/processed/mp_separation_ramp/archived_quarters.csv"),
+        dict(claim="Seven common release-safe output forecasts compare five methods for one activity. Linear and exponential mean absolute errors are close.",
+             classification="descriptive_one_activity_quarterly_hindcast", evidence="data/processed/mp_separation_ramp/scores.csv"),
+        dict(claim="The lowest mean absolute error shifts from linear to exponential in two target-omission comparisons.",
+             classification="descriptive_target_sample_sensitivity", evidence="data/processed/mp_separation_ramp/leave_one_target_out.csv"),
     ])
     for claim in claims:claim["sha256"]=sha256_file(ROOT/claim["evidence"])
     (ROOT/"manuscript/claims.json").write_text(json.dumps(claims,indent=2))

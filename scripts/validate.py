@@ -172,6 +172,7 @@ def main():
         ("opacity_disclosure_validation.json", ["agency_annual_reports", "selected_phases", "selected_suspension_interventions"]),
         ("white_mesa_bridge_validation.json", ["origin_replays", "stock_sales_bridges"]),
         ("independence_route_validation.json", ["tested_rollups", "tested_contract_snapshots", "tested_contract_changes", "origin_replay_rows"]),
+        ("mp_separation_ramp_validation.json", ["prefreeze_comparative_checks", "exact_full_year_quarter_checks", "predictions"]),
         ("kmp_shipments_validation.json", ["source_quarterly_reports", "native_comparisons", "origin_replay_rows", "named_route_observations"]),
         ("rare_earth_followup_validation.json", ["source_clocks", "capacity_native_cells", "capacity_identity_checks", "donald_vintage_checks", "stock_origin_checks", "qualification_and_export_origin_checks", "december_design_comparisons"]),
         ("donald_validation.json", ["source_claims","numerical_checks","finite_feed_LP_checks","vintage_checks","route_readiness_records","cross_report_comparisons"]),
@@ -190,6 +191,20 @@ def main():
     checks+=len(mp_predictions)
     if not (mp_predictions.max_training_public_date.le(mp_predictions.origin) & mp_predictions.max_training_period_end.le(mp_predictions.origin) & mp_predictions.target.gt(mp_predictions.origin) & mp_predictions.outcome_public_date.le("2026-10-11")).all():
         failures.append("MP producer hindcast information leakage")
+    separation = ROOT / "data/processed/mp_separation_ramp"
+    cells = pd.read_csv(separation / "claims.csv").set_index("claim_id")
+    for row in pd.read_csv(separation / "predictions.csv").itertuples():
+        checks += 1
+        training = cells.loc[row.training_claim_ids.split("|")]
+        target = cells.loc[row.target_claim_id]
+        quarter_end = str(pd.Period(row.target, freq="Q-DEC").end_time.date())
+        if not (len(training)==row.n_train
+                and training.period_kind.eq("quarter").all() and training.value.notna().all()
+                and (training.period_end.le(row.origin) & training.info_public_date.le(row.origin)).all()
+                and target.period==row.target and target.period_end==quarter_end
+                and row.origin<quarter_end<=target.info_public_date<="2026-10-11"
+                and target.value==row.actual):
+            failures.append(f"MP separation hindcast source-clock or target mismatch: {row.target} / {row.method}")
     smic=json.loads((ROOT/"outputs/empirical/semiconductors/smic_operations_analysis.json").read_text())
     supplied=json.loads((ROOT/'outputs/empirical/supplied_evidence/analysis.json').read_text())
     followup = json.loads((ROOT / "outputs/diagnostics/rare_earth_followup_validation.json").read_text())
@@ -220,6 +235,7 @@ def main():
         "opacity_disclosure": ("empirical_indicator_cells_admitted", "independent_blinded_coding_completed", "headline_spoi_identified"),
         "white_mesa_bridge": ("q4_reported_quantity_arithmetic_is_physical_flow", "measured_opening_stock_at_freeze_admitted", "empirical_service_identified"),
         "independence_route": ("named_finished_receiver_lot_matched", "observed_commercial_finished_magnet_tonnes", "grade_demand_matched", "empirical_service_identified"),
+        "mp_separation_ramp": ("stable_qualified_capacity_identified", "production_probability_estimated", "statistical_superiority_established", "empirical_service_identified", "commissioning_hazard_identified"),
     }.items():
         result = json.loads((ROOT / f"outputs/diagnostics/{module}_validation.json").read_text())
         if any(result[key] for key in unidentified):

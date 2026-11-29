@@ -1,6 +1,6 @@
 {
   "exit_code": 0,
-  "tag": "weaponized-research-independence-evidence",
+  "tag": "weaponized-research-separation-ramp",
   "target": "research",
   "existing_proxy_forwarded": {
     "http": true,
@@ -10,5 +10,5 @@
   "platform_public_ca_used": true,
   "tls_verification_disabled": false,
   "log": "outputs/diagnostics/docker_build.log",
-  "image_id": "sha256:8d7dcdaab8deeda28dc3bb704065f016b1f9ebc34ad694c651a54d008cedbf4a"
+  "image_id": "sha256:dc72a9e61411d20cd057f02dd45e9752dc0363324a93df7f63ebbe934380257c"
 }

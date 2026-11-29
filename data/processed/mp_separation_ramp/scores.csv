@@ -1,0 +1,6 @@
+method,origins,mae,rmse
+last_observed,7,143.857143,148.259907
+historical_mean_step,7,391.877551,400.188505
+nonnegative_linear,7,44.075881,50.697260
+exponential,7,48.412349,58.308062
+logistic,7,237.378824,329.315696

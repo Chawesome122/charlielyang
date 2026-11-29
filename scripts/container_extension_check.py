@@ -118,6 +118,7 @@ def main():
         paths += [f"data/processed/{module}/{name}.csv" for name in tables]
         paths.append(f"outputs/diagnostics/{module}_validation.json")
     paths.append("manuscript/lynas_heavy_supply_table.tex")
+    paths.append("manuscript/mp_separation_ramp_table.tex")
     paths += ['metadata/parameter_registry.csv','metadata/claims_to_sources.csv']
     before = {path: hashlib.sha256((ROOT/path).read_bytes()).hexdigest() for path in paths}
     claims_before=json.loads((ROOT/'manuscript/claims.json').read_text())

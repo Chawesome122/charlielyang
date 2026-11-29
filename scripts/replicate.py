@@ -60,6 +60,7 @@ def main():
         ["scripts/build_opacity_disclosure.py"],
         ["scripts/build_white_mesa_bridge.py"],
         ["scripts/build_independence_route.py"],
+        ["scripts/build_mp_separation_ramp.py"],
         ["scripts/evaluate_supplied_guidance.py"],
         ["scripts/discover_legal.py"], ["scripts/review_legal_discovery.py"], ["scripts/build_legal_provisions.py"],
         ["scripts/build_entity_schedules.py"], ["scripts/analyze_entity_schedules.py"],

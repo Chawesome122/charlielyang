@@ -1,0 +1,17 @@
+{
+  "information_freeze": "2026-10-11",
+  "product_basis": "Mountain Pass finished and packaged NdPr oxide",
+  "native_unit": "issuer metric tonnes per quarter",
+  "first_target_candidate": "2024Q3",
+  "last_target_candidate": "2026Q2",
+  "origin_rule": "Last calendar day before the target quarter; admit only outputs released and completed by that day",
+  "minimum_contiguous_training_quarters": 4,
+  "training_vintage": "Latest consistent archived cell eligible at the origin; the rolling forecast is scored against the earliest archived native target release",
+  "ramp_age_rule": "Index the first verified positive production quarter as age zero, without assigning commercial commissioning or a transition date",
+  "fixed_exponential_initial_age_offset_quarters": 1.0,
+  "speed_grid_per_quarter": {"start": 0.025, "stop": 2.0, "count": 80},
+  "logistic_midpoint_grid_quarters": {"start": -8, "stop": 24, "count": 129},
+  "methods": ["last_observed", "historical_mean_step", "nonnegative_linear", "exponential", "logistic"],
+  "criterion": "Unweighted least squares on the native reported tonnes. At each nonlinear grid point, profile a nonnegative quarterly scale analytically; do not constrain it from post-origin data. Resolve exact objective ties by grid order.",
+  "reporting": "Report common-support MAE and RMSE, the numerical grid boundary flags and time from last observation. A fitted curve scale is an output-model parameter. It does not represent an engineering capacity, utilization, metallurgical recovery, qualified throughput or finished-magnet service. No probabilistic uncertainty or causal estimates."
+}
