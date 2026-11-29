@@ -1,0 +1,2 @@
+case,native_application_kt,elemental_dy_tonnes_low,elemental_dy_tonnes_high,evidence_class,assumption,demand_claim_id,grade_claim_id,mapping_locator,empirical_bound
+2020_ev_all_at_legacy_eh_ah_recipe,1.8,153.00,198.0,conditional_illustration,All source-estimated EV magnets use DOE's illustrative EH/AH legacy Dy band,DOE-NDFEB-2022:electric_vehicles:2020,DOE-NDFEB-2022:GRADE:EH,"PDF page 32, Table 4, example for EHz/AH",False

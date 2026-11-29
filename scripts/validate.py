@@ -165,6 +165,12 @@ def main():
         ("kmp_receivers_validation.json", ["source_clocks", "named_kmp_episodes_screened", "origin_replay_rows"]),
         ("project_population_validation.json", ["selection_groups", "information_origins"]),
         ("china_ree_legal_validation.json", ["source_clocks", "phase_replay_checks"]),
+        ("mountain_pass_flows_validation.json", ["partition_identities", "native_quantity_comparisons", "quarter_kpi_comparisons"]),
+        ("magnet_demand_validation.json", ["exact_tables_reproductions", "public_origin_rows"]),
+        ("permit_surveillance_validation.json", ["source_quote_checks", "origin_replay_rows"]),
+        ("semiconductor_access_validation.json", ["descriptive_measurement_checks", "replay_rows"]),
+        ("opacity_disclosure_validation.json", ["agency_annual_reports", "selected_phases", "selected_suspension_interventions"]),
+        ("white_mesa_bridge_validation.json", ["origin_replays", "stock_sales_bridges"]),
         ("kmp_shipments_validation.json", ["source_quarterly_reports", "native_comparisons", "origin_replay_rows", "named_route_observations"]),
         ("rare_earth_followup_validation.json", ["source_clocks", "capacity_native_cells", "capacity_identity_checks", "donald_vintage_checks", "stock_origin_checks", "qualification_and_export_origin_checks", "december_design_comparisons"]),
         ("donald_validation.json", ["source_claims","numerical_checks","finite_feed_LP_checks","vintage_checks","route_readiness_records","cross_report_comparisons"]),
@@ -206,6 +212,12 @@ def main():
         "kmp_receivers": ("operator_matched_input_receipts", "lot_to_magnet_matches", "empirical_service_identified", "observed_magnet_delivery_mass_identified"),
         "project_population": ("industry_population_identified", "eligible_first_exit_spells", "award_commitments_verified"),
         "china_ree_legal": ("license_outcome_observed", "actual_access_identified", "complete_current_law_verified", "spoi_coverage_or_scores_changed"),
+        "mountain_pass_flows": ("stock_or_separated_output_charge_observed", "operating_element_feed_assays_observed", "empirical_service_identified"),
+        "magnet_demand": ("grade_bloc_quarterly_demand_rows_eligible", "empirical_service_identified"),
+        "permit_surveillance": ("eligible_physical_first_exit_spells", "physical_project_hazard_estimated", "silence_as_censoring_used"),
+        "semiconductor_access": ("buyer_deployment_identified", "usable_foreign_access_score_identified", "causal_comparison_identified"),
+        "opacity_disclosure": ("empirical_indicator_cells_admitted", "independent_blinded_coding_completed", "headline_spoi_identified"),
+        "white_mesa_bridge": ("q4_reported_quantity_arithmetic_is_physical_flow", "measured_opening_stock_at_freeze_admitted", "empirical_service_identified"),
     }.items():
         result = json.loads((ROOT / f"outputs/diagnostics/{module}_validation.json").read_text())
         if any(result[key] for key in unidentified):

@@ -1,0 +1,360 @@
+{
+  "freeze": "2026-10-11",
+  "claims": [
+    {
+      "claim_id": "PS-01",
+      "episode_id": "bear_eis_2014",
+      "source_id": "bear2014_true",
+      "kind": "review_notice_opened",
+      "event_date_lower": "2014-03-28",
+      "event_date_upper": "2014-03-28",
+      "pdf_page": 1,
+      "locator": "PDF page 1; exact text fragments",
+      "quote": "Notice of intent to prepare an",
+      "corroboration": [
+        "Bear Lodge",
+        "March 28, 2014"
+      ],
+      "event_basis": "Published scoping notice starts the registered federal review observation window."
+    },
+    {
+      "claim_id": "PS-02",
+      "episode_id": "bear_eis_2014",
+      "source_id": "bear2016draft",
+      "kind": "draft_eis_available",
+      "event_date_lower": "2016-01-15",
+      "event_date_upper": "2016-01-15",
+      "pdf_page": 1,
+      "locator": "PDF page 1; exact text fragments",
+      "quote": "EIS No. 20160008, Draft, USFS, WY,",
+      "corroboration": [
+        "Bear Lodge Project, Comment Period",
+        "01/15/2016"
+      ],
+      "event_basis": "Publication of announced draft availability is the last dated positive observation before withdrawal."
+    },
+    {
+      "claim_id": "PS-03",
+      "episode_id": "bear_eis_2014",
+      "source_id": "bear2016exit",
+      "kind": "draft_eis_withdrawn",
+      "event_date_lower": "2016-01-15",
+      "event_date_upper": "2016-01-26",
+      "pdf_page": 2,
+      "locator": "PDF page 2; exact text fragments",
+      "quote": "Officially Withdrawn this EIS.",
+      "corroboration": [
+        "EIS No. 20160008, Draft, USFS, WY,",
+        "Withdrawn—Bear Lodge Project,",
+        "Dated: January 26, 2016."
+      ],
+      "event_basis": "Bounded by the earlier draft-availability notice and signed EPA withdrawal notice. January 29 is the conservative publication clock."
+    },
+    {
+      "claim_id": "PS-04",
+      "episode_id": "bear_eis_2026",
+      "source_id": "bear2026",
+      "kind": "mine_plan_submitted",
+      "event_date_lower": "2026-03-20",
+      "event_date_upper": "2026-03-20",
+      "pdf_page": 1,
+      "locator": "PDF page 1; exact text fragments",
+      "quote": "National Forest on March 20, 2026,",
+      "corroboration": [
+        "proposed Mine Plan of Operations",
+        "Bear Lodge Rare Earth Project"
+      ],
+      "event_basis": "Later notice reports this mine-plan submission. Do not backdate information to March."
+    },
+    {
+      "claim_id": "PS-05",
+      "episode_id": "bear_eis_2026",
+      "source_id": "bear2026",
+      "kind": "review_notice_opened",
+      "event_date_lower": "2026-07-29",
+      "event_date_upper": "2026-07-29",
+      "pdf_page": 2,
+      "locator": "PDF page 2; exact text fragments",
+      "quote": "This notice of intent initiates the",
+      "corroboration": [
+        "July 29, 2026",
+        "National Environmental Policy Act"
+      ],
+      "event_basis": "The new published scoping notice establishes a new administrative process for a revised proposal."
+    },
+    {
+      "claim_id": "PS-06",
+      "episode_id": "upton_nrc_review",
+      "source_id": "upton_nrc_apply",
+      "kind": "first_application_letter_dated",
+      "event_date_lower": "2022-05-04",
+      "event_date_upper": "2022-05-04",
+      "pdf_page": 1,
+      "locator": "PDF page 1; exact text fragments",
+      "quote": "Demonstration License Application, dated May 4, 2022",
+      "corroboration": [
+        "ML22130A014.",
+        "NRC–2023–0090"
+      ],
+      "event_basis": "Letter date is not the exact receipt or formal docket entry day."
+    },
+    {
+      "claim_id": "PS-07",
+      "episode_id": "upton_nrc_review",
+      "source_id": "upton_nrc_apply",
+      "kind": "licence_review_notice_opened",
+      "event_date_lower": "2023-05-15",
+      "event_date_upper": "2023-05-15",
+      "pdf_page": 1,
+      "locator": "PDF page 1; exact text fragments",
+      "quote": "Commission (NRC) received a license",
+      "corroboration": [
+        "May 15, 2023",
+        "NRC–2023–0090"
+      ],
+      "event_basis": "The May Federal Register application and hearing notice begins the observable public-review interval."
+    },
+    {
+      "claim_id": "PS-08",
+      "episode_id": "upton_nrc_review",
+      "source_id": "upton_nrc_fonsi",
+      "kind": "nrc_environmental_finding_available",
+      "event_date_lower": "2023-07-27",
+      "event_date_upper": "2023-07-27",
+      "pdf_page": 1,
+      "locator": "PDF page 1; exact text fragments",
+      "quote": "this document are available on July 27,",
+      "corroboration": [
+        "Environmental assessment and",
+        "EA and FONSI referenced in"
+      ],
+      "event_basis": "The NRC environmental assessment and finding availability is an intermediate event, distinct from source-material licencing and later operating approval."
+    },
+    {
+      "claim_id": "PS-09",
+      "episode_id": "upton_nrc_review",
+      "source_id": "upton_nrc_license",
+      "kind": "source_material_licence_instrument_dated",
+      "event_date_lower": "2023-07-27",
+      "event_date_upper": "2023-07-27",
+      "pdf_page": 1,
+      "locator": "PDF page 1; exact text fragments",
+      "quote": "Source Material License for Rare Element Resources, Inc., dated July 27, 2023.",
+      "corroboration": [
+        "ML23173A116.",
+        "NRC–2023–0090",
+        "August 3, 2023",
+        "License; issuance."
+      ],
+      "event_basis": "Federal Register records issuance and instrument date. The date interval uses the instrument date and does not infer a handover day."
+    },
+    {
+      "claim_id": "PS-10",
+      "episode_id": "upton_nrc_review",
+      "source_id": "upton_rer_release",
+      "kind": "issuer_receipt_report",
+      "event_date_lower": null,
+      "event_date_upper": "2023-07-31",
+      "pdf_page": null,
+      "locator": "Article body; exact rendered text",
+      "quote": "RER Announces Receipt of NRC Source Material License",
+      "corroboration": [
+        "July 31, 2023",
+        "has completed its review and issued"
+      ],
+      "event_basis": "Dated issuer notice confirms receipt by its release date. It supplies no exact date of handover."
+    },
+    {
+      "claim_id": "PS-11",
+      "episode_id": "upton_nrc_review",
+      "source_id": "permit_rer_fy23",
+      "kind": "issuer_annual_issuance_version",
+      "event_date_lower": "2023-07-31",
+      "event_date_upper": "2023-07-31",
+      "pdf_page": null,
+      "locator": "Article body; exact rendered text",
+      "quote": "On July 31, 2023, the NRC issued the Company a Source Material License.",
+      "corroboration": [
+        "Demonstration Plant"
+      ],
+      "event_basis": "Annual issuer version describes issuance as July 31. Preserve the version beside the regulator’s dated instrument and contemporary issuer receipt release."
+    },
+    {
+      "claim_id": "PS-12",
+      "episode_id": "upton_nrc_review",
+      "source_id": "upton_rer_operating",
+      "kind": "issuer_operating_approval_report",
+      "event_date_lower": null,
+      "event_date_upper": "2024-10-31",
+      "pdf_page": null,
+      "locator": "Article body; exact rendered text",
+      "quote": "operations approval under the previously issued license.",
+      "corroboration": [
+        "October 31, 2024",
+        "required for the commencement of operations"
+      ],
+      "event_basis": "Operating approval is separately reported. This is not a commissioning, production or commercial operating milestone."
+    },
+    {
+      "claim_id": "PS-13",
+      "episode_id": "und_ea_2247",
+      "source_id": "und_draft_ltr",
+      "kind": "draft_ea_available",
+      "event_date_lower": "2024-08-15",
+      "event_date_upper": "2024-08-15",
+      "pdf_page": 1,
+      "locator": "PDF page 1; exact text fragments",
+      "quote": "available for for review as of August 15, 2024.",
+      "corroboration": [
+        "University of North Dakota",
+        "Environmental Assessment"
+      ],
+      "event_basis": "Date starts the publicly observed draft-to-finding document interval. Earlier agency review time is not observed."
+    },
+    {
+      "claim_id": "PS-14",
+      "episode_id": "und_ea_2247",
+      "source_id": "und_fonsi",
+      "kind": "fonsi_signature",
+      "event_date_lower": "2026-01-12",
+      "event_date_upper": "2026-01-12",
+      "pdf_page": 9,
+      "locator": "PDF page 9; exact text fragments",
+      "quote": "Date: 2026.01.12 15:12:13 -05'00'",
+      "corroboration": [
+        "Digitally signed by SEAN",
+        "DOE has determined that providing cooperative agreement funding to UND"
+      ],
+      "event_basis": "DOE’s positive NEPA finding signature is separate from final funding, construction, or operation."
+    },
+    {
+      "claim_id": "PS-15",
+      "episode_id": "wvu_nepa_2618",
+      "source_id": "und_fonsi",
+      "kind": "other_applicant_review_snapshot",
+      "event_date_lower": "2026-01-12",
+      "event_date_upper": "2026-01-12",
+      "pdf_page": 2,
+      "locator": "PDF page 2; exact text fragments",
+      "quote": "one other project from the West Virginia University (WVU) currently completing the NEPA process for",
+      "corroboration": [
+        "Phase II of the REE demonstration facility funding"
+      ],
+      "event_basis": "WVU was in a separate review at the report’s signed vintage. No WVU entry or exit date and no silence-based exposure are inferred."
+    },
+    {
+      "claim_id": "PS-16",
+      "episode_id": "mp_eis_1998",
+      "source_id": "mp1998",
+      "kind": "review_notice_opened",
+      "event_date_lower": "1998-01-29",
+      "event_date_upper": "1998-01-29",
+      "pdf_page": 1,
+      "locator": "PDF page 1; exact text fragments",
+      "quote": "Molycorp Mountain Pass Mine,",
+      "corroboration": [
+        "Waste Management Plan for the",
+        "January 29, 1998"
+      ],
+      "event_basis": "BLM and County joint review notice. No matched federal exit obtained. Later county approvals have a different scope."
+    },
+    {
+      "claim_id": "PS-17",
+      "episode_id": "und_ea_2247",
+      "source_id": "netl_2618",
+      "kind": "phase_i_selection_announced",
+      "event_date_lower": "2023-04-04",
+      "event_date_upper": "2023-04-04",
+      "pdf_page": null,
+      "locator": "Article body; exact rendered text",
+      "quote": "On April 4, 2023, the U.S. Department of Energy (DOE) announced $16 million in funding",
+      "corroboration": [
+        "Selectees include: University of North Dakota West Virginia University"
+      ],
+      "event_basis": "Two named Phase I FEED-study selectees define the bounded DOE roster. Selection timing is not an individual commitment or industrial stage-entry date."
+    },
+    {
+      "claim_id": "PS-18",
+      "episode_id": "wvu_nepa_2618",
+      "source_id": "netl_2618",
+      "kind": "phase_i_selection_announced",
+      "event_date_lower": "2023-04-04",
+      "event_date_upper": "2023-04-04",
+      "pdf_page": null,
+      "locator": "Article body; exact rendered text",
+      "quote": "On April 4, 2023, the U.S. Department of Energy (DOE) announced $16 million in funding",
+      "corroboration": [
+        "Selectees include: University of North Dakota West Virginia University"
+      ],
+      "event_basis": "Retain both members of the named roster regardless of later evidentiary outcomes."
+    }
+  ],
+  "episodes": [
+    {
+      "episode_id": "bear_eis_2014",
+      "project_id": "RER_BearLodge",
+      "docket": "20160008",
+      "administrative_scope": "USFS mine EIS",
+      "entry_claim_id": "PS-01",
+      "last_dated_review_claim_id": "PS-02",
+      "exit_claim_id": "PS-03",
+      "exit_cause": "draft_withdrawal",
+      "outcome_status": "documented_interval_exit"
+    },
+    {
+      "episode_id": "bear_eis_2026",
+      "project_id": "RER_BearLodge",
+      "docket": "291093",
+      "administrative_scope": "USFS revised mine EIS",
+      "entry_claim_id": "PS-05",
+      "last_dated_review_claim_id": "PS-05",
+      "exit_claim_id": null,
+      "exit_cause": null,
+      "outcome_status": "open_at_entry_no_observed_exit"
+    },
+    {
+      "episode_id": "upton_nrc_review",
+      "project_id": "RER_UptonDemo",
+      "docket": "NRC-2023-0090 / SUA-1603",
+      "administrative_scope": "NRC source-material licensing",
+      "entry_claim_id": "PS-07",
+      "last_dated_review_claim_id": "PS-08",
+      "exit_claim_id": "PS-09",
+      "exit_cause": "dated_source_material_licence",
+      "outcome_status": "documented_dated_gate"
+    },
+    {
+      "episode_id": "und_ea_2247",
+      "project_id": "DOE2618_UND",
+      "docket": "DOE/EA-2247",
+      "administrative_scope": "DOE EA draft through finding",
+      "entry_claim_id": "PS-13",
+      "last_dated_review_claim_id": "PS-13",
+      "exit_claim_id": "PS-14",
+      "exit_cause": "fonsi_signature",
+      "outcome_status": "documented_dated_gate"
+    },
+    {
+      "episode_id": "wvu_nepa_2618",
+      "project_id": "DOE2618_WVU",
+      "docket": "DE-FOA-0002618",
+      "administrative_scope": "DOE Phase II NEPA",
+      "entry_claim_id": "",
+      "last_dated_review_claim_id": "PS-15",
+      "exit_claim_id": null,
+      "exit_cause": null,
+      "outcome_status": "review_reported_entry_and_exit_unknown"
+    },
+    {
+      "episode_id": "mp_eis_1998",
+      "project_id": "MP_MountainPass",
+      "docket": "FR 98-2311",
+      "administrative_scope": "BLM/County joint EIR/EIS",
+      "entry_claim_id": "PS-16",
+      "last_dated_review_claim_id": "PS-16",
+      "exit_claim_id": null,
+      "exit_cause": null,
+      "outcome_status": "open_at_entry_no_observed_exit"
+    }
+  ]
+}

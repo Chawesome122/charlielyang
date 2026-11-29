@@ -1,8 +1,10 @@
 # Research status — resumable execution ledger
 
-Information freeze: **2026-10-11**. Research execution date: 2026-11-28 (UTC). Methodological attachment: 49 pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
+Information freeze: **2026-10-11**. Research execution date: 2026-11-29 (UTC). Methodological attachment: 49 pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
 
 ## Implemented and executed
+
+- Full-paper measurement work adds **21 Mountain Pass concentrator months**, four dated White Mesa inventory endpoints, **6 permit episodes**, annual magnet-demand benchmarks, realized H200 and MI308 shipments, and MOFCOM agency-wide disclosure comparisons. Eligible grade demand, physical risk spells and historical opacity score cells remain zero. See `audit/remaining_requirements.md` for exact evidence and observation gates.
 
 - New operating and legal evidence adds four Lynas heavy-output quarters, EM&T mass versions, downstream receiver milestones, a 16-row DOE discovery stratum and nine selected Chinese legal phases. The physical panel still has no complete lot-linked route or matched grade demand. The DOE rows add no at-risk observations. See `docs/paper_readiness.md` for the writing boundary and `audit/remaining_requirements.md` for the exact blockers.
 
@@ -28,7 +30,7 @@ Information freeze: **2026-10-11**. Research execution date: 2026-11-28 (UTC). M
 - SMIC operations extension: **120 source-vintaged observations**, 12 unit/denominator definitions and four original page-1 release clocks; 9 selected quarters. 24 revenue-share identities, four capacity presentation checks and eight nominal accounting decompositions execute. Two comparative definition-wording changes remain unreconstructed; no advanced-target or access scores assigned.
 - Commercial origin extension: **33 original MP disclosures** separate reported Vietnam equity/management, China sales, reagent/material procurement, divestiture and internal oxide feed. 5 admission cases yield 0 complete routes; nominal purchases and location do not certify all-input independence.
 - VEU scope extension: **18 exact clauses**, 2 facility/item permission entries and 3 named removals. 2025 publication/filing-to-effect leads are 120/124 days; neither notice nor removal measures a rejected license or technology access.
-- Original-source trust chain: **3021 quote/table checks** across 32 tables and 111 originals; single immutable-byte snapshot extraction, derivative exclusion and explicit PDF page enforcement. Present archived-byte support is not historical-release certification.
+- Original-source trust chain: **3225 quote/table checks** across 44 tables and 158 originals; single immutable-byte snapshot extraction, derivative exclusion and explicit PDF page enforcement. Present archived-byte support is not historical-release certification.
 - Publication extension: **18 auxiliary date candidates rejected**; four annual clocks remain unknown. Actual event-date-only look-ahead counts are 15 at December 2025 and 12 at June 2026. Reports-page arrow/title link conflicts are preserved.
 - Selected legal provisions: **41 claims**, 65 operative XML elements and **24 technical bounds** from three originals. Four parameter links do not certify full supersession/current law or numerical access.
 - All 41 additional archived legal originals scope-screened; 4 documents add 5 reviewed phases. Eight procedural records do not add export requirements. Current-law consolidation and numerical access effects remain unverified.
@@ -43,14 +45,14 @@ Information freeze: **2026-10-11**. Research execution date: 2026-11-28 (UTC). M
 - Reciprocal constant-commitment benchmark: **9 hypothetical scenarios / 27 starts** satisfy sufficient concavity/contraction bounds within the constant-path strategy class. Full original four-state payoff crosschecks: 54; maximum refined gradient KKT residual 5.74e-12. Not feedback or unrestricted open-loop equilibrium; ordinary numerical ODE integration is not interval certified.
 - Fixed-opponent dynamic audit: **8 unilateral discounted-control solves / 4 original archives**, all converged. Ordinary floating-point comparison bounds leave positive17/21 regret below 5.35e-10 and show explicit gains for failed negative17 policies, maximizing over model grid states, not empirical probabilities.
 - Safeguarded negative-response iteration: **12 registered attempts**, 3 accepted coarse candidates, 0 accepted fine candidates and 9 fine failures. Original gain/action/linear conditions preserved; source-hashed archives separately audited.
-- Strongest supported academic draft written and compiled: **manuscript/main.pdf (61 pages)**; bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
-- Latest suite: **513 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
+- Strongest supported academic draft written and compiled: **manuscript/main.pdf (65 pages)**; bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
+- Latest suite: **535 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
 
 ## Replication outcome
 
 - Current-instance end-to-end passed:True. Scope:rebuild_plus_independent_saved_game_verification. Exact command exits/logs:`outputs/diagnostics/end_to_end_replication.json`.
 - Earlier full clean-container passed:True. Scope:clean_container_full_recomputation. The continuation's additional empirical extraction is separately covered by current-instance replication and `outputs/diagnostics/container_extension_validation.json` when present. A current-host container is not an independent second machine.
-- Earlier/current extension clean-container passed:True. Scope:clean_container_continuation_rebuild_and_saved_game_audit. 190 registered data/document/table artifacts compared byte for byte; consult its code/input hashes to distinguish the current extension from an earlier run. Large games are audited, not re-solved in this check.
+- Earlier/current extension clean-container passed:True. Scope:clean_container_continuation_rebuild_and_saved_game_audit. 230 registered data/document/table artifacts compared byte for byte; consult its code/input hashes to distinguish the current extension from an earlier run. Large games are audited, not re-solved in this check.
 - Environment setup is recorded separately from research publication. Git push is authorized; remote branch history records the actual released commit.
 
 ## Actual empirical findings
@@ -113,7 +115,7 @@ No action is required simply to prompt another continuation. All eleven requeste
 
 ## Exact next milestone
 
-1. Read `docs/paper_readiness.md`, `docs/kmp_receivers_review.md` and `docs/emt_material_review.md`. Reconcile the first EM&T shipment documents and link KMP shipments to input lots, assays, measured recovery and qualified destination use. Seek White Mesa batch-form confirmation, circuit schedules and an NdPr stock-flow bridge, Upton acceptance and end-to-end processing records, and the Donald FID, permit instrument and actual shipments. Representative surveillance and matched grade demand are required before hazards or service can be estimated. Annual-report release clocks and original-at-vintage evidence remain separate gaps.
+1. Read `docs/mountain_pass_flows_review.md`, `docs/white_mesa_bridge_review.md`, `docs/magnet_demand_review.md` and `docs/permit_surveillance_review.md`. Match concentrate and White Mesa stock to measured separation charges and grades, close qualified routes, and obtain quarterly finished-magnet demand by grade and bloc. Resolve EM&T/KMP lot identity, Upton plant acceptance and Donald FID and shipments. Establish observed physical-stage entries and outcomes for a representative project cohort. Annual-report release clocks and historical byte certification remain separate gaps.
 2. Obtain engineering review and qualified semiconductor z/f observations; finish primary legal consolidation.
 3. Establish opacity obligations and blinded independent coding before estimating project associations.
 4. Fit empirical transitions/state laws only when these gates pass; continue negative-beta solver work with truthful failure labels.

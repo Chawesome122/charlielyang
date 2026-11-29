@@ -9,6 +9,12 @@ CLAIM_TABLES = {
     "kmp_receivers": ("claims",),
     "project_population": ("selection_rows",),
     "china_ree_legal": ("clauses",),
+    "mountain_pass_flows": ("concentrator_flows", "assays", "original_quarter_kpis", "prose_table_comparison"),
+    "magnet_demand": ("application_demand", "reference_grades", "direct_import_quote", "global_element_demand"),
+    "permit_surveillance": ("claims",),
+    "semiconductor_access": ("claims",),
+    "opacity_disclosure": ("claims",),
+    "white_mesa_bridge": ("claims",),
 }
 
 DATA_TABLES = {
@@ -17,12 +23,23 @@ DATA_TABLES = {
     "kmp_receivers": ("source_clocks", "claims", "episode_audit", "origin_replay"),
     "project_population": ("selection_rows", "selection_groups", "selection_vintages"),
     "china_ree_legal": ("clauses", "no18_code_buckets", "source_clocks", "phases", "phase_replay", "catalog_tb_dy_rows"),
+    "mountain_pass_flows": ("concentrator_flows", "assays", "original_quarter_kpis", "prose_table_comparison",
+                            "recovery_and_partition", "rollup_checks", "quarter_kpi_reconciliation"),
+    "magnet_demand": ("application_demand", "application_reproduction", "application_additivity", "reference_grades",
+                      "direct_import_quote", "global_element_demand", "public_origin_replay", "conditional_ev_dy"),
+    "permit_surveillance": ("claims", "administrative_spells", "origin_replay", "discovery_frame"),
+    "semiconductor_access": ("claims", "source_clocks", "measurement_checks", "vintage_replay"),
+    "opacity_disclosure": ("claims", "agency_annual_reporting", "source_clocks", "selected_policy_lead_times", "selected_amendments"),
+    "white_mesa_bridge": ("claims", "source_clocks", "stock_sales_bridges", "origin_replay",
+                          "stock_disclosure_screen", "emt_october_crosscheck"),
 }
 
 
 def research_sources(root):
     """Expose captured source locators through the release's shared registry."""
-    for module in ("lynas_heavy_supply", "emt_material", "kmp_receivers"):
+    for module in CLAIM_TABLES:
+        if module in {"project_population", "china_ree_legal"}:
+            continue
         path = root / f"metadata/{module}_sources.json"
         for row in json.loads(path.read_text()):
             yield row | dict(group=module, publication_date=row["info_public_date"])

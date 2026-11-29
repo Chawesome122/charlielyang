@@ -1,0 +1,20 @@
+source_id,info_public_date,public_clock_source_id,public_clock_sha256,publication_basis,public_clock_locator,original_at_vintage_bytes_certified
+WM-Q1-2025,2025-05-07,WM-Q1-2025-IDX,d975f99456c4106b422b92f04cf9ad08002636a263a6edc6ac4f1872ba7e40f7,sec_filing_index,"EDGAR index, Filing Date; Accepted 2025-05-07 16:20:09",False
+WM-Q2-2025,2025-08-06,WM-Q2-2025-IDX,fbfde15d96d7966d615d6ca60dabf3fd65646de120cb4dfb78538360ac662ee9,sec_filing_index,"EDGAR index, Filing Date; Accepted 2025-08-06 17:22:50",False
+WM-Q3-2025,2025-11-03,WM-Q3-2025-IDX,415ac50fc028e7b020b71e5db6da215f0fb7174d3130bb4b935d467cc382a939,sec_filing_index,"EDGAR index, Filing Date; Accepted 2025-11-03 16:49:50",False
+WM-FY-2025,2026-02-26,WM-FY-2025-IDX,c5fb78c8b1cbc1df7874bbe5bc4db771babb82785326331aab58bc90ee0e5016,sec_filing_index,"EDGAR index, Filing Date; Accepted 2026-02-26 17:17:22",False
+WM-Q1-2026,2026-05-06,WM-Q1-2026-IDX,bd5f1be7f8d32fb66371a4008cfca2daddf963c5afa067f73dc2a8a74556e27a,sec_filing_index,"EDGAR index, Filing Date; Accepted 2026-05-06 17:05:56",False
+WM-SEC-PROXY,2026-04-17,WM-SEC-PROXY-IDX,bcf2a2b661c1f75a06d20cc4a9d53b869ed51fcfb773840ea26fa99b64e81bc6,sec_filing_index,"EDGAR index, Filing Date; Accepted 2026-04-17 17:11:51",False
+WM-ASM-SCHEME,2026-05-18,WM-ASM-SCHEME,a733455306bf4a5fca9332de26f7b1181b0d5db1e33fe98a405132241802ce32,exchange_announcement_dateline,"PDF page 1, exchange announcement dateline",False
+WM-POSCO-MOU,2025-03-17,WM-POSCO-MOU,f90232c05e4f896d28618de931896546704a59ef414e22509b27c9f751de9637,issuer_dateline,dated release text,False
+EMT-OCT-424B3,2026-10-05,EMT-OCT-424B3-IDX,b22457ddfa8bb66972e0bba5fc3b459eccdff86c78a9e575260fe1c11015c834,sec_filing_index,"EDGAR index, Filing Date; Accepted 2026-10-05 17:13:16",False
+WM-Q1-2025-IDX,2025-05-07,WM-Q1-2025-IDX,d975f99456c4106b422b92f04cf9ad08002636a263a6edc6ac4f1872ba7e40f7,sec_index_dateline,"EDGAR index, Filing Date; Accepted 2025-05-07 16:20:09",False
+WM-Q2-2025-IDX,2025-08-06,WM-Q2-2025-IDX,fbfde15d96d7966d615d6ca60dabf3fd65646de120cb4dfb78538360ac662ee9,sec_index_dateline,"EDGAR index, Filing Date; Accepted 2025-08-06 17:22:50",False
+WM-Q3-2025-IDX,2025-11-03,WM-Q3-2025-IDX,415ac50fc028e7b020b71e5db6da215f0fb7174d3130bb4b935d467cc382a939,sec_index_dateline,"EDGAR index, Filing Date; Accepted 2025-11-03 16:49:50",False
+WM-FY-2025-IDX,2026-02-26,WM-FY-2025-IDX,c5fb78c8b1cbc1df7874bbe5bc4db771babb82785326331aab58bc90ee0e5016,sec_index_dateline,"EDGAR index, Filing Date; Accepted 2026-02-26 17:17:22",False
+WM-Q1-2026-IDX,2026-05-06,WM-Q1-2026-IDX,bd5f1be7f8d32fb66371a4008cfca2daddf963c5afa067f73dc2a8a74556e27a,sec_index_dateline,"EDGAR index, Filing Date; Accepted 2026-05-06 17:05:56",False
+WM-SEC-PROXY-IDX,2026-04-17,WM-SEC-PROXY-IDX,bcf2a2b661c1f75a06d20cc4a9d53b869ed51fcfb773840ea26fa99b64e81bc6,sec_index_dateline,"EDGAR index, Filing Date; Accepted 2026-04-17 17:11:51",False
+EMT-OCT-424B3-IDX,2026-10-05,EMT-OCT-424B3-IDX,b22457ddfa8bb66972e0bba5fc3b459eccdff86c78a9e575260fe1c11015c834,sec_index_dateline,"EDGAR index, Filing Date; Accepted 2026-10-05 17:13:16",False
+RE-FU-EF-Q2-HTML,2026-08-05,RE-FU-EF-Q2-INDEX,d79a64f28bcd8b34850c073530329fb911b9a5c2870370321c3e7c02025d93b7,sec_filing_index,"EDGAR index, Filing Date; Accepted 2026-08-05 16:03:32",False
+RE-FU-EF-Q2-INDEX,2026-08-05,RE-FU-EF-Q2-INDEX,d79a64f28bcd8b34850c073530329fb911b9a5c2870370321c3e7c02025d93b7,sec_index_dateline,"EDGAR index, Filing Date; Accepted 2026-08-05 16:03:32",False
+WM-POSCO-FINISHED,2025-09-09,WM-POSCO-FINISHED,a3fcdffe575bd63a82aafae79fc1a360c12c10598680c7d12e7eed73f3ecbdd9,issuer_release_title_and_dateline,Issuer release HTML title and article dateline,False

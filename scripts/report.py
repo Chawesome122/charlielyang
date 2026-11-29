@@ -415,6 +415,18 @@ def summary_and_tables():
              classification="bounded_admin_discovery_stratum", evidence="data/processed/project_population/selection_rows.csv"),
         dict(claim="Within the selected China instruments, the No.70 suspension preserves the No.18 distinction and intervenes before five delayed phases and after two immediate phases.",
              classification="selected_issued_legal_chronology", evidence="data/processed/china_ree_legal/phase_replay.csv"),
+        dict(claim="The Mountain Pass technical exhibit publishes 21 monthly contained TREO concentrate partitions, with 13,700 and 18,158 tonnes of roasted work in progress in the two printed periods.",
+             classification="source_native_operating_stage_quantities", evidence="data/processed/mountain_pass_flows/concentrator_flows.csv"),
+        dict(claim="DOE estimates 16.1 kt of NdFeB for selected U.S. applications in 2020. Commerce reproduces the cells without adding an independent estimate. This is an annual selected estimate with no grade split.",
+             classification="reproduced_published_historical_demand_estimate", evidence="data/processed/magnet_demand/application_reproduction.csv"),
+        dict(claim="Six bounded administrative episodes supply five dated public entries and three documented endpoints. No episode supplies an admitted physical first-exit spell.",
+             classification="bounded_administrative_stage_measurement", evidence="data/processed/permit_surveillance/administrative_spells.csv"),
+        dict(claim="Original issuer disclosures document licensed H200 and MI308 shipments. A strict H200 issuer revenue bound is derived without assigning an approval or quantity fraction.",
+             classification="realized_product_shipment_and_revenue_scope", evidence="data/processed/semiconductor_access/measurement_checks.csv"),
+        dict(claim="Two MOFCOM annual reports give agency-wide administrative licence totals. The counts leave the required product-sector licensing denominator unobserved.",
+             classification="agency_disclosure_comparator", evidence="data/processed/opacity_disclosure/agency_annual_reporting.csv"),
+        dict(claim="White Mesa separated NdPr stock reports have dated endpoints for four 2025 quarters. Sampling-sales versions and the finite returned intermediate magnet block remain distinct from a physical balance and qualified delivery.",
+             classification="source_vintaged_stock_and_sampling_comparisons", evidence="data/processed/white_mesa_bridge/stock_sales_bridges.csv"),
     ])
     for claim in claims:claim["sha256"]=sha256_file(ROOT/claim["evidence"])
     (ROOT/"manuscript/claims.json").write_text(json.dumps(claims,indent=2))

@@ -1,0 +1,7 @@
+episode_id,project_id,docket,administrative_scope,entry_claim_id,last_dated_review_claim_id,exit_claim_id,exit_cause,outcome_status,entry_date,entry_info_public_date,last_dated_review_observation,last_dated_review_info_public_date,exit_date_lower,exit_date_upper,exit_info_public_date,days_entry_to_gate_lower,days_entry_to_gate_upper,physical_first_exit_eligible,physical_risk_exposure
+bear_eis_2014,RER_BearLodge,20160008,USFS mine EIS,PS-01,PS-02,PS-03,draft_withdrawal,documented_interval_exit,2014-03-28,2014-03-28,2016-01-15,2016-01-15,2016-01-15,2016-01-26,2016-01-29,658,669,False,
+bear_eis_2026,RER_BearLodge,291093,USFS revised mine EIS,PS-05,PS-05,,,open_at_entry_no_observed_exit,2026-07-29,2026-07-29,2026-07-29,2026-07-29,,,,,,False,
+upton_nrc_review,RER_UptonDemo,NRC-2023-0090 / SUA-1603,NRC source-material licensing,PS-07,PS-08,PS-09,dated_source_material_licence,documented_dated_gate,2023-05-15,2023-05-15,2023-07-27,2023-07-27,2023-07-27,2023-07-27,2023-08-03,73,73,False,
+und_ea_2247,DOE2618_UND,DOE/EA-2247,DOE EA draft through finding,PS-13,PS-13,PS-14,fonsi_signature,documented_dated_gate,2024-08-15,2024-08-15,2024-08-15,2024-08-15,2026-01-12,2026-01-12,2026-03-05,515,515,False,
+wvu_nepa_2618,DOE2618_WVU,DE-FOA-0002618,DOE Phase II NEPA,,PS-15,,,review_reported_entry_and_exit_unknown,,,2026-01-12,2026-03-05,,,,,,False,
+mp_eis_1998,MP_MountainPass,FR 98-2311,BLM/County joint EIR/EIS,PS-16,PS-16,,,open_at_entry_no_observed_exit,1998-01-29,1998-01-29,1998-01-29,1998-01-29,,,,,,False,

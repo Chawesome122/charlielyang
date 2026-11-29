@@ -23,33 +23,33 @@
     "manuscript_builds_converged": true,
     "source_and_document_whitespace": true
   },
-  "execution_timestamp": "2026-11-28T15:03:42.891574+00:00",
+  "execution_timestamp": "2026-11-29T05:08:21.989586+00:00",
   "freeze": "2026-10-11",
   "tests": {
-    "tests": 513,
+    "tests": 535,
     "failures": 0,
     "errors": 0,
     "skipped": 0
   },
-  "provenance_checks": 9922,
-  "compared_artifacts": 190,
-  "code_and_configuration_files_compared": 245,
+  "provenance_checks": 11045,
+  "compared_artifacts": 230,
+  "code_and_configuration_files_compared": 265,
   "test_files_included": true,
   "code_mismatches": [],
   "artifact_mismatches": [],
   "core_mismatches": [],
-  "manuscript_pages": 61,
-  "container_manuscript_pages": 61,
+  "manuscript_pages": 65,
+  "container_manuscript_pages": 65,
   "manuscript_extracted_text_identical": true,
   "host_container_manuscript_bytes_identical": false,
   "manuscript_pdf_byte_identity_required": false,
-  "container_seconds": 390.2548570779909,
+  "container_seconds": 468.0787868599873,
   "independent_machine": false,
   "large_hjb_recomputed": false,
   "original_at_vintage_source_bytes_independently_certified": false,
   "publication_ready": false,
   "remaining_requirements": "audit/remaining_requirements.md",
-  "original_quote_checks": 3021,
+  "original_quote_checks": 3225,
   "mp_native_cell_versions": 174,
   "mp_definition_claims": 19,
   "mp_baseline_origin_metric_pairs": 9,
@@ -226,13 +226,159 @@
         "data/processed/china_ree_legal/phase_replay.csv": "883cc9631a9c93825d29314f55c75f688c7bb89a62ca458342ebfd576361c499",
         "data/processed/china_ree_legal/catalog_tb_dy_rows.csv": "29514cadb9546875deab6b0b63e878eb7d341c4281f9e9099550b5a4ca058672"
       }
+    },
+    "mountain_pass_flows": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "original_html_archives": 3,
+      "reported_months": 21,
+      "printed_period_totals": 2,
+      "drill_assay_cells": 24,
+      "quarter_kpi_comparisons": 7,
+      "partition_identities": 23,
+      "native_quantity_comparisons": 14,
+      "recovery_checks_outside_print_precision": [
+        "2024-03-31"
+      ],
+      "first_period_prose_table_wet_ore_difference": 180,
+      "reported_wip_contained_treo_metric_tonnes": [
+        13700,
+        18158
+      ],
+      "routed_wip_shares_pct": [
+        30.139699,
+        47.030485
+      ],
+      "stock_or_separated_output_charge_observed": false,
+      "operating_element_feed_assays_observed": false,
+      "empirical_service_identified": false
+    },
+    "magnet_demand": {
+      "passed": true,
+      "sources": 4,
+      "annual_application_versions": 48,
+      "exact_tables_reproductions": 24,
+      "independent_extra_estimates": 0,
+      "public_origin_rows": 608,
+      "reference_grade_rows": 7,
+      "global_element_rows": 20,
+      "US_2020_selected_application_kt": "16.1",
+      "US_2020_selected_application_excluding_bonded_kt": "15.5",
+      "US_2021_reported_approximate_direct_import_metric_tons": 7500,
+      "world_2024_magnet_element_demand_kt": "91",
+      "conditional_ev_dy_tonnes": [
+        "153.00",
+        "198.0"
+      ],
+      "grade_bloc_quarterly_demand_rows_eligible": 0,
+      "empirical_service_identified": false
+    },
+    "permit_surveillance": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "source_artifacts": 19,
+      "source_claims": 18,
+      "source_quote_checks": 53,
+      "information_origins": 15,
+      "origin_replay_rows": 54,
+      "administrative_episodes": 6,
+      "administrative_entries_dated": 5,
+      "administrative_exits_bounded": 3,
+      "administrative_withdrawals_bounded": 1,
+      "discovery_document_results": 112,
+      "named_title_candidates_screened_in": 4,
+      "doe_2618_named_phase_i_selectees": 2,
+      "industry_population_identified": false,
+      "eligible_physical_first_exit_spells": 0,
+      "physical_project_hazard_estimated": false,
+      "silence_as_censoring_used": false
+    },
+    "semiconductor_access": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "classification": "source_reported_product_specific_semiconductor_access_events",
+      "source_snapshots": 26,
+      "issuer_documents": 13,
+      "source_claims": 34,
+      "information_origins": 25,
+      "replay_rows": 100,
+      "product_licence_grants": [
+        "H20",
+        "H200",
+        "MI308",
+        "MI325"
+      ],
+      "products_with_positive_shipment_statements": [
+        "H200",
+        "MI308"
+      ],
+      "descriptive_measurement_checks": 2,
+      "h200_upper_bound_from_displayed_global_platform_revenue_usd_million": "890.23",
+      "observed_import_unit_quantity": false,
+      "buyer_deployment_identified": false,
+      "licence_denominator_identified": false,
+      "usable_foreign_access_score_identified": false,
+      "domestic_capability_identified": false,
+      "causal_comparison_identified": false
+    },
+    "opacity_disclosure": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "source_snapshots": 6,
+      "source_claims": 14,
+      "agency_annual_reports": 2,
+      "agency_wide_reported_decisions": [
+        8960,
+        10287
+      ],
+      "agency_report_days_after_period_end": [
+        27,
+        30
+      ],
+      "selected_phases": 9,
+      "selected_rare_earth_phases": 6,
+      "selected_rare_earth_same_day_phases": 3,
+      "selected_rare_earth_suspended_before_activation": 3,
+      "selected_suspension_interventions": 1,
+      "report_calendar_for_rare_earth_sector_identified": false,
+      "published_rare_earth_license_reporting_denominator_identified": false,
+      "actual_rare_earth_license_outcome_observed": false,
+      "event_search_universe_adjudicated": false,
+      "independent_blinded_coding_completed": false,
+      "empirical_indicator_cells_admitted": 0,
+      "headline_spoi_identified": false
+    },
+    "white_mesa_bridge": {
+      "passed": true,
+      "source_artifacts": 19,
+      "source_claims": 22,
+      "origin_replays": 19,
+      "stock_sales_bridges": 3,
+      "latest_selected_dated_stock_asof": "2025-12-31",
+      "q4_reported_stock_change_native_tonnes": "-3",
+      "q4_reported_sampling_sales_difference_native_tonnes": "0.5",
+      "q4_stock_change_plus_reported_sampling_sales_difference_native_tonnes": "-2.5",
+      "q4_reported_quantity_arithmetic_is_physical_flow": false,
+      "annual_sales_reported_quantities_exactly_align": false,
+      "printed_intermediate_grade": "45H",
+      "returned_intermediate_sample_kg": 25,
+      "original_september_batch_public_by": "2025-09-09",
+      "emt_october_document_public_by": "2026-10-05",
+      "emt_explicit_metric_values_in_october_document": [
+        4
+      ],
+      "emt_unspecified_tons_in_october_document": 5,
+      "emt_independent_lot_reconciliation": false,
+      "final_magnet_grade_identified": false,
+      "measured_opening_stock_at_freeze_admitted": false,
+      "empirical_service_identified": false
     }
   },
   "claim_manifest_comparison": {
     "passed": true,
-    "claims": 55,
-    "distinct_evidence_files": 55,
-    "per_environment_exact_SHA256_checks": 110,
+    "claims": 61,
+    "distinct_evidence_files": 61,
+    "per_environment_exact_SHA256_checks": 122,
     "raw_claim_manifests_identical": false,
     "scientific_claims_exactly_identical": true,
     "numerical_acceptance_tolerances_changed": false,
@@ -246,17 +392,17 @@
           "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
           "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
         ],
-        "before_sha256": "0348c20438ffeb76db1ca339f70adb7b69811703fa018cacb522fd37e0c38b4f",
-        "after_sha256": "aa5feba46de59a94fba64e4132cecb2677704a6306bce7038eb43dcd2f738453",
+        "before_sha256": "e1180513e20a6faed207bf9d8ade3bad9986e17e897533579fe3d3db533543fb",
+        "after_sha256": "78764f4fe8dfdc8e4f4eacb18bb68c2e69744996726f3dc65c1522dcbb40ed41",
         "scientific_fields_exactly_identical": true
       }
     ]
   },
   "host_container_claim_comparison": {
     "passed": true,
-    "claims": 55,
-    "distinct_evidence_files": 55,
-    "per_environment_exact_SHA256_checks": 110,
+    "claims": 61,
+    "distinct_evidence_files": 61,
+    "per_environment_exact_SHA256_checks": 122,
     "raw_claim_manifests_identical": false,
     "scientific_claims_exactly_identical": true,
     "numerical_acceptance_tolerances_changed": false,
@@ -270,8 +416,8 @@
           "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
           "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
         ],
-        "before_sha256": "0348c20438ffeb76db1ca339f70adb7b69811703fa018cacb522fd37e0c38b4f",
-        "after_sha256": "aa5feba46de59a94fba64e4132cecb2677704a6306bce7038eb43dcd2f738453",
+        "before_sha256": "e1180513e20a6faed207bf9d8ade3bad9986e17e897533579fe3d3db533543fb",
+        "after_sha256": "78764f4fe8dfdc8e4f4eacb18bb68c2e69744996726f3dc65c1522dcbb40ed41",
         "scientific_fields_exactly_identical": true
       }
     ]

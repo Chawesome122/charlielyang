@@ -1,0 +1,9 @@
+Exploratory original-source parser check, 2026-11-28.
+
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "/workspace/charlielyang/src/weaponized/rare_earths/magnet_demand.py", line 104, in read_reference_grades
+    raise ValueError("Unexpected layout for DOE magnet-grade table")
+ValueError: Unexpected layout for DOE magnet-grade table
+
+The native table prints ten nonempty lines. Each numeric row is bracketed by split column descriptors, and the original parser expected seven lines. The repaired parser checks the native grade and source unit anchors and validates the seven columns with focused tests.

@@ -2,6 +2,8 @@
 
 Information freeze: 2026-10-11. This continuation resumes release c29d541. All new economic observations come from three existing hash-verified original MP SEC filings, not a newly retrieved technical report. Present source-byte support does not independently certify the bytes originally available at each historical release.
 
+The subsequent full-paper continuation retrieved the original technical exhibit and Q2 2026 filing. It verifies 21 monthly concentrate records and preserves their output scopes and discrepancies. The acquisition failure below describes this earlier checkpoint. [Mountain Pass measured flows](mountain_pass_flows_review.md).
+
 ## Evidence and definitions
 
 The original FY2023, FY2024 and FY2025 reports became public on 2024-02-28, 2025-02-28 and 2026-02-26, respectively, according to the existing verified filing registry. Every comparative cell retains that report's public clock. An older economic period does not make a later comparative available earlier. The source universe is incomplete and is not all public contemporary information.

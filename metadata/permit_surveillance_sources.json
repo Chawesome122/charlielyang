@@ -1,0 +1,173 @@
+[
+  {
+    "source_id": "bear2016draft",
+    "source_url": "https://www.govinfo.gov/content/pkg/FR-2016-01-15/pdf/2016-00732.pdf",
+    "archive_path": "data/raw/permit_surveillance/040ab4fa3aea6cc860d8eb29b257caa16083c1c70957411cfe93ac4d02e1801a.pdf",
+    "sha256": "040ab4fa3aea6cc860d8eb29b257caa16083c1c70957411cfe93ac4d02e1801a",
+    "info_public_date": "2016-01-15",
+    "retrieved_utc": "2026-11-28T20:24:02+00:00",
+    "clock_basis": "Conservative public-by date is the printed Federal Register issue date."
+  },
+  {
+    "source_id": "bear2016exit",
+    "source_url": "https://www.govinfo.gov/content/pkg/FR-2016-01-29/pdf/2016-01706.pdf",
+    "archive_path": "data/raw/permit_surveillance/4062b795b5d439175356022a59f07dbab9d6f32fee7e1a9cec9d313120e61fed.pdf",
+    "sha256": "4062b795b5d439175356022a59f07dbab9d6f32fee7e1a9cec9d313120e61fed",
+    "info_public_date": "2016-01-29",
+    "retrieved_utc": "2026-11-28T20:24:02+00:00",
+    "clock_basis": "Conservative public-by date is the printed Federal Register issue date."
+  },
+  {
+    "source_id": "bear2026",
+    "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-07-29/pdf/2026-15255.pdf",
+    "archive_path": "data/raw/permit_surveillance/8b0df4f504d9c933772db51b8053f7ea786497ab4f2aba1a73a59ece18c5b958.pdf",
+    "sha256": "8b0df4f504d9c933772db51b8053f7ea786497ab4f2aba1a73a59ece18c5b958",
+    "info_public_date": "2026-07-29",
+    "retrieved_utc": "2026-11-28T20:24:02+00:00",
+    "clock_basis": "Conservative public-by date is the printed Federal Register issue date."
+  },
+  {
+    "source_id": "netl_2618",
+    "source_url": "https://www.energy.gov/hgeo/funding-notice-bipartisan-infrastructure-law-rare-earth-element-demonstration-facility",
+    "archive_path": "data/raw/permit_surveillance/e0f0014a97276caaee1b742286eb8405d65b4a326bbb3326b5cef62c53754ca1.html",
+    "sha256": "e0f0014a97276caaee1b742286eb8405d65b4a326bbb3326b5cef62c53754ca1",
+    "info_public_date": "2024-07-11",
+    "retrieved_utc": "2026-11-28T20:24:02+00:00",
+    "clock_basis": "Conservative last modification clock for the current named selection list. Display text attributes the event to April 4, 2023."
+  },
+  {
+    "source_id": "und_draft_ltr",
+    "source_url": "https://www.energy.gov/sites/default/files/2024-08/public-ltr-draft-ea-2247-und-rare-earth-element-demo-facilities-2024-08.pdf",
+    "archive_path": "data/raw/permit_surveillance/29f9be9a22f0f6666a60987439def46962851a93462db9444e4a2a8f40e0135b.pdf",
+    "sha256": "29f9be9a22f0f6666a60987439def46962851a93462db9444e4a2a8f40e0135b",
+    "info_public_date": "2024-08-15",
+    "retrieved_utc": "2026-11-28T20:24:32+00:00",
+    "clock_basis": "The letter reports the attachment as available for public review from August 15, 2024. The public index independently identifies the August draft."
+  },
+  {
+    "source_id": "und_draft_page",
+    "source_url": "https://www.energy.gov/nepa/articles/doeea-2247-draft-environmental-assessment",
+    "archive_path": "data/raw/permit_surveillance/9fdf1cd0781db4c1fcf5cd136028d2ad9f04b89bb52cb8051f7e537e306617b8.html",
+    "sha256": "9fdf1cd0781db4c1fcf5cd136028d2ad9f04b89bb52cb8051f7e537e306617b8",
+    "info_public_date": "2026-07-09",
+    "retrieved_utc": "2026-11-28T20:24:32+00:00",
+    "clock_basis": "Current content bound by last recorded CMS modification, used only for attachment identity."
+  },
+  {
+    "source_id": "und_fonsi",
+    "source_url": "https://www.energy.gov/sites/default/files/2026-02/fonsi-ea-2247-rare-earth-elements-2026-01.pdf",
+    "archive_path": "data/raw/permit_surveillance/c4d82a69676d029e8fcec64c8812ba70017d4485c39d5d9741eae128f8976c38.pdf",
+    "sha256": "c4d82a69676d029e8fcec64c8812ba70017d4485c39d5d9741eae128f8976c38",
+    "info_public_date": "2026-03-05",
+    "retrieved_utc": "2026-11-28T20:24:32+00:00",
+    "clock_basis": "Use March 5 modification date of the official attachment landing page as conservative availability. Do not equate the January signature, January CMS publication timestamp or the February document heading with verified attachment release time."
+  },
+  {
+    "source_id": "und_fonsi_page",
+    "source_url": "https://www.energy.gov/nepa/articles/doeea-2247-finding-no-significant-impact-february-2026",
+    "archive_path": "data/raw/permit_surveillance/0a8a7bf405e47e057aeb7f2004aa381d3913fdcd00bcd6aa2a62843eeecbb944.html",
+    "sha256": "0a8a7bf405e47e057aeb7f2004aa381d3913fdcd00bcd6aa2a62843eeecbb944",
+    "info_public_date": "2026-03-05",
+    "retrieved_utc": "2026-11-28T20:24:32+00:00",
+    "clock_basis": "Current content bound by last recorded CMS modification, used for attachment identity and conservative public-by clock."
+  },
+  {
+    "source_id": "und_index",
+    "source_url": "https://www.energy.gov/nepa/doeea-2247-university-north-dakota-rare-earth-element-demonstration-facilities-mclean-county",
+    "archive_path": "data/raw/permit_surveillance/d5498870aed9f2a056652179e9a10fe89116e910074a481ed55fff7b26e014e6.html",
+    "sha256": "d5498870aed9f2a056652179e9a10fe89116e910074a481ed55fff7b26e014e6",
+    "info_public_date": "2026-03-05",
+    "retrieved_utc": "2026-11-28T20:24:32+00:00",
+    "clock_basis": "Current official attachment index clock. The August 2024 chronology is recorded separately."
+  },
+  {
+    "source_id": "federalregister_query",
+    "source_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=100&conditions%5Bterm%5D=%22rare+earth%22+%22environmental+impact+statement%22&conditions%5Bpublication_date%5D%5Blte%5D=2026-10-11",
+    "archive_path": "data/raw/permit_surveillance/8e6a14ebd33ef6713f4ff7ad34830684a4a73ab473c5cec2888dcb5266daf695.json",
+    "sha256": "8e6a14ebd33ef6713f4ff7ad34830684a4a73ab473c5cec2888dcb5266daf695",
+    "info_public_date": null,
+    "retrieved_utc": "2026-11-28T20:24:32+00:00",
+    "clock_basis": "Retrospective pre-freeze document search snapshot, page 1. No earlier availability assigned to the index itself."
+  },
+  {
+    "source_id": "bear2014_true",
+    "source_url": "https://www.govinfo.gov/content/pkg/FR-2014-03-28/pdf/2014-06916.pdf",
+    "archive_path": "data/raw/permit_surveillance/185fdb37da8da5333b94b4d1924c43642c703edfcde447ab338eb27c23641e14.pdf",
+    "sha256": "185fdb37da8da5333b94b4d1924c43642c703edfcde447ab338eb27c23641e14",
+    "info_public_date": "2014-03-28",
+    "retrieved_utc": "2026-11-28T20:25:22+00:00",
+    "clock_basis": "Conservative public-by date is the printed Federal Register issue date."
+  },
+  {
+    "source_id": "upton_nrc_apply",
+    "source_url": "https://www.govinfo.gov/content/pkg/FR-2023-05-15/pdf/2023-10312.pdf",
+    "archive_path": "data/raw/permit_surveillance/f3a1d5dfc580fd369b31aff94b9c196ffdb0d1294e46fe7797d79b0dc79d15f2.pdf",
+    "sha256": "f3a1d5dfc580fd369b31aff94b9c196ffdb0d1294e46fe7797d79b0dc79d15f2",
+    "info_public_date": "2023-05-15",
+    "retrieved_utc": "2026-11-28T20:25:22+00:00",
+    "clock_basis": "Conservative public-by date is the printed Federal Register issue date."
+  },
+  {
+    "source_id": "upton_nrc_fonsi",
+    "source_url": "https://www.govinfo.gov/content/pkg/FR-2023-07-27/pdf/2023-15935.pdf",
+    "archive_path": "data/raw/permit_surveillance/4a2fc2dbc199f2a671a9fb03217edacc5a6c8dad8a739a1604587f6564f8a6a6.pdf",
+    "sha256": "4a2fc2dbc199f2a671a9fb03217edacc5a6c8dad8a739a1604587f6564f8a6a6",
+    "info_public_date": "2023-07-27",
+    "retrieved_utc": "2026-11-28T20:25:22+00:00",
+    "clock_basis": "Conservative public-by date is the printed Federal Register issue date."
+  },
+  {
+    "source_id": "upton_nrc_license",
+    "source_url": "https://www.govinfo.gov/content/pkg/FR-2023-08-03/pdf/2023-16538.pdf",
+    "archive_path": "data/raw/permit_surveillance/1861f805fcca7d751b388ef78ea916801f04ecec5481c54d36d016c83cbd9f17.pdf",
+    "sha256": "1861f805fcca7d751b388ef78ea916801f04ecec5481c54d36d016c83cbd9f17",
+    "info_public_date": "2023-08-03",
+    "retrieved_utc": "2026-11-28T20:25:22+00:00",
+    "clock_basis": "Conservative public-by date is the printed Federal Register issue date."
+  },
+  {
+    "source_id": "mp1998",
+    "source_url": "https://www.govinfo.gov/content/pkg/FR-1998-01-29/pdf/98-2311.pdf",
+    "archive_path": "data/raw/permit_surveillance/875e4533e399e8275b5d17787d1239379a5d7e9572fe58658282ef2e5fbdb546.pdf",
+    "sha256": "875e4533e399e8275b5d17787d1239379a5d7e9572fe58658282ef2e5fbdb546",
+    "info_public_date": "1998-01-29",
+    "retrieved_utc": "2026-11-28T20:25:22+00:00",
+    "clock_basis": "Conservative public-by date is the printed Federal Register issue date."
+  },
+  {
+    "source_id": "federalregister_query_p2",
+    "source_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bpublication_date%5D%5Blte%5D=2026-10-11&conditions%5Bterm%5D=%22rare+earth%22+%22environmental+impact+statement%22&format=json&page=2&per_page=100",
+    "archive_path": "data/raw/permit_surveillance/5d0c7985a31be2f21d6b915118885da919329ddfe5de261904ef9c41dff7f40d.json",
+    "sha256": "5d0c7985a31be2f21d6b915118885da919329ddfe5de261904ef9c41dff7f40d",
+    "info_public_date": null,
+    "retrieved_utc": "2026-11-28T20:25:22+00:00",
+    "clock_basis": "Retrospective pre-freeze document search snapshot, page 2. No earlier availability assigned to the index itself."
+  },
+  {
+    "source_id": "upton_rer_release",
+    "source_url": "https://rareelementresources.com/rer-announces-receipt-of-nrc-source-material-license-for-planned-rare-earth-processing-and-separation-demonstration-plant/",
+    "archive_path": "data/raw/permit_surveillance/dbb535dcb6ce44b5556fd8e21bb963795ccb24582a7edd54f5bed119ae9de8f3.html",
+    "sha256": "dbb535dcb6ce44b5556fd8e21bb963795ccb24582a7edd54f5bed119ae9de8f3",
+    "info_public_date": "2023-07-31",
+    "retrieved_utc": "2026-11-28T20:26:22+00:00",
+    "clock_basis": "Issuer displayed dateline with exact receipt-event title. No evidence receipt was on the dateline."
+  },
+  {
+    "source_id": "upton_rer_operating",
+    "source_url": "https://rareelementresources.com/rare-element-resources-receives-final-approval-required-to-commence-operations-of-rare-earth-demonstration-plant-in-wyoming/",
+    "archive_path": "data/raw/permit_surveillance/7298190c9c88792c01aed8565f16bbe6c357bb35ac0b3380dc4bbc9e08394b79.html",
+    "sha256": "7298190c9c88792c01aed8565f16bbe6c357bb35ac0b3380dc4bbc9e08394b79",
+    "info_public_date": "2024-10-31",
+    "retrieved_utc": "2026-11-28T20:26:22+00:00",
+    "clock_basis": "Issuer displayed dateline, approval receipt known by release. Exact event day is not specified."
+  },
+  {
+    "source_id": "permit_rer_fy23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1419806/000141980624000003/reemf-20231231x10k.htm",
+    "archive_path": "data/raw/rare_earths/80f40a5ad530f5468e9f79f5f69fedc2dce30ad2a6d3a74d052c7428525f0e15.html",
+    "sha256": "80f40a5ad530f5468e9f79f5f69fedc2dce30ad2a6d3a74d052c7428525f0e15",
+    "info_public_date": "2024-03-20",
+    "retrieved_utc": "2026-10-18T06:26:23.201509+00:00",
+    "clock_basis": "Existing admitted SEC original and filed-as-public date."
+  }
+]

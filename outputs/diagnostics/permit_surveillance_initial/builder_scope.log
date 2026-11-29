@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/charlielyang/scripts/build_permit_surveillance.py", line 238, in <module>
+    print(json.dumps(build(), indent=2))
+                     ^^^^^^^
+  File "/workspace/charlielyang/scripts/build_permit_surveillance.py", line 205, in build
+    claims, quote_checks = source_claims(root, book["claims"], sources, freeze)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/charlielyang/scripts/build_permit_surveillance.py", line 74, in source_claims
+    raise ValueError(f"Source quote missing at {spec['claim_id']}: {quote!r}")
+ValueError: Source quote missing at PS-05: 'public scoping'

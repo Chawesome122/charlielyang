@@ -1,0 +1,7 @@
+source_id,source_sha256,source_url,clock_field,raw_clock,visible_public_timestamp,info_public_date,original_at_vintage_bytes_certified
+OP-DUAL-USE-792-GOV,04d902b1f96e436e9d09710df489edc11ea82f49c0d8dc8a0989fddb0b00d451,https://www.gov.cn/zhengce/content/202410/content_6981399.htm,firstpublishedtime,2024-10-19-19:00:00,,2024-10-19,False
+OP-DUAL-USE-GUIDE,0b82ae555c4203474311c5e95e72df02b1d7e4dac935d6ad44726c58a697450e,https://www.mofcom.gov.cn/hygq/art/2025/art_f5102f3ad41e40dc8939a864552a049a.html,PubDate,2026-07-28 09:02,2025-03-28 17:00,2026-07-28,False
+OP-DUAL-USE-LICENSE-PAGE,9e7c26108b58aba64a39a925d821522248223708d6f222ecb61b0b56d02a761a,https://www.mofcom.gov.cn/zwdt/lywxhjsjcksp/tjcyclxgwxckxkfb/art/2024/art_ce43f99e50624819a13081e7e7d1aa21.html,PubDate,2026-03-06 16:10,,2026-03-06,False
+OP-INFO-LAW-GOV,43dfc00d8ddbf53a2b1ca66d55b9fabc2f5e482c7d80a2bceaf0f350f462e5f7,https://www.gov.cn/zhengce/content/2019-04/15/content_5382991.htm,firstpublishedtime,2019-04-15-16:56:00,,2019-04-15,False
+OP-MOFCOM-ANNUAL-2024,37ff5160170e6534e44ae890b13be9507f07a4ddf2a2e12510944fc93a96f79e,https://www.mofcom.gov.cn/zfxxgk/xxgkndbg/art/2025/art_459c389b1ecc43bba58823b28bd24b6e.html,PubDate,2025-01-27 15:30,,2025-01-27,False
+OP-MOFCOM-ANNUAL-2025,889263d765edf0cb7b24ebbb984f1012523eab1f424f3bfe05838edb8eb5d730,https://www.mofcom.gov.cn/zfxxgk/xxgkndbg/art/2026/art_18de6a5bdcf249ae81459dfeec793f33.html,PubDate,2026-01-30 19:37,,2026-01-30,False

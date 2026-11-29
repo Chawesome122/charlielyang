@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/workspace/charlielyang/scripts/build_mountain_pass_flows.py", line 187, in <module>
+    main()
+  File "/workspace/charlielyang/scripts/build_mountain_pass_flows.py", line 142, in main
+    for row in concentrator_rows(primary, trs_pages[202], year, count)]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/charlielyang/src/weaponized/rare_earths/mountain_pass_flows.py", line 58, in concentrator_rows
+    ordinal, html_rows = unique_table(soup, caption, ('Tons ¹', 'Tonnes ¹', 'Unroasted', 'WIP', 'Recovery (%)'))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/charlielyang/src/weaponized/rare_earths/mountain_pass_flows.py", line 48, in unique_table
+    raise ValueError(f'Expected one table for {caption_fragment!r}, found {len(matches)}')
+ValueError: Expected one table for 'Concentrator Production Summary - 2024', found 2

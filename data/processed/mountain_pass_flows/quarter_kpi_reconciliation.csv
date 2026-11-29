@@ -1,0 +1,8 @@
+period_label,period_start,period_end,published_month_count,trs_sum_contained_treo_metric_tonnes,filing_kpi_metric_tonnes,trs_minus_filing_kpi_metric_tonnes,compatible_under_whole_tonne_rounding,both_sources_public_by,comparator_claim_id,same_reporting_organization,inventory_movement_inferred
+2024_quarterly_03,2024-01-01,2024-03-31,3,11151,11151.0,0.0,True,2026-02-26,MP:quarterly:REO_production:2024-03-31:RE-MP-10K2024,True,False
+2024_quarterly_06,2024-04-01,2024-06-30,3,9083,9084.0,-1.0,True,2026-02-26,MP:quarterly:REO_production:2024-06-30:RE-MP-10K2024,True,False
+2024_quarterly_09,2024-07-01,2024-09-30,3,13743,13742.0,1.0,True,2026-02-26,MP:quarterly:REO_production:2024-09-30:RE-MP-10K2024,True,False
+2024_annual_12,2024-01-01,2024-12-31,12,45455,45455.0,0.0,True,2026-02-26,MP:annual:REO_production:2024-12-31:RE-MP-10K2024,True,False
+2024_quarterly_12,2024-10-01,2024-12-31,3,11478,11478.0,0.0,True,2026-02-26,MP:quarterly:REO_production:2024-12-31:RE-MP-10K2024,True,False
+2025H1,2025-01-01,2025-06-30,6,25356,25358,-2,True,2026-08-07,MP_FLOW:10Q:2025H1,True,False
+2025Q2,2025-04-01,2025-06-30,3,13144,13145,-1,True,2026-08-07,MP_FLOW:10Q:2025Q2,True,False

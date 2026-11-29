@@ -1,0 +1,7 @@
+source_id,info_public_date,source_sha256,exact_dated_statement_matches,extract_date_labels,coverage,operational_stock_or_survival_inferred_from_missing
+WM-Q1-2025,2025-05-07,ad4ef0cf2ccf07a14cfa73db5ac9ef40d3247991c6038413d9c77f27166d8dfb,1,"March 31, 2025",selected_exact_separated_ndpr_inventory_statement,False
+WM-Q2-2025,2025-08-06,8c5e92a550e8362f89e577d3f6d5b54a04e809b7e75cdd32286a160077981d0f,1,"June 30, 2025",selected_exact_separated_ndpr_inventory_statement,False
+WM-Q3-2025,2025-11-03,d52f6a18df121eb47e18cbe1e3f4592a763f95ff0d10c8a205c757f0559911fe,1,"September 30, 2025",selected_exact_separated_ndpr_inventory_statement,False
+WM-FY-2025,2026-02-26,c07b98629f07eee431f828d03b4216370375530437cbe8c24f4bf9325ef34d1a,1,"December 31, 2025",selected_exact_separated_ndpr_inventory_statement,False
+WM-Q1-2026,2026-05-06,97fc74d8cf47566ef4c5b3dc02bc036fe1219404c4f211d3c4e63dd7edce223a,0,,selected_exact_separated_ndpr_inventory_statement,False
+RE-FU-EF-Q2-HTML,2026-08-05,0fbda1ecc1ebd5bd9405441f8050196508a96097ae890592758bf88aaa19a729,0,,selected_exact_separated_ndpr_inventory_statement,False

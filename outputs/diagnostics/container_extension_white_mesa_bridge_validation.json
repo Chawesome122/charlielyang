@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "source_artifacts": 19,
+  "source_claims": 22,
+  "origin_replays": 19,
+  "stock_sales_bridges": 3,
+  "latest_selected_dated_stock_asof": "2025-12-31",
+  "q4_reported_stock_change_native_tonnes": "-3",
+  "q4_reported_sampling_sales_difference_native_tonnes": "0.5",
+  "q4_stock_change_plus_reported_sampling_sales_difference_native_tonnes": "-2.5",
+  "q4_reported_quantity_arithmetic_is_physical_flow": false,
+  "annual_sales_reported_quantities_exactly_align": false,
+  "printed_intermediate_grade": "45H",
+  "returned_intermediate_sample_kg": 25,
+  "original_september_batch_public_by": "2025-09-09",
+  "emt_october_document_public_by": "2026-10-05",
+  "emt_explicit_metric_values_in_october_document": [
+    4
+  ],
+  "emt_unspecified_tons_in_october_document": 5,
+  "emt_independent_lot_reconciliation": false,
+  "final_magnet_grade_identified": false,
+  "measured_opening_stock_at_freeze_admitted": false,
+  "empirical_service_identified": false
+}

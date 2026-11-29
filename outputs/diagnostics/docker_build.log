@@ -15,8 +15,8 @@
 #4 DONE 0.0s
 
 #5 [internal] load build context
-#5 transferring context: 59.85MB 1.0s done
-#5 DONE 1.1s
+#5 transferring context: 134.33MB 1.9s done
+#5 DONE 1.9s
 
 #6 [dependencies 3/7] RUN --mount=type=secret,id=proxy_ca     if [ -s /run/secrets/proxy_ca ]; then cp /run/secrets/proxy_ca /usr/local/share/ca-certificates/environment-proxy.crt; update-ca-certificates; fi     && sed -i 's|http://deb.debian.org|https://deb.debian.org|g' /etc/apt/sources.list.d/debian.sources     && apt-get -o APT::Update::Error-Mode=any update && apt-get install -y --no-install-recommends     poppler-utils latexmk texlive-latex-recommended texlive-latex-extra     && rm -rf /var/lib/apt/lists/*
 #6 CACHED
@@ -31,83 +31,83 @@
 #9 CACHED
 
 #10 [dependencies 6/7] COPY src ./src
-#10 DONE 4.2s
+#10 DONE 6.8s
 
 #11 [dependencies 7/7] RUN uv sync --frozen --no-editable
-#11 2.281 warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
-#11 2.334 Using CPython 3.12.14 interpreter at: /usr/local/bin/python3
-#11 2.335 Creating virtual environment at: /opt/venv
-#11 2.353    Building weaponized-interdependence @ file:///app
-#11 3.247 Downloading scipy (33.7MiB)
-#11 3.336 Downloading matplotlib (9.4MiB)
-#11 3.377 Downloading pillow (6.8MiB)
-#11 3.380 Downloading numpy (16.0MiB)
-#11 3.468 Downloading statsmodels (9.9MiB)
-#11 3.468 Downloading pandas (11.8MiB)
-#11 4.045 Downloading sympy (6.0MiB)
-#11 4.050 Downloading kiwisolver (1.4MiB)
-#11 4.165 Downloading pygments (1.2MiB)
-#11 4.381 Downloading fonttools (5.2MiB)
-#11 4.387 Downloading pydantic-core (2.1MiB)
-#11 4.838  Downloaded kiwisolver
-#11 6.162  Downloaded pandas
-#11 6.236  Downloaded numpy
-#11 6.238  Downloaded statsmodels
-#11 6.528  Downloaded matplotlib
-#11 6.578  Downloaded pillow
-#11 6.713  Downloaded pygments
-#11 6.837  Downloaded sympy
-#11 6.863  Downloaded pydantic-core
-#11 7.030  Downloaded fonttools
-#11 7.129  Downloaded scipy
-#11 7.769       Built weaponized-interdependence @ file:///app
-#11 7.776 Prepared 37 packages in 5.43s
-#11 7.850 Installed 37 packages in 72ms
-#11 7.850  + annotated-types==0.8.0
-#11 7.850  + beautifulsoup4==4.15.0
-#11 7.850  + certifi==2026.7.22
-#11 7.850  + charset-normalizer==3.5.2
-#11 7.850  + contourpy==1.4.0
-#11 7.850  + cycler==0.12.1
-#11 7.850  + fonttools==4.67.0
-#11 7.850  + idna==3.20
-#11 7.850  + iniconfig==2.3.1
-#11 7.851  + kiwisolver==1.5.1
-#11 7.851  + matplotlib==3.11.2
-#11 7.851  + mpmath==1.3.0
-#11 7.851  + numpy==2.5.4
-#11 7.851  + packaging==26.3
-#11 7.851  + pandas==2.3.3
-#11 7.851  + patsy==1.0.3
-#11 7.851  + pillow==13.0.0
-#11 7.851  + pluggy==1.7.0
-#11 7.851  + pydantic==2.14.1
-#11 7.851  + pydantic-core==2.50.1
-#11 7.851  + pygments==2.21.0
-#11 7.851  + pyparsing==3.3.3
-#11 7.851  + pytest==9.1.1
-#11 7.851  + python-dateutil==2.9.0.post0
-#11 7.851  + pytz==2026.5
-#11 7.851  + pyyaml==6.0.3
-#11 7.851  + requests==2.34.2
-#11 7.851  + scipy==1.18.1
-#11 7.851  + six==1.17.0
-#11 7.851  + soupsieve==3.0.3
-#11 7.851  + statsmodels==0.14.6
-#11 7.851  + sympy==1.14.0
-#11 7.851  + typing-extensions==4.16.0
-#11 7.851  + typing-inspection==0.4.4
-#11 7.851  + tzdata==2026.5
-#11 7.851  + urllib3==2.8.0
-#11 7.851  + weaponized-interdependence==0.1.0 (from file:///app)
-#11 DONE 7.9s
+#11 2.771 warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+#11 2.845 Using CPython 3.12.14 interpreter at: /usr/local/bin/python3
+#11 2.845 Creating virtual environment at: /opt/venv
+#11 2.895    Building weaponized-interdependence @ file:///app
+#11 3.756 Downloading scipy (33.7MiB)
+#11 3.821 Downloading matplotlib (9.4MiB)
+#11 3.855 Downloading pandas (11.8MiB)
+#11 4.031 Downloading statsmodels (9.9MiB)
+#11 4.114 Downloading pillow (6.8MiB)
+#11 4.224 Downloading sympy (6.0MiB)
+#11 4.297 Downloading numpy (16.0MiB)
+#11 4.485 Downloading pygments (1.2MiB)
+#11 4.786 Downloading kiwisolver (1.4MiB)
+#11 4.793 Downloading fonttools (5.2MiB)
+#11 4.930 Downloading pydantic-core (2.1MiB)
+#11 6.667  Downloaded pandas
+#11 6.742  Downloaded statsmodels
+#11 6.962  Downloaded matplotlib
+#11 6.993  Downloaded pygments
+#11 7.096  Downloaded numpy
+#11 7.277  Downloaded pillow
+#11 7.298  Downloaded sympy
+#11 7.400  Downloaded kiwisolver
+#11 7.710  Downloaded pydantic-core
+#11 7.762  Downloaded fonttools
+#11 7.901  Downloaded scipy
+#11 8.466       Built weaponized-interdependence @ file:///app
+#11 8.492 Prepared 37 packages in 5.62s
+#11 8.836 Installed 37 packages in 346ms
+#11 8.836  + annotated-types==0.8.0
+#11 8.836  + beautifulsoup4==4.15.0
+#11 8.836  + certifi==2026.7.22
+#11 8.836  + charset-normalizer==3.5.2
+#11 8.836  + contourpy==1.4.0
+#11 8.836  + cycler==0.12.1
+#11 8.836  + fonttools==4.67.0
+#11 8.836  + idna==3.20
+#11 8.836  + iniconfig==2.3.1
+#11 8.836  + kiwisolver==1.5.1
+#11 8.836  + matplotlib==3.11.2
+#11 8.836  + mpmath==1.3.0
+#11 8.836  + numpy==2.5.4
+#11 8.836  + packaging==26.3
+#11 8.836  + pandas==2.3.3
+#11 8.836  + patsy==1.0.3
+#11 8.836  + pillow==13.0.0
+#11 8.836  + pluggy==1.7.0
+#11 8.836  + pydantic==2.14.1
+#11 8.836  + pydantic-core==2.50.1
+#11 8.836  + pygments==2.21.0
+#11 8.836  + pyparsing==3.3.3
+#11 8.836  + pytest==9.1.1
+#11 8.836  + python-dateutil==2.9.0.post0
+#11 8.836  + pytz==2026.5
+#11 8.836  + pyyaml==6.0.3
+#11 8.842  + requests==2.34.2
+#11 8.842  + scipy==1.18.1
+#11 8.842  + six==1.17.0
+#11 8.842  + soupsieve==3.0.3
+#11 8.842  + statsmodels==0.14.6
+#11 8.842  + sympy==1.14.0
+#11 8.842  + typing-extensions==4.16.0
+#11 8.842  + typing-inspection==0.4.4
+#11 8.842  + tzdata==2026.5
+#11 8.842  + urllib3==2.8.0
+#11 8.842  + weaponized-interdependence==0.1.0 (from file:///app)
+#11 DONE 9.1s
 
 #12 [research 1/1] COPY . .
-#12 DONE 4.3s
+#12 DONE 6.0s
 
 #13 exporting to image
 #13 exporting layers
-#13 exporting layers 4.7s done
-#13 writing image sha256:69194e7acd2f40a4f3a35f50a21e0013cc6489f655c750db0dd0a67ac5e5f147 done
-#13 naming to docker.io/library/weaponized-research-nov28-evidence done
-#13 DONE 4.7s
+#13 exporting layers 9.0s done
+#13 writing image sha256:b9cf3e14cc3541eee9985038b9853b8c8e6f10602c69412d96d2de9f2bf97f33 done
+#13 naming to docker.io/library/weaponized-research-full-paper-evidence done
+#13 DONE 9.1s

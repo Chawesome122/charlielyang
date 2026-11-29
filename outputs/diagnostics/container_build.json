@@ -1,6 +1,6 @@
 {
   "exit_code": 0,
-  "tag": "weaponized-research-nov28-evidence",
+  "tag": "weaponized-research-full-paper-evidence",
   "target": "research",
   "existing_proxy_forwarded": {
     "http": true,
@@ -10,5 +10,5 @@
   "platform_public_ca_used": true,
   "tls_verification_disabled": false,
   "log": "outputs/diagnostics/docker_build.log",
-  "image_id": "sha256:69194e7acd2f40a4f3a35f50a21e0013cc6489f655c750db0dd0a67ac5e5f147"
+  "image_id": "sha256:b9cf3e14cc3541eee9985038b9853b8c8e6f10602c69412d96d2de9f2bf97f33"
 }

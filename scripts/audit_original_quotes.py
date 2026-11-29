@@ -64,7 +64,7 @@ def main():
         for number, row in enumerate(pd.read_csv(ROOT/table).fillna("").to_dict("records")):
             source = sources[row["source_id"]]
             page = evidence_pdf_page(row)
-            quote = row["quote"]
+            quote = row.get("quote", row.get("source_quote"))
             passed = row["source_sha256"] == source["sha256"] and verify_original_quote(
                 ROOT/source["archive_path"], source["sha256"], quote, page)
             checks.append(dict(table=table, row_index=number, source_id=row["source_id"],

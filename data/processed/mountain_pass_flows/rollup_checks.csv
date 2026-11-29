@@ -1,0 +1,15 @@
+period_end,measure,printed_total,monthly_sum,claim_id,monthly_minus_printed_total
+2024-12-31,ore_feed_wet_short_tons,841084,841084,MP_FLOW:14-2:Total,0
+2024-12-31,ore_feed_wet_metric_tonnes,763536,763537,MP_FLOW:14-2:Total,1
+2024-12-31,feed_contained_treo_metric_tonnes,64797,64797,MP_FLOW:14-2:Total,0
+2024-12-31,unroasted_4000_contained_treo_metric_tonnes,30116,30116,MP_FLOW:14-2:Total,0
+2024-12-31,roasted_4050_contained_treo_metric_tonnes,1639,1639,MP_FLOW:14-2:Total,0
+2024-12-31,roasted_wip_contained_treo_metric_tonnes,13700,13700,MP_FLOW:14-2:Total,0
+2024-12-31,produced_contained_treo_metric_tonnes,45455,45455,MP_FLOW:14-2:Total,0
+2025-09-30,ore_feed_wet_short_tons,673831,673831,MP_FLOW:14-3:Total,0
+2025-09-30,ore_feed_wet_metric_tonnes,611704,611704,MP_FLOW:14-3:Total,0
+2025-09-30,feed_contained_treo_metric_tonnes,50774,50774,MP_FLOW:14-3:Total,0
+2025-09-30,unroasted_4000_contained_treo_metric_tonnes,20308,20308,MP_FLOW:14-3:Total,0
+2025-09-30,roasted_4050_contained_treo_metric_tonnes,143,143,MP_FLOW:14-3:Total,0
+2025-09-30,roasted_wip_contained_treo_metric_tonnes,18158,18158,MP_FLOW:14-3:Total,0
+2025-09-30,produced_contained_treo_metric_tonnes,38609,38609,MP_FLOW:14-3:Total,0

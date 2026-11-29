@@ -1,6 +1,6 @@
 {
   "freeze": "2026-10-11",
-  "tests": 513,
+  "tests": 535,
   "test_failures": 0,
   "rare_earth_versioned_observations": 87,
   "rare_earth_latest_observations": 53,
@@ -24,7 +24,7 @@
   "engineering_conditional_constraints": 4,
   "selected_legal_provisions": 41,
   "structured_legal_bounds": 24,
-  "original_quote_checks": 3021,
+  "original_quote_checks": 3225,
   "rejected_auxiliary_date_candidates": 18,
   "white_mesa_claims": 49,
   "white_mesa_stock_checks": 20,
@@ -40,8 +40,8 @@
   "smic_operating_source_clocks": 4,
   "smic_operating_identity_checks": 8,
   "smic_definition_wording_changes": 2,
-  "original_quote_tables": 32,
-  "original_quote_sources": 111,
+  "original_quote_tables": 44,
+  "original_quote_sources": 158,
   "documentary_coverage": {
     "public_clock_eligible": 35,
     "native_capacity_documented": 10,
@@ -259,6 +259,152 @@
         "data/processed/china_ree_legal/phase_replay.csv": "883cc9631a9c93825d29314f55c75f688c7bb89a62ca458342ebfd576361c499",
         "data/processed/china_ree_legal/catalog_tb_dy_rows.csv": "29514cadb9546875deab6b0b63e878eb7d341c4281f9e9099550b5a4ca058672"
       }
+    },
+    "mountain_pass_flows": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "original_html_archives": 3,
+      "reported_months": 21,
+      "printed_period_totals": 2,
+      "drill_assay_cells": 24,
+      "quarter_kpi_comparisons": 7,
+      "partition_identities": 23,
+      "native_quantity_comparisons": 14,
+      "recovery_checks_outside_print_precision": [
+        "2024-03-31"
+      ],
+      "first_period_prose_table_wet_ore_difference": 180,
+      "reported_wip_contained_treo_metric_tonnes": [
+        13700,
+        18158
+      ],
+      "routed_wip_shares_pct": [
+        30.139699,
+        47.030485
+      ],
+      "stock_or_separated_output_charge_observed": false,
+      "operating_element_feed_assays_observed": false,
+      "empirical_service_identified": false
+    },
+    "magnet_demand": {
+      "passed": true,
+      "sources": 4,
+      "annual_application_versions": 48,
+      "exact_tables_reproductions": 24,
+      "independent_extra_estimates": 0,
+      "public_origin_rows": 608,
+      "reference_grade_rows": 7,
+      "global_element_rows": 20,
+      "US_2020_selected_application_kt": "16.1",
+      "US_2020_selected_application_excluding_bonded_kt": "15.5",
+      "US_2021_reported_approximate_direct_import_metric_tons": 7500,
+      "world_2024_magnet_element_demand_kt": "91",
+      "conditional_ev_dy_tonnes": [
+        "153.00",
+        "198.0"
+      ],
+      "grade_bloc_quarterly_demand_rows_eligible": 0,
+      "empirical_service_identified": false
+    },
+    "permit_surveillance": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "source_artifacts": 19,
+      "source_claims": 18,
+      "source_quote_checks": 53,
+      "information_origins": 15,
+      "origin_replay_rows": 54,
+      "administrative_episodes": 6,
+      "administrative_entries_dated": 5,
+      "administrative_exits_bounded": 3,
+      "administrative_withdrawals_bounded": 1,
+      "discovery_document_results": 112,
+      "named_title_candidates_screened_in": 4,
+      "doe_2618_named_phase_i_selectees": 2,
+      "industry_population_identified": false,
+      "eligible_physical_first_exit_spells": 0,
+      "physical_project_hazard_estimated": false,
+      "silence_as_censoring_used": false
+    },
+    "semiconductor_access": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "classification": "source_reported_product_specific_semiconductor_access_events",
+      "source_snapshots": 26,
+      "issuer_documents": 13,
+      "source_claims": 34,
+      "information_origins": 25,
+      "replay_rows": 100,
+      "product_licence_grants": [
+        "H20",
+        "H200",
+        "MI308",
+        "MI325"
+      ],
+      "products_with_positive_shipment_statements": [
+        "H200",
+        "MI308"
+      ],
+      "descriptive_measurement_checks": 2,
+      "h200_upper_bound_from_displayed_global_platform_revenue_usd_million": "890.23",
+      "observed_import_unit_quantity": false,
+      "buyer_deployment_identified": false,
+      "licence_denominator_identified": false,
+      "usable_foreign_access_score_identified": false,
+      "domestic_capability_identified": false,
+      "causal_comparison_identified": false
+    },
+    "opacity_disclosure": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "source_snapshots": 6,
+      "source_claims": 14,
+      "agency_annual_reports": 2,
+      "agency_wide_reported_decisions": [
+        8960,
+        10287
+      ],
+      "agency_report_days_after_period_end": [
+        27,
+        30
+      ],
+      "selected_phases": 9,
+      "selected_rare_earth_phases": 6,
+      "selected_rare_earth_same_day_phases": 3,
+      "selected_rare_earth_suspended_before_activation": 3,
+      "selected_suspension_interventions": 1,
+      "report_calendar_for_rare_earth_sector_identified": false,
+      "published_rare_earth_license_reporting_denominator_identified": false,
+      "actual_rare_earth_license_outcome_observed": false,
+      "event_search_universe_adjudicated": false,
+      "independent_blinded_coding_completed": false,
+      "empirical_indicator_cells_admitted": 0,
+      "headline_spoi_identified": false
+    },
+    "white_mesa_bridge": {
+      "passed": true,
+      "source_artifacts": 19,
+      "source_claims": 22,
+      "origin_replays": 19,
+      "stock_sales_bridges": 3,
+      "latest_selected_dated_stock_asof": "2025-12-31",
+      "q4_reported_stock_change_native_tonnes": "-3",
+      "q4_reported_sampling_sales_difference_native_tonnes": "0.5",
+      "q4_stock_change_plus_reported_sampling_sales_difference_native_tonnes": "-2.5",
+      "q4_reported_quantity_arithmetic_is_physical_flow": false,
+      "annual_sales_reported_quantities_exactly_align": false,
+      "printed_intermediate_grade": "45H",
+      "returned_intermediate_sample_kg": 25,
+      "original_september_batch_public_by": "2025-09-09",
+      "emt_october_document_public_by": "2026-10-05",
+      "emt_explicit_metric_values_in_october_document": [
+        4
+      ],
+      "emt_unspecified_tons_in_october_document": 5,
+      "emt_independent_lot_reconciliation": false,
+      "final_magnet_grade_identified": false,
+      "measured_opening_stock_at_freeze_admitted": false,
+      "empirical_service_identified": false
     }
   }
 }

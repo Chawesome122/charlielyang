@@ -155,6 +155,18 @@ def main():
             f"DOE source lists identify {evidence['project_population']['named_selection_rows']} bounded selection rows, of which two explicitly describe rare earths. Zero first-exit spells or award commitments admitted."),
         "china_ree_legal": (["14-03", "14-10", "14-21"], "china_ree_legal_review",
             f"{evidence['china_ree_legal']['issued_phase_count']} selected Chinese legal phases separate operative, delayed and suspended rules through the freeze. Actual licences and full current law remain open."),
+        "mountain_pass_flows": (["14-04", "14-21", "C01", "C02"], "mountain_pass_flows_review",
+            f"SEC originals recover {evidence['mountain_pass_flows']['reported_months']} observed concentrator months and four-element drill-assay scope. Concentrate streams reconcile, with preserved feed and recovery discrepancies. Separated output, matched lot and inventory remain open."),
+        "magnet_demand": (["14-04", "14-06", "C02", "C03"], "magnet_demand_review",
+            "The archived DOE study supplies an annual 16.1 kt selected U.S. demand estimate, reproduced by Commerce. Direct imports and global element demand have distinct scopes. Zero grade/bloc/quarter cells are eligible."),
+        "permit_surveillance": (["14-07", "14-08", "C04", "C05"], "permit_surveillance_review",
+            "Six bounded permit episodes include a documented withdrawal, five dated entries and three endpoints. Zero physical first-exit spells enter the project estimator."),
+        "semiconductor_access": (["14-10", "C14", "C16", "C18"], "semiconductor_access_review",
+            "Original SEC filings document product-specific licensed H200 and MI308 shipments. Units, buyer deployment, approval denominators, target usability and causal identification remain open."),
+        "opacity_disclosure": (["14-12", "C20", "C21", "C22"], "opacity_disclosure_review",
+            "Agency-wide licence totals, procedural rules and selected legal lead times are now archived. A sector reporting denominator, full event universe and independent coding remain open. Zero headline cells are admitted."),
+        "white_mesa_bridge": (["14-04", "14-08", "C01", "C02"], "white_mesa_bridge_review",
+            "White Mesa's original 2025 quarter-end separated stock statements and POSCO sampling quantities support three reported-disclosure comparisons. Native basis differences and missing physical movements preclude a freeze stock or route ledger."),
     }
     for module, (requirements, review, description) in additions.items():
         label = f" Evidence from {review}:"
@@ -173,6 +185,8 @@ def main():
 Information freeze: **2026-10-11**. Research execution date: {execution_date} (UTC). Methodological attachment:49pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
 
 ## Implemented and executed
+
+- Full-paper measurement work adds **{evidence['mountain_pass_flows']['reported_months']} Mountain Pass concentrator months**, four dated White Mesa inventory endpoints, **{evidence['permit_surveillance']['administrative_episodes']} permit episodes**, annual magnet-demand benchmarks, realized H200 and MI308 shipments, and MOFCOM agency-wide disclosure comparisons. Eligible grade demand, physical risk spells and historical opacity score cells remain zero. See `audit/remaining_requirements.md` for exact evidence and observation gates.
 
 - New operating and legal evidence adds four Lynas heavy-output quarters, EM&T mass versions, downstream receiver milestones, a 16-row DOE discovery stratum and nine selected Chinese legal phases. The physical panel still has no complete lot-linked route or matched grade demand. The DOE rows add no at-risk observations. See `docs/paper_readiness.md` for the writing boundary and `audit/remaining_requirements.md` for the exact blockers.
 
@@ -283,7 +297,7 @@ No action is required simply to prompt another continuation. All eleven requeste
 
 ## Exact next milestone
 
-1. Read `docs/paper_readiness.md`, `docs/kmp_receivers_review.md` and `docs/emt_material_review.md`. Reconcile the first EM&T shipment documents and link KMP shipments to input lots, assays, measured recovery and qualified destination use. Seek White Mesa batch-form confirmation, circuit schedules and an NdPr stock-flow bridge, Upton acceptance and end-to-end processing records, and the Donald FID, permit instrument and actual shipments. Representative surveillance and matched grade demand are required before hazards or service can be estimated. Annual-report release clocks and original-at-vintage evidence remain separate gaps.
+1. Read `docs/mountain_pass_flows_review.md`, `docs/white_mesa_bridge_review.md`, `docs/magnet_demand_review.md` and `docs/permit_surveillance_review.md`. Match concentrate and White Mesa stock to measured separation charges and grades, close qualified routes, and obtain quarterly finished-magnet demand by grade and bloc. Resolve EM&T/KMP lot identity, Upton plant acceptance and Donald FID and shipments. Establish observed physical-stage entries and outcomes for a representative project cohort. Annual-report release clocks and historical byte certification remain separate gaps.
 2.Obtain engineering review and qualified semiconductor z/f observations; finish primary legal consolidation.
 3.Establish opacity obligations and blinded independent coding before estimating project associations.
 4.Fit empirical transitions/state laws only when these gates pass; continue negative-beta solver work with truthful failure labels.

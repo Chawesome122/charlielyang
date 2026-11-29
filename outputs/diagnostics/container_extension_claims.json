@@ -165,7 +165,7 @@
     "claim": "Legacy quotes and quarterly cells rechecked against immutable hash-verified original byte snapshots with PDF page enforcement",
     "classification": "original_source_integrity_audit",
     "evidence": "data/processed/source_integrity/original_quote_audit.csv",
-    "sha256": "721f4b5ece77f49fd53062d04b74740499218fd281b3ac656541ab3a19cb6539"
+    "sha256": "dec504a4a5ae613ce81ad2246743936bb7d32cf94f9004b9da80f660bd7d204c"
   },
   {
     "claim": "White Mesa source versions distinguish bulk feed, contained TREO, separated forms and in-process stocks; the 2024 run's oxalate/oxide descriptions require adjudication",
@@ -255,7 +255,7 @@
     "claim": "Finite-grid candidates do not certify a continuum MPE; negative beta fine grids failed",
     "classification": "numerical_scenario",
     "evidence": "outputs/scenario/game/independent_saved_candidate_audit.json",
-    "sha256": "aa5feba46de59a94fba64e4132cecb2677704a6306bce7038eb43dcd2f738453"
+    "sha256": "78764f4fe8dfdc8e4f4eacb18bb68c2e69744996726f3dc65c1522dcbb40ed41"
   },
   {
     "claim": "White Mesa reported by July 29 that Phase 1 heavy-circuit construction was underway. August prose and table retain different Tb and Dy design figures, and the prior July combined NdPr differs from the August table.",
@@ -328,5 +328,41 @@
     "classification": "selected_issued_legal_chronology",
     "evidence": "data/processed/china_ree_legal/phase_replay.csv",
     "sha256": "883cc9631a9c93825d29314f55c75f688c7bb89a62ca458342ebfd576361c499"
+  },
+  {
+    "claim": "The Mountain Pass technical exhibit publishes 21 monthly contained TREO concentrate partitions, with 13,700 and 18,158 tonnes of roasted work in progress in the two printed periods.",
+    "classification": "source_native_operating_stage_quantities",
+    "evidence": "data/processed/mountain_pass_flows/concentrator_flows.csv",
+    "sha256": "764ea3c01c07f85df42da06c5de6c56638685d23029237d1c26724ac4d9bb425"
+  },
+  {
+    "claim": "DOE estimates 16.1 kt of NdFeB for selected U.S. applications in 2020. Commerce reproduces the cells without adding an independent estimate. This is an annual selected estimate with no grade split.",
+    "classification": "reproduced_published_historical_demand_estimate",
+    "evidence": "data/processed/magnet_demand/application_reproduction.csv",
+    "sha256": "63179682a321a7e9bd7f5f08131442153e0aeea888d60335331a19ef84e79852"
+  },
+  {
+    "claim": "Six bounded administrative episodes supply five dated public entries and three documented endpoints. No episode supplies an admitted physical first-exit spell.",
+    "classification": "bounded_administrative_stage_measurement",
+    "evidence": "data/processed/permit_surveillance/administrative_spells.csv",
+    "sha256": "1e7a336dd84e9465deee012f910e09db518cda47adf8cda7f085aae54e272441"
+  },
+  {
+    "claim": "Original issuer disclosures document licensed H200 and MI308 shipments. A strict H200 issuer revenue bound is derived without assigning an approval or quantity fraction.",
+    "classification": "realized_product_shipment_and_revenue_scope",
+    "evidence": "data/processed/semiconductor_access/measurement_checks.csv",
+    "sha256": "367aadc06e899a40bb3c19d41e1a07aac702413db218265707341c365d50144b"
+  },
+  {
+    "claim": "Two MOFCOM annual reports give agency-wide administrative licence totals. The counts leave the required product-sector licensing denominator unobserved.",
+    "classification": "agency_disclosure_comparator",
+    "evidence": "data/processed/opacity_disclosure/agency_annual_reporting.csv",
+    "sha256": "90b8d69b1e04266510cfdc4edea4e7ae61dfdd2a38a99620daf8a4aa6085cfd9"
+  },
+  {
+    "claim": "White Mesa separated NdPr stock reports have dated endpoints for four 2025 quarters. Sampling-sales versions and the finite returned intermediate magnet block remain distinct from a physical balance and qualified delivery.",
+    "classification": "source_vintaged_stock_and_sampling_comparisons",
+    "evidence": "data/processed/white_mesa_bridge/stock_sales_bridges.csv",
+    "sha256": "796fedeb14880653c036a215e2f976b0633af663a5dd6bed38fe3ddfee9e7f15"
   }
 ]

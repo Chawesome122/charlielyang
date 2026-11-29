@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "sources": 4,
+  "annual_application_versions": 48,
+  "exact_tables_reproductions": 24,
+  "independent_extra_estimates": 0,
+  "public_origin_rows": 608,
+  "reference_grade_rows": 7,
+  "global_element_rows": 20,
+  "US_2020_selected_application_kt": "16.1",
+  "US_2020_selected_application_excluding_bonded_kt": "15.5",
+  "US_2021_reported_approximate_direct_import_metric_tons": 7500,
+  "world_2024_magnet_element_demand_kt": "91",
+  "conditional_ev_dy_tonnes": [
+    "153.00",
+    "198.0"
+  ],
+  "grade_bloc_quarterly_demand_rows_eligible": 0,
+  "empirical_service_identified": false
+}

@@ -8,15 +8,17 @@ Authority: blueprint Sections 2, 7, 10, 11, and 14. Freeze: 2026-10-11. This mod
 
 `python scripts/run_opacity.py` evaluates 649 calendar days, 2025-01-01 through the freeze. **Zero source-adjudicated indicator cells, zero valid days, and zero valid quarters** are present. This is an evidence-availability result, not evidence of high or low Chinese opacity. No daily or quarterly headline empirical SPOI is reported. The empty legal-event count is researcher-missing; the separate recorded-event count reports database contents only.
 
+The selected evidence audit now verifies positive legal lead times, a distinct suspension, agency-wide annual licensing decision counts and a statutory processing rule. The separate outputs leave complete policy search coverage and the rare-earth licensing denominator unresolved. See [the disclosure evidence audit](opacity_disclosure_review.md).
+
 The independently double-coded field sample is unavailable. The weighted Cohen kappa implementation and paired-bootstrap confidence interval execute on explicitly synthetic data in tests. No field-reliability coefficient is claimed. No lagged opacity–project hazard regression, nonlinear investment turning point, causal effect, or empirical factor model can be estimated from the current inputs.
 
 ## Source acquisition and legal records
 
-`metadata/opacity_sources.csv` records source IDs OP-18-EN and OP-70-ZH, requested URLs, retrieval timestamps, and actual failures. Initial requests through the original HTTPS proxy policy failed with tunnel 403 responses. Following the root agent's domain-configuration update and successful unrelated official-source checks, meaningful retries yielded **HTTP 503** for the corrected No.18 English page and **HTTP 403** for the No.70 Chinese page. Search-engine requests also failed through the proxy. No TLS verification was disabled, no bytes were fabricated, and no unsuccessful response is represented as an archived source. Blank hashes and archive paths mean no artifact was acquired. The raw-source directory consequently contains only this provenance explanation.
+`metadata/opacity_sources.csv` records the original unsuccessful No.18 and No.70 URL requests. The corrected No.18 English request returned HTTP 503 and the then-selected No.70 Chinese request returned HTTP 403. The native Chinese notice continuation subsequently acquired original No.18 and No.70 snapshots from distinct official paths and binds them to the official index. Those bytes are under `data/raw/china_ree_legal/`, with their own acquisition log. See [the native notice review](china_ree_legal_review.md).
 
-Blueprint R31 ends with `.html%3A11`; the encoded `:11` suffix is not part of a normal HTML artifact path. The acquisition removed that suffix, retaining the rest of the blueprint URL. This repairs a malformed locator syntactically; it does **not** independently establish a canonical Chinese-language legal URL or verify the document. Both canonical legal texts remain required. `data/processed/opacity/blueprint_unverified_candidates.csv` preserves blueprint candidate dates, explicitly excludes them from estimation, and distinguishes them from sourced observations. The source manifest's `blueprint_claimed_public_date` is separate from its blank verified `info_public_date`.
+The original request removed the encoded `:11` suffix from blueprint reference R31 as a syntactic repair. `data/processed/opacity/blueprint_unverified_candidates.csv` preserves that initial discovery ledger as excluded rows. The later source-derived chronology lives in `data/processed/china_ree_legal/`. It remains a selected policy corpus.
 
-If originals become available, the legal coder must verify item-specific scope, publication and effective dates, amendments, exemptions, licensing procedures, and suspension targets. No.18 must not be treated as a blanket Nd/Pr export prohibition. Whether No.70 leaves No.18 operative requires original-text adjudication; the blueprint's stated inference is not an independent legal observation. A relaxation or suspension is not automatically an adverse O6 reversal. Typography is excluded from O10, and cross-agency copies of one intervention are deduplicated.
+The selected chronology binds item scope, publication and effective dates and suspension targets to original text. The No.70 suspension names six other notices, leaving No.18 outside that enumerated suspension. A relaxation or suspension needs separate adversity adjudication for O6. O10 excludes typography and deduplicates cross-agency copies of one intervention.
 
 ## Locked rules and implementation choices
 
@@ -54,7 +56,7 @@ All files under `data/processed/opacity` are UTF-8 CSV. The three live input tab
 
 ## Exact remaining requirements
 
-1. Acquire lawful authoritative No.18 and No.70 legal artifacts and verify Chinese-language canonical locators, dates and legal scope against archived bytes/checksums.
+1. The original No.18 and No.70 legal artifacts, canonical locators, dates and selected legal scope have been verified. Extend original-source checks to the event universe required for the empirical index.
 2. Establish the complete China/rare-earth policy event universe, materially adverse reversal definition, and cross-agency amendment IDs, including no-event search coverage.
 3. Establish dated release calendars and institutional duties for O1/O2/O8; documented license-statistic series or duty for O3; a frozen, comparable official capacity/output denominator for O9. Too few true duties may make the blueprint's main index inapplicable, even after exhaustive research.
 4. Write a materiality/resolution protocol, resolve the O7 ambiguous anchor prospectively, and obtain independent blinded coding (O5/O6/O7 plus stratified other items), with agreement and confidence intervals against target weighted kappa >=0.75. A second model pass is not claimed as independent human reliability.

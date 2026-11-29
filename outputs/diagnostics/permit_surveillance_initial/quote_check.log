@@ -1,0 +1,3 @@
+Traceback (most recent call last):
+  File "<stdin>", line 10, in <module>
+ValueError: [('PS-05', 'bear2026', 'scoping process'), ('PS-08', 'upton_nrc_fonsi', 'Rare Earth Element Demonstration'), ('PS-14', 'und_fonsi', 'decided that the proposed actions')]

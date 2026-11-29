@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/workspace/charlielyang/scripts/build_white_mesa_bridge.py", line 66, in <module>
+    main()
+  File "/workspace/charlielyang/scripts/build_white_mesa_bridge.py", line 23, in main
+    claims, clocks = load_material(ROOT, specs, sources)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/charlielyang/src/weaponized/rare_earths/white_mesa_bridge.py", line 45, in load_material
+    claims, values = extract_claims(root, specs, sources, clocks, preserve_native_tokens=True)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/charlielyang/src/weaponized/rare_earths/followup.py", line 128, in extract_claims
+    raise ValueError(f"Missing, ambiguous or repeated source claim: {cid}")
+ValueError: Missing, ambiguous or repeated source claim: WMB:mou_initial_qualification
