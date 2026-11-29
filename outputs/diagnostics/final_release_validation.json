@@ -23,17 +23,17 @@
     "manuscript_builds_converged": true,
     "source_and_document_whitespace": true
   },
-  "execution_timestamp": "2026-11-29T05:08:21.989586+00:00",
+  "execution_timestamp": "2026-11-29T06:06:09.416724+00:00",
   "freeze": "2026-10-11",
   "tests": {
-    "tests": 535,
+    "tests": 538,
     "failures": 0,
     "errors": 0,
     "skipped": 0
   },
-  "provenance_checks": 11045,
-  "compared_artifacts": 230,
-  "code_and_configuration_files_compared": 265,
+  "provenance_checks": 11529,
+  "compared_artifacts": 237,
+  "code_and_configuration_files_compared": 267,
   "test_files_included": true,
   "code_mismatches": [],
   "artifact_mismatches": [],
@@ -43,13 +43,13 @@
   "manuscript_extracted_text_identical": true,
   "host_container_manuscript_bytes_identical": false,
   "manuscript_pdf_byte_identity_required": false,
-  "container_seconds": 468.0787868599873,
+  "container_seconds": 481.187148343015,
   "independent_machine": false,
   "large_hjb_recomputed": false,
   "original_at_vintage_source_bytes_independently_certified": false,
   "publication_ready": false,
   "remaining_requirements": "audit/remaining_requirements.md",
-  "original_quote_checks": 3225,
+  "original_quote_checks": 3259,
   "mp_native_cell_versions": 174,
   "mp_definition_claims": 19,
   "mp_baseline_origin_metric_pairs": 9,
@@ -372,13 +372,30 @@
       "final_magnet_grade_identified": false,
       "measured_opening_stock_at_freeze_admitted": false,
       "empirical_service_identified": false
+    },
+    "independence_route": {
+      "passed": true,
+      "source_records": 14,
+      "original_claims": 34,
+      "recognized_revenue_versions": 21,
+      "tested_rollups": 3,
+      "tested_contract_snapshots": 3,
+      "tested_contract_changes": 2,
+      "inferred_2025Q4_revenue_usd_thousands": 19897,
+      "origin_replay_rows": 442,
+      "observed_named_precursor_sales": true,
+      "observed_testing_deliveries": true,
+      "named_finished_receiver_lot_matched": false,
+      "observed_commercial_finished_magnet_tonnes": false,
+      "grade_demand_matched": false,
+      "empirical_service_identified": false
     }
   },
   "claim_manifest_comparison": {
     "passed": true,
-    "claims": 61,
-    "distinct_evidence_files": 61,
-    "per_environment_exact_SHA256_checks": 122,
+    "claims": 63,
+    "distinct_evidence_files": 63,
+    "per_environment_exact_SHA256_checks": 126,
     "raw_claim_manifests_identical": false,
     "scientific_claims_exactly_identical": true,
     "numerical_acceptance_tolerances_changed": false,
@@ -392,17 +409,17 @@
           "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
           "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
         ],
-        "before_sha256": "e1180513e20a6faed207bf9d8ade3bad9986e17e897533579fe3d3db533543fb",
-        "after_sha256": "78764f4fe8dfdc8e4f4eacb18bb68c2e69744996726f3dc65c1522dcbb40ed41",
+        "before_sha256": "f3dad264adead21ac2b3f5f48979701fd688cd56217ec9b64648e164f6e2673a",
+        "after_sha256": "87c74eca28718ce52ea5dff26d2d35ec55da954530d653b4f5faa18a1c3d6d2c",
         "scientific_fields_exactly_identical": true
       }
     ]
   },
   "host_container_claim_comparison": {
     "passed": true,
-    "claims": 61,
-    "distinct_evidence_files": 61,
-    "per_environment_exact_SHA256_checks": 122,
+    "claims": 63,
+    "distinct_evidence_files": 63,
+    "per_environment_exact_SHA256_checks": 126,
     "raw_claim_manifests_identical": false,
     "scientific_claims_exactly_identical": true,
     "numerical_acceptance_tolerances_changed": false,
@@ -416,8 +433,8 @@
           "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
           "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
         ],
-        "before_sha256": "e1180513e20a6faed207bf9d8ade3bad9986e17e897533579fe3d3db533543fb",
-        "after_sha256": "78764f4fe8dfdc8e4f4eacb18bb68c2e69744996726f3dc65c1522dcbb40ed41",
+        "before_sha256": "f3dad264adead21ac2b3f5f48979701fd688cd56217ec9b64648e164f6e2673a",
+        "after_sha256": "87c74eca28718ce52ea5dff26d2d35ec55da954530d653b4f5faa18a1c3d6d2c",
         "scientific_fields_exactly_identical": true
       }
     ]

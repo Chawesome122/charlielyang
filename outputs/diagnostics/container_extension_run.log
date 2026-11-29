@@ -37,6 +37,7 @@ RUN scripts/build_permit_surveillance.py
 RUN scripts/build_semiconductor_access.py
 RUN scripts/build_opacity_disclosure.py
 RUN scripts/build_white_mesa_bridge.py
+RUN scripts/build_independence_route.py
 RUN scripts/evaluate_supplied_guidance.py
 RUN scripts/discover_legal.py
 RUN scripts/review_legal_discovery.py
@@ -80,7 +81,7 @@ RUN scripts/report.py
   "scope": "rebuild_plus_independent_saved_game_verification",
   "freeze": "2026-10-11",
   "network_required": false,
-  "total_seconds": 468.0787868599873,
+  "total_seconds": 481.187148343015,
   "independent_machine": false,
   "note": "Expected negative-beta nonconvergence is a scientific result recorded by successful scripts, not a passing equilibrium."
 }
@@ -1000,6 +1001,34 @@ RUN scripts/report.py
       "passed": true
     },
     {
+      "path": "data/processed/independence_route/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/independence_route/revenue_vintages.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/independence_route/contract_balance.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/independence_route/dollar_rollup_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/independence_route/qualification_scope.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/independence_route/origin_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/independence_route_validation.json",
+      "passed": true
+    },
+    {
       "path": "manuscript/lynas_heavy_supply_table.tex",
       "passed": true
     },
@@ -1014,9 +1043,9 @@ RUN scripts/report.py
   ],
   "claim_manifest_comparison": {
     "passed": true,
-    "claims": 61,
-    "distinct_evidence_files": 61,
-    "per_environment_exact_SHA256_checks": 122,
+    "claims": 63,
+    "distinct_evidence_files": 63,
+    "per_environment_exact_SHA256_checks": 126,
     "raw_claim_manifests_identical": false,
     "scientific_claims_exactly_identical": true,
     "numerical_acceptance_tolerances_changed": false,
@@ -1030,8 +1059,8 @@ RUN scripts/report.py
           "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
           "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
         ],
-        "before_sha256": "e1180513e20a6faed207bf9d8ade3bad9986e17e897533579fe3d3db533543fb",
-        "after_sha256": "78764f4fe8dfdc8e4f4eacb18bb68c2e69744996726f3dc65c1522dcbb40ed41",
+        "before_sha256": "f3dad264adead21ac2b3f5f48979701fd688cd56217ec9b64648e164f6e2673a",
+        "after_sha256": "87c74eca28718ce52ea5dff26d2d35ec55da954530d653b4f5faa18a1c3d6d2c",
         "scientific_fields_exactly_identical": true
       }
     ]
@@ -1040,7 +1069,7 @@ RUN scripts/report.py
   "full_prior_numerical_run": "outputs/diagnostics/container_validation.json",
   "current_numerical_core_comparison": "outputs/diagnostics/scientific_code_comparison.json",
   "test_results": {
-    "tests": 535,
+    "tests": 538,
     "test_failures": 0
   },
   "extension_scope": "Lynas heavy output/JARE terms, EM&T shipment versions, buyer milestones, bounded DOE selections and selected Chinese export rules; KMP operating disclosures and named route episodes; Donald final supplied source, four-element partial finite-feed process, missed target, routes and ownership; all eleven requested document identities; MP operating origin/ownership/routing and VEU facility/item permissions/removals; independently recomputed fixed-opponent dynamic deviations and request readiness; Nine reciprocal constant-commitment scenario solves with analytic bounds and exact/full-payoff checks; three additional saved 17^4 negative-beta failures independently re-audited; nine Entity List original schedules: printed party/address versions, exact review conditions, source notes/instructions, filing/effective/publication clocks and XML quality flags; prior SMIC, MP, White Mesa, engineering/legal, vintage and scenario modules",
@@ -1065,6 +1094,7 @@ RUN scripts/report.py
     "scripts/build_entity_schedules.py": "797c91ad4d57fc8ed54c4f908ea41da96ca96f2ed6d742f023487d619e203394",
     "scripts/build_evidence_coverage.py": "730d6224fd734249962f685836aa714933f0dcd1c274246243986dc5f9a440dc",
     "scripts/build_finance_material.py": "36c0ca9964548af7e22d59ae1546d1d09da94f73354d93a212649ab8f372ff14",
+    "scripts/build_independence_route.py": "0c492c44e906e709cbdee1a44f342ccb5806d7cdbbbc67d2fd1bba68fb3ecf77",
     "scripts/build_industrial_evidence.py": "6b11735a4ba733d409ecc63753b33afa3c17338398365c3854483bffd30cef4a",
     "scripts/build_kmp_receivers.py": "ff5c39c88410347a9c08877ef1a47cbcda78af5b42974e846ed0e35d2149f197",
     "scripts/build_kmp_shipments.py": "05de118ce570babeead748daeaafb34eb4c1e976a1bb96c794ff6da3528131be",
@@ -1102,8 +1132,8 @@ RUN scripts/report.py
     "scripts/fetch_literature.py": "04d70e6fc16415a005c43420fbaccf5a9ecc3ff471ed17a0b54873bd840b9297",
     "scripts/plot_evidence_extensions.py": "88b1f21da16b042fdf7ceac174bc3bb62ab1c3a66a1b2e9a64e7a03e9b3d2fdd",
     "scripts/plot_white_mesa.py": "3e5e2de9be57d87cc2ea7a1974bfbc9e40defeabe14ceddeef0573ac34d20707",
-    "scripts/replicate.py": "0057b6e5ed979d31c535563026c30149b087940cae386d6ce9dbd5044968a61d",
-    "scripts/report.py": "c5a8e08ba8238033f1aa62631c006759441fc92c5fc572ac5af1fd37b83928b0",
+    "scripts/replicate.py": "27b1c3a0429e75bb9568497725833488ac4238bfba0965c13922356bfd19fd95",
+    "scripts/report.py": "d2a712529d64e4582a7f83bd52cd710aff7c2a22de9850f26ac945aea96c5d6f",
     "scripts/resolve_publication_clocks.py": "6799d90918f8c8a0664dace94e9c2182a3d1c3e71edd0ff05ca77c393b545de7",
     "scripts/restore_omitted_sources.py": "94f1249c60204f0832f974f2ef52bb2ee4447de87d304559c1253574d11fc000",
     "scripts/review_legal_discovery.py": "219b0fd83ee501267fc1f3aa111cd12c13967ee5bdeea7ac8006be0f36203acf",
@@ -1120,8 +1150,8 @@ RUN scripts/report.py
     "scripts/run_physical.py": "820201133a104fa6db645162bc6eab0fca9f4ca4f2994c93aeeca3baf3926ea9",
     "scripts/run_safeguarded_game.py": "7d9f07c44d746ff615a0b5b2c6819eae29fdf52f274b30e97f6791c9cded5879",
     "scripts/run_semiconductors.py": "663467db0cecf400c472a289e92324aebfdfc23cbe61529558d58ce8787ff06b",
-    "scripts/update_status.py": "087c805b063ffd3653b73c17911b4926ff68174487d69843b7b6a62d43a8236b",
-    "scripts/validate.py": "6b9bba808b0d0af1b91ee0bbc3e7a1dbece18217c02e7cac4f03a633e82d707d",
+    "scripts/update_status.py": "c7224e16492fb14652938dfb0612426bb6f0774f7126bb180ccca05be0740fda",
+    "scripts/validate.py": "55b33d7d2a79ea19a6137cc2a027854a40f6a0a777a3a440c4ad6701219e90ef",
     "scripts/verify_release.py": "e2f70661a0e3737fdeb67f9ba4be3873ee23f8124ba37c9dfbbd3e750fe3d403"
   }
 }

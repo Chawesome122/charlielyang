@@ -1,6 +1,6 @@
 {
   "freeze": "2026-10-11",
-  "tests": 535,
+  "tests": 538,
   "test_failures": 0,
   "rare_earth_versioned_observations": 87,
   "rare_earth_latest_observations": 53,
@@ -24,7 +24,7 @@
   "engineering_conditional_constraints": 4,
   "selected_legal_provisions": 41,
   "structured_legal_bounds": 24,
-  "original_quote_checks": 3225,
+  "original_quote_checks": 3259,
   "rejected_auxiliary_date_candidates": 18,
   "white_mesa_claims": 49,
   "white_mesa_stock_checks": 20,
@@ -40,8 +40,8 @@
   "smic_operating_source_clocks": 4,
   "smic_operating_identity_checks": 8,
   "smic_definition_wording_changes": 2,
-  "original_quote_tables": 44,
-  "original_quote_sources": 158,
+  "original_quote_tables": 45,
+  "original_quote_sources": 167,
   "documentary_coverage": {
     "public_clock_eligible": 35,
     "native_capacity_documented": 10,
@@ -404,6 +404,23 @@
       "emt_independent_lot_reconciliation": false,
       "final_magnet_grade_identified": false,
       "measured_opening_stock_at_freeze_admitted": false,
+      "empirical_service_identified": false
+    },
+    "independence_route": {
+      "passed": true,
+      "source_records": 14,
+      "original_claims": 34,
+      "recognized_revenue_versions": 21,
+      "tested_rollups": 3,
+      "tested_contract_snapshots": 3,
+      "tested_contract_changes": 2,
+      "inferred_2025Q4_revenue_usd_thousands": 19897,
+      "origin_replay_rows": 442,
+      "observed_named_precursor_sales": true,
+      "observed_testing_deliveries": true,
+      "named_finished_receiver_lot_matched": false,
+      "observed_commercial_finished_magnet_tonnes": false,
+      "grade_demand_matched": false,
       "empirical_service_identified": false
     }
   }

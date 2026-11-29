@@ -171,6 +171,7 @@ def main():
         ("semiconductor_access_validation.json", ["descriptive_measurement_checks", "replay_rows"]),
         ("opacity_disclosure_validation.json", ["agency_annual_reports", "selected_phases", "selected_suspension_interventions"]),
         ("white_mesa_bridge_validation.json", ["origin_replays", "stock_sales_bridges"]),
+        ("independence_route_validation.json", ["tested_rollups", "tested_contract_snapshots", "tested_contract_changes", "origin_replay_rows"]),
         ("kmp_shipments_validation.json", ["source_quarterly_reports", "native_comparisons", "origin_replay_rows", "named_route_observations"]),
         ("rare_earth_followup_validation.json", ["source_clocks", "capacity_native_cells", "capacity_identity_checks", "donald_vintage_checks", "stock_origin_checks", "qualification_and_export_origin_checks", "december_design_comparisons"]),
         ("donald_validation.json", ["source_claims","numerical_checks","finite_feed_LP_checks","vintage_checks","route_readiness_records","cross_report_comparisons"]),
@@ -218,6 +219,7 @@ def main():
         "semiconductor_access": ("buyer_deployment_identified", "usable_foreign_access_score_identified", "causal_comparison_identified"),
         "opacity_disclosure": ("empirical_indicator_cells_admitted", "independent_blinded_coding_completed", "headline_spoi_identified"),
         "white_mesa_bridge": ("q4_reported_quantity_arithmetic_is_physical_flow", "measured_opening_stock_at_freeze_admitted", "empirical_service_identified"),
+        "independence_route": ("named_finished_receiver_lot_matched", "observed_commercial_finished_magnet_tonnes", "grade_demand_matched", "empirical_service_identified"),
     }.items():
         result = json.loads((ROOT / f"outputs/diagnostics/{module}_validation.json").read_text())
         if any(result[key] for key in unidentified):

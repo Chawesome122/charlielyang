@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/charlielyang/scripts/build_independence_route.py", line 214, in <module>
+    main()
+  File "/workspace/charlielyang/scripts/build_independence_route.py", line 128, in main
+    revenue = [row for sid, periods in REVENUE_WINDOWS.items() for row in revenue_cells(sources[sid], soups[sid], periods)]
+                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/charlielyang/scripts/build_independence_route.py", line 65, in revenue_cells
+    raise ValueError(f"Expected single original revenue-category table for {source['source_id']}")
+ValueError: Expected single original revenue-category table for IND-MP-Q125

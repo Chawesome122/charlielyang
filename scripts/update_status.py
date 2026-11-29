@@ -167,6 +167,8 @@ def main():
             "Agency-wide licence totals, procedural rules and selected legal lead times are now archived. A sector reporting denominator, full event universe and independent coding remain open. Zero headline cells are admitted."),
         "white_mesa_bridge": (["14-04", "14-08", "C01", "C02"], "white_mesa_bridge_review",
             "White Mesa's original 2025 quarter-end separated stock statements and POSCO sampling quantities support three reported-disclosure comparisons. Native basis differences and missing physical movements preclude a freeze stock or route ledger."),
+        "independence_route": (["14-04", "14-08", "14-21", "C01", "C02", "C03"], "independence_route_review",
+            "Independence reported NdPr metal sales to GM and later qualification deliveries. An internal oxide link, three prepayment reconciliation snapshots and two rounded changes are verified. Physical receipts, operating grade tonnes and grade-matched demand remain unmeasured."),
     }
     for module, (requirements, review, description) in additions.items():
         label = f" Evidence from {review}:"
@@ -185,6 +187,8 @@ def main():
 Information freeze: **2026-10-11**. Research execution date: {execution_date} (UTC). Methodological attachment:49pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
 
 ## Implemented and executed
+
+- The Independence route continuation verifies **{evidence['independence_route']['original_claims']} original-source observations** and three precursor contract snapshots. GM is named for precursor sales. Bill-and-hold custody, internal Mountain Pass oxide supply, manufacturing and qualification deliveries stay separate. Zero finished grade quantities are admitted. See `docs/independence_route_review.md`.
 
 - Full-paper measurement work adds **{evidence['mountain_pass_flows']['reported_months']} Mountain Pass concentrator months**, four dated White Mesa inventory endpoints, **{evidence['permit_surveillance']['administrative_episodes']} permit episodes**, annual magnet-demand benchmarks, realized H200 and MI308 shipments, and MOFCOM agency-wide disclosure comparisons. Eligible grade demand, physical risk spells and historical opacity score cells remain zero. See `audit/remaining_requirements.md` for exact evidence and observation gates.
 

@@ -15,6 +15,7 @@ CLAIM_TABLES = {
     "semiconductor_access": ("claims",),
     "opacity_disclosure": ("claims",),
     "white_mesa_bridge": ("claims",),
+    "independence_route": ("claims",),
 }
 
 DATA_TABLES = {
@@ -32,6 +33,8 @@ DATA_TABLES = {
     "opacity_disclosure": ("claims", "agency_annual_reporting", "source_clocks", "selected_policy_lead_times", "selected_amendments"),
     "white_mesa_bridge": ("claims", "source_clocks", "stock_sales_bridges", "origin_replay",
                           "stock_disclosure_screen", "emt_october_crosscheck"),
+    "independence_route": ("claims", "revenue_vintages", "contract_balance", "dollar_rollup_checks",
+                           "qualification_scope", "origin_replay"),
 }
 
 

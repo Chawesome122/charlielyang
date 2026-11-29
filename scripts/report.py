@@ -427,6 +427,10 @@ def summary_and_tables():
              classification="agency_disclosure_comparator", evidence="data/processed/opacity_disclosure/agency_annual_reporting.csv"),
         dict(claim="White Mesa separated NdPr stock reports have dated endpoints for four 2025 quarters. Sampling-sales versions and the finite returned intermediate magnet block remain distinct from a physical balance and qualified delivery.",
              classification="source_vintaged_stock_and_sampling_comparisons", evidence="data/processed/white_mesa_bridge/stock_sales_bridges.csv"),
+        dict(claim="Independence NdPr precursor sales to GM, an internal Mountain Pass oxide link and qualification deliveries have different scopes and publication clocks. No finished-grade lot or quantified service is established.",
+             classification="source_vintaged_upstream_and_downstream_route_scope", evidence="data/processed/independence_route/qualification_scope.csv"),
+        dict(claim="GM precursor sales and remaining obligations reconcile to the published USD 150 million prepayment. Rounded endpoint changes are compatible with the separate quarterly revenue rows.",
+             classification="issuer_reported_monetary_reconciliation", evidence="data/processed/independence_route/contract_balance.csv"),
     ])
     for claim in claims:claim["sha256"]=sha256_file(ROOT/claim["evidence"])
     (ROOT/"manuscript/claims.json").write_text(json.dumps(claims,indent=2))

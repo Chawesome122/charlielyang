@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/charlielyang/scripts/build_independence_route.py", line 196, in <module>
+    main()
+  File "/workspace/charlielyang/scripts/build_independence_route.py", line 105, in main
+    raise ValueError('SEC filing index date or document link disagrees with archived original')
+ValueError: SEC filing index date or document link disagrees with archived original

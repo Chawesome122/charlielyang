@@ -165,7 +165,7 @@
     "claim": "Legacy quotes and quarterly cells rechecked against immutable hash-verified original byte snapshots with PDF page enforcement",
     "classification": "original_source_integrity_audit",
     "evidence": "data/processed/source_integrity/original_quote_audit.csv",
-    "sha256": "dec504a4a5ae613ce81ad2246743936bb7d32cf94f9004b9da80f660bd7d204c"
+    "sha256": "85b8821c8f5652d095c0ce902096fa9dbba0654d63d694d43eb13f97472c1a4d"
   },
   {
     "claim": "White Mesa source versions distinguish bulk feed, contained TREO, separated forms and in-process stocks; the 2024 run's oxalate/oxide descriptions require adjudication",
@@ -255,7 +255,7 @@
     "claim": "Finite-grid candidates do not certify a continuum MPE; negative beta fine grids failed",
     "classification": "numerical_scenario",
     "evidence": "outputs/scenario/game/independent_saved_candidate_audit.json",
-    "sha256": "e1180513e20a6faed207bf9d8ade3bad9986e17e897533579fe3d3db533543fb"
+    "sha256": "f3dad264adead21ac2b3f5f48979701fd688cd56217ec9b64648e164f6e2673a"
   },
   {
     "claim": "White Mesa reported by July 29 that Phase 1 heavy-circuit construction was underway. August prose and table retain different Tb and Dy design figures, and the prior July combined NdPr differs from the August table.",
@@ -364,5 +364,17 @@
     "classification": "source_vintaged_stock_and_sampling_comparisons",
     "evidence": "data/processed/white_mesa_bridge/stock_sales_bridges.csv",
     "sha256": "796fedeb14880653c036a215e2f976b0633af663a5dd6bed38fe3ddfee9e7f15"
+  },
+  {
+    "claim": "Independence NdPr precursor sales to GM, an internal Mountain Pass oxide link and qualification deliveries have different scopes and publication clocks. No finished-grade lot or quantified service is established.",
+    "classification": "source_vintaged_upstream_and_downstream_route_scope",
+    "evidence": "data/processed/independence_route/qualification_scope.csv",
+    "sha256": "a12751a777daa2d35e654d0e039d14c802d64561039e671fcac37ab3a9cc8106"
+  },
+  {
+    "claim": "GM precursor sales and remaining obligations reconcile to the published USD 150 million prepayment. Rounded endpoint changes are compatible with the separate quarterly revenue rows.",
+    "classification": "issuer_reported_monetary_reconciliation",
+    "evidence": "data/processed/independence_route/contract_balance.csv",
+    "sha256": "903e4c53b9cea9c824df3fdbe56408219b6746543a0cdded33fb9f5a45219435"
   }
 ]

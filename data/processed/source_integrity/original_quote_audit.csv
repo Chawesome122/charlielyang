@@ -988,6 +988,40 @@ data/processed/white_mesa_bridge/claims.csv,18,EMT-OCT-424B3,5a142cc4d44d055c14d
 data/processed/white_mesa_bridge/claims.csv,19,EMT-OCT-424B3,5a142cc4d44d055c14d16f5f8f8b4d9d9e83b70ddc8d69727e8173c75e054d3d,,normalized verbatim quote in hash-verified original,True
 data/processed/white_mesa_bridge/claims.csv,20,EMT-OCT-424B3,5a142cc4d44d055c14d16f5f8f8b4d9d9e83b70ddc8d69727e8173c75e054d3d,,normalized verbatim quote in hash-verified original,True
 data/processed/white_mesa_bridge/claims.csv,21,EMT-OCT-424B3,5a142cc4d44d055c14d16f5f8f8b4d9d9e83b70ddc8d69727e8173c75e054d3d,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,0,IND-MP-Q125,bccddabf70b314e113e5f4d551a5f41e4510a03e5c002fb76445fd2dcd8b7faf,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,1,IND-MP-Q125,bccddabf70b314e113e5f4d551a5f41e4510a03e5c002fb76445fd2dcd8b7faf,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,2,IND-MP-Q225,c3cc32bca0a0ac25b281687e6ccc3e9bb79a765fa8ea603307333c475b60b126,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,3,IND-MP-Q225,c3cc32bca0a0ac25b281687e6ccc3e9bb79a765fa8ea603307333c475b60b126,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,4,IND-MP-Q225,c3cc32bca0a0ac25b281687e6ccc3e9bb79a765fa8ea603307333c475b60b126,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,5,IND-MP-Q225,c3cc32bca0a0ac25b281687e6ccc3e9bb79a765fa8ea603307333c475b60b126,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,6,IND-MP-Q325,16be46053771513f5a7edf615d09d171d52de63e9df7d9299a74e25fce4daf2b,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,7,IND-MP-Q325,16be46053771513f5a7edf615d09d171d52de63e9df7d9299a74e25fce4daf2b,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,8,IND-MP-Q325,16be46053771513f5a7edf615d09d171d52de63e9df7d9299a74e25fce4daf2b,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,9,IND-MP-Q325,16be46053771513f5a7edf615d09d171d52de63e9df7d9299a74e25fce4daf2b,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,10,IND-MP-FY25,0e075d1392b9f0e39b599bd742aa1e78ecca97db440e3f85c192f1b78dbfae9e,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,11,IND-MP-FY25,0e075d1392b9f0e39b599bd742aa1e78ecca97db440e3f85c192f1b78dbfae9e,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,12,IND-MP-FY25,0e075d1392b9f0e39b599bd742aa1e78ecca97db440e3f85c192f1b78dbfae9e,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,13,IND-MP-Q126,c5e2448f1545973d04fec56c71bc6aff5332ef759b5bf428832e456c3fcfbe71,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,14,IND-MP-Q126,c5e2448f1545973d04fec56c71bc6aff5332ef759b5bf428832e456c3fcfbe71,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,15,IND-MP-Q226,df08c26f0f5521979cb1d6a8ec8ccee47445da567d834df2c9a69bf6b323996e,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,16,IND-MP-Q226,df08c26f0f5521979cb1d6a8ec8ccee47445da567d834df2c9a69bf6b323996e,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,17,IND-MP-Q226,df08c26f0f5521979cb1d6a8ec8ccee47445da567d834df2c9a69bf6b323996e,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,18,IND-MP-Q226,df08c26f0f5521979cb1d6a8ec8ccee47445da567d834df2c9a69bf6b323996e,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,19,IND-MP-Q226-RELEASE,ae9d507dc7ef165005c8058d7a1fb59f349ddc1be5a019271a9c095f4bc89d50,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,20,IND-MP-Q226-RELEASE,ae9d507dc7ef165005c8058d7a1fb59f349ddc1be5a019271a9c095f4bc89d50,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,21,IND-MP-FY25,0e075d1392b9f0e39b599bd742aa1e78ecca97db440e3f85c192f1b78dbfae9e,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,22,IND-MP-Q126,c5e2448f1545973d04fec56c71bc6aff5332ef759b5bf428832e456c3fcfbe71,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,23,IND-MP-Q226,df08c26f0f5521979cb1d6a8ec8ccee47445da567d834df2c9a69bf6b323996e,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,24,IND-MP-GM-2021,c91c1f3eed3d0bc49bdf684eee07960afbf3c7fa95899c4b08d219131d2db3cf,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,25,IND-MP-PROJECT-2021,78324522bf96304869765f8cae8c94926ed7eeed1148a663819573641d660c4c,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,26,IND-MP-Q125,bccddabf70b314e113e5f4d551a5f41e4510a03e5c002fb76445fd2dcd8b7faf,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,27,IND-MP-Q125,bccddabf70b314e113e5f4d551a5f41e4510a03e5c002fb76445fd2dcd8b7faf,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,28,IND-MP-FY25,0e075d1392b9f0e39b599bd742aa1e78ecca97db440e3f85c192f1b78dbfae9e,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,29,IND-MP-Q226,df08c26f0f5521979cb1d6a8ec8ccee47445da567d834df2c9a69bf6b323996e,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,30,IND-MP-Q226,df08c26f0f5521979cb1d6a8ec8ccee47445da567d834df2c9a69bf6b323996e,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,31,IND-MP-Q226-RELEASE,ae9d507dc7ef165005c8058d7a1fb59f349ddc1be5a019271a9c095f4bc89d50,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,32,IND-MP-Q226,df08c26f0f5521979cb1d6a8ec8ccee47445da567d834df2c9a69bf6b323996e,,normalized verbatim quote in hash-verified original,True
+data/processed/independence_route/claims.csv,33,IND-MP-Q226,df08c26f0f5521979cb1d6a8ec8ccee47445da567d834df2c9a69bf6b323996e,,normalized verbatim quote in hash-verified original,True
 data/processed/rare_earths_additional/lynas_quarterly_production_versions.csv,0,LYNAS-61190254,34875ac72216e91b21a3fd4d84a02b39cf2f11cbec7e2bd037f14d6e2fbf7921,1.0,reparse original three-column quarterly KPI header and cells,True
 data/processed/rare_earths_additional/lynas_quarterly_production_versions.csv,1,LYNAS-61190254,34875ac72216e91b21a3fd4d84a02b39cf2f11cbec7e2bd037f14d6e2fbf7921,1.0,reparse original three-column quarterly KPI header and cells,True
 data/processed/rare_earths_additional/lynas_quarterly_production_versions.csv,2,LYNAS-61203968,45f3c03be5b02d162a36499e3e4d016ad80c19a19e818d02c2ee1e1ea4bd3f84,1.0,reparse original three-column quarterly KPI header and cells,True
