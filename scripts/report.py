@@ -437,6 +437,10 @@ def summary_and_tables():
              classification="descriptive_one_activity_quarterly_hindcast", evidence="data/processed/mp_separation_ramp/scores.csv"),
         dict(claim="The lowest mean absolute error shifts from linear to exponential in two target-omission comparisons.",
              classification="descriptive_target_sample_sensitivity", evidence="data/processed/mp_separation_ramp/leave_one_target_out.csv"),
+        dict(claim="Vital reported first ore feed into one Saskatoon unit, an integrated plant construction pause and physical demobilization, and later exit of the original sponsor. The North T mining campaign was separate.",
+             classification="issuer_reported_physical_and_corporate_events", evidence="data/processed/vital_project_history/claims.csv"),
+        dict(claim="Five case timing comparisons use bounded physical event dates and distinguish a corporate filing and a disclosure gap. None is entered in the population likelihood.",
+             classification="descriptive_project_calendar_bounds", evidence="data/processed/vital_project_history/case_duration_bounds.csv"),
     ])
     for claim in claims:claim["sha256"]=sha256_file(ROOT/claim["evidence"])
     (ROOT/"manuscript/claims.json").write_text(json.dumps(claims,indent=2))

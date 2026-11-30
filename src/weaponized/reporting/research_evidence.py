@@ -17,6 +17,7 @@ CLAIM_TABLES = {
     "white_mesa_bridge": ("claims",),
     "independence_route": ("claims",),
     "mp_separation_ramp": ("claims",),
+    "vital_project_history": ("claims",),
 }
 
 DATA_TABLES = {
@@ -38,6 +39,7 @@ DATA_TABLES = {
                            "qualification_scope", "origin_replay"),
     "mp_separation_ramp": ("claims", "archived_quarters", "comparative_checks", "annual_checks", "rolling_origin_audit",
                            "predictions", "scores", "leave_one_target_out"),
+    "vital_project_history": ("claims", "case_duration_bounds", "origin_replay", "project_snapshots"),
 }
 
 

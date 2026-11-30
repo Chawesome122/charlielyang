@@ -102,6 +102,8 @@ def main():
     rows.extend(supplied.to_dict('records'))
     followup = pd.read_csv(ROOT / "data/processed/rare_earth_followup/project_snapshots.csv")
     rows.extend(followup.to_dict("records"))
+    vital = pd.read_csv(ROOT / "data/processed/vital_project_history/project_snapshots.csv")
+    rows.extend(vital.to_dict("records"))
     frame = pd.DataFrame(rows)
     target = ROOT/"data/processed/rare_earths"
     frame.to_csv(target/"project_state_evidence.csv", index=False)
@@ -131,6 +133,9 @@ def main():
     log=pd.concat([log,pd.DataFrame(dict(candidate_project=additions.project_id,
                                       evidence_gap='source-visible snapshot; full prior histories, risk surveillance and physical routes incomplete',
                                       status='supplied-copy discovery extension; not a representative risk cohort'))],ignore_index=True)
+    log = pd.concat([log, pd.DataFrame(dict(candidate_project=vital.project_id.drop_duplicates(),
+                                           evidence_gap="Independent site surveillance and physical rate/qualification unavailable",
+                                           status="Issuer case history with contemporaneous adverse outcomes"))], ignore_index=True)
     log.to_csv(ROOT/"metadata/project_inclusion_log.csv", index=False)
     pd.DataFrame([dict(source_id="RE-MOLYCORP-SUBMISSIONS",decision="REJECT_ENTITY_MISMATCH",reason="CIK1287121 resolves to Canada Jetlines, not Molycorp; no claim uses this archive"),
                   dict(source_id="RE-USARE-10K2023;RE-USARE-10K2024",decision="EXCLUDE_INDUSTRIAL_PANEL",reason="pre-merger SPAC observations are not operating-company history"),

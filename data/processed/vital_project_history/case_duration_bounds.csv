@@ -1,0 +1,6 @@
+comparison_id,from_claim_id,to_claim_id,clock_basis,from_date_lower,from_date_upper,to_date_lower,to_date_upper,info_public_date,minimum_calendar_days,maximum_calendar_days,first_exit_risk_spell_admitted
+north_t_first_ore_to_campaign_end,VT02,VT03,physical_event_to_physical_event,2021-06-29,2021-06-29,2021-10-01,2021-10-31,2022-01-31,94,124,False
+construction_entry_to_pause_retrospective,VT15,VT22,physical_event_to_physical_event,2021-01-01,2021-12-31,2023-04-01,2023-04-19,2023-09-29,456,838,False
+dms_feed_to_construction_pause,VT23,VT22,different_activities_physical_event_dates,2022-04-01,2022-06-17,2023-04-01,2023-04-19,2023-09-29,288,383,False
+pause_to_bankruptcy_local,VT22,VT17,physical_event_to_local_corporate_proceeding,2023-04-01,2023-04-19,2023-09-28,2023-09-28,2024-09-30,162,180,False
+pause_to_bankruptcy_disclosures,VT12,VT16,publication_to_publication,2023-04-19,2023-04-19,2023-09-29,2023-09-29,2023-09-29,163,163,False

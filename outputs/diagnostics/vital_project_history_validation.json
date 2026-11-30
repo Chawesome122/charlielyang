@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "information_cutoff": "2026-10-11",
+  "source_originals": 10,
+  "original_page_checks": 22,
+  "dated_case_windows": 5,
+  "information_origins": 11,
+  "project_snapshots": 7,
+  "projects": 2,
+  "activities": 4,
+  "matched_route_receipts_with_measured_mass": 0,
+  "firmwide_bankruptcy_inferred": false,
+  "qualified_capacity_admitted": false,
+  "physical_first_exit_spells_admitted": 0,
+  "future_reuse_of_site_identified": false,
+  "competing_risk_fit_admitted": false
+}

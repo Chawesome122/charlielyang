@@ -1,0 +1,329 @@
+{
+  "freeze": "2026-10-11",
+  "claims": [
+    {
+      "claim_id": "VT01",
+      "source_id": "nech_begun",
+      "pdf_page": 2,
+      "scope": "north_t",
+      "kind": "mobilization",
+      "event_date_lower": "2021-03-20",
+      "event_date_upper": "2021-03-20",
+      "quote": "held a ceremony on 20 March 2021 marking the commencement of mobilisation.",
+      "interpretation": "Mobilisation precedes ore extraction. It does not mark ore production.",
+      "state": ""
+    },
+    {
+      "claim_id": "VT02",
+      "source_id": "nech_q321",
+      "pdf_page": 8,
+      "scope": "north_t",
+      "kind": "first_ore_extraction",
+      "event_date_lower": "2021-06-29",
+      "event_date_upper": "2021-06-29",
+      "quote": "ore mining on 29 June.",
+      "interpretation": "The issuer reports first ore mining for the North T demonstration campaign, after the first ore blast.",
+      "state": "Q"
+    },
+    {
+      "claim_id": "VT03",
+      "source_id": "vital_q421",
+      "pdf_page": 2,
+      "scope": "north_t",
+      "kind": "campaign_end",
+      "event_date_lower": "2021-10-01",
+      "event_date_upper": "2021-10-31",
+      "quote": "Mining operations at Nechalacho ceased in October and equipment demobilised from site.",
+      "interpretation": "End of the 2021 mining campaign. No permanent mine closure or suspension inferred.",
+      "state": ""
+    },
+    {
+      "claim_id": "VT04",
+      "source_id": "vital_q421",
+      "pdf_page": 2,
+      "scope": "saskatoon",
+      "kind": "construction_snapshot",
+      "event_date_lower": "",
+      "event_date_upper": "2021-12-31",
+      "quote": "Construction of the Saskatoon Rare Earth Extraction (“REE”) facility has progressed through the December quarter",
+      "interpretation": "Ongoing construction in the reporting quarter. The exact entry day is unknown.",
+      "state": "C"
+    },
+    {
+      "claim_id": "VT05",
+      "source_id": "vital_q421",
+      "pdf_page": 2,
+      "scope": "north_t_to_vital",
+      "kind": "reported_receipt",
+      "event_date_lower": "",
+      "event_date_upper": "2022-01-31",
+      "quote": "The first of these bags have arrived in Saskatoon to be processed",
+      "interpretation": "Some beneficiated ore arrived at the Vital facility. Received lot mass, grade, and exact date are unspecified.",
+      "state": ""
+    },
+    {
+      "claim_id": "VT06",
+      "source_id": "vital_q421",
+      "pdf_page": 1,
+      "scope": "saskatoon",
+      "kind": "target_carbonate",
+      "event_date_lower": "2022-06-01",
+      "event_date_upper": "2022-06-30",
+      "quote": "production of RE carbonate forecast to occur in June 2022.",
+      "interpretation": "A first mixed carbonate production target.",
+      "state": ""
+    },
+    {
+      "claim_id": "VT07",
+      "source_id": "vital_commission",
+      "pdf_page": 2,
+      "scope": "vital_dms",
+      "kind": "commissioning_first_feed",
+      "event_date_lower": "",
+      "event_date_upper": "2022-06-17",
+      "quote": "has commenced feeding ore into a dense",
+      "interpretation": "Ore feed to the dense media separation unit. First feed is bounded above by publication; the quarter will be confirmed by VT23.",
+      "state": "Q"
+    },
+    {
+      "claim_id": "VT09",
+      "source_id": "vital_commission",
+      "pdf_page": 1,
+      "scope": "saskatoon",
+      "kind": "target_qualification_delivery",
+      "event_date_lower": "2022-10-01",
+      "event_date_upper": "2022-10-31",
+      "quote": "Vital is targeting delivery of this product to REEtec in October 2022",
+      "interpretation": "The proposed 2.5 tonne mixed carbonate product qualification delivery.",
+      "state": ""
+    },
+    {
+      "claim_id": "VT10",
+      "source_id": "vital_update1222",
+      "pdf_page": 1,
+      "scope": "saskatoon",
+      "kind": "target_calcine",
+      "event_date_lower": "2023-07-01",
+      "event_date_upper": "2023-09-30",
+      "quote": "Vital plans to complete the calcine circuit at its Saskatoon rare earths processing facility in Q3 CY2023",
+      "interpretation": "New interim calcine circuit target with a different output from mixed carbonate.",
+      "state": ""
+    },
+    {
+      "claim_id": "VT11",
+      "source_id": "vital_update1222",
+      "pdf_page": 1,
+      "scope": "saskatoon",
+      "kind": "target_hydromet",
+      "event_date_lower": "2024-01-01",
+      "event_date_upper": "2024-12-31",
+      "quote": "precipitation circuits has been deferred until CY2024",
+      "interpretation": "Deferral of leaching, purification and precipitation. No retrospective exact completion date.",
+      "state": ""
+    },
+    {
+      "claim_id": "VT12",
+      "source_id": "vital_stop",
+      "pdf_page": 1,
+      "scope": "saskatoon",
+      "kind": "construction_pause",
+      "event_date_lower": "",
+      "event_date_upper": "2023-04-19",
+      "quote": "the Company is pausing all construction-related activities at the Saskatoon processing facility",
+      "interpretation": "April pause reported by 19 April. The date of the last physical work is unobserved.",
+      "state": "S"
+    },
+    {
+      "claim_id": "VT13",
+      "source_id": "vital_stop",
+      "pdf_page": 1,
+      "scope": "saskatoon",
+      "kind": "construction_progress",
+      "event_date_lower": "",
+      "event_date_upper": "2023-04-19",
+      "quote": "purification and rare earth precipitation circuits, is approximately 50% complete.",
+      "interpretation": "Overall construction progress, not capacity utilization or product output.",
+      "state": ""
+    },
+    {
+      "claim_id": "VT14",
+      "source_id": "vital_q223",
+      "pdf_page": 4,
+      "scope": "saskatoon",
+      "kind": "demobilization",
+      "event_date_lower": "2023-04-01",
+      "event_date_upper": "2023-06-30",
+      "quote": "With the pause in construction announced in April, demobilisation of contractors and consultants took place during the quarter.",
+      "interpretation": "Quarterly report documents physical demobilization and limited installation closeout.",
+      "state": "S"
+    },
+    {
+      "claim_id": "VT15",
+      "source_id": "vital_failure",
+      "pdf_page": 1,
+      "scope": "saskatoon",
+      "kind": "construction_entry_retrospective",
+      "event_date_lower": "2021-01-01",
+      "event_date_upper": "2021-12-31",
+      "quote": "commenced in 2021.",
+      "interpretation": "Later issuer confirms construction started during 2021, without exact day or backdating public knowledge.",
+      "state": ""
+    },
+    {
+      "claim_id": "VT16",
+      "source_id": "vital_failure",
+      "pdf_page": 2,
+      "scope": "saskatoon",
+      "kind": "owner_exit",
+      "event_date_lower": "",
+      "event_date_upper": "2023-09-29",
+      "quote": "Board has assigned VMCL into bankruptcy under the Bankruptcy and Insolvency Act (Canada)",
+      "interpretation": "Original Vital sponsor exit with trustee liquidation announced. Site reuse remains possible.",
+      "state": "X"
+    },
+    {
+      "claim_id": "VT17",
+      "source_id": "vital_ar24",
+      "pdf_page": 72,
+      "scope": "saskatoon",
+      "kind": "owner_exit_local_date",
+      "event_date_lower": "2023-09-28",
+      "event_date_upper": "2023-09-28",
+      "quote": "28 September 2023 Canada time",
+      "interpretation": "Local Canadian proceeding date supplied in the later annual report. No revision to the earlier public clock.",
+      "state": ""
+    },
+    {
+      "claim_id": "VT18",
+      "source_id": "vital_ar24",
+      "pdf_page": 10,
+      "scope": "north_t_to_src",
+      "kind": "reported_stockpile_delivery",
+      "event_date_lower": "",
+      "event_date_upper": "2024-07-31",
+      "quote": "delivery of the material was completed.",
+      "interpretation": "Stockpile sale to Saskatchewan Research Council, a different receiver from Vital Saskatoon. Date of individual physical receipt is unknown.",
+      "state": ""
+    },
+    {
+      "claim_id": "VT19",
+      "source_id": "vital_failure",
+      "pdf_page": 1,
+      "scope": "saskatoon",
+      "kind": "intermediate_plan_dropped",
+      "event_date_lower": "",
+      "event_date_upper": "2023-09-29",
+      "quote": "the plan to produce an intermediate product was found not to be economic.",
+      "interpretation": "Sponsor abandoned its interim plan. Physical calcine completion date remains unverified.",
+      "state": ""
+    },
+    {
+      "claim_id": "VT20",
+      "source_id": "vital_ar24",
+      "pdf_page": 10,
+      "scope": "north_t_to_src",
+      "kind": "stockpile_provenance",
+      "event_date_lower": "",
+      "event_date_upper": "2024-09-30",
+      "quote": "Vital’s stockpiled rare earth material was derived from earlier mining on Nechalacho’s North T deposit.",
+      "interpretation": "The 2024 stockpile delivery traces to old North T mining; no new ore extraction event is inferred.",
+      "state": ""
+    },
+    {
+      "claim_id": "VT21",
+      "source_id": "vital_stop",
+      "pdf_page": 2,
+      "scope": "tardiff",
+      "kind": "resource_drilling",
+      "event_date_lower": "",
+      "event_date_upper": "2023-04-19",
+      "quote": "This program concluded this week",
+      "interpretation": "Tardiff infill drilling is an exploration activity separate from North T demonstration extraction.",
+      "state": "F"
+    },
+    {
+      "claim_id": "VT22",
+      "source_id": "vital_failure",
+      "pdf_page": 1,
+      "scope": "saskatoon",
+      "kind": "construction_pause",
+      "event_date_lower": "2023-04-01",
+      "event_date_upper": "",
+      "quote": "Construction at Saskatoon was halted in April to preserve cash",
+      "interpretation": "Retrospective April lower bound combined with 19 April same-scope public announcement.",
+      "state": "",
+      "upper_bound_claim_id": "VT12"
+    },
+    {
+      "claim_id": "VT23",
+      "source_id": "vital_q222",
+      "pdf_page": 2,
+      "scope": "vital_dms",
+      "kind": "commissioning_first_feed",
+      "event_date_lower": "2022-04-01",
+      "event_date_upper": "",
+      "quote": "In the June quarter, Vital continued its transition as a rare earths producer with the commencement of",
+      "interpretation": "Earlier 17 June report bounds first feed above; quarterly source confirms the lower bound.",
+      "state": "",
+      "upper_bound_claim_id": "VT07"
+    }
+  ],
+  "activities": {
+    "north_t": {
+      "project_id": "Vital_Nechalacho",
+      "activity_id": "Vital_Nechalacho_NorthT_demo",
+      "stage": "mine",
+      "product_form": "demonstration ore extraction"
+    },
+    "tardiff": {
+      "project_id": "Vital_Nechalacho",
+      "activity_id": "Vital_Nechalacho_Tardiff",
+      "stage": "mine",
+      "product_form": "exploration and engineering, no operating feed observed"
+    },
+    "saskatoon": {
+      "project_id": "Vital_Saskatoon",
+      "activity_id": "Vital_Saskatoon_integrated_carbonate",
+      "stage": "separation",
+      "product_form": "planned mixed carbonate intermediate, no qualified capacity verified"
+    },
+    "vital_dms": {
+      "project_id": "Vital_Saskatoon",
+      "activity_id": "Vital_Saskatoon_DMS",
+      "stage": "beneficiation",
+      "product_form": "dense-media separated precursor, no qualified capacity verified"
+    }
+  },
+  "windows": [
+    [
+      "north_t_first_ore_to_campaign_end",
+      "VT02",
+      "VT03",
+      "physical_event_to_physical_event"
+    ],
+    [
+      "construction_entry_to_pause_retrospective",
+      "VT15",
+      "VT22",
+      "physical_event_to_physical_event"
+    ],
+    [
+      "dms_feed_to_construction_pause",
+      "VT23",
+      "VT22",
+      "different_activities_physical_event_dates"
+    ],
+    [
+      "pause_to_bankruptcy_local",
+      "VT22",
+      "VT17",
+      "physical_event_to_local_corporate_proceeding"
+    ],
+    [
+      "pause_to_bankruptcy_disclosures",
+      "VT12",
+      "VT16",
+      "publication_to_publication"
+    ]
+  ]
+}

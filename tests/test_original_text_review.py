@@ -8,6 +8,7 @@ import pytest
 
 from weaponized.io.archive import sha256_file
 from weaponized.io.original_text import verified_original_text, verify_original_quote
+from weaponized.reporting.research_evidence import research_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -31,6 +32,7 @@ def test_actual_explicit_pdf_page_locators_match_the_fresh_hashed_original():
     sources = json.loads((ROOT/"data/processed/rare_earths/source_index.json").read_text())
     for row in pd.read_csv(ROOT/"metadata/additional_rare_earth_sources.csv").fillna("").to_dict("records"):
         sources[row["source_id"]] = row
+    sources.update((row["source_id"], row) for row in research_sources(ROOT))
     checked = 0
     for table in ["industrial_evidence/project_milestones.csv", "rare_earths/project_state_evidence.csv"]:
         for row in pd.read_csv(ROOT/"data/processed"/table).fillna("").to_dict("records"):
@@ -41,7 +43,7 @@ def test_actual_explicit_pdf_page_locators_match_the_fresh_hashed_original():
             assert row["source_sha256"] == source["sha256"]
             assert verify_original_quote(ROOT/source["archive_path"], source["sha256"], row["quote"], int(match[1]))
             checked += 1
-    assert checked == 33
+    assert checked == 40
 
 
 def test_pdf_snapshot_survives_path_replacement_during_extraction(tmp_path, monkeypatch):

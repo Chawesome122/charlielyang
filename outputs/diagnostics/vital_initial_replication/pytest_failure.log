@@ -1,0 +1,29 @@
+........................................................................ [ 13%]
+........................................................................ [ 26%]
+........................................................................ [ 39%]
+........................................................................ [ 52%]
+................................................F....................... [ 66%]
+........................................................................ [ 79%]
+........................................................................ [ 92%]
+........................................                                 [100%]
+=================================== FAILURES ===================================
+____ test_actual_explicit_pdf_page_locators_match_the_fresh_hashed_original ____
+
+    def test_actual_explicit_pdf_page_locators_match_the_fresh_hashed_original():
+        sources = json.loads((ROOT/"data/processed/rare_earths/source_index.json").read_text())
+        for row in pd.read_csv(ROOT/"metadata/additional_rare_earth_sources.csv").fillna("").to_dict("records"):
+            sources[row["source_id"]] = row
+        checked = 0
+        for table in ["industrial_evidence/project_milestones.csv", "rare_earths/project_state_evidence.csv"]:
+            for row in pd.read_csv(ROOT/"data/processed"/table).fillna("").to_dict("records"):
+                match = re.fullmatch(r"PDF page ([1-9][0-9]*)", row["locator"])
+                if not match:
+                    continue
+>               source = sources[row["source_id"]]
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E               KeyError: 'nech_q321'
+
+tests/test_original_text_review.py:40: KeyError
+=========================== short test summary info ============================
+FAILED tests/test_original_text_review.py::test_actual_explicit_pdf_page_locators_match_the_fresh_hashed_original
+1 failed, 543 passed in 53.11s

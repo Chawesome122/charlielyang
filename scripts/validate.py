@@ -173,6 +173,7 @@ def main():
         ("white_mesa_bridge_validation.json", ["origin_replays", "stock_sales_bridges"]),
         ("independence_route_validation.json", ["tested_rollups", "tested_contract_snapshots", "tested_contract_changes", "origin_replay_rows"]),
         ("mp_separation_ramp_validation.json", ["prefreeze_comparative_checks", "exact_full_year_quarter_checks", "predictions"]),
+        ("vital_project_history_validation.json", ["original_page_checks", "dated_case_windows", "information_origins"]),
         ("kmp_shipments_validation.json", ["source_quarterly_reports", "native_comparisons", "origin_replay_rows", "named_route_observations"]),
         ("rare_earth_followup_validation.json", ["source_clocks", "capacity_native_cells", "capacity_identity_checks", "donald_vintage_checks", "stock_origin_checks", "qualification_and_export_origin_checks", "december_design_comparisons"]),
         ("donald_validation.json", ["source_claims","numerical_checks","finite_feed_LP_checks","vintage_checks","route_readiness_records","cross_report_comparisons"]),
@@ -236,6 +237,7 @@ def main():
         "white_mesa_bridge": ("q4_reported_quantity_arithmetic_is_physical_flow", "measured_opening_stock_at_freeze_admitted", "empirical_service_identified"),
         "independence_route": ("named_finished_receiver_lot_matched", "observed_commercial_finished_magnet_tonnes", "grade_demand_matched", "empirical_service_identified"),
         "mp_separation_ramp": ("stable_qualified_capacity_identified", "production_probability_estimated", "statistical_superiority_established", "empirical_service_identified", "commissioning_hazard_identified"),
+        "vital_project_history": ("physical_first_exit_spells_admitted", "competing_risk_fit_admitted", "matched_route_receipts_with_measured_mass", "qualified_capacity_admitted", "firmwide_bankruptcy_inferred", "future_reuse_of_site_identified"),
     }.items():
         result = json.loads((ROOT / f"outputs/diagnostics/{module}_validation.json").read_text())
         if any(result[key] for key in unidentified):

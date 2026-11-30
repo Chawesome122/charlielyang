@@ -1,0 +1,12 @@
+origin_date,visible_claim_ids,visible_claims,construction_snapshot_visible,dms_feed_visible,dms_feed_lower_bound_visible,initial_carbonate_target_visible,qualification_target_visible,plans_rescoped_visible,construction_pause_visible,verified_demobilization_report_visible,owner_exit_visible,local_bankruptcy_date_visible,old_stockpile_delivery_to_src_visible,visible_duration_comparisons,physical_state_continuity_established,qualified_commercial_output_admitted
+2021-03-26,VT01,1,False,False,False,False,False,False,False,False,False,False,False,0,False,False
+2021-10-21,VT01;VT02,2,False,False,False,False,False,False,False,False,False,False,False,0,False,False
+2022-01-31,VT01;VT02;VT03;VT04;VT05;VT06,6,True,False,False,True,False,False,False,False,False,False,False,1,False,False
+2022-06-17,VT01;VT02;VT03;VT04;VT05;VT06;VT07;VT09,8,True,True,False,True,True,False,False,False,False,False,False,1,False,False
+2022-07-28,VT01;VT02;VT03;VT04;VT05;VT06;VT07;VT09;VT23,9,True,True,True,True,True,False,False,False,False,False,False,1,False,False
+2022-12-22,VT01;VT02;VT03;VT04;VT05;VT06;VT07;VT09;VT10;VT11;VT23,11,True,True,True,True,True,True,False,False,False,False,False,1,False,False
+2023-04-19,VT01;VT02;VT03;VT04;VT05;VT06;VT07;VT09;VT10;VT11;VT12;VT13;VT21;VT23,14,True,True,True,True,True,True,True,False,False,False,False,1,False,False
+2023-07-31,VT01;VT02;VT03;VT04;VT05;VT06;VT07;VT09;VT10;VT11;VT12;VT13;VT14;VT21;VT23,15,True,True,True,True,True,True,True,True,False,False,False,1,False,False
+2023-09-29,VT01;VT02;VT03;VT04;VT05;VT06;VT07;VT09;VT10;VT11;VT12;VT13;VT14;VT15;VT16;VT19;VT21;VT22;VT23,19,True,True,True,True,True,True,True,True,True,False,False,4,False,False
+2024-09-30,VT01;VT02;VT03;VT04;VT05;VT06;VT07;VT09;VT10;VT11;VT12;VT13;VT14;VT15;VT16;VT17;VT18;VT19;VT20;VT21;VT22;VT23,22,True,True,True,True,True,True,True,True,True,True,True,5,False,False
+2026-10-11,VT01;VT02;VT03;VT04;VT05;VT06;VT07;VT09;VT10;VT11;VT12;VT13;VT14;VT15;VT16;VT17;VT18;VT19;VT20;VT21;VT22;VT23,22,True,True,True,True,True,True,True,True,True,True,True,5,False,False

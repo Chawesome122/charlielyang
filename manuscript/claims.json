@@ -99,7 +99,7 @@
     "claim": "Documentation attrition counts distinguish annual nameplates from campaign totals and missing engineering inputs",
     "classification": "empirical_archive_coverage",
     "evidence": "outputs/empirical/rare_earths/evidence_coverage_by_stage.csv",
-    "sha256": "0aa27eba66f9b1463336cd711321e9ebcf90c0ece9e31553278806ae5647aac3"
+    "sha256": "66d5b51a7e28d0df8f232747e0e2cec50a7afc235a045d7abfde8161aa19d366"
   },
   {
     "claim": "MP first-half2026 cash PPE payments307.711millionUSD vs59.473million in2025; consolidated nominal inputs, not physical output or causal effects",
@@ -123,7 +123,7 @@
     "claim": "Observed state pairs and disclosure inventory do not establish first-exit survival exposure or a representative hazard sample",
     "classification": "empirical_observation_protocol_audit",
     "evidence": "outputs/diagnostics/project_observation_audit.json",
-    "sha256": "bc1a043deed89c87138b6e60a022ec650035e8a3cba5042c783483d69e154a62"
+    "sha256": "22a8c24ea20cc071881c80d0e5faf5fe8c7f948d07e4324c2024d19da549a32e"
   },
   {
     "claim": "4 issuer report clocks resolved by exact dated links; undated annual links remain unresolved",
@@ -165,7 +165,7 @@
     "claim": "Legacy quotes and quarterly cells rechecked against immutable hash-verified original byte snapshots with PDF page enforcement",
     "classification": "original_source_integrity_audit",
     "evidence": "data/processed/source_integrity/original_quote_audit.csv",
-    "sha256": "1eaaf68bb238877687c2408107f841df328e568c9ad9f00642aa7b8572bca318"
+    "sha256": "d0dae9a2fb8990422de5300b744e4b395c55a1c46701ecdf2b278501f56d1c4c"
   },
   {
     "claim": "White Mesa source versions distinguish bulk feed, contained TREO, separated forms and in-process stocks; the 2024 run's oxalate/oxide descriptions require adjudication",
@@ -255,7 +255,7 @@
     "claim": "Finite-grid candidates do not certify a continuum MPE; negative beta fine grids failed",
     "classification": "numerical_scenario",
     "evidence": "outputs/scenario/game/independent_saved_candidate_audit.json",
-    "sha256": "067e9bbfecb17a6d29aee46d5c5112829b63a43325c85de55e819169453c1e77"
+    "sha256": "579f58d1799d11ace73cce84eccbae8c6bfc097b5afedf65d2742c1cd8b8c1b5"
   },
   {
     "claim": "White Mesa reported by July 29 that Phase 1 heavy-circuit construction was underway. August prose and table retain different Tb and Dy design figures, and the prior July combined NdPr differs from the August table.",
@@ -394,5 +394,17 @@
     "classification": "descriptive_target_sample_sensitivity",
     "evidence": "data/processed/mp_separation_ramp/leave_one_target_out.csv",
     "sha256": "b231db5bc2a8c336bcc377ec40e97282e6fa746de550b9b288728cee7c224b23"
+  },
+  {
+    "claim": "Vital reported first ore feed into one Saskatoon unit, an integrated plant construction pause and physical demobilization, and later exit of the original sponsor. The North T mining campaign was separate.",
+    "classification": "issuer_reported_physical_and_corporate_events",
+    "evidence": "data/processed/vital_project_history/claims.csv",
+    "sha256": "d18e57255da2aac9ec67771fc82ce7ce39735aac43663a6d2cd4dbbd876a2aaa"
+  },
+  {
+    "claim": "Five case timing comparisons use bounded physical event dates and distinguish a corporate filing and a disclosure gap. None is entered in the population likelihood.",
+    "classification": "descriptive_project_calendar_bounds",
+    "evidence": "data/processed/vital_project_history/case_duration_bounds.csv",
+    "sha256": "9e4e57e1dc5d8281cdc51a6d23f731c82ba06dd9a123090923c2e701e3893a50"
   }
 ]

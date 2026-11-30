@@ -1,12 +1,12 @@
 {
   "passed": true,
-  "observed_pairs": 39,
+  "observed_pairs": 42,
   "pair_classes": {
-    "same_state_reobservation": 25,
-    "allowed_endpoint_pair": 10,
+    "same_state_reobservation": 26,
+    "allowed_endpoint_pair": 12,
     "unobserved_intermediate_states_or_definition_change": 4
   },
-  "pairs_missing_event_windows": 22,
+  "pairs_missing_event_windows": 25,
   "overlapping_or_revised_pairs": 1,
   "quarterly_disclosure_origins": 44,
   "final_origin": "2026-10-11",

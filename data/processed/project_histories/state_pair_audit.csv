@@ -38,3 +38,6 @@ RER_Upton_separation,RH-005,FU:upton_early_commissioning,Q,Q,same_state_reobserv
 RER_Upton_separation,FU:upton_early_commissioning,PR-014,Q,Q,same_state_reobservation,True,False,False,No complete-surveillance/first-exit protocol or verified state-entry risk spell; selected discovery population
 RER_Upton_separation,PR-014,FU:upton_initial_operations,Q,Q,same_state_reobservation,True,False,False,No complete-surveillance/first-exit protocol or verified state-entry risk spell; selected discovery population
 RER_Upton_separation,FU:upton_initial_operations,SP-004,Q,Q,same_state_reobservation,True,False,False,No complete-surveillance/first-exit protocol or verified state-entry risk spell; selected discovery population
+Vital_Saskatoon_integrated_carbonate,VT04,VT12,C,S,allowed_endpoint_pair,True,False,False,No complete-surveillance/first-exit protocol or verified state-entry risk spell; selected discovery population
+Vital_Saskatoon_integrated_carbonate,VT12,VT14,S,S,same_state_reobservation,True,False,False,No complete-surveillance/first-exit protocol or verified state-entry risk spell; selected discovery population
+Vital_Saskatoon_integrated_carbonate,VT14,VT16,S,X,allowed_endpoint_pair,True,False,False,No complete-surveillance/first-exit protocol or verified state-entry risk spell; selected discovery population

@@ -161,6 +161,13 @@ data/processed/rare_earths/project_state_evidence.csv,71,RE-FU-RER-JAN,0ed39b081
 data/processed/rare_earths/project_state_evidence.csv,72,RE-FU-RER-MAR,8facdbac198715dfffce891d0ff989782b15a09a54c736e4a7344c384cb3c150,,normalized verbatim quote in hash-verified original,True
 data/processed/rare_earths/project_state_evidence.csv,73,RE-FU-EF-ASM,bf1aeb17863e14ab21100753c449ec716dacea1cafeddde44ebfb2ae6a8a05c6,,normalized verbatim quote in hash-verified original,True
 data/processed/rare_earths/project_state_evidence.csv,74,RE-FU-ATR-SEP30,f9fd0693acebc29e1236574e10dd42dd34ddd2e09e0517f997c71126a5467c83,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/rare_earths/project_state_evidence.csv,75,nech_q321,40e5f433f44ed627dbde7c40530d5e83cb61cea3f2d61101c72c101ef5200dca,8.0,normalized verbatim quote in hash-verified original,True
+data/processed/rare_earths/project_state_evidence.csv,76,vital_q421,e7b4eb3f931778038593b499af204e5a0710f483bbcbe8fa9a3c39191ae66f15,2.0,normalized verbatim quote in hash-verified original,True
+data/processed/rare_earths/project_state_evidence.csv,77,vital_commission,db1bed09b4272fd02a6b8c2e42bbf32a96c001548e37cd48a272bec19626d932,2.0,normalized verbatim quote in hash-verified original,True
+data/processed/rare_earths/project_state_evidence.csv,78,vital_stop,b7f23d7406eeba2babadfb372a90940afe2306a527a287e31a0f50a5beac5ba6,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/rare_earths/project_state_evidence.csv,79,vital_q223,6bcdd2f6c13490ca453b1715b6c6d9cea89090f02b11da9930873e23695ac93f,4.0,normalized verbatim quote in hash-verified original,True
+data/processed/rare_earths/project_state_evidence.csv,80,vital_failure,7ef806880b82cef8ded86fad69fe8c28864b0702de0bfa92eed2fbe778bf0776,2.0,normalized verbatim quote in hash-verified original,True
+data/processed/rare_earths/project_state_evidence.csv,81,vital_stop,b7f23d7406eeba2babadfb372a90940afe2306a527a287e31a0f50a5beac5ba6,2.0,normalized verbatim quote in hash-verified original,True
 data/processed/rare_earths_additional/lynas_project_history.csv,0,LYNAS-6796174,ee09f3dac1dd58ea05c622046b586e536c4991e141f00bde6091c7480ac441d4,6.0,normalized verbatim quote in hash-verified original,True
 data/processed/rare_earths_additional/lynas_project_history.csv,1,LYNAS-6796174,ee09f3dac1dd58ea05c622046b586e536c4991e141f00bde6091c7480ac441d4,6.0,normalized verbatim quote in hash-verified original,True
 data/processed/rare_earths_additional/lynas_project_history.csv,2,LYNAS-61115106,aa04c22cdedbdd55d1623d6e4ab0b597de7193aa7039dee72818ab4af2919008,17.0,normalized verbatim quote in hash-verified original,True
@@ -1052,6 +1059,28 @@ data/processed/mp_separation_ramp/claims.csv,26,MP-RAMP-2026Q1-release,d65a0c1de
 data/processed/mp_separation_ramp/claims.csv,27,MP-RAMP-2026Q1-release,d65a0c1de38b8b1c64fe294ec942231b9ddcf06177d33ab0bdb04e11a04867e3,,normalized verbatim quote in hash-verified original,True
 data/processed/mp_separation_ramp/claims.csv,28,MP-RAMP-2026Q2-release,ae9d507dc7ef165005c8058d7a1fb59f349ddc1be5a019271a9c095f4bc89d50,,normalized verbatim quote in hash-verified original,True
 data/processed/mp_separation_ramp/claims.csv,29,MP-RAMP-2026Q2-release,ae9d507dc7ef165005c8058d7a1fb59f349ddc1be5a019271a9c095f4bc89d50,,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,0,nech_begun,2c2522f01e116f235cd795a084cb12960f3ecfb1834af2558bd57dc31ffd99cd,2.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,1,nech_q321,40e5f433f44ed627dbde7c40530d5e83cb61cea3f2d61101c72c101ef5200dca,8.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,2,vital_q421,e7b4eb3f931778038593b499af204e5a0710f483bbcbe8fa9a3c39191ae66f15,2.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,3,vital_q421,e7b4eb3f931778038593b499af204e5a0710f483bbcbe8fa9a3c39191ae66f15,2.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,4,vital_q421,e7b4eb3f931778038593b499af204e5a0710f483bbcbe8fa9a3c39191ae66f15,2.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,5,vital_q421,e7b4eb3f931778038593b499af204e5a0710f483bbcbe8fa9a3c39191ae66f15,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,6,vital_commission,db1bed09b4272fd02a6b8c2e42bbf32a96c001548e37cd48a272bec19626d932,2.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,7,vital_commission,db1bed09b4272fd02a6b8c2e42bbf32a96c001548e37cd48a272bec19626d932,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,8,vital_update1222,d57df690908dee7277cf0c85bbb1d9bab5fb8c061a312ea7e07bb35e90a8f954,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,9,vital_update1222,d57df690908dee7277cf0c85bbb1d9bab5fb8c061a312ea7e07bb35e90a8f954,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,10,vital_stop,b7f23d7406eeba2babadfb372a90940afe2306a527a287e31a0f50a5beac5ba6,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,11,vital_stop,b7f23d7406eeba2babadfb372a90940afe2306a527a287e31a0f50a5beac5ba6,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,12,vital_q223,6bcdd2f6c13490ca453b1715b6c6d9cea89090f02b11da9930873e23695ac93f,4.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,13,vital_failure,7ef806880b82cef8ded86fad69fe8c28864b0702de0bfa92eed2fbe778bf0776,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,14,vital_failure,7ef806880b82cef8ded86fad69fe8c28864b0702de0bfa92eed2fbe778bf0776,2.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,15,vital_ar24,2e0381d416d13127920dea1ca980028d487269a708250f8a9a9ecbdb370e5c3e,72.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,16,vital_ar24,2e0381d416d13127920dea1ca980028d487269a708250f8a9a9ecbdb370e5c3e,10.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,17,vital_failure,7ef806880b82cef8ded86fad69fe8c28864b0702de0bfa92eed2fbe778bf0776,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,18,vital_ar24,2e0381d416d13127920dea1ca980028d487269a708250f8a9a9ecbdb370e5c3e,10.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,19,vital_stop,b7f23d7406eeba2babadfb372a90940afe2306a527a287e31a0f50a5beac5ba6,2.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,20,vital_failure,7ef806880b82cef8ded86fad69fe8c28864b0702de0bfa92eed2fbe778bf0776,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/vital_project_history/claims.csv,21,vital_q222,d970adb953a183ba29c0c2f6efe213eeb8456d55f58138e186fd2e8be1d7b782,2.0,normalized verbatim quote in hash-verified original,True
 data/processed/rare_earths_additional/lynas_quarterly_production_versions.csv,0,LYNAS-61190254,34875ac72216e91b21a3fd4d84a02b39cf2f11cbec7e2bd037f14d6e2fbf7921,1.0,reparse original three-column quarterly KPI header and cells,True
 data/processed/rare_earths_additional/lynas_quarterly_production_versions.csv,1,LYNAS-61190254,34875ac72216e91b21a3fd4d84a02b39cf2f11cbec7e2bd037f14d6e2fbf7921,1.0,reparse original three-column quarterly KPI header and cells,True
 data/processed/rare_earths_additional/lynas_quarterly_production_versions.csv,2,LYNAS-61203968,45f3c03be5b02d162a36499e3e4d016ad80c19a19e818d02c2ee1e1ea4bd3f84,1.0,reparse original three-column quarterly KPI header and cells,True

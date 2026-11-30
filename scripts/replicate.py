@@ -47,6 +47,7 @@ def main():
         ["scripts/build_kmp_receivers.py"],
         ["scripts/build_project_population_evidence.py"],
         ["scripts/build_china_ree_legal.py"],
+        ["scripts/build_vital_project_history.py"],
         ["scripts/build_project_registry.py"],
         ["scripts/audit_project_observations.py"],
         ["scripts/build_evidence_coverage.py"],

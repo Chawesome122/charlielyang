@@ -23,6 +23,7 @@ RUN scripts/build_emt_material.py
 RUN scripts/build_kmp_receivers.py
 RUN scripts/build_project_population_evidence.py
 RUN scripts/build_china_ree_legal.py
+RUN scripts/build_vital_project_history.py
 RUN scripts/build_project_registry.py
 RUN scripts/audit_project_observations.py
 RUN scripts/build_evidence_coverage.py
@@ -82,7 +83,7 @@ RUN scripts/report.py
   "scope": "rebuild_plus_independent_saved_game_verification",
   "freeze": "2026-10-11",
   "network_required": false,
-  "total_seconds": 460.61974352999823,
+  "total_seconds": 476.9743823639583,
   "independent_machine": false,
   "note": "Expected negative-beta nonconvergence is a scientific result recorded by successful scripts, not a passing equilibrium."
 }
@@ -1066,6 +1067,26 @@ RUN scripts/report.py
       "passed": true
     },
     {
+      "path": "data/processed/vital_project_history/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/vital_project_history/case_duration_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/vital_project_history/origin_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/vital_project_history/project_snapshots.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/vital_project_history_validation.json",
+      "passed": true
+    },
+    {
       "path": "manuscript/lynas_heavy_supply_table.tex",
       "passed": true
     },
@@ -1084,9 +1105,9 @@ RUN scripts/report.py
   ],
   "claim_manifest_comparison": {
     "passed": true,
-    "claims": 66,
-    "distinct_evidence_files": 66,
-    "per_environment_exact_SHA256_checks": 132,
+    "claims": 68,
+    "distinct_evidence_files": 68,
+    "per_environment_exact_SHA256_checks": 136,
     "raw_claim_manifests_identical": false,
     "scientific_claims_exactly_identical": true,
     "numerical_acceptance_tolerances_changed": false,
@@ -1100,8 +1121,8 @@ RUN scripts/report.py
           "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
           "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
         ],
-        "before_sha256": "067e9bbfecb17a6d29aee46d5c5112829b63a43325c85de55e819169453c1e77",
-        "after_sha256": "b4ef0687fa570dcf88f9706ae40cc1ef95cbebe30d143fc02c13f4d1260e49f5",
+        "before_sha256": "579f58d1799d11ace73cce84eccbae8c6bfc097b5afedf65d2742c1cd8b8c1b5",
+        "after_sha256": "ac7b77aff4f6de9483e5da5d7fe2c1af03a58005ecf884a0e9419be7a3db98be",
         "scientific_fields_exactly_identical": true
       }
     ]
@@ -1110,7 +1131,7 @@ RUN scripts/report.py
   "full_prior_numerical_run": "outputs/diagnostics/container_validation.json",
   "current_numerical_core_comparison": "outputs/diagnostics/scientific_code_comparison.json",
   "test_results": {
-    "tests": 541,
+    "tests": 544,
     "test_failures": 0
   },
   "extension_scope": "Lynas heavy output/JARE terms, EM&T shipment versions, buyer milestones, bounded DOE selections and selected Chinese export rules; KMP operating disclosures and named route episodes; Donald final supplied source, four-element partial finite-feed process, missed target, routes and ownership; all eleven requested document identities; MP operating origin/ownership/routing and VEU facility/item permissions/removals; independently recomputed fixed-opponent dynamic deviations and request readiness; Nine reciprocal constant-commitment scenario solves with analytic bounds and exact/full-payoff checks; three additional saved 17^4 negative-beta failures independently re-audited; nine Entity List original schedules: printed party/address versions, exact review conditions, source notes/instructions, filing/effective/publication clocks and XML quality flags; prior SMIC, MP, White Mesa, engineering/legal, vintage and scenario modules",
@@ -1133,7 +1154,7 @@ RUN scripts/report.py
     "scripts/build_emt_material.py": "c69a26a76eec427d05a231b802e525bb6dd0392bca94fac1a7738eaa0864896f",
     "scripts/build_engineering_inputs.py": "6fc3b345950ad2e4d029f94b09bc596ad6db88d1d7f5197d5aaefab534faf868",
     "scripts/build_entity_schedules.py": "797c91ad4d57fc8ed54c4f908ea41da96ca96f2ed6d742f023487d619e203394",
-    "scripts/build_evidence_coverage.py": "730d6224fd734249962f685836aa714933f0dcd1c274246243986dc5f9a440dc",
+    "scripts/build_evidence_coverage.py": "615db9c96bed2bb0d7dab3c134428e21d4138a278c50589f6786b613197e9efb",
     "scripts/build_finance_material.py": "36c0ca9964548af7e22d59ae1546d1d09da94f73354d93a212649ab8f372ff14",
     "scripts/build_independence_route.py": "0c492c44e906e709cbdee1a44f342ccb5806d7cdbbbc67d2fd1bba68fb3ecf77",
     "scripts/build_industrial_evidence.py": "6b11735a4ba733d409ecc63753b33afa3c17338398365c3854483bffd30cef4a",
@@ -1154,7 +1175,7 @@ RUN scripts/report.py
     "scripts/build_permit_surveillance.py": "1c3ecf1610e6ad2155c0b3e981f34f0fd5c78be0a0623e4db0adf8f485308d8c",
     "scripts/build_project_histories.py": "b53b40fd46446298c89e067c39abfe93538b8b4f38486b3652315d57f0e19499",
     "scripts/build_project_population_evidence.py": "8031f0af65661773038ad256825fccfa34ccc118b90e958cf2b915996d7bb7a4",
-    "scripts/build_project_registry.py": "225c688ff4c8286a9fbd1ae4fc477d3c063882bebde079f30a7646f15234448a",
+    "scripts/build_project_registry.py": "ab56b1f8bb74d259741937988eef0ebc31d26347ae22cbaf42851b254f48325a",
     "scripts/build_publication_extension.py": "b2bdb47a653b9518ab2141aa69a545003b46f45629219db656fea495012dc954",
     "scripts/build_rare_earth_followup.py": "41ed43ece2bf5116d0250f02152fa91f94b75ad3481bbdc0be54b0d363d9cc82",
     "scripts/build_rare_earths.py": "206f6b95e264186fdcc9d65c6fa0744d8fd76ac9f8f550e8eed499232db86733",
@@ -1163,6 +1184,7 @@ RUN scripts/report.py
     "scripts/build_source_requests.py": "c1ec77e80ed6f04bb133fc3511e647374703264de67681d49dcd4fe46032cb41",
     "scripts/build_supplied_evidence.py": "947d2ac1d4dfd2c11d4ba63f57dd075efefbfb4aa59569cf2664cf38425cebf8",
     "scripts/build_veu_extension.py": "264f73440eeede9a659051f4244e2ee8506a0d5733d6fb7f96a421f2d0a8db25",
+    "scripts/build_vital_project_history.py": "67b03188d47533edd831bcc14c87a48670a18cdfa189561415ff90c4b67fcd34",
     "scripts/build_white_mesa.py": "f2c2eaa1f7216e0a8c84987ad839066a0e8ec354f31786695641365e40ca97f2",
     "scripts/build_white_mesa_bridge.py": "c5516f1721f090d35988181f8939ada3a399049946d63a6ccbafd96bc2a92c10",
     "scripts/container_check.py": "3417b2ab667d2358201057d52f7404b2cf9ff5889a6790d7376177783a10e87d",
@@ -1174,8 +1196,8 @@ RUN scripts/report.py
     "scripts/fetch_literature.py": "04d70e6fc16415a005c43420fbaccf5a9ecc3ff471ed17a0b54873bd840b9297",
     "scripts/plot_evidence_extensions.py": "88b1f21da16b042fdf7ceac174bc3bb62ab1c3a66a1b2e9a64e7a03e9b3d2fdd",
     "scripts/plot_white_mesa.py": "3e5e2de9be57d87cc2ea7a1974bfbc9e40defeabe14ceddeef0573ac34d20707",
-    "scripts/replicate.py": "1591d9394ba32e079caf816fa1d78ba06ff098fd445ef5b4eafb85f0ffe676c5",
-    "scripts/report.py": "7a00ab90dea91247894498c8138b9903bb2bfeccdfcd50e708eb52507aef31d5",
+    "scripts/replicate.py": "b7b4c8cbc36bcef59664cbcd7b6474c7370a67e23e1680d9e7b152d34870e2bd",
+    "scripts/report.py": "f43de8a43f5a9d25a74550b76755a52e8c2d580ae02e08d239c64ed5ac92df2d",
     "scripts/resolve_publication_clocks.py": "6799d90918f8c8a0664dace94e9c2182a3d1c3e71edd0ff05ca77c393b545de7",
     "scripts/restore_omitted_sources.py": "94f1249c60204f0832f974f2ef52bb2ee4447de87d304559c1253574d11fc000",
     "scripts/review_legal_discovery.py": "219b0fd83ee501267fc1f3aa111cd12c13967ee5bdeea7ac8006be0f36203acf",
@@ -1192,8 +1214,8 @@ RUN scripts/report.py
     "scripts/run_physical.py": "820201133a104fa6db645162bc6eab0fca9f4ca4f2994c93aeeca3baf3926ea9",
     "scripts/run_safeguarded_game.py": "7d9f07c44d746ff615a0b5b2c6819eae29fdf52f274b30e97f6791c9cded5879",
     "scripts/run_semiconductors.py": "663467db0cecf400c472a289e92324aebfdfc23cbe61529558d58ce8787ff06b",
-    "scripts/update_status.py": "9eb6053659fd469509d2d31a5c2cb0031fcb627e18090884c097a519d1147f83",
-    "scripts/validate.py": "15b15398cf587997205526210ae3643073dd0404f8c2ea4dfa774574f9ef4eff",
+    "scripts/update_status.py": "111028453153cdbfddcb6ce948517fd1bd110250e5188aee4eb1d811f227c67c",
+    "scripts/validate.py": "c84c3817501cfc247ea292bbea06d7d65b6055076ba14ca1993b8d34e4092f8c",
     "scripts/verify_release.py": "e2f70661a0e3737fdeb67f9ba4be3873ee23f8124ba37c9dfbbd3e750fe3d403"
   }
 }

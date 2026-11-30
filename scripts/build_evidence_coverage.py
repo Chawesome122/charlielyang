@@ -25,6 +25,8 @@ def main():
         sources[row['source_id']]=row
     for row in json.loads((ROOT / "metadata/rare_earth_followup_sources.json").read_text()):
         sources[row["source_id"]] = row
+    for row in json.loads((ROOT / "metadata/vital_project_history_sources.json").read_text()):
+        sources[row["source_id"]] = row
     checked = set()
     for row in records.to_dict("records"):
         source = sources[row["source_id"]]
@@ -41,14 +43,16 @@ def main():
             "finite_route_capacity_verified", "independent_stable_qualified_rate_verified", "final_grade_demand_matched"]
     flags[cols].to_csv(ROOT/"data/processed/industrial_evidence/activity_coverage.csv", index=False)
     metrics = cols[7:11] + cols[12:]
-    grouped = flags.groupby("stage")[metrics].sum().reindex(["mine", "separation", "metal_alloy", "magnet"])
-    grouped.insert(0, "documented_activities", flags.groupby("stage").size())
+    stage_labels = dict(mine="Mining/feed", beneficiation="Beneficiation", separation="Separation",
+                        metal_alloy="Metal/alloy", magnet="Magnets")
+    grouped = flags.groupby("stage")[metrics].sum().reindex(stage_labels, fill_value=0)
+    grouped.insert(0, "documented_activities", flags.groupby("stage").size().reindex(stage_labels, fill_value=0))
     out = ROOT/"outputs/empirical/rare_earths"
     grouped.to_csv(out/"evidence_coverage_by_stage.csv")
     fig, ax = plt.subplots(figsize=(9, 4))
     grouped[["documented_activities", "public_clock_eligible", "annual_native_capacity_documented"]].plot.bar(ax=ax, rot=0)
     ax.set(title="Documentation coverage in the selected project roster", ylabel="Activities with documented fields", xlabel="Production stage")
-    ax.set_xticklabels(["Mining/feed", "Separation", "Metal/alloy", "Magnets"])
+    ax.set_xticklabels(stage_labels.values())
     ax.legend(["Discovery activities", "Verified source-public clock", "Native annual capacity mentioned"], fontsize=8)
     fig.text(.5, -.03, "Counts are evidence coverage, not tonnes, operating capacities or population estimates.\nNo complete element recipe, finite route capacity, independent stable qualified rate or matched final demand is verified.", ha="center", fontsize=8)
     fig.tight_layout()

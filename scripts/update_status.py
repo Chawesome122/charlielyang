@@ -171,6 +171,8 @@ def main():
             "Independence reported NdPr metal sales to GM and later qualification deliveries. An internal oxide link, three prepayment reconciliation snapshots and two rounded changes are verified. Physical receipts, operating grade tonnes and grade-matched demand remain unmeasured."),
         "mp_separation_ramp": (["14-07", "14-08", "14-21", "C10", "C34"], "mp_separation_ramp_review",
             "Twelve contemporary finished oxide observations yield seven held-out origins for a fixed five-method output comparison. Grid boundary and target-omission diagnostics bound the interpretation. Population completion and service forecast requirements remain open."),
+        "vital_project_history": (["14-07", "14-08", "14-21", "C04", "C05", "C06"], "vital_project_history_review",
+            "The North T demonstration campaign, Saskatoon unit testing, full-plant pause and demobilization, and corporate exit have separate scopes and clocks. Calendar bounds use verified original pages; cohort surveillance and usable censoring remain open."),
     }
     for module, (requirements, review, description) in additions.items():
         label = f" Evidence from {review}:"
@@ -189,6 +191,8 @@ def main():
 Information freeze: **2026-10-11**. Research execution date: {execution_date} (UTC). Methodological attachment:49pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
 
 ## Implemented and executed
+
+- Vital Metals records now add **{evidence['vital_project_history']['project_snapshots']} industrial snapshots** from two projects, with **{evidence['vital_project_history']['original_page_checks']} source claim checks**, **{evidence['vital_project_history']['dated_case_windows']} case timing comparisons**, and **{evidence['vital_project_history']['information_origins']} publication origins**. The integrated Saskatoon facility was paused and contractors demobilized after a single unit had been fed for commissioning. The corporate exit and the North T mining campaign stay separate. Canadian portfolio downloads and independent permit and trustee sources remain unavailable in this workspace. The population hazard still needs a representative roster with independent physical surveillance. See `docs/vital_project_history_review.md`.
 
 - Mountain Pass separation now has **{evidence['mp_separation_ramp']['quarter_observations']} contemporary quarterly releases** and **{evidence['mp_separation_ramp']['eligible_origins']} common held-out quarters**. The linear and exponential ramp comparisons evaluate reported finished oxide, with no inferred qualified capacity, physical first-exit or service probabilities. See `docs/mp_separation_ramp_review.md`.
 
@@ -305,7 +309,7 @@ No action is required simply to prompt another continuation. All eleven requeste
 
 ## Exact next milestone
 
-1. Read `docs/mountain_pass_flows_review.md`, `docs/white_mesa_bridge_review.md`, `docs/magnet_demand_review.md` and `docs/permit_surveillance_review.md`. Match concentrate and White Mesa stock to measured separation charges and grades, close qualified routes, and obtain quarterly finished-magnet demand by grade and bloc. Resolve EM&T/KMP lot identity, Upton plant acceptance and Donald FID and shipments. Establish observed physical-stage entries and outcomes for a representative project cohort. Annual-report release clocks and historical byte certification remain separate gaps.
+1. Read `docs/mountain_pass_flows_review.md`, `docs/white_mesa_bridge_review.md`, `docs/magnet_demand_review.md`, `docs/permit_surveillance_review.md` and `docs/vital_project_history_review.md`. Match concentrate and White Mesa stock to measured separation charges and grades, close qualified routes, and obtain quarterly finished-magnet demand by grade and bloc. Resolve EM&T/KMP lot identity, Upton plant acceptance and Donald FID and shipments. Recover pre-freeze NRCan or comparable annual portfolio vintages, link site-level inspections and exit records with known clocks, then determine physical-stage entries, outcomes and last confirmed exposure for an inclusive cohort. Annual-report release clocks and historical byte certification remain separate gaps.
 2.Obtain engineering review and qualified semiconductor z/f observations; finish primary legal consolidation.
 3.Establish opacity obligations and blinded independent coding before estimating project associations.
 4.Fit empirical transitions/state laws only when these gates pass; continue negative-beta solver work with truthful failure labels.

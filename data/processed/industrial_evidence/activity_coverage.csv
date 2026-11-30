@@ -2,6 +2,10 @@ activity_id,project_id,stage,source_id,source_sha256,info_public_date,state,publ
 Pensana_Saltend_separation,Pensana_Saltend,separation,RE-PENSANA-ANNUAL2024,da2af249b0dbd1e80f6578f238cb64b7e05a173b15a00814307217232367aaa2,,S,False,False,False,False,missing,False,False,False,False
 Lynas_MtWeld_base,Lynas_MtWeld,mine,LYNAS-6796174,ee09f3dac1dd58ea05c622046b586e536c4991e141f00bde6091c7480ac441d4,2016-10-26,O,True,False,False,False,missing,False,False,False,False
 Lynas_Malaysia_LRE,Lynas_Malaysia,separation,LYNAS-6796174,ee09f3dac1dd58ea05c622046b586e536c4991e141f00bde6091c7480ac441d4,2016-10-26,O,True,False,False,False,missing,False,False,False,False
+Vital_Nechalacho_NorthT_demo,Vital_Nechalacho,mine,nech_q321,40e5f433f44ed627dbde7c40530d5e83cb61cea3f2d61101c72c101ef5200dca,2021-10-21,Q,True,False,False,False,missing,False,False,False,False
+Vital_Saskatoon_DMS,Vital_Saskatoon,beneficiation,vital_commission,db1bed09b4272fd02a6b8c2e42bbf32a96c001548e37cd48a272bec19626d932,2022-06-17,Q,True,False,False,False,missing,False,False,False,False
+Vital_Nechalacho_Tardiff,Vital_Nechalacho,mine,vital_stop,b7f23d7406eeba2babadfb372a90940afe2306a527a287e31a0f50a5beac5ba6,2023-04-19,F,True,False,False,False,missing,False,False,False,False
+Vital_Saskatoon_integrated_carbonate,Vital_Saskatoon,separation,vital_failure,7ef806880b82cef8ded86fad69fe8c28864b0702de0bfa92eed2fbe778bf0776,2023-09-29,X,True,False,False,False,missing,False,False,False,False
 Lynas_MtWeld_expansion_Stage1,Lynas_MtWeld,mine,LYNAS-61247256,b7d00ab5e64f74fd2dc7cc6c7b695a8631967928719b606e883ad8b3a0b24b29,2025-01-17,O,True,False,False,False,missing,False,False,False,False
 EF_Phase1,EF_WhiteMesa,separation,RE-EF-10K2024,7bdd494d5c0bec2448861a7ce842b39a442a9d82223d789549df3ff5afd109f1,2025-02-26,Q,True,True,True,False,annual_native_capacity,False,False,False,False
 MP_metal,MP_Independence,metal_alloy,RE-MP-10K2024,2f4025c0294b70f09cd50f18bd48a6bf03417eee11bd98462e4be1fd6f5b14cc,2025-02-28,Q,True,False,False,False,missing,False,False,False,False
