@@ -61,6 +61,17 @@ def generate_exhibits():
     ax.legend(title="A planned; F development; C construction; Q commissioning; O operating; X cancelled",fontsize=7,title_fontsize=7,bbox_to_anchor=(.5,-.18),loc="upper center",ncol=6)
     figure_output(fig,"documented_activity_states")
     counts.to_csv(ROOT/"outputs/empirical/rare_earths/documented_activity_state_counts.csv")
+    trade = pd.read_csv(ROOT / "data/processed/magnet_tariff_trade/month_admission.csv", parse_dates=["month_end"])
+    fig, ax = plt.subplots(figsize=(8.6, 3.25))
+    ax.plot(trade["month_end"], 100 * trade["recorded_china_item_share"], "o-", ms=3, color="#236a8a",
+            label="Reported item count")
+    ax.plot(trade["month_end"], 100 * trade["recorded_china_value_share"], "s-", ms=3, color="#ae552d",
+            label="Reported nominal value")
+    ax.set(ylabel="China share (%)", xlabel="Month of import", ylim=(0, 100))
+    ax.grid(axis="y", alpha=.22)
+    ax.legend(loc="lower left", fontsize=8)
+    fig.tight_layout()
+    figure_output(fig, "magnet_tariff_trade")
 
 
 def source_registry():
@@ -269,6 +280,15 @@ def summary_and_tables():
     }
     (ROOT/"outputs/research_summary.json").write_text(json.dumps(result,indent=2))
     macros={"TestCount":test_count,"RareObs":rare["versioned_observations"],"LynasObs":len(lynas),"ProjectCount":projects.project_id.nunique(),"ActivityCount":projects.activity_id.nunique(),"LegalRows":semiconductor["verified_legal_event_rows"],"FinancialRows":len(financial),"GameCandidates":game["claimed_candidate_count"],"GameFailures":game["not_solved_count"],"BenchmarkRoot":f"{benchmark['policy']:.10f}"}
+    tariff = result["new_primary_evidence"]["magnet_tariff_trade"]
+    trade_yoy = pd.read_csv(ROOT / "data/processed/magnet_tariff_trade/quarter_yoy.csv").set_index("quarter")
+    yoy = trade_yoy.loc["2025Q2"]
+    macros.update(TariffMonths=tariff["count_rollup_months"], TariffQuarters=tariff["complete_count_quarters"],
+                  TariffObservedWeightRows=tariff["eligible_rows_reporting_positive_weight"],
+                  TariffItemChange=f"{100 * yoy['reported_items_change_fraction']:.1f}",
+                  TariffValueChange=f"{100 * yoy['reported_value_change_fraction']:.1f}",
+                  TariffChinaValueShareChange=f"{yoy['recorded_china_value_share_change_pp']:.1f}",
+                  TariffNextItemChange=f"{100 * trade_yoy.at['2026Q2', 'reported_items_change_fraction']:.1f}")
     macros.update(ProjectRecords=len(projects), PublicClockActivities=coverage["documentation_counts"]["public_clock_eligible"],
                   AnnualCapacityActivities=coverage["documentation_counts"]["annual_native_capacity_documented"],
                   BatchOxideInput=f"{batch['oxide_input_tonnes']:.1f}", BatchMagnetOutput=f"{batch['magnet_output_tonnes']:.1f}",
@@ -419,6 +439,10 @@ def summary_and_tables():
              classification="source_native_operating_stage_quantities", evidence="data/processed/mountain_pass_flows/concentrator_flows.csv"),
         dict(claim="DOE estimates 16.1 kt of NdFeB for selected U.S. applications in 2020. Commerce reproduces the cells without adding an independent estimate. This is an annual selected estimate with no grade split.",
              classification="reproduced_published_historical_demand_estimate", evidence="data/processed/magnet_demand/application_reproduction.csv"),
+        dict(claim="The U.S. sintered NdFeB tariff-line archive supports release-masked item-count and nominal-value comparisons. Repeated projected partner keys and missing net weight prevent a continuous mass series.",
+             classification="reported_tariff_trade_scope_and_coverage", evidence="data/processed/magnet_tariff_trade/month_admission.csv"),
+        dict(claim="Bilateral item and value shares change across same-quarter year-on-year comparisons. Aggregation uses only complete sets of eligible months and preserves the latest release clock.",
+             classification="descriptive_quarterly_trade_composition", evidence="data/processed/magnet_tariff_trade/quarter_yoy.csv"),
         dict(claim="Six bounded administrative episodes supply five dated public entries and three documented endpoints. No episode supplies an admitted physical first-exit spell.",
              classification="bounded_administrative_stage_measurement", evidence="data/processed/permit_surveillance/administrative_spells.csv"),
         dict(claim="Original issuer disclosures document licensed H200 and MI308 shipments. A strict H200 issuer revenue bound is derived without assigning an approval or quantity fraction.",

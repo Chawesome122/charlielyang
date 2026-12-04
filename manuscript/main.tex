@@ -383,6 +383,16 @@ A source-checked coverage audit supplies the denominator within this selected ro
 
 The available demand sources bound the interpretation of demand evidence. The Department of Energy estimates 16.1~kt of combined direct and embedded NdFeB magnet demand for selected U.S. applications in 2020. Commerce reproduces all 24 application amount and share pairs and separately reports approximately 7,500 metric tonnes of direct U.S. sintered magnet imports in 2021 \citep{DOEMagnets2022,DOCMagnets2023}. The IEA reports 91~kt of world elemental Nd, Pr, Dy and Tb demand in 2024 \citep{IEARareEarth2025}. These annual, product and geographic scopes differ. The DOE reference grade recipes support conditional composition calculations. No grade-by-bloc-by-quarter service denominator is admitted.
 
+The national tariff line for sintered NdFeB (8505.11.0070) supplies a direct-import comparison from UN Comtrade \citep{DOCMagnets2023,UNComtradeTariffLine}. The archive supports \TariffMonths{} monthly and \TariffQuarters{} complete quarterly comparisons in item counts and reported nominal U.S. dollars. In 2025Q2 relative to 2024Q2, the reported item count changed by \TariffItemChange\% and value by \TariffValueChange\%. China's recorded share of value changed by \TariffChinaValueShareChange{} percentage points. In 2026Q2 the item count rose \TariffNextItemChange\% year on year. Changes in merchandise composition, valuation and origin can all influence these comparisons. The series does not estimate the effect of an export control.
+
+Across the archived responses, \TariffObservedWeightRows{} lines show positive net-weight fields. Where partner keys repeat, the preview lacks the additional distinction needed for a verified national rollup. Admitted item-count rollups preserve pieces and nominal values separately from usable mass. We retain those fields separately and expose the missing period-level mass. Quarter aggregates use the latest of their three dataset dates and exclude versions released after the freeze. These customs records do not resolve embedded imports, use in final applications, product grades or the source of upstream inputs.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.87\textwidth]{../outputs/empirical/rare_earths/magnet_tariff_trade.pdf}
+\caption{China's recorded share of the direct U.S. sintered NdFeB tariff line. Only pre-freeze monthly archives with unique partner keys enter the plotted counts and nominal-value shares. Gaps indicate inadmissible or unavailable observations.}
+\label{fig:magnet-tariff-trade}
+\end{figure}
+
 \subsection{Forecasts and historical evaluation}
 The competing-risk implementation uses $\Lambda_a=\sum_{b\ne a}\lambda_{ab}$,
 \begin{equation}

@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "information_cutoff": "2026-10-11",
+  "registered_months": 33,
+  "original_payloads": 38,
+  "raw_rows_checked": 2572,
+  "archived_monthly_responses": 33,
+  "release_clocks_checked": 32,
+  "eligible_months": 31,
+  "months_with_extra_rows_by_partner": 6,
+  "eligible_rows_reporting_positive_weight": 745,
+  "count_rollup_months": 25,
+  "weight_rollup_months": 0,
+  "complete_count_quarters": 7,
+  "complete_weight_quarters": 0,
+  "replay_origins": 12,
+  "quarter_yoy_comparisons": 3,
+  "historical_snapshot_checksums_certified": false,
+  "product_grade_allocated": false,
+  "grade_bloc_quarterly_demand_rows_eligible": 0,
+  "causal_effect_identified": false,
+  "empirical_service_identified": false
+}

@@ -1,6 +1,6 @@
 {
   "freeze": "2026-10-11",
-  "tests": 544,
+  "tests": 551,
   "test_failures": 0,
   "rare_earth_versioned_observations": 87,
   "rare_earth_latest_observations": 53,
@@ -24,7 +24,7 @@
   "engineering_conditional_constraints": 4,
   "selected_legal_provisions": 41,
   "structured_legal_bounds": 24,
-  "original_quote_checks": 3318,
+  "original_quote_checks": 3319,
   "rejected_auxiliary_date_candidates": 18,
   "white_mesa_claims": 49,
   "white_mesa_stock_checks": 20,
@@ -40,7 +40,7 @@
   "smic_operating_source_clocks": 4,
   "smic_operating_identity_checks": 8,
   "smic_definition_wording_changes": 2,
-  "original_quote_tables": 47,
+  "original_quote_tables": 48,
   "original_quote_sources": 189,
   "documentary_coverage": {
     "public_clock_eligible": 39,
@@ -304,6 +304,29 @@
         "198.0"
       ],
       "grade_bloc_quarterly_demand_rows_eligible": 0,
+      "empirical_service_identified": false
+    },
+    "magnet_tariff_trade": {
+      "passed": true,
+      "information_cutoff": "2026-10-11",
+      "registered_months": 33,
+      "original_payloads": 38,
+      "raw_rows_checked": 2572,
+      "archived_monthly_responses": 33,
+      "release_clocks_checked": 32,
+      "eligible_months": 31,
+      "months_with_extra_rows_by_partner": 6,
+      "eligible_rows_reporting_positive_weight": 745,
+      "count_rollup_months": 25,
+      "weight_rollup_months": 0,
+      "complete_count_quarters": 7,
+      "complete_weight_quarters": 0,
+      "replay_origins": 12,
+      "quarter_yoy_comparisons": 3,
+      "historical_snapshot_checksums_certified": false,
+      "product_grade_allocated": false,
+      "grade_bloc_quarterly_demand_rows_eligible": 0,
+      "causal_effect_identified": false,
       "empirical_service_identified": false
     },
     "permit_surveillance": {

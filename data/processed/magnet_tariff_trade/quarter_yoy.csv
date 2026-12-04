@@ -1,0 +1,4 @@
+quarter,prior_quarter,info_public_date,reported_items_change_fraction,reported_value_change_fraction,recorded_china_item_share_change_pp,recorded_china_value_share_change_pp,causal_effect_identified
+2025Q2,2024Q2,2025-08-10,-0.46056449,-0.34847849,-1.72572900,-8.91606600,False
+2026Q1,2025Q1,2026-05-18,0.04193125,0.13634369,-6.49233000,-13.36335300,False
+2026Q2,2025Q2,2026-08-13,0.84284901,0.74453122,0.70164700,-3.64970700,False

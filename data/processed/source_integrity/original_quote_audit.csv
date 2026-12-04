@@ -907,6 +907,7 @@ data/processed/magnet_demand/global_element_demand.csv,16,IEA-REE-2025,7d57c66d7
 data/processed/magnet_demand/global_element_demand.csv,17,IEA-REE-2025,7d57c66d77df4ec313a31824b6f8b08b470b9b9ddccceebc57ded4f9fea0a27a,,normalized verbatim quote in hash-verified original,True
 data/processed/magnet_demand/global_element_demand.csv,18,IEA-REE-2025,7d57c66d77df4ec313a31824b6f8b08b470b9b9ddccceebc57ded4f9fea0a27a,,normalized verbatim quote in hash-verified original,True
 data/processed/magnet_demand/global_element_demand.csv,19,IEA-REE-2025,7d57c66d77df4ec313a31824b6f8b08b470b9b9ddccceebc57ded4f9fea0a27a,,normalized verbatim quote in hash-verified original,True
+data/processed/magnet_tariff_trade/classification_claims.csv,0,DOC-NDFEB-232-FR,64fd1855ebc91fefdaaefa43167db212e72626028754d82e100d8f24555dbf2a,19.0,normalized verbatim quote in hash-verified original,True
 data/processed/permit_surveillance/claims.csv,0,bear2014_true,185fdb37da8da5333b94b4d1924c43642c703edfcde447ab338eb27c23641e14,1.0,normalized verbatim quote in hash-verified original,True
 data/processed/permit_surveillance/claims.csv,1,bear2016draft,040ab4fa3aea6cc860d8eb29b257caa16083c1c70957411cfe93ac4d02e1801a,1.0,normalized verbatim quote in hash-verified original,True
 data/processed/permit_surveillance/claims.csv,2,bear2016exit,4062b795b5d439175356022a59f07dbab9d6f32fee7e1a9cec9d313120e61fed,2.0,normalized verbatim quote in hash-verified original,True

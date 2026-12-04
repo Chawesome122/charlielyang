@@ -1,0 +1,12 @@
+quarter,quarter_end,complete_partner_rollup,release_safe_months,info_public_date,complete_rollup_already_public_at_quarter_end,reported_tariff_items,recorded_china_items,recorded_china_item_share,reported_tariff_primary_value_usd,recorded_china_primary_value_usd,recorded_china_value_share,reported_tariff_weight_kg,grade_demand_admitted
+2024Q1,2024-03-31,False,0,,False,,,,,,,,False
+2024Q2,2024-06-30,True,3,2024-08-09,False,91847545.0,86065000.0,0.93704192,66424561.0,56749292.0,0.85434200,,False
+2024Q3,2024-09-30,True,3,2024-12-07,False,89471746.0,84352300.0,0.94278142,58562852.0,49187088.0,0.83990254,,False
+2024Q4,2024-12-31,True,3,2025-02-07,False,76662996.0,71618700.0,0.93420168,54625432.0,44669705.0,0.81774557,,False
+2025Q1,2025-03-31,True,3,2025-05-19,False,90877755.0,87392500.0,0.96164898,54660742.0,46326410.0,0.84752618,,False
+2025Q2,2025-06-30,True,3,2025-08-10,False,49545827.0,45571490.0,0.91978463,43277030.0,33114776.0,0.76518134,,False
+2025Q3,2025-09-30,False,1,,False,,,,,,,,False
+2025Q4,2025-12-31,False,2,,False,,,,,,,,False
+2026Q1,2026-03-31,True,3,2026-05-18,False,94688373.0,84909496.0,0.89672568,62113389.0,44342292.0,0.71389265,,False
+2026Q2,2026-06-30,True,3,2026-08-13,False,91305478.0,84622017.0,0.92680110,75498130.0,55014300.0,0.72868427,,False
+2026Q3,2026-09-30,False,1,,False,,,,,,,,False

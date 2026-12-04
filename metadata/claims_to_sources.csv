@@ -3215,6 +3215,7 @@ IEA-REE-2025:Primary supply requirements:2021,magnet_demand,IEA-REE-2025,7d57c66
 IEA-REE-2025:Primary supply requirements:2024,magnet_demand,IEA-REE-2025,7d57c66d77df4ec313a31824b6f8b08b470b9b9ddccceebc57ded4f9fea0a27a,"STEPS table, Nd, Pr, Dy and Tb",data/processed/magnet_demand/global_element_demand.csv,,,,
 IEA-REE-2025:Primary supply requirements:2030,magnet_demand,IEA-REE-2025,7d57c66d77df4ec313a31824b6f8b08b470b9b9ddccceebc57ded4f9fea0a27a,"STEPS table, Nd, Pr, Dy and Tb",data/processed/magnet_demand/global_element_demand.csv,,,,
 IEA-REE-2025:Primary supply requirements:2040,magnet_demand,IEA-REE-2025,7d57c66d77df4ec313a31824b6f8b08b470b9b9ddccceebc57ded4f9fea0a27a,"STEPS table, Nd, Pr, Dy and Tb",data/processed/magnet_demand/global_element_demand.csv,,,,
+DOC-HTS-8505110070,magnet_tariff_trade,DOC-NDFEB-232-FR,64fd1855ebc91fefdaaefa43167db212e72626028754d82e100d8f24555dbf2a,"PDF page 19, Table 5",data/processed/magnet_tariff_trade/classification_claims.csv,,,,
 PS-01,permit_surveillance,bear2014_true,185fdb37da8da5333b94b4d1924c43642c703edfcde447ab338eb27c23641e14,PDF page 1; exact text fragments,data/processed/permit_surveillance/claims.csv,,,,
 PS-02,permit_surveillance,bear2016draft,040ab4fa3aea6cc860d8eb29b257caa16083c1c70957411cfe93ac4d02e1801a,PDF page 1; exact text fragments,data/processed/permit_surveillance/claims.csv,,,,
 PS-03,permit_surveillance,bear2016exit,4062b795b5d439175356022a59f07dbab9d6f32fee7e1a9cec9d313120e61fed,PDF page 2; exact text fragments,data/processed/permit_surveillance/claims.csv,,,,

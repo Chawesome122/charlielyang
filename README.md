@@ -174,7 +174,9 @@ The MP producer-measurement continuation retains native production/sales and mon
 
 The Vital Metals case adds contemporaneous evidence on a processing-plant pause and contractor demobilization. Its source-vintaged event bounds and comparison with the North T mining campaign are rebuilt by `scripts/build_vital_project_history.py`. See [the evidence review](docs/vital_project_history_review.md).
 
-After copying the paired host/container evidence to the standard diagnostic paths, run `uv run python scripts/verify_release.py --container-name weaponized-vital-project-check` to audit code, tests, data digests, original sources, normalized manuscript agreement and disconnected container identity. Independent second-machine replication remains open.
+The U.S. sintered NdFeB tariff-line module archives UN Comtrade data and release metadata, compares reported item and value shares, and audits missing mass. See [the source and scope review](docs/magnet_tariff_trade_review.md).
+
+After copying the paired host/container evidence to the standard diagnostic paths, run `uv run python scripts/verify_release.py --container-name weaponized-magnet-tariff-check` to audit code, tests, data digests, original sources, normalized manuscript agreement and disconnected container identity. Independent second-machine replication remains open.
 
 The semiconductor operating-scale extension is documented in [the SMIC review](docs/smic_operations_review.md). [Versioned operating data](data/processed/smic_operations/observations.csv), source definitions and release clocks preserve measured reporting units. Nominal revenue decompositions and figures in `outputs/empirical/semiconductors/` do not assign target-capability or access scores.
 

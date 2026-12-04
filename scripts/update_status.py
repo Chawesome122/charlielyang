@@ -159,6 +159,8 @@ def main():
             f"SEC originals recover {evidence['mountain_pass_flows']['reported_months']} observed concentrator months and four-element drill-assay scope. Concentrate streams reconcile, with preserved feed and recovery discrepancies. Separated output, matched lot and inventory remain open."),
         "magnet_demand": (["14-04", "14-06", "C02", "C03"], "magnet_demand_review",
             "The archived DOE study supplies an annual 16.1 kt selected U.S. demand estimate, reproduced by Commerce. Direct imports and global element demand have distinct scopes. Zero grade/bloc/quarter cells are eligible."),
+        "magnet_tariff_trade": (["14-04", "14-06", "14-08", "14-21", "C02", "C03"], "magnet_tariff_trade_review",
+            "The U.S. sintered NdFeB tariff-line panel replays UN publication dates and measures reported item counts and value shares. A source-field coverage break and unresolved repeated partner keys prevent a continuous weight series. Zero grade demand cells are admitted."),
         "permit_surveillance": (["14-07", "14-08", "C04", "C05"], "permit_surveillance_review",
             "Six bounded permit episodes include a documented withdrawal, five dated entries and three endpoints. Zero physical first-exit spells enter the project estimator."),
         "semiconductor_access": (["14-10", "C14", "C16", "C18"], "semiconductor_access_review",
@@ -191,6 +193,8 @@ def main():
 Information freeze: **2026-10-11**. Research execution date: {execution_date} (UTC). Methodological attachment:49pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
 
 ## Implemented and executed
+
+- UN Comtrade national tariff-line sources now supply **{evidence['magnet_tariff_trade']['count_rollup_months']} months** and **{evidence['magnet_tariff_trade']['complete_count_quarters']} quarters** of aggregate U.S. reported sintered NdFeB import item counts. The release mask preserves the newest available dataset clock and the data description uses a pre-freeze Commerce original. Counts, nominal value and observed weight fields retain separate meanings. See `docs/magnet_tariff_trade_review.md`.
 
 - Vital Metals records now add **{evidence['vital_project_history']['project_snapshots']} industrial snapshots** from two projects, with **{evidence['vital_project_history']['original_page_checks']} source claim checks**, **{evidence['vital_project_history']['dated_case_windows']} case timing comparisons**, and **{evidence['vital_project_history']['information_origins']} publication origins**. The integrated Saskatoon facility was paused and contractors demobilized after a single unit had been fed for commissioning. The corporate exit and the North T mining campaign stay separate. Canadian portfolio downloads and independent permit and trustee sources remain unavailable in this workspace. The population hazard still needs a representative roster with independent physical surveillance. See `docs/vital_project_history_review.md`.
 
@@ -309,7 +313,7 @@ No action is required simply to prompt another continuation. All eleven requeste
 
 ## Exact next milestone
 
-1. Read `docs/mountain_pass_flows_review.md`, `docs/white_mesa_bridge_review.md`, `docs/magnet_demand_review.md`, `docs/permit_surveillance_review.md` and `docs/vital_project_history_review.md`. Match concentrate and White Mesa stock to measured separation charges and grades, close qualified routes, and obtain quarterly finished-magnet demand by grade and bloc. Resolve EM&T/KMP lot identity, Upton plant acceptance and Donald FID and shipments. Recover pre-freeze NRCan or comparable annual portfolio vintages, link site-level inspections and exit records with known clocks, then determine physical-stage entries, outcomes and last confirmed exposure for an inclusive cohort. Annual-report release clocks and historical byte certification remain separate gaps.
+1. Read `docs/mountain_pass_flows_review.md`, `docs/white_mesa_bridge_review.md`, `docs/magnet_demand_review.md`, `docs/permit_surveillance_review.md` and `docs/vital_project_history_review.md`. Match concentrate and White Mesa stock to measured separation charges and grades, close qualified routes, and obtain quarterly finished-magnet demand by grade and bloc. Reconcile U.S. tariff-line items with the original customs kilograms using a verified district and vintage crosswalk. Resolve EM&T/KMP lot identity, Upton plant acceptance and Donald FID and shipments. Recover pre-freeze NRCan or comparable annual portfolio vintages, link site-level inspections and exit records with known clocks, then determine physical-stage entries, outcomes and last confirmed exposure for an inclusive cohort. Annual-report release clocks and historical byte certification remain separate gaps.
 2.Obtain engineering review and qualified semiconductor z/f observations; finish primary legal consolidation.
 3.Establish opacity obligations and blinded independent coding before estimating project associations.
 4.Fit empirical transitions/state laws only when these gates pass; continue negative-beta solver work with truthful failure labels.

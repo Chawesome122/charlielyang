@@ -56,6 +56,7 @@ def main():
         ["scripts/analyze_supplied_evidence.py"],
         ["scripts/build_mountain_pass_flows.py"],
         ["scripts/build_magnet_demand.py"],
+        ["scripts/build_magnet_tariff_trade.py"],
         ["scripts/build_permit_surveillance.py"],
         ["scripts/build_semiconductor_access.py"],
         ["scripts/build_opacity_disclosure.py"],

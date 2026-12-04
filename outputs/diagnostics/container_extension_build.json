@@ -1,6 +1,6 @@
 {
   "exit_code": 0,
-  "tag": "weaponized-research-vital-project",
+  "tag": "weaponized-research-magnet-tariff",
   "target": "research",
   "existing_proxy_forwarded": {
     "http": true,
@@ -10,5 +10,5 @@
   "platform_public_ca_used": true,
   "tls_verification_disabled": false,
   "log": "outputs/diagnostics/docker_build.log",
-  "image_id": "sha256:414a3bb4cf1b38cc9e6d20514f9d089e8c26d273e1e77520be27fae70ad0a4df"
+  "image_id": "sha256:920d10f7f4488738b62a7725f2c5e11be409b61c896c8a5d20b904448bd9833a"
 }
