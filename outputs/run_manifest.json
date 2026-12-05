@@ -21,6 +21,7 @@
     "Makefile": "e5f8964d49dbd5d59587b53ae4209cc89ae1acf1b5951109a8eb0a533aa954cc",
     "PLANS.md": "7bbeea2fbe86248aabc77f2eaf9265242addca3ed568a8e1624e28eba7656575",
     "README.md": "3b7f110b96ed260bbd7c6e8b963e45cf7d7c97783153a1c1d01465cd11a12277",
+    "RESEARCH_HANDOFF.md": "4fd80cf337606d5d86744e2b9694bd77411f12605f0ceff796d2dfb67ba42d60",
     "RESEARCH_STATUS.md": "c771dc03ba77fec3bf8e09d16f8fbae1b17aa7d5d4e8e6fc0631ee489848a395",
     "THIRD_PARTY_NOTICES.md": "c8f349db3b34c878b0f3d8c428ccc6f51cbb8ea9cf1a542fbd94987dd691a558",
     "audit/blueprint_requirements.csv": "51085e36c3adb54022a7e71cb04f1c0dd1d0c13dd8dc505bcb040fc42e163e84",
@@ -915,6 +916,7 @@
     "docs/finance_material_review.md": "089592ce6ab62b8d27712e96c9dce5b87f585a7e523912f1fd906dfbed00511f",
     "docs/forecast_methods.md": "532988d5f7ef49ba70d01bd4702dce5f639253bbf633b92adc9612692d4f2792",
     "docs/game_math.md": "b25df38f51172a17da5e5ef75b5d70ce12f1d5a292c66e0da9c3038c72588015",
+    "docs/handoffs/2026-12-05-e456d8d.md": "4fd80cf337606d5d86744e2b9694bd77411f12605f0ceff796d2dfb67ba42d60",
     "docs/independence_route_review.md": "a989f3d3c22015e39f52a4b12b37ff78beb860a5e3782ee25240d82c8a877a6f",
     "docs/industrial_evidence_review.md": "4cfbaaa93c3709b1dd6deb1255b1b4f802384016137926dc9e878b7b43bae711",
     "docs/kmp_receivers_review.md": "3db358942e818862931a7b702574420faba063d4a261e4d692c9c669ca95d244",
@@ -2083,7 +2085,7 @@
     "tests/test_white_mesa_bridge.py": "efeb9aefd478a009b7ec1e9c527f9af8fc684617a4eac264533bb591bd0daa07",
     "uv.lock": "734b00cb3137ec51e1e9109a450dff6ec83ecb59598dd13eeac7701770e2e742"
   },
-  "git_commit": "e456d8d5150927577a03824513367671980ff033",
+  "git_commit": "d68bed658010f4513380a8286f074ea30866efc9",
   "git_state_note": "git_commit records HEAD at generation time; file digests identify the exact working files, including uncommitted changes",
   "limitations": [
     "Current-host and clean-container results are not an independent second-machine replication",
