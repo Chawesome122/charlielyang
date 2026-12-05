@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/charlielyang/scripts/build_ndpr_output_replay.py", line 180, in <module>
+    main()
+  File "/workspace/charlielyang/scripts/build_ndpr_output_replay.py", line 150, in main
+    validate_literature()
+  File "/workspace/charlielyang/scripts/build_ndpr_output_replay.py", line 146, in validate_literature
+    raise ValueError("Literature-source identity or clock mismatch")
+ValueError: Literature-source identity or clock mismatch

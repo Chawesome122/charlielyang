@@ -27,6 +27,7 @@
     "src/weaponized/opacity/obligations.py": "a9107c9930678894564336b30e2b75de1a16d3f5fe55a9cd5bbaec4fc088e1b7",
     "src/weaponized/opacity/reliability.py": "234c882bd231cbbfea451e23f87700d60da8a92da2c5d7703eab07f4fa0e2bde",
     "src/weaponized/opacity/sensitivity.py": "babb869171d6ddedb69291e3fa29cea5d64f18b243da235190d0268ef6ba15a1",
+    "src/weaponized/opacity/warning.py": "4550676ea0477290d58bb43d4db0920422b2df635baccea0829c3e2d0f073f5c",
     "tests/test_opacity.py": "81b6968916a83bc22ecb2a5dcb32d3d0be205523cf22b51dad788dbd48c71e5f"
   },
   "synthetic_outputs_separate": true

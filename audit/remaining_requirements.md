@@ -2,6 +2,8 @@
 
 The project has a working implementation and an evidence-limited manuscript. These observations and checks are still needed for the full empirical paper.
 
+The strategic reassessment closes scoped deliverables without regrading the original criteria. Its conditional Dy constraint and whole-owner outages leave bloc service at [0,1]. Its two-issuer stage-output replay leaves population risk and service forecasts open. Its expressed accounting and disclosure bounds leave usable chip access, adaptation and historical opacity unidentified. Its exact continuous feedback proof applies to the zero-induced-response case. With weak signed responses, an explicit upper bound on unilateral gains decreases quadratically near zero. General exact feedback and the empirical bridge remain open. [Revised framework](../docs/revised_acceptance_framework.md) · [Supervisor handoff](../RESEARCH_HANDOFF.md) · [User actions](../ACTION_REQUIRED.md)
+
 **October 22 update:** Ten requested document copies are now available and analyzed;
 the acquisition failures recounted below are historical, not current claims that
 those ten texts remain unread. Only the Donald technical report is absent from the

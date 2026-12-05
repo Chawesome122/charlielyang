@@ -1,0 +1,7 @@
+selected_activated_phases,selected_short_warning_activations,short_warning_threshold_days_exclusive,assumed_maximum_omitted_activations,sharp_lower_share,sharp_upper_share,evidence_class,majority_robust,coverage_assumption_empirically_verified
+3,3,7,0,1.0,1.0,conditional_event_omission_bound,True,False
+3,3,7,1,0.75,1.0,conditional_event_omission_bound,True,False
+3,3,7,2,0.6,1.0,conditional_event_omission_bound,True,False
+3,3,7,3,0.5,1.0,conditional_event_omission_bound,False,False
+3,3,7,6,0.3333333333333333,1.0,conditional_event_omission_bound,False,False
+3,3,7,12,0.2,1.0,conditional_event_omission_bound,False,False

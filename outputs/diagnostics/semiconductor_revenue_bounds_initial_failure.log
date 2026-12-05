@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/charlielyang/scripts/build_semiconductor_revenue_bounds.py", line 194, in <module>
+    build()
+  File "/workspace/charlielyang/scripts/build_semiconductor_revenue_bounds.py", line 151, in build
+    raise ValueError("The existing H200 cap has a different fiscal period, denominator or unit")
+ValueError: The existing H200 cap has a different fiscal period, denominator or unit

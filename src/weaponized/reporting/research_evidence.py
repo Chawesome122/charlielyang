@@ -14,6 +14,7 @@ CLAIM_TABLES = {
     "magnet_tariff_trade": ("classification_claims",),
     "permit_surveillance": ("claims",),
     "semiconductor_access": ("claims",),
+    "semiconductor_revenue_bounds": ("claims",),
     "opacity_disclosure": ("claims",),
     "white_mesa_bridge": ("claims",),
     "independence_route": ("claims",),
@@ -35,6 +36,11 @@ DATA_TABLES = {
                            "quarter_yoy", "origin_replay"),
     "permit_surveillance": ("claims", "administrative_spells", "origin_replay", "discovery_frame"),
     "semiconductor_access": ("claims", "source_clocks", "measurement_checks", "vintage_replay"),
+    "semiconductor_revenue_bounds": ("claims", "geography_comparison", "attribution_bounds", "origin_replay"),
+    "ndpr_output_replay": ("point_scores", "distribution_scores", "interval_scores", "calendar_coverage",
+                           "origin_eligibility", "point_predictions", "distributions", "intervals"),
+    "opacity_warning": ("selected_phase_paths", "vintage_replay", "omitted_event_sensitivity",
+                        "policy_weight_sensitivity", "conditional_score_envelopes"),
     "opacity_disclosure": ("claims", "agency_annual_reporting", "source_clocks", "selected_policy_lead_times", "selected_amendments"),
     "white_mesa_bridge": ("claims", "source_clocks", "stock_sales_bridges", "origin_replay",
                           "stock_disclosure_screen", "emt_october_crosscheck"),
@@ -46,10 +52,23 @@ DATA_TABLES = {
 }
 
 
+ADDITIONAL_ANALYSIS_PATHS = {
+    "outputs/conditional/rare_earths/portfolio_material_bounds": (
+        "source_inputs.csv", "recipe_cases.csv", "mass_frontiers.csv",
+        "grade_mix_switches.csv", "inverse_service_thresholds.csv", "adaptation_frontier.csv",
+    ),
+    "outputs/scenario/leverage_reversals": (
+        "analysis.json", "zero_beta_feedback.csv", "zero_beta_trajectories.csv",
+        "zero_beta_time_path_deviations.csv", "feedback_regret_bounds.csv", "unilateral_adaptation.csv", "restriction_pulse.csv",
+        "permanent_reversal_frontier.csv",
+    ),
+}
+
+
 def research_sources(root):
     """Expose captured source locators through the release's shared registry."""
     for module in CLAIM_TABLES:
-        if module in {"project_population", "china_ree_legal"}:
+        if module in {"project_population", "china_ree_legal", "semiconductor_revenue_bounds"}:
             continue
         path = root / f"metadata/{module}_sources.json"
         for row in json.loads(path.read_text()):

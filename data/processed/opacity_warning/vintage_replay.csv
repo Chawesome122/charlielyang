@@ -1,0 +1,11 @@
+as_of_public_date,disclosed_selected_phases,reached_printed_effect,reached_printed_effect_and_suspended,future_effect_pending,suspended_before_printed_effect,shortest_pending_printed_lead_days,longest_pending_printed_lead_days,evidence_class,complete_policy_event_universe_admitted
+2025-04-03,0,0,0,0,0,,,selected_public_legal_schedule_replay,False
+2025-04-04,1,1,0,0,0,,,selected_public_legal_schedule_replay,False
+2025-10-08,1,1,0,0,0,,,selected_public_legal_schedule_replay,False
+2025-10-09,6,3,0,3,0,30,53,selected_public_legal_schedule_replay,False
+2025-11-06,6,3,0,3,0,2,25,selected_public_legal_schedule_replay,False
+2025-11-07,6,1,2,0,3,,,selected_public_legal_schedule_replay,False
+2025-11-08,6,1,2,0,3,,,selected_public_legal_schedule_replay,False
+2025-11-30,6,1,2,0,3,,,selected_public_legal_schedule_replay,False
+2025-12-01,6,1,2,0,3,,,selected_public_legal_schedule_replay,False
+2026-10-11,6,1,2,0,3,,,selected_public_legal_schedule_replay,False

@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "freeze": "2026-10-11",
+  "source_snapshots": 6,
+  "source_claims": 14,
+  "agency_annual_reports": 2,
+  "agency_wide_reported_decisions": [
+    8960,
+    10287
+  ],
+  "agency_report_days_after_period_end": [
+    27,
+    30
+  ],
+  "selected_phases": 9,
+  "selected_rare_earth_phases": 6,
+  "selected_rare_earth_same_day_phases": 3,
+  "selected_rare_earth_suspended_before_activation": 3,
+  "selected_suspension_interventions": 1,
+  "report_calendar_for_rare_earth_sector_identified": false,
+  "published_rare_earth_license_reporting_denominator_identified": false,
+  "actual_rare_earth_license_outcome_observed": false,
+  "event_search_universe_adjudicated": false,
+  "independent_blinded_coding_completed": false,
+  "empirical_indicator_cells_admitted": 0,
+  "headline_spoi_identified": false
+}

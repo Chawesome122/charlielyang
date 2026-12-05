@@ -1,0 +1,37 @@
+[
+  {
+    "source_id": "NVDA-2025-Q1",
+    "geography_basis": "billing",
+    "header": "Three Months Ended Apr 27, 2025 Apr 28, 2024",
+    "row": "China (including Hong Kong) 5,522 2,491",
+    "periods": ["FY2026Q1", "FY2025Q1"]
+  },
+  {
+    "source_id": "NVDA-2025-Q2",
+    "geography_basis": "billing",
+    "header": "Three Months Ended Six Months Ended Jul 27, 2025 Jul 28, 2024 Jul 27, 2025 Jul 28, 2024",
+    "row": "China (including Hong Kong) 2,769 3,667 8,291 6,158",
+    "periods": ["FY2026Q2", "FY2025Q2", "FY2026H1", "FY2025H1"]
+  },
+  {
+    "source_id": "NVDA-2025-Q3",
+    "geography_basis": "headquarters",
+    "header": "Three Months Ended Nine Months Ended Oct 26, 2025 Oct 27, 2024 Oct 26, 2025 Oct 27, 2024",
+    "row": "China (including Hong Kong) 2,973 8,142 16,617 17,230",
+    "periods": ["FY2026Q3", "FY2025Q3", "FY2026NINE", "FY2025NINE"]
+  },
+  {
+    "source_id": "NVDA-2026-Q1",
+    "geography_basis": "headquarters",
+    "header": "Three Months Ended Apr 26, 2026 Apr 27, 2025",
+    "row": "China (including Hong Kong) 4,550 9,659",
+    "periods": ["FY2027Q1", "FY2026Q1"]
+  },
+  {
+    "source_id": "NVDA-2026-Q2",
+    "geography_basis": "headquarters",
+    "header": "Three Months Ended Six Months Ended Jul 26, 2026 Jul 27, 2025 Jul 26, 2026 Jul 27, 2025",
+    "row": "China (including Hong Kong) 7,880 3,985 12,430 13,644",
+    "periods": ["FY2027Q2", "FY2026Q2", "FY2027H1", "FY2026H1"]
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "freeze": "2026-10-11",
+  "source_cells": 16,
+  "distinct_original_issuer_filings": 5,
+  "same_basis_accounting_checks": 3,
+  "replay_origins": 11,
+  "attribution_bound_cases": 2,
+  "displayed_revenue_increase_usd_million": "3895",
+  "residual_increase_strictly_above_usd_million": "3004.77",
+  "rounding_residual_increase_strictly_above_usd_million": "3003.765",
+  "foreign_access_score_identified": false,
+  "domestic_capability_identified": false,
+  "causal_effect_estimated": false,
+  "estimated_forecast_cells": 0
+}

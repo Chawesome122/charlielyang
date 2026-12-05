@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "information_cutoff": "2026-10-11",
+  "selected_phase_count": 6,
+  "no_notice_days_between_publication_and_printed_effect": 3,
+  "mean_announced_warning_days": 18.833333333333332,
+  "pre_effect_suspension_count": 3,
+  "scheduled_phase_days_before_suspension": 87,
+  "remaining_announced_days_at_suspension": [
+    1,
+    1,
+    24
+  ],
+  "vintage_origins": 10,
+  "omitted_event_sensitivity_rows": 6,
+  "weighting_sensitivity_rows": 16,
+  "conditional_score_envelopes": 6,
+  "source_table_sha256": {
+    "data/processed/opacity_disclosure/selected_policy_lead_times.csv": "36610768b290837be50eb76fff1a8c3b67f0c604a69940036cf87e869d8654b0",
+    "data/processed/opacity_disclosure/selected_amendments.csv": "03a1b0582a382e88836e43cc23c5ca2d254b86d247502f667e045b2ee8fc8fb5"
+  },
+  "independently_coded": false,
+  "policy_event_universe_complete": false,
+  "headline_spoi_identified": false,
+  "project_effect_estimated": false
+}

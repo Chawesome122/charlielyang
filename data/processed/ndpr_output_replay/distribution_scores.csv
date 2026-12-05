@@ -1,0 +1,17 @@
+issuer,method,calibration,n_matched_targets,mean_crps,mean_point_mass_crps
+Lynas,equal_weight,own_issuer,5,437.407715660,412.056512007
+Lynas,equal_weight,paired_calendar,5,292.229416741,412.056512007
+Lynas,history_mean,own_issuer,5,375.127809059,371.009751360
+Lynas,history_mean,paired_calendar,5,418.117991674,371.009751360
+Lynas,last_published,own_issuer,5,543.998719731,483.600000000
+Lynas,last_published,paired_calendar,5,385.451809535,483.600000000
+Lynas,linear_trend,own_issuer,5,413.658991368,384.359784660
+Lynas,linear_trend,paired_calendar,5,316.626571695,384.359784660
+MP,equal_weight,own_issuer,5,46.968255190,184.317445887
+MP,equal_weight,paired_calendar,5,58.533247738,184.317445887
+MP,history_mean,own_issuer,5,57.207552128,426.818571429
+MP,history_mean,paired_calendar,5,103.342961186,426.818571429
+MP,last_published,own_issuer,5,49.606499196,156.200000000
+MP,last_published,paired_calendar,5,64.720307735,156.200000000
+MP,linear_trend,own_issuer,5,44.100098435,45.666233766
+MP,linear_trend,paired_calendar,5,38.345987464,45.666233766

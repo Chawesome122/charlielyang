@@ -1,6 +1,6 @@
 {
   "freeze": "2026-10-11",
-  "tests": 551,
+  "tests": 587,
   "test_failures": 0,
   "rare_earth_versioned_observations": 87,
   "rare_earth_latest_observations": 53,
@@ -24,7 +24,7 @@
   "engineering_conditional_constraints": 4,
   "selected_legal_provisions": 41,
   "structured_legal_bounds": 24,
-  "original_quote_checks": 3319,
+  "original_quote_checks": 3335,
   "rejected_auxiliary_date_candidates": 18,
   "white_mesa_claims": 49,
   "white_mesa_stock_checks": 20,
@@ -40,7 +40,7 @@
   "smic_operating_source_clocks": 4,
   "smic_operating_identity_checks": 8,
   "smic_definition_wording_changes": 2,
-  "original_quote_tables": 48,
+  "original_quote_tables": 49,
   "original_quote_sources": 189,
   "documentary_coverage": {
     "public_clock_eligible": 39,
@@ -377,6 +377,22 @@
       "domestic_capability_identified": false,
       "causal_comparison_identified": false
     },
+    "semiconductor_revenue_bounds": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "source_cells": 16,
+      "distinct_original_issuer_filings": 5,
+      "same_basis_accounting_checks": 3,
+      "replay_origins": 11,
+      "attribution_bound_cases": 2,
+      "displayed_revenue_increase_usd_million": "3895",
+      "residual_increase_strictly_above_usd_million": "3004.77",
+      "rounding_residual_increase_strictly_above_usd_million": "3003.765",
+      "foreign_access_score_identified": false,
+      "domestic_capability_identified": false,
+      "causal_effect_estimated": false,
+      "estimated_forecast_cells": 0
+    },
     "opacity_disclosure": {
       "passed": true,
       "freeze": "2026-10-11",
@@ -519,6 +535,110 @@
       "physical_first_exit_spells_admitted": 0,
       "future_reuse_of_site_identified": false,
       "competing_risk_fit_admitted": false
+    }
+  },
+  "strategic_reassessment": {
+    "portfolio_material_bounds": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "aligned_quarters": 4,
+      "original_numeric_cells_checked": 12,
+      "grade_recipe_cases": 4,
+      "lp_verifications": 336,
+      "threshold_comparisons": 448,
+      "adaptation_cut_comparisons": 288,
+      "max_lp_ceiling_error_tonnes": 1.8189894035458565e-12,
+      "maximum_lp_dual_gap": 1.1102230246251565e-16,
+      "maximum_lp_mass_balance_error_tonnes": 1.8189894035458565e-12,
+      "empirical_bloc_service_identified": false,
+      "empirical_N_minus_one_service_identified": false,
+      "empirical_forecast_cells_admitted": 0,
+      "mass_ceiling_scope": "conditional_named_two_owner_portfolio_only",
+      "empirical_bloc_endpoint_information": [
+        0,
+        1
+      ],
+      "empirical_bloc_n_minus_one_endpoint_information": [
+        0,
+        1
+      ]
+    },
+    "ndpr_output_replay": {
+      "passed": true,
+      "information_cutoff": "2026-10-11",
+      "evidence_class": "empirical_descriptive_issuer_output_replay",
+      "shared_calendar_targets": 7,
+      "forecast_issuers": 2,
+      "point_predictions": 56,
+      "scored_probability_rows": 80,
+      "scored_distribution_target_quarters": 5,
+      "finite_80_intervals": 32,
+      "finite_95_intervals": 0,
+      "first_exit_spells_admitted": 0,
+      "distribution_free_coverage_claimed": false,
+      "empirical_service_forecasts": false,
+      "pooled_value_definition": "last-released-scale signed errors from complete common quarter blocks",
+      "paired_interval_definition": "rank on maximum absolute scaled error of the two issuers in each complete quarter block"
+    },
+    "semiconductor_revenue_bounds": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "source_cells": 16,
+      "distinct_original_issuer_filings": 5,
+      "same_basis_accounting_checks": 3,
+      "replay_origins": 11,
+      "attribution_bound_cases": 2,
+      "displayed_revenue_increase_usd_million": "3895",
+      "residual_increase_strictly_above_usd_million": "3004.77",
+      "rounding_residual_increase_strictly_above_usd_million": "3003.765",
+      "foreign_access_score_identified": false,
+      "domestic_capability_identified": false,
+      "causal_effect_estimated": false,
+      "estimated_forecast_cells": 0
+    },
+    "opacity_warning": {
+      "passed": true,
+      "information_cutoff": "2026-10-11",
+      "selected_phase_count": 6,
+      "no_notice_days_between_publication_and_printed_effect": 3,
+      "mean_announced_warning_days": 18.833333333333332,
+      "pre_effect_suspension_count": 3,
+      "scheduled_phase_days_before_suspension": 87,
+      "remaining_announced_days_at_suspension": [
+        1,
+        1,
+        24
+      ],
+      "vintage_origins": 10,
+      "omitted_event_sensitivity_rows": 6,
+      "weighting_sensitivity_rows": 16,
+      "conditional_score_envelopes": 6,
+      "source_table_sha256": {
+        "data/processed/opacity_disclosure/selected_policy_lead_times.csv": "36610768b290837be50eb76fff1a8c3b67f0c604a69940036cf87e869d8654b0",
+        "data/processed/opacity_disclosure/selected_amendments.csv": "03a1b0582a382e88836e43cc23c5ca2d254b86d247502f667e045b2ee8fc8fb5"
+      },
+      "independently_coded": false,
+      "policy_event_universe_complete": false,
+      "headline_spoi_identified": false,
+      "project_effect_estimated": false
+    },
+    "leverage_reversals": {
+      "passed": true,
+      "classification": "hypothetical_scenario_not_empirical_calibration",
+      "zero_beta_exact_feedback_scenarios": 3,
+      "constant_path_counterexamples": 2,
+      "unilateral_adaptation_comparisons": 12,
+      "fixed_opponent_pulse_checks": 36,
+      "limiting_leverage_checks": 6,
+      "max_constant_deviation_gain_crosscheck_error": 1.5856760349208798e-13,
+      "signed_uniform_feedback_regret_certificates": 26,
+      "feedback_regret_deviation_paths_checked": 156,
+      "uniform_near_zero_regret_bound_order": "quadratic_in_own_targeted_induced_adaptation",
+      "numerical_ode_interval_certified": false,
+      "exact_zero_beta_feedback_verified_analytically": true,
+      "unrestricted_feedback_uniqueness_claimed": false,
+      "exact_nonzero_beta_equilibrium_certified": false,
+      "empirically_calibrated": false
     }
   }
 }

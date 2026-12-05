@@ -59,10 +59,14 @@ def main():
         ["scripts/build_magnet_tariff_trade.py"],
         ["scripts/build_permit_surveillance.py"],
         ["scripts/build_semiconductor_access.py"],
+        ["scripts/build_semiconductor_revenue_bounds.py"],
         ["scripts/build_opacity_disclosure.py"],
+        ["scripts/build_opacity_warning.py"],
         ["scripts/build_white_mesa_bridge.py"],
         ["scripts/build_independence_route.py"],
         ["scripts/build_mp_separation_ramp.py"],
+        ["scripts/build_portfolio_material_bounds.py"],
+        ["scripts/build_ndpr_output_replay.py"],
         ["scripts/evaluate_supplied_guidance.py"],
         ["scripts/discover_legal.py"], ["scripts/review_legal_discovery.py"], ["scripts/build_legal_provisions.py"],
         ["scripts/build_entity_schedules.py"], ["scripts/analyze_entity_schedules.py"],
@@ -72,6 +76,7 @@ def main():
         ["scripts/run_empirical_baselines.py"],
         ["scripts/run_lynas_baselines.py"], ["scripts/analyze_mp_measurement.py"],
         ["scripts/run_constant_controls.py"],
+        ["scripts/run_leverage_reversals.py"],
     ]
     if args.full:
         commands += [

@@ -1,0 +1,11 @@
+[
+  {
+    "source_id": "R-NDPR-CONFORMAL",
+    "source_url": "https://api.crossref.org/works/10.1214/23-AOS2276",
+    "archive_path": "data/raw/ndpr_output_replay/e18a686958c465691247be888aa59fb805677af8d4f487593a45b8d6fd67c180.json",
+    "sha256": "e18a686958c465691247be888aa59fb805677af8d4f487593a45b8d6fd67c180",
+    "info_public_date": "2023-04-01",
+    "retrieved_utc": "2026-12-05T12:55:02Z",
+    "evidence_scope": "Crossref publisher-deposited metadata and abstract, no original PDF claim"
+  }
+]

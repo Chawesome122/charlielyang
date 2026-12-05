@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "classification": "hypothetical_scenario_not_empirical_calibration",
+  "zero_beta_exact_feedback_scenarios": 3,
+  "constant_path_counterexamples": 2,
+  "unilateral_adaptation_comparisons": 12,
+  "fixed_opponent_pulse_checks": 36,
+  "limiting_leverage_checks": 6,
+  "max_constant_deviation_gain_crosscheck_error": 1.5856760349208798e-13,
+  "signed_uniform_feedback_regret_certificates": 26,
+  "feedback_regret_deviation_paths_checked": 156,
+  "uniform_near_zero_regret_bound_order": "quadratic_in_own_targeted_induced_adaptation",
+  "numerical_ode_interval_certified": false,
+  "exact_zero_beta_feedback_verified_analytically": true,
+  "unrestricted_feedback_uniqueness_claimed": false,
+  "exact_nonzero_beta_equilibrium_certified": false,
+  "empirically_calibrated": false
+}

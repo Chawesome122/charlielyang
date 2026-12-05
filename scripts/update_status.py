@@ -88,7 +88,7 @@ def main():
            "Frozen bloc/grade demand weights, all-input origin, current ownership, measured route throughput/rights, inventories and recipes/recoveries remain missing.", expected_requirement="Freeze consuming bloc, ownership/control and material origin separately")
     update("C29","PARTIAL","src/weaponized/game/dynamic_deviation_audit.py;outputs/scenario/dynamic_deviation_audit;outputs/scenario/safeguarded_analysis;docs/dynamic_deviation_audit_review.md;docs/safeguarded_game_review.md",
            f"{summary['dynamic_deviation_audits']} fixed-opponent discounted MDP audits independently recomputed. Exact residual/discount comparison derived; ordinary floating-point bounds show small regret for positive17/21 and profitable feedback deviations for two failed negative17 archives. Separately registered accelerated search: {summary['safeguarded_attempts']} attempts, {summary['safeguarded_coarse_candidates']} coarse candidates and {summary['safeguarded_not_solved']} fine failures; original criteria unchanged.",
-           "No interval-arithmetic certificate, continuous MPE, empirical calibration or nonexistence theorem; fine-grid action failures and off-grid residuals remain.", expected_requirement="HJB residuals and full continuous-control unilateral diagnostics")
+           "Exact zero-induced-response feedback has a separate analytical proof. General nonzero-response existence, fine-grid action failures, off-grid residuals and empirical calibration remain unresolved.", expected_requirement="HJB residuals and full continuous-control unilateral diagnostics")
     supplied_note=(f" Supplied-copy continuation: {summary['supplied_sources']} identity/clock-checked PDFs, "
                    f"{summary['supplied_claims']} documentary claims and {summary['supplied_smic_cells']} SMIC cells; "
                    "MP Q1 2026 convention adoption explicitly dated, Upton formal demonstration versus end-to-end target separated, "
@@ -186,6 +186,39 @@ def main():
                 audit.loc[idx, "executed_evidence"] = previous + label + " " + description
             previous_paths = str(audit.loc[idx, "evidence_paths"]).split(";")
             audit.loc[idx, "evidence_paths"] = ";".join(dict.fromkeys(previous_paths + paths))
+    reassessment = summary["strategic_reassessment"]
+    new_results = [
+        (["14-04", "14-05", "14-06", "C01", "C02", "C03", "C34"],
+         "docs/portfolio_material_bounds.md", "outputs/conditional/rare_earths/portfolio_material_bounds",
+         "Named portfolio, two independent owners, conditional grade-mix and recipe-change cuts. "
+         "Both empirical bloc-service identification regions remain [0,1]."),
+        (["14-08", "14-21", "14-O3", "C10", "C34"],
+         "docs/ndpr_output_replay_review.md", "data/processed/ndpr_output_replay",
+         "Two issuers share seven calendar output targets and five empirical out-of-sample distribution targets. "
+         "There are zero finite 95 percent rank intervals, eligible first-exit spells or empirical service forecasts."),
+        (["14-10", "14-21", "C16", "C18"],
+         "docs/semiconductor_revenue_bounds_review.md", "data/processed/semiconductor_revenue_bounds",
+         "Direct-customer location recast is release-masked. More than USD 3004.77 million of the displayed "
+         "geographic rebound is outside the named H200 programme on the reported accounting scale."),
+        (["14-12", "C20", "C23"],
+         "docs/opacity_warning_review.md", "data/processed/opacity_warning",
+         "Selected publications yield 87 scheduled but inactive phase-days plus omitted-event and "
+         "weighting sensitivity. No headline index or independent coding is inferred."),
+        (["14-16", "14-17", "14-O4", "C29", "C31", "C32", "C33", "C34"],
+         "docs/leverage_reversals_review.md", "outputs/scenario/leverage_reversals",
+         "Exact stable continuous feedback equilibrium at zero induced response under contraction. "
+         "Uniform analytical unilateral regret is quadratic for weak nonzero signed response. "
+         "Hypothetical time-path deviations, signed-response comparisons and reversal cases executed. "
+         "General nonzero-response existence, unrestricted uniqueness and empirical calibration remain open."),
+    ]
+    for ids, document, result_path, description in new_results:
+        for key in ids:
+            index = audit.index[audit.requirement_id.eq(key)][0]
+            label = f" Strategic reassessment ({document}):"
+            before = str(audit.loc[index, "executed_evidence"]).split(label)[0]
+            audit.loc[index, "executed_evidence"] = before + label + " " + description
+            paths = str(audit.loc[index, "evidence_paths"]).split(";")
+            audit.loc[index, "evidence_paths"] = ";".join(dict.fromkeys(paths + [document, result_path]))
     audit.to_csv(ROOT/"audit/blueprint_requirements.csv",index=False)
     counts=audit.status.value_counts().to_dict()
     text=f"""# Research status — resumable execution ledger
@@ -193,6 +226,13 @@ def main():
 Information freeze: **2026-10-11**. Research execution date: {execution_date} (UTC). Methodological attachment:49pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
 
 ## Implemented and executed
+
+- The strategic reassessment proves and checks an exact stable pure feedback MPE at zero induced adaptation. It bounds any unilateral improvement in discounted payoff from the same stage-feedback policy quadratically in small signed targeted adaptation, then executes signed strategic and gross-leverage reversal comparisons. Exact equilibrium existence at nonzero adaptation remains open. See `docs/leverage_reversals_review.md`.
+- Four aligned reported quarters support a conditional material envelope with whole-owner outages. Dysprosium binds at low high-grade shares in the optimistic named portfolio. Bloc China-free and N-1 service remain unidentified over [0,1]. See `docs/portfolio_material_bounds.md`.
+- Two separate issuer output series have **{reassessment['ndpr_output_replay']['shared_calendar_targets']}** common point targets and **{reassessment['ndpr_output_replay']['scored_distribution_target_quarters']}** distribution targets. No finite 95% interval was supported by the source-vintage sample. See `docs/ndpr_output_replay_review.md`.
+- On the headquarters basis, more than USD 3.00477 billion of NVIDIA's displayed China/Hong Kong rebound lies outside the named H200 programme. This is an accounting restriction. Usable access, domestic capability and causal effects remain open. See `docs/semiconductor_revenue_bounds_review.md`.
+- The bounded opacity replay measures **{reassessment['opacity_warning']['scheduled_phase_days_before_suspension']}** scheduled but inactive phase-days. The selected phase results and coverage sensitivity leave the historical headline index unmeasured. See `docs/opacity_warning_review.md`.
+- The independent original and revised completion criteria are linked in `docs/revised_acceptance_framework.md`, `audit/research_feasibility.csv`, `RESEARCH_HANDOFF.md` and `ACTION_REQUIRED.md`.
 
 - UN Comtrade national tariff-line sources now supply **{evidence['magnet_tariff_trade']['count_rollup_months']} months** and **{evidence['magnet_tariff_trade']['complete_count_quarters']} quarters** of aggregate U.S. reported sintered NdFeB import item counts. The release mask preserves the newest available dataset clock and the data description uses a pre-freeze Commerce original. Counts, nominal value and observed weight fields retain separate meanings. See `docs/magnet_tariff_trade_review.md`.
 
@@ -303,7 +343,7 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 
 ## Unresolved scientific requirements
 
-**No empirical China-free magnet-service series or2028/2031/2035probabilities; no population completion hazards; no causal semiconductor substitution effect; no coverage-valid historical SPOI; no identified national utility coefficients; no continuous pure-feedback equilibrium certificate.**
+**No empirical China-free magnet-service series or2028/2031/2035probabilities; no population completion hazards; no causal semiconductor substitution effect; no coverage-valid historical SPOI; no identified national utility coefficients; general nonzero-response continuous feedback existence and unrestricted feedback uniqueness remain open.**
 
 Full requirements:`audit/remaining_requirements.md`. The85-row acceptance ledger currently records:{counts}. A VERIFIED mathematical item is not empirical validation. The manuscript is **not publication-ready**.
 
@@ -313,7 +353,7 @@ No action is required simply to prompt another continuation. All eleven requeste
 
 ## Exact next milestone
 
-1. Read `docs/mountain_pass_flows_review.md`, `docs/white_mesa_bridge_review.md`, `docs/magnet_demand_review.md`, `docs/permit_surveillance_review.md` and `docs/vital_project_history_review.md`. Match concentrate and White Mesa stock to measured separation charges and grades, close qualified routes, and obtain quarterly finished-magnet demand by grade and bloc. Reconcile U.S. tariff-line items with the original customs kilograms using a verified district and vintage crosswalk. Resolve EM&T/KMP lot identity, Upton plant acceptance and Donald FID and shipments. Recover pre-freeze NRCan or comparable annual portfolio vintages, link site-level inspections and exit records with known clocks, then determine physical-stage entries, outcomes and last confirmed exposure for an inclusive cohort. Annual-report release clocks and historical byte certification remain separate gaps.
+1. Compare optimal unilateral gains with the quadratic feedback-regret certificate and test whether a first-order policy correction extends useful bounds to larger signed responses. See `docs/leverage_reversals_review.md` and the ranked priorities in `RESEARCH_HANDOFF.md`. For the physical gate, read `docs/mountain_pass_flows_review.md`, `docs/white_mesa_bridge_review.md`, `docs/magnet_demand_review.md`, `docs/permit_surveillance_review.md` and `docs/vital_project_history_review.md`. Match concentrate and White Mesa stock to measured separation charges and grades, close qualified routes, and obtain quarterly finished-magnet demand by grade and bloc. Reconcile U.S. tariff-line items with the original customs kilograms using a verified district and vintage crosswalk. Resolve EM&T/KMP lot identity, Upton plant acceptance and Donald FID and shipments. Recover pre-freeze NRCan or comparable annual portfolio vintages, link site-level inspections and exit records with known clocks, then determine physical-stage entries, outcomes and last confirmed exposure for an inclusive cohort. Annual-report release clocks and historical byte certification remain separate gaps.
 2.Obtain engineering review and qualified semiconductor z/f observations; finish primary legal consolidation.
 3.Establish opacity obligations and blinded independent coding before estimating project associations.
 4.Fit empirical transitions/state laws only when these gates pass; continue negative-beta solver work with truthful failure labels.

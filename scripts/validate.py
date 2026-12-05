@@ -156,6 +156,10 @@ def main():
             failures.append(f"Finance/material claim schema:{row['claim_id']}:{error}")
     for diagnostic, count_fields in [
         ("original_quote_validation.json", ["checks"]),
+        ("semiconductor_revenue_bounds_validation.json", ["source_cells", "same_basis_accounting_checks", "attribution_bound_cases"]),
+        ("ndpr_output_replay_validation.json", ["point_predictions", "scored_probability_rows"]),
+        ("opacity_warning_validation.json", ["vintage_origins", "weighting_sensitivity_rows", "omitted_event_sensitivity_rows"]),
+        ("portfolio_material_bounds_validation.json", ["original_numeric_cells_checked", "lp_verifications", "threshold_comparisons"]),
         ("operating_origin_extension_validation.json", ["source_claims","equity_closure_checks","procurement_comparative_groups","publication_origins","route_admission_cases"]),
         ("veu_extension_validation.json", ["primary_quote_checks","rule_clock_checks","link_checks","origin_phase_checks"]),
         ("source_request_readiness.json", ["immutable_submission_pointer_checks"]),
@@ -236,6 +240,10 @@ def main():
                                 "causal_effect_identified", "empirical_service_identified", "historical_snapshot_checksums_certified"),
         "permit_surveillance": ("eligible_physical_first_exit_spells", "physical_project_hazard_estimated", "silence_as_censoring_used"),
         "semiconductor_access": ("buyer_deployment_identified", "usable_foreign_access_score_identified", "causal_comparison_identified"),
+        "semiconductor_revenue_bounds": ("foreign_access_score_identified", "domestic_capability_identified", "causal_effect_estimated", "estimated_forecast_cells"),
+        "ndpr_output_replay": ("first_exit_spells_admitted", "distribution_free_coverage_claimed", "empirical_service_forecasts"),
+        "opacity_warning": ("independently_coded", "policy_event_universe_complete", "headline_spoi_identified", "project_effect_estimated"),
+        "portfolio_material_bounds": ("empirical_bloc_service_identified", "empirical_N_minus_one_service_identified", "empirical_forecast_cells_admitted"),
         "opacity_disclosure": ("empirical_indicator_cells_admitted", "independent_blinded_coding_completed", "headline_spoi_identified"),
         "white_mesa_bridge": ("q4_reported_quantity_arithmetic_is_physical_flow", "measured_opening_stock_at_freeze_admitted", "empirical_service_identified"),
         "independence_route": ("named_finished_receiver_lot_matched", "observed_commercial_finished_magnet_tonnes", "grade_demand_matched", "empirical_service_identified"),
@@ -245,6 +253,16 @@ def main():
         result = json.loads((ROOT / f"outputs/diagnostics/{module}_validation.json").read_text())
         if any(result[key] for key in unidentified):
             failures.append(f"Evidence promoted beyond its verified scope: {module}")
+    strategic = json.loads((ROOT / "outputs/scenario/leverage_reversals/analysis.json").read_text())
+    if (not strategic["passed"] or not strategic["exact_zero_beta_feedback_verified_analytically"]
+            or any(strategic[name] for name in ("unrestricted_feedback_uniqueness_claimed",
+                                                "exact_nonzero_beta_equilibrium_certified", "empirically_calibrated"))):
+        failures.append("Exact zero-response equilibrium or other strategic results exceeded their scope")
+    checks += sum(strategic[name] for name in (
+        "zero_beta_exact_feedback_scenarios", "unilateral_adaptation_comparisons",
+        "fixed_opponent_pulse_checks", "limiting_leverage_checks",
+        "signed_uniform_feedback_regret_certificates", "feedback_regret_deviation_paths_checked",
+    ))
     donald=json.loads((ROOT/'outputs/diagnostics/donald_validation.json').read_text())
     if any(donald[k] for k in ['actual_FID_date_identified','first_exit_risk_spell_identified','empirical_inventory_identified','operating_recovery_estimated','empirical_service_identified','forecast_probabilities_produced','source_bytes_at_freeze_certified','independent_engineering_review']):
         failures.append('Donald conditional design/target evidence promoted to unidentified empirical claim')

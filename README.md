@@ -2,7 +2,9 @@
 
 Executed research software and an evidence-limited manuscript on U.S.-led semiconductor controls, Chinese rare-earth restrictions, and induced adaptation. **Information freeze: 2026-10-11.** The scientific authority is the supplied 49-page [master blueprint](references/master_blueprint.pdf). Its complete reading aid is [master_blueprint.txt](references/master_blueprint.txt).
 
-This repository contains actual primary-source archives, extracted observations, tested mathematical modules, executed scenario results, and explicit failed checks. **It does not contain a calibrated forecast of China-free magnet service, a causal estimate of technological substitution, a valid headline historical SPOI, or a certified continuous-state Markov-perfect equilibrium.** Read [RESEARCH_STATUS.md](RESEARCH_STATUS.md) and [the requirement audit](audit/blueprint_requirements.csv) before interpreting outputs.
+This repository contains actual primary-source archives, extracted observations, tested mathematical modules, executed scenario results, and explicit failed checks. The exact continuous-state feedback proof applies at zero induced adaptation under contraction. A separate uniform unilateral gain bound is quadratic for weak signed responses. Exact nonzero-response feedback existence, calibrated national service forecasts, causal semiconductor substitution, and a coverage-valid historical opacity index remain open. Read [RESEARCH_STATUS.md](RESEARCH_STATUS.md) and [the requirement audit](audit/blueprint_requirements.csv) before interpreting outputs.
+
+The strategic reassessment links new conditional rare-earth frontiers, a two-issuer output replay, a semiconductor accounting bound, selected disclosure timing, and exact zero-response feedback with a signed local regret bound in the unchanged game. Read the [supervisor handoff](RESEARCH_HANDOFF.md), [revised acceptance framework](docs/revised_acceptance_framework.md), and [user actions](ACTION_REQUIRED.md).
 
 The October 22–23 continuation admits all eleven supplied document copies and executes
 quarterly, engineering-basis and legal-PDF checks. It resolves MP's latest KPI
@@ -176,7 +178,7 @@ The Vital Metals case adds contemporaneous evidence on a processing-plant pause 
 
 The U.S. sintered NdFeB tariff-line module archives UN Comtrade data and release metadata, compares reported item and value shares, and audits missing mass. See [the source and scope review](docs/magnet_tariff_trade_review.md).
 
-After copying the paired host/container evidence to the standard diagnostic paths, run `uv run python scripts/verify_release.py --container-name weaponized-magnet-tariff-check` to audit code, tests, data digests, original sources, normalized manuscript agreement and disconnected container identity. Independent second-machine replication remains open.
+After copying the paired host/container evidence to the standard diagnostic paths, run `uv run python scripts/verify_release.py --container-name weaponized-strategic-reassessment-final` to audit code, tests, data digests, original sources, normalized manuscript agreement and disconnected container identity. Independent second-machine replication remains open.
 
 The semiconductor operating-scale extension is documented in [the SMIC review](docs/smic_operations_review.md). [Versioned operating data](data/processed/smic_operations/observations.csv), source definitions and release clocks preserve measured reporting units. Nominal revenue decompositions and figures in `outputs/empirical/semiconductors/` do not assign target-capability or access scores.
 

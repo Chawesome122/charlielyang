@@ -1,0 +1,7 @@
+public_issue_date,weighting,conditional_o4,other_unknown_indicator_values,minimum_complete_score_if_all_indicators_definable,maximum_complete_score_if_all_indicators_definable,evidence_class,headline_score_admitted
+2025-04-04,blueprint_full_ten_item_weights,4,9,11.666666666666666,100.0,conditional_complete_score_bound,False
+2025-04-04,equal_pillars,4,9,11.11111111111111,100.0,conditional_complete_score_bound,False
+2025-04-04,equal_indicators,4,9,10.0,100.0,conditional_complete_score_bound,False
+2025-10-09,blueprint_full_ten_item_weights,4,9,11.666666666666666,100.0,conditional_complete_score_bound,False
+2025-10-09,equal_pillars,4,9,11.11111111111111,100.0,conditional_complete_score_bound,False
+2025-10-09,equal_indicators,4,9,10.0,100.0,conditional_complete_score_bound,False

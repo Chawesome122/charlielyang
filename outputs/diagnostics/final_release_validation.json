@@ -23,33 +23,33 @@
     "manuscript_builds_converged": true,
     "source_and_document_whitespace": true
   },
-  "execution_timestamp": "2026-12-04T14:02:57.136956+00:00",
+  "execution_timestamp": "2026-12-05T19:29:13.976788+00:00",
   "freeze": "2026-10-11",
   "tests": {
-    "tests": 551,
+    "tests": 587,
     "failures": 0,
     "errors": 0,
     "skipped": 0
   },
-  "provenance_checks": 14326,
-  "compared_artifacts": 259,
-  "code_and_configuration_files_compared": 276,
+  "provenance_checks": 15566,
+  "compared_artifacts": 294,
+  "code_and_configuration_files_compared": 293,
   "test_files_included": true,
   "code_mismatches": [],
   "artifact_mismatches": [],
   "core_mismatches": [],
-  "manuscript_pages": 68,
-  "container_manuscript_pages": 68,
+  "manuscript_pages": 74,
+  "container_manuscript_pages": 74,
   "manuscript_extracted_text_identical": true,
   "host_container_manuscript_bytes_identical": false,
   "manuscript_pdf_byte_identity_required": false,
-  "container_seconds": 519.3809054010053,
+  "container_seconds": 591.8766805339983,
   "independent_machine": false,
   "large_hjb_recomputed": false,
   "original_at_vintage_source_bytes_independently_certified": false,
   "publication_ready": false,
   "remaining_requirements": "audit/remaining_requirements.md",
-  "original_quote_checks": 3319,
+  "original_quote_checks": 3335,
   "mp_native_cell_versions": 174,
   "mp_definition_claims": 19,
   "mp_baseline_origin_metric_pairs": 9,
@@ -344,6 +344,22 @@
       "domestic_capability_identified": false,
       "causal_comparison_identified": false
     },
+    "semiconductor_revenue_bounds": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "source_cells": 16,
+      "distinct_original_issuer_filings": 5,
+      "same_basis_accounting_checks": 3,
+      "replay_origins": 11,
+      "attribution_bound_cases": 2,
+      "displayed_revenue_increase_usd_million": "3895",
+      "residual_increase_strictly_above_usd_million": "3004.77",
+      "rounding_residual_increase_strictly_above_usd_million": "3003.765",
+      "foreign_access_score_identified": false,
+      "domestic_capability_identified": false,
+      "causal_effect_estimated": false,
+      "estimated_forecast_cells": 0
+    },
     "opacity_disclosure": {
       "passed": true,
       "freeze": "2026-10-11",
@@ -488,11 +504,18 @@
       "competing_risk_fit_admitted": false
     }
   },
+  "strategic_reassessment_modules": [
+    "leverage_reversals",
+    "ndpr_output_replay",
+    "opacity_warning",
+    "portfolio_material_bounds",
+    "semiconductor_revenue_bounds"
+  ],
   "claim_manifest_comparison": {
     "passed": true,
-    "claims": 70,
-    "distinct_evidence_files": 70,
-    "per_environment_exact_SHA256_checks": 140,
+    "claims": 84,
+    "distinct_evidence_files": 84,
+    "per_environment_exact_SHA256_checks": 168,
     "raw_claim_manifests_identical": false,
     "scientific_claims_exactly_identical": true,
     "numerical_acceptance_tolerances_changed": false,
@@ -506,17 +529,17 @@
           "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
           "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
         ],
-        "before_sha256": "89da9df263a9f1a787ac54dab8192ff1d7499ad63f847af9dfcb25dfe269f395",
-        "after_sha256": "73719d5792b0c74c4287671ee8a6609b7879ce48a78afdf8f2edbdc207dbbf87",
+        "before_sha256": "19d6ffdd8190bc01e891e830894ecfbe281c8f93c0ce2c5d66ca6fcd7f291176",
+        "after_sha256": "1070462d9214227b38a335a4b04cf246fb85179703e380dc4cd4adc98485b9b1",
         "scientific_fields_exactly_identical": true
       }
     ]
   },
   "host_container_claim_comparison": {
     "passed": true,
-    "claims": 70,
-    "distinct_evidence_files": 70,
-    "per_environment_exact_SHA256_checks": 140,
+    "claims": 84,
+    "distinct_evidence_files": 84,
+    "per_environment_exact_SHA256_checks": 168,
     "raw_claim_manifests_identical": false,
     "scientific_claims_exactly_identical": true,
     "numerical_acceptance_tolerances_changed": false,
@@ -530,8 +553,8 @@
           "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
           "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
         ],
-        "before_sha256": "89da9df263a9f1a787ac54dab8192ff1d7499ad63f847af9dfcb25dfe269f395",
-        "after_sha256": "73719d5792b0c74c4287671ee8a6609b7879ce48a78afdf8f2edbdc207dbbf87",
+        "before_sha256": "aac5fe4d9a849e2706609057833bc3c53bd11f6e58188cecf8dbcac5981fc45f",
+        "after_sha256": "1070462d9214227b38a335a4b04cf246fb85179703e380dc4cd4adc98485b9b1",
         "scientific_fields_exactly_identical": true
       }
     ]

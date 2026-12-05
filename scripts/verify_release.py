@@ -123,6 +123,7 @@ def main():
     result["rare_earth_followup"] = summary["rare_earth_followup"]
     result["kmp_shipments"] = summary["kmp_shipments"]
     result["new_primary_evidence"] = summary["new_primary_evidence"]
+    result["strategic_reassessment_modules"] = extension.get("strategic_reassessment_modules", [])
     result['claim_manifest_comparison']=extension['claim_manifest_comparison']
     result['host_container_claim_comparison']=cross_claims
     result['donald_review_repair_outputs_compared']=len(review_paths)

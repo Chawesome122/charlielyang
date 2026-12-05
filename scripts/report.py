@@ -278,6 +278,10 @@ def summary_and_tables():
     result["new_primary_evidence"] = {
         module: read(f"outputs/diagnostics/{module}_validation.json") for module in CLAIM_TABLES
     }
+    result["strategic_reassessment"] = {
+        module: read(f"outputs/diagnostics/{module}_validation.json")
+        for module in ("portfolio_material_bounds", "ndpr_output_replay", "semiconductor_revenue_bounds", "opacity_warning")
+    } | {"leverage_reversals": read("outputs/scenario/leverage_reversals/analysis.json")}
     (ROOT/"outputs/research_summary.json").write_text(json.dumps(result,indent=2))
     macros={"TestCount":test_count,"RareObs":rare["versioned_observations"],"LynasObs":len(lynas),"ProjectCount":projects.project_id.nunique(),"ActivityCount":projects.activity_id.nunique(),"LegalRows":semiconductor["verified_legal_event_rows"],"FinancialRows":len(financial),"GameCandidates":game["claimed_candidate_count"],"GameFailures":game["not_solved_count"],"BenchmarkRoot":f"{benchmark['policy']:.10f}"}
     tariff = result["new_primary_evidence"]["magnet_tariff_trade"]
@@ -465,6 +469,36 @@ def summary_and_tables():
              classification="issuer_reported_physical_and_corporate_events", evidence="data/processed/vital_project_history/claims.csv"),
         dict(claim="Five case timing comparisons use bounded physical event dates and distinguish a corporate filing and a disclosure gap. None is entered in the population likelihood.",
              classification="descriptive_project_calendar_bounds", evidence="data/processed/vital_project_history/case_duration_bounds.csv"),
+    ])
+    claims.extend([
+        dict(claim="The named portfolio's conditional conservation frontier switches from NdPr to Dy at low positive mass shares of the legacy SH recipe.",
+             classification="conditional_physical_portfolio_ceiling", evidence="outputs/conditional/rare_earths/portfolio_material_bounds/grade_mix_switches.csv"),
+        dict(claim="Removing a whole named owner changes the physical constraint only when it removes the binding input or enough of another input. These conditional thresholds leave bloc service unestimated.",
+             classification="conditional_owner_outage_requirement", evidence="outputs/conditional/rare_earths/portfolio_material_bounds/inverse_service_thresholds.csv"),
+        dict(claim="Two issuer output series share seven calendar targets and separately preserve their native reported products. Distribution scoring uses five target quarters with prior public residuals.",
+             classification="empirical_vintage_safe_stage_output_forecast", evidence="data/processed/ndpr_output_replay/distribution_scores.csv"),
+        dict(claim="Available prequential rank scores never yield a finite nominal 95 percent interval. Pooling has a measurable interval-width cost.",
+             classification="empirical_forecast_uncertainty_diagnostic", evidence="data/processed/ndpr_output_replay/interval_scores.csv"),
+        dict(claim="Changing the location basis changes NVIDIA's measured quarterly decline and the headquarters comparator enters the historical information set only when its source components are public.",
+             classification="observed_issuer_reporting_basis_and_vintage", evidence="data/processed/semiconductor_revenue_bounds/origin_replay.csv"),
+        dict(claim="More than USD 3004.77 million of the comparable reported revenue rebound remains outside the named H200 licence programme at the displayed accounting scale.",
+             classification="empirical_accounting_attribution_bound", evidence="data/processed/semiconductor_revenue_bounds/attribution_bounds.csv"),
+        dict(claim="Three selected October phases accumulated 87 scheduled but inactive phase-days before suspension. The replay preserves the actual published, effective and suspended paths.",
+             classification="bounded_observed_warning_and_suspension_trajectory", evidence="data/processed/opacity_warning/selected_phase_paths.csv"),
+        dict(claim="October pre-effect suspension shares are sensitive to phase weights and counts. Unknown policy coverage precludes a universe-level estimate.",
+             classification="conditional_disclosure_weight_sensitivity", evidence="data/processed/opacity_warning/policy_weight_sensitivity.csv"),
+        dict(claim="At zero induced adaptation and under the stage contraction conditions the pointwise policy is a globally verified pure feedback equilibrium of the unchanged four-state game.",
+             classification="theoretical_exact_feedback_special_case", evidence="outputs/scenario/leverage_reversals/zero_beta_feedback.csv"),
+        dict(claim="A profitable time-varying deviation from the restricted constant equilibrium is verified for both players in the zero-response benchmark.",
+             classification="hypothetical_time_path_deviation", evidence="outputs/scenario/leverage_reversals/zero_beta_time_path_deviations.csv"),
+        dict(claim="With weak signed adaptation and a small-gain condition, deviations from the instantaneous stage feedback can improve original discounted payoff by at most a bound quadratic in the actor-targeted response near zero.",
+             classification="theoretical_uniform_feedback_regret_with_scenario_checks", evidence="outputs/scenario/leverage_reversals/feedback_regret_bounds.csv"),
+        dict(claim="Relative to zero adaptation, increasing the targeted response from zero reduces the initiating action in matched contractive positive-response scenarios; the rival action depends on slope.",
+             classification="theoretical_comparative_statics_with_scenario_checks", evidence="outputs/scenario/leverage_reversals/unilateral_adaptation.csv"),
+        dict(claim="A temporary restriction can leave a post-pulse gross leverage effect of the opposite sign to induced adaptation. The comparison holds other controls fixed and uses hypothetical primitives.",
+             classification="theoretical_pulse_sign_with_scenario_checks", evidence="outputs/scenario/leverage_reversals/restriction_pulse.csv"),
+        dict(claim="For two positive fixed restrictions, a unique positive induced-response threshold switches their limiting gross-leverage ordering under positive growth and depreciation.",
+             classification="theoretical_long_run_reversal_with_scenario_checks", evidence="outputs/scenario/leverage_reversals/permanent_reversal_frontier.csv"),
     ])
     for claim in claims:claim["sha256"]=sha256_file(ROOT/claim["evidence"])
     (ROOT/"manuscript/claims.json").write_text(json.dumps(claims,indent=2))

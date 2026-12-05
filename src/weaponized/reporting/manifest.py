@@ -18,7 +18,7 @@ def create_manifest(root: Path) -> dict:
             if path.suffix in {".aux", ".log", ".out", ".fls", ".fdb_latexmk", ".blg"}:
                 continue
             files.append(path)
-    files += [root/f for f in ["pyproject.toml", "uv.lock", "Dockerfile", "README.md", "AGENTS.md", "PLANS.md", "RESEARCH_STATUS.md", "Makefile", "LICENSE", "CITATION.cff", "THIRD_PARTY_NOTICES.md"] if (root/f).is_file()]
+    files += [root/f for f in ["pyproject.toml", "uv.lock", "Dockerfile", "README.md", "AGENTS.md", "PLANS.md", "RESEARCH_STATUS.md", "ACTION_REQUIRED.md", "RESEARCH_HANDOFF.md", "Makefile", "LICENSE", "CITATION.cff", "THIRD_PARTY_NOTICES.md"] if (root/f).is_file()]
     return dict(research_freeze="2026-10-11", git_commit=commit.stdout.strip() if commit is not None and commit.returncode == 0 else None,
                 git_state_note="git_commit records HEAD at generation time; file digests identify the exact working files, including uncommitted changes",
                 python=platform.python_version(), platform=platform.platform(),
@@ -29,7 +29,9 @@ def create_manifest(root: Path) -> dict:
                 source_manifest_paths=sorted({str(p.relative_to(root)) for p in (root/"metadata").glob("*acquisitions.jsonl")} | {"metadata/additional_rare_earth_sources.csv", "metadata/semiconductor_sources.csv", "metadata/opacity_sources.csv", "metadata/literature_sources.csv", "metadata/literature_sources_additional.csv", "metadata/citation_audit.csv"}),
                 publication_clock_audit="data/processed/finance_material/publication_clock_audit.csv",
                 seeds={"parameters":101,"projects":202,"process_yields":303,"common_shocks":404,"graphics":505},
-                limitations=["Current-host and clean-container results are not an independent second-machine replication", "No continuous-state MPE or real-world threshold probabilities are certified"])
+                limitations=["Current-host and clean-container results are not an independent second-machine replication",
+                             "The exact continuous-state MPE result is limited to zero induced adaptation under stage contraction",
+                             "Real-world service threshold probabilities remain unestimated"])
 
 
 def write_manifest(root: Path):
