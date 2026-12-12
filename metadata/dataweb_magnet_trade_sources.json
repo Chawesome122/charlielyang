@@ -1,0 +1,52 @@
+[
+  {
+    "source_id": "USITC-DATAWEB-8505110070-USER-EXPORT",
+    "name": "DataWeb-Query-Export.xlsx",
+    "archive_path": "data/raw/dataweb_magnet_trade/af759efee600609d271140d9928448f78c7c83e1fa237af7f993c025900b4cdd.xlsx",
+    "source_url": "https://dataweb.usitc.gov/",
+    "source_role": "user_supplied_export",
+    "retrieved_utc": "2026-12-06T16:45:05.366909+00:00",
+    "sha256": "af759efee600609d271140d9928448f78c7c83e1fa237af7f993c025900b4cdd",
+    "bytes": 12815,
+    "info_public_date": null,
+    "workbook_created_utc": "2026-12-06T04:26:02Z",
+    "printed_download_timestamp_local": "2026-12-05T23:26:02",
+    "receipt_method": "user_upload",
+    "exact_source_revision_verified": false
+  },
+  {
+    "source_id": "UN-TARIFFLINE-2024-USITC-RECONCILIATION",
+    "name": "UN tariff line 2024",
+    "archive_path": "data/raw/dataweb_magnet_trade/d69930b0f71ea24a0f4b823fb6419db24f07b62267b25b741b08b3a304e7c8dc.json",
+    "source_url": "https://comtradeapi.un.org/public/v1/previewTariffline/C/A/HS?period=2024&reporterCode=842&cmdCode=8505110070&flowCode=M&maxRecords=500",
+    "source_role": "un_annual_tariff_preview",
+    "retrieved_utc": "2026-12-06T16:44:13.813177+00:00",
+    "sha256": "d69930b0f71ea24a0f4b823fb6419db24f07b62267b25b741b08b3a304e7c8dc",
+    "bytes": 231284,
+    "info_public_date": null,
+    "year": 2024
+  },
+  {
+    "source_id": "UN-TARIFFLINE-2025-USITC-RECONCILIATION",
+    "name": "UN tariff line 2025",
+    "archive_path": "data/raw/dataweb_magnet_trade/93c88bbe48bc15f8a124151cb4e61afad51cf2cd4c60ede8f21f43b1a599478d.json",
+    "source_url": "https://comtradeapi.un.org/public/v1/previewTariffline/C/A/HS?period=2025&reporterCode=842&cmdCode=8505110070&flowCode=M&maxRecords=500",
+    "source_role": "un_annual_tariff_preview",
+    "retrieved_utc": "2026-12-06T16:44:47.920020+00:00",
+    "sha256": "93c88bbe48bc15f8a124151cb4e61afad51cf2cd4c60ede8f21f43b1a599478d",
+    "bytes": 22829,
+    "info_public_date": null,
+    "year": 2025
+  },
+  {
+    "source_id": "UN-TARIFFLINE-CLOCKS-USITC-RECONCILIATION",
+    "name": "UN tariff line clocks",
+    "archive_path": "data/raw/dataweb_magnet_trade/e7c1768ae4c5180d65e112ef5b92251081c968ec725d2bebce44d2cbfb70c595.json",
+    "source_url": "https://comtradeapi.un.org/public/v1/getDaTariffline/C/A/HS?period=2024,2025&reporterCode=842",
+    "source_role": "un_annual_release_metadata",
+    "retrieved_utc": "2026-12-06T16:44:12.549951+00:00",
+    "sha256": "e7c1768ae4c5180d65e112ef5b92251081c968ec725d2bebce44d2cbfb70c595",
+    "bytes": 1054,
+    "info_public_date": null
+  }
+]

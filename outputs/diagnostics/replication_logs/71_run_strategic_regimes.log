@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "classification": "theoretical_and_hypothetical_scenario",
+  "registered_policy_levels": [
+    0.4,
+    0.6
+  ],
+  "geometry_rows": 121,
+  "geometry_formula_checks": 605,
+  "timing_path_checks": 18,
+  "double_crossing_counterexamples": 4,
+  "base_lag_double_crossing_counterexamples": 2,
+  "max_original_four_state_error_below_3e_9": true,
+  "crossing_count_is_numerically_observed_in_registered_horizon": true,
+  "bifurcation_claimed": false,
+  "strategic_equilibrium_claimed": false,
+  "empirical_policy_or_probabilities_claimed": false
+}
+Maximum absolute scalar vs original full-ODE gap: 5.96e-10

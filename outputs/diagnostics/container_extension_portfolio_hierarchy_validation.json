@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "freeze": "2026-10-11",
+  "checked_stage_source_rows": 12,
+  "process_reference_steps": 8,
+  "aligned_source_quarters": 4,
+  "hierarchy_rows": 207,
+  "linear_programs": 621,
+  "legacy_native_ceiling_comparisons": 144,
+  "maximum_lp_error_tonnes": "0.00e+00",
+  "replacement_path_rows": 72,
+  "replacement_scenarios": 9,
+  "maximum_stock_balance_error_tonnes": "0.00e+00",
+  "empirically_identified_demand_rows": 0,
+  "empirical_forecast_cells_filled": 0,
+  "empirical_replacement_date_estimated": false
+}

@@ -8,6 +8,7 @@ from weaponized.io.archive import sha256_file
 from weaponized.io.original_text import verified_original_text
 from weaponized.io.publication import linked_publication_clock
 from weaponized.io.schemas import Claim
+from weaponized.reporting.research_evidence import CONTINUATION_DIAGNOSTICS, CONTINUATION_SOURCE_REGISTRIES
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -263,6 +264,38 @@ def main():
         "fixed_opponent_pulse_checks", "limiting_leverage_checks",
         "signed_uniform_feedback_regret_certificates", "feedback_regret_deviation_paths_checked",
     ))
+    disallowed_claims = {
+        "australian_cohort": ("eligible_forecast_origin_rows", "verified_physical_first_exit_spells",
+                              "verified_project_failures_from_disappearance", "verified_physical_censorings"),
+        "dataweb_magnet_trade": ("certified_pre_freeze_workbook_periods", "monthly_kg_rows", "quarterly_kg_rows",
+                                "event_window_kg_rows", "grade_demand_admitted_rows", "causal_effect_identified"),
+        "import_mass_allocation": ("instant_vintage_eligible", "measured_monthly_kg_series",
+                                   "supplier_owner_outage_identified", "empirical_service_cells_filled"),
+        "portfolio_hierarchy": ("empirically_identified_demand_rows", "empirical_forecast_cells_filled",
+                                "empirical_replacement_date_estimated"),
+        "semiconductor_target_bounds": ("independently_repeated_workload", "population_qualified_chip_supply_identified",
+                                        "national_substitution_identified", "causal_effect_identified"),
+        "feedback_best_response": ("verified_infinite_horizon_numerical_lower_bound", "nonzero_exact_MPE_claim",
+                                   "empirical_calibration"),
+        "stage_feedback_stability": ("exact_nonzero_feedback_MPE_certified", "empirical_calibration"),
+        "strategic_regimes": ("bifurcation_claimed", "strategic_equilibrium_claimed",
+                              "empirical_policy_or_probabilities_claimed"),
+    }
+    for name, path in CONTINUATION_DIAGNOSTICS.items():
+        result = json.loads((ROOT / path).read_text())
+        forbidden = disallowed_claims.get(name, ())
+        if not result["passed"] or any(result[key] for key in forbidden):
+            failures.append(f"Continuation validation or evidence scope failed: {name}")
+        checks += 1 + len(forbidden)
+    for name in CONTINUATION_SOURCE_REGISTRIES:
+        sources = json.loads((ROOT / f"metadata/{name}_sources.json").read_text())
+        for source in sources:
+            if sha256_file(ROOT / source["archive_path"]) != source["sha256"]:
+                failures.append(f"Continuation source checksum mismatch: {source['source_id']}")
+            clock = source.get("eligible_from_date") or source.get("info_public_date")
+            if clock and clock > "2026-10-11":
+                failures.append(f"Post-freeze source admitted: {source['source_id']}")
+            checks += 2
     donald=json.loads((ROOT/'outputs/diagnostics/donald_validation.json').read_text())
     if any(donald[k] for k in ['actual_FID_date_identified','first_exit_risk_spell_identified','empirical_inventory_identified','operating_recovery_estimated','empirical_service_identified','forecast_probabilities_produced','source_bytes_at_freeze_certified','independent_engineering_review']):
         failures.append('Donald conditional design/target evidence promoted to unidentified empirical claim')

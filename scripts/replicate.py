@@ -77,6 +77,14 @@ def main():
         ["scripts/run_lynas_baselines.py"], ["scripts/analyze_mp_measurement.py"],
         ["scripts/run_constant_controls.py"],
         ["scripts/run_leverage_reversals.py"],
+        ["scripts/build_australian_cohort.py"],
+        ["scripts/build_dataweb_magnet_trade.py"],
+        ["scripts/build_import_mass_allocation.py"],
+        ["scripts/build_portfolio_hierarchy.py"],
+        ["scripts/build_semiconductor_target_bounds.py"],
+        ["scripts/run_stage_feedback_stability.py"],
+        ["scripts/run_strategic_regimes.py"],
+        ["scripts/run_feedback_best_response.py"],
     ]
     if args.full:
         commands += [

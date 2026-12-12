@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "classification": "hypothetical_fixed_opponent_path_optimization",
+  "signed_beta_pairs": 13,
+  "actor_cases": 26,
+  "nested_searches": 78,
+  "optimizer_starts": 154,
+  "optimizer_converged": 153,
+  "independently_checked_path_gains": 52,
+  "cross_solver_difference_bounded_by": 1e-08,
+  "max_cross_solver_difference_upward_rounded": "1e-10",
+  "analytic_truncation_bound": "6.75738e-12",
+  "exact_unilateral_zero_cases": 4,
+  "ordinary_integration_only": true,
+  "verified_infinite_horizon_numerical_lower_bound": false,
+  "nonzero_exact_MPE_claim": false,
+  "empirical_calibration": false
+}

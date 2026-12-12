@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "workbooks_admitted_for_administrative_description": 2,
+  "research_freeze": "2026-10-11",
+  "exact_workbook_bytes_verified_public_by_freeze": 0,
+  "eligible_forecast_origin_rows": 0,
+  "native_consolidated_rows": 909,
+  "inspected_sheets": 37,
+  "comparable_roster_2024": 407,
+  "comparable_roster_2025": 432,
+  "exact_name_state_links": 348,
+  "administrative_distinct_name_state_union": 491,
+  "harmonized_endpoint_counts": {
+    "advanced": 34,
+    "baseline_only": 59,
+    "followup_only": 84,
+    "receded": 8,
+    "unchanged": 306
+  },
+  "rare_earth_screen_2024": 21,
+  "rare_earth_screen_2025": 23,
+  "rare_earth_active_baseline": 20,
+  "rare_earth_exact_name_state_links": 17,
+  "rare_earth_active_endpoint_counts": {
+    "advanced": 1,
+    "baseline_only": 3,
+    "receded": 1,
+    "unchanged": 15
+  },
+  "rarity_endpoint_bounds": [
+    {
+      "cohort": "baseline_lexical_rare_earth",
+      "initial_stage": "all_active",
+      "endpoint": "higher_reporting_stage",
+      "denominator_baseline_rows": 20,
+      "linked_endpoints": 17,
+      "observed_at_endpoint": 1,
+      "unresolved_followup": 3,
+      "lower": 0.05,
+      "upper": 0.2,
+      "assumptions": "finite_baseline_roster_unresolved_outcomes_unrestricted",
+      "confidence_interval": false,
+      "physical_hazard_estimated": false
+    },
+    {
+      "cohort": "baseline_lexical_rare_earth",
+      "initial_stage": "all_active",
+      "endpoint": "reported_completed_stage",
+      "denominator_baseline_rows": 20,
+      "linked_endpoints": 17,
+      "observed_at_endpoint": 0,
+      "unresolved_followup": 3,
+      "lower": 0.0,
+      "upper": 0.15,
+      "assumptions": "finite_baseline_roster_unresolved_outcomes_unrestricted",
+      "confidence_interval": false,
+      "physical_hazard_estimated": false
+    }
+  ],
+  "matched_active_rows_with_two_printed_exact_year_targets": 110,
+  "target_revision_counts": {
+    "earlier": 1,
+    "later": 30,
+    "same": 79
+  },
+  "rare_earth_target_revision_counts": {
+    "earlier": 1,
+    "later": 3,
+    "same": 3
+  },
+  "verified_actual_commissioning_delays_from_target_revisions": 0,
+  "reviewed_candidate_links_excluded": 5,
+  "latest_2025_workbook_completed_stage_window_end": "2025-10-01",
+  "latest_window_rows": 19,
+  "latest_window_exact_baseline_matches": 17,
+  "latest_window_exact_active_baseline_matches_absent_followup_roster": 0,
+  "verified_physical_first_exit_spells": 0,
+  "verified_project_failures_from_disappearance": 0,
+  "verified_physical_censorings": 0
+}

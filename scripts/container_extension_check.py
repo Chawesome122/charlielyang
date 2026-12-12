@@ -8,7 +8,9 @@ import json
 from pathlib import Path
 import subprocess
 import sys
-from weaponized.reporting.research_evidence import ADDITIONAL_ANALYSIS_PATHS, DATA_TABLES
+from weaponized.reporting.research_evidence import (
+    ADDITIONAL_ANALYSIS_PATHS, CONTINUATION_DIAGNOSTICS, CONTINUATION_SOURCE_REGISTRIES, DATA_TABLES,
+)
 from weaponized.reporting.claim_comparison import claim_payloads, compare_claim_manifests
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -119,6 +121,9 @@ def main():
         paths.append(f"outputs/diagnostics/{module}_validation.json")
     for folder, names in ADDITIONAL_ANALYSIS_PATHS.items():
         paths += [f"{folder}/{name}" for name in names]
+    paths += [path for path in CONTINUATION_DIAGNOSTICS.values() if path not in paths]
+    paths += ["metadata/empirical_state_bridge.csv"]
+    paths += [f"metadata/{module}_sources.json" for module in CONTINUATION_SOURCE_REGISTRIES]
     paths.append("outputs/diagnostics/portfolio_material_bounds_validation.json")
     paths.append("manuscript/lynas_heavy_supply_table.tex")
     paths.append("manuscript/mp_separation_ramp_table.tex")
@@ -144,6 +149,7 @@ def main():
     report["test_results"] = {key:current[key] for key in ["tests", "test_failures"]}
     report["extension_scope"] = "Lynas heavy output/JARE terms, EM&T shipment versions, buyer milestones, bounded DOE selections and selected Chinese export rules; KMP operating disclosures and named route episodes; Donald final supplied source, four-element partial finite-feed process, missed target, routes and ownership; all eleven requested document identities; MP operating origin/ownership/routing and VEU facility/item permissions/removals; independently recomputed fixed-opponent dynamic deviations and request readiness; " + "Nine reciprocal constant-commitment scenario solves with analytic bounds and exact/full-payoff checks; three additional saved 17^4 negative-beta failures independently re-audited; nine Entity List original schedules: printed party/address versions, exact review conditions, source notes/instructions, filing/effective/publication clocks and XML quality flags; prior SMIC, MP, White Mesa, engineering/legal, vintage and scenario modules"
     report["strategic_reassessment_modules"] = sorted(current["strategic_reassessment"])
+    report["empirical_strategic_continuation_modules"] = sorted(current["empirical_strategic_continuation"])
     report["executed_script_sha256"] = {str(path.relative_to(ROOT)):hashlib.sha256(path.read_bytes()).hexdigest()
                                        for path in sorted((ROOT/"scripts").glob("*.py"))}
     (ROOT/"outputs/diagnostics/container_extension_validation.json").write_text(json.dumps(report, indent=2))

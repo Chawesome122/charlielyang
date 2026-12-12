@@ -1,0 +1,329 @@
+project,state,baseline_row,followup_row,baseline_lexical_rare_earth,baseline_estimated_start_printed,followup_estimated_start_printed,both_exact_year_targets,target_change_calendar_years,revision,actual_commissioning_delay_verified
+Abbot point dredging,QLD,202,169,False,2027,2027,True,0,same,False
+Alpha (mine and rail),QLD,13,43,False,other,,False,,incomparable_or_missing,False
+Ammaroo Phosphate Project,NT,377,323,False,2026+,No date,False,,incomparable_or_missing,False
+Apollo Hill,WA,91,134,False,2027+,2027+,False,,incomparable_or_missing,False
+Arrowsmith North,WA,378,324,False,2025,2026,True,1,later,False
+Atlas (Stage 3),QLD,333,321,False,2025,2026,True,1,later,False
+Aurukun Bauxite projects,QLD,8,16,False,2027+,2027,False,,incomparable_or_missing,False
+Australian Vanadium Project,WA,380,325,False,2026,No date,False,,incomparable_or_missing,False
+Austvolt Cathode Precursor Material Manufacturing Plant,WA,381,326,False,2028,no data,False,,incomparable_or_missing,False
+Avonbank Mineral Sands Project,VIC,382,327,False,other,no data,False,,incomparable_or_missing,False
+Balfour Manganese Field (KR1 and KR2),WA,383,328,False,other,no data,False,,incomparable_or_missing,False
+Balla Balla infrastructure project,WA,203,174,False,other,n/a,False,,incomparable_or_missing,False
+Balranald Project,NSW,384,329,True,2025,2025,True,0,same,False
+Baralaba South,QLD,15,42,False,2030,2030,True,0,same,False
+Bardoc Gold Project,WA,92,116,False,2026+,2026+,False,,incomparable_or_missing,False
+Barrambie Titanium Project - DSO,WA,385,330,False,2025,2025,True,0,same,False
+Barrambie Titanium Project - Mixed Gravity Concentrate Project,WA,386,331,False,2026,2026,True,0,same,False
+Bartus,WA,93,101,False,2026,2028,True,2,later,False
+Bayu Undan CCS Project,NT,204,153,False,2028,2028,True,0,same,False
+Bidaminna Mineral Sands Project,WA,387,332,False,other,2028,False,,incomparable_or_missing,False
+Blacksmith Project,WA,253,224,False,2025+,2025,False,,incomparable_or_missing,False
+Blackwater South,QLD,16,44,False,2029,2029,True,0,same,False
+Blue Energy Bowen (Moranbah to Rolleston) gas pipeline,QLD,206,160,False,2025,,False,,incomparable_or_missing,False
+Boggabri Coal Extension,NSW,17,25,False,2030+,2030+,False,,incomparable_or_missing,False
+Bonaparte CCS,NT,207,181,False,2030,2030,True,0,same,False
+Boodarie lithium sulphate processing facility (Train 1),WA,302,258,False,2026,2026,True,0,same,False
+Boonanarring Mineral Separation Plant,WA,389,333,False,2026,2026,True,0,same,False
+Bowdens Project,NSW,293,244,False,2026,No date,False,,incomparable_or_missing,False
+Bowen Gas Project,QLD,335,316,False,2027,2027,True,0,same,False
+Broken Hill Cobalt Project,NSW,318,273,False,other,No date,False,,incomparable_or_missing,False
+Browns Range,WA,390,335,True,2027,2028,True,1,later,False
+Browse CCS,WA,209,154,False,other,,False,,incomparable_or_missing,False
+Browse to North West Shelf,WA,336,307,False,other,,False,,incomparable_or_missing,False
+Brumby-Clydesdale Project - Stage 2,QLD,392,337,False,other,2026,False,,incomparable_or_missing,False
+Brumby-Clydesdale Project - Stage 3,QLD,393,338,False,2028,2029,True,1,later,False
+Brumby-Clydesdale Project - Stage 4,QLD,394,339,False,2029,2031,True,2,later,False
+Bulga Optimisation Project mod 3 and Bulga Underground mod 7,NSW,18,31,False,other,,False,,incomparable_or_missing,False
+Bullabulling,WA,96,111,False,2027+,2028,False,,incomparable_or_missing,False
+Burra project,NSW,395,340,False,other,no data,False,,incomparable_or_missing,False
+Bushranger,NSW,63,67,False,other,No date,False,,incomparable_or_missing,False
+Byerwen Coal project Stage 2,QLD,19,45,False,other,,False,,incomparable_or_missing,False
+Byro Iron Ore Project,WA,254,195,False,other,n/a,False,,incomparable_or_missing,False
+Cape Flattery Silica Sands,QLD,396,342,False,2027,2027,True,0,same,False
+Caravel (Stage 1),WA,64,86,False,2027,No date,False,,incomparable_or_missing,False
+CarbonNet Project,VIC,210,175,False,2030,2031+,False,,incomparable_or_missing,False
+Cardinia Gold Project,WA,97,132,False,2026+,2026+,False,,incomparable_or_missing,False
+Carnarvon Potash,WA,397,343,False,2027,No date,False,,incomparable_or_missing,False
+Carpentaria,NT,337,303,False,2025,2025,True,0,same,False
+Carrapateena Block Cave 1 Expansion,SA,65,79,False,2026,2029,True,3,later,False
+Cashmere Downs,WA,255,185,False,other,n/a,False,,incomparable_or_missing,False
+Central Eyre Iron Project,SA,256,225,False,other,n/a,False,,incomparable_or_missing,False
+Century - Silver King and East Fault Block,QLD,294,236,False,2027,No date,False,,incomparable_or_missing,False
+Chain Valley Extension,NSW,22,34,False,other,,False,,incomparable_or_missing,False
+Chandler Salt Mine,NT,398,344,False,2027+,No date,False,,incomparable_or_missing,False
+Christmas Creek Green Iron Metal Project,WA,257,211,False,2025,2025,True,0,same,False
+Cliff Head CCS,WA,212,173,False,other,,False,,incomparable_or_missing,False
+Clio-Acme,WA,338,278,False,other,,False,,incomparable_or_missing,False
+Coglia Nickel-Cobalt Project,WA,319,263,False,2029,No date,False,,incomparable_or_missing,False
+Collie BAM Facility,WA,399,345,False,2026+,no data,False,,incomparable_or_missing,False
+Collie Green Steel Mill,WA,258,220,False,2026,2027,True,1,later,False
+Collie net zero magnesium refinery - stage 2,WA,400,346,False,2027,2027,True,0,same,False
+Collie net zero magnesium refinery - stage 3,WA,401,347,False,other,,False,,incomparable_or_missing,False
+Collie net zero magnesium refinery -stage 4,WA,402,348,False,other,,False,,incomparable_or_missing,False
+Colton,QLD,23,26,False,other,,False,,incomparable_or_missing,False
+Copi Project,NSW,403,349,False,2026,,False,,incomparable_or_missing,False
+Copper Hill project,NSW,66,70,False,other,No date,False,,incomparable_or_missing,False
+Cosmos,WA,320,260,False,other,No date,False,,incomparable_or_missing,False
+Cowal Open Pit Continuation Project,NSW,99,102,False,2026,2026,True,0,same,False
+Coyote,WA,101,117,False,2025,2025,True,0,same,False
+Crux LNG,WA,339,312,False,2027,2027,True,0,same,False
+Cstore1,WA,213,155,False,other,,False,,incomparable_or_missing,False
+Cummins Range (Stage 2),WA,404,350,True,other,no data,False,,incomparable_or_missing,False
+Cyclone Zircon Project,WA,405,351,False,other,,False,,incomparable_or_missing,False
+Cygnus CCS Hub,WA,214,156,False,other,,False,,incomparable_or_missing,False
+Donald Rare Earth and Mineral Sands Project (phase 1),VIC,407,352,True,2027,2027,True,0,same,False
+Donald Rare Earth and Mineral Sands Project (phase 2),VIC,408,353,True,2028+,2030,False,,incomparable_or_missing,False
+Dorado,WA,340,280,False,other,,False,,incomparable_or_missing,False
+Dubbo Project,NSW,409,355,True,2028,2029,True,1,later,False
+Dysart East,QLD,25,35,False,2025,2027,True,2,later,False
+Eagle Downs,QLD,26,19,False,other,,False,,incomparable_or_missing,False
+East Coast Grid Expansion (South West Queensland and Moomba to Sydney expansions) - Stage 3,QLD,215,165,False,other,,False,,incomparable_or_missing,False
+East Coast Supply Project (ECSP) - formerly Otway,VIC,341,292,False,other,,False,,incomparable_or_missing,False
+East Olive Downs South Extended/Willunga,QLD,27,46,False,2028+,2028+,False,,incomparable_or_missing,False
+Eastern gas pipeline extension,NSW,216,162,False,other,,False,,incomparable_or_missing,False
+Elimatta,QLD,28,47,False,other,,False,,incomparable_or_missing,False
+Eloise expansion/extension (Jericho-new zone development),QLD,69,91,False,2026,2026,True,0,same,False
+Ensham Expansion Project,QLD,29,36,False,2028,2028,True,0,same,False
+Epsilon (formerly South Galilee),QLD,30,20,False,other,,False,,incomparable_or_missing,False
+Equus,WA,342,295,False,other,2027,False,,incomparable_or_missing,False
+Eramurra Solar Salt Project,WA,411,357,False,2028,No date,False,,incomparable_or_missing,False
+Ernest Henry Mine Extension,QLD,70,87,False,2028,No date,False,,incomparable_or_missing,False
+Eva Copper Project,QLD,71,88,False,2028,2028,True,0,same,False
+Fingerboards,VIC,412,361,True,other,no data,False,,incomparable_or_missing,False
+Fisher East,WA,321,268,False,other,No date,False,,incomparable_or_missing,False
+Gabbin Kaolin Project,WA,413,362,False,2027+,No date,False,,incomparable_or_missing,False
+Galilee Gas Pipeline,QLD,218,161,False,2028,2028,True,0,same,False
+Garden Well Main,WA,102,103,False,2026,2026,True,0,same,False
+GEMCO - Eastern lease South Life Expansion,NT,414,363,False,2025,2025,True,0,same,False
+Gemini coal mine,QLD,31,48,False,2025+,2025+,False,,incomparable_or_missing,False
+Glenaras gas project,QLD,343,284,False,other,,False,,incomparable_or_missing,False
+Glenaras to Cooladdi pipeline,QLD,219,163,False,other,,False,,incomparable_or_missing,False
+Glenburgh,WA,103,112,False,2028+,2028+,False,,incomparable_or_missing,False
+Golden Beach Gas project,VIC,344,305,False,other,,False,,incomparable_or_missing,False
+Golden Grove (Gossan Valley),WA,295,240,False,2026,2026,True,0,same,False
+Gonneville Project,WA,322,364,False,2029,2029,True,0,same,False
+Goodwyn Alpha Infill,WA,345,297,False,other,,False,,incomparable_or_missing,False
+Goog-a-binge,QLD,346,317,False,2025,2025,True,0,same,False
+Goonyella-Riverside & Broadmeadow Extension (Red Hill) Mine,QLD,32,49,False,other,,False,,incomparable_or_missing,False
+Gorgon (Stage 3),WA,347,296,False,other,,False,,incomparable_or_missing,False
+Goschen Central (stage 1),VIC,415,365,True,other,no data,False,,incomparable_or_missing,False
+Goschen Central (stage 2),VIC,416,366,True,other,no data,False,,incomparable_or_missing,False
+Governor Broome,WA,418,369,True,other,no data,False,,incomparable_or_missing,False
+Great Fingall,WA,104,104,False,2025,2025,True,0,same,False
+Great White Kaolin Project (Stage 1A+),SA,419,370,False,2025,No date,False,,incomparable_or_missing,False
+Great White Kaolin Project (Stage 1B and Stage 2),SA,420,371,False,2027,2027,True,0,same,False
+Greater Duchess Copper and gold (Fountain Range),QLD,72,78,False,2027,No date,False,,incomparable_or_missing,False
+Greater Sunrise,NT,348,281,False,other,,False,,incomparable_or_missing,False
+Greenbushes Expansion CGP3,WA,303,246,False,2025,2025,True,0,same,False
+Greenbushes Expansion CGP4,WA,304,252,False,2027,2027,True,0,same,False
+Grosvenor Phase 2,QLD,33,21,False,2026+,2026+,False,,incomparable_or_missing,False
+Gum Creek Gold,WA,105,118,False,2027+,2027+,False,,incomparable_or_missing,False
+Hardey Project,WA,261,186,False,other,n/a,False,,incomparable_or_missing,False
+Havieron,WA,106,119,False,2026+,2026+,False,,incomparable_or_missing,False
+Hawks Nest,SA,262,200,False,other,n/a,False,,incomparable_or_missing,False
+Hawsons Iron Project,NSW,263,226,False,other,n/a,False,,incomparable_or_missing,False
+Hayes Creek,NT,296,237,False,other,No date,False,,incomparable_or_missing,False
+Heemskirk,TAS,421,372,False,2027+,No date,False,,incomparable_or_missing,False
+Hemi Gold Project,WA,108,120,False,2026,2026,True,0,same,False
+Hillalong,QLD,34,50,False,2025+,,False,,incomparable_or_missing,False
+Hillgrove Gold-Antimony Project,NSW,422,373,False,2026,2026,True,0,same,False
+Hillside,SA,73,89,False,2025,No date,False,,incomparable_or_missing,False
+Hobart zinc works electrolysis plant,TAS,297,245,False,2026,No date,False,,incomparable_or_missing,False
+HPA First Project - Stage 2,QLD,10,17,False,2024,2026,True,2,later,False
+Hunter gas pipeline,NSW,222,182,False,other,,False,,incomparable_or_missing,False
+HVO Continuation,NSW,35,22,False,other,,False,,incomparable_or_missing,False
+Ichthys expansion (Train 3 -  NT),NT,350,294,False,other,,False,,incomparable_or_missing,False
+ichthys expansion (Train 3 - WA),WA,351,282,False,other,,False,,incomparable_or_missing,False
+Jansz-Io Compression Project,WA,352,279,False,2026,2026,True,0,same,False
+Jervois,NT,74,93,False,2027,2027,True,0,same,False
+Jimblebar beneficiation plant,WA,264,212,False,2027+,2027,False,,incomparable_or_missing,False
+Judith Gas Field Project,VIC,353,285,False,other,,False,,incomparable_or_missing,False
+Julia Creek Project,QLD,423,374,False,2029,2030,True,1,later,False
+Julimar-Brunello Project (Phase 3),WA,354,302,False,other,,False,,incomparable_or_missing,False
+Kal East Gold Project,WA,109,105,False,2025,2025,True,0,same,False
+Kalgoorlie Nickel Project - Goongarrie Hub,WA,323,274,False,2029,2029,True,0,same,False
+Kalkaroo,SA,75,72,False,other,No date,False,,incomparable_or_missing,False
+Kapunda CU ISR,SA,76,66,False,other,No date,False,,incomparable_or_missing,False
+Karin,QLD,37,27,False,other,,False,,incomparable_or_missing,False
+Karlawinda,WA,110,121,False,2026,2026,True,0,same,False
+Karratha Hub (Angel CCS),WA,224,157,False,other,,False,,incomparable_or_missing,False
+Karratha Project,WA,425,375,False,2026,2026,True,0,same,False
+Katanning Gold Project,WA,111,122,False,2026+,2026,False,,incomparable_or_missing,False
+Kathleen Valley Expansion,WA,306,255,False,2027,2030,True,3,later,False
+Kathleen Valley Refinery,WA,307,253,False,2028+,2030,False,,incomparable_or_missing,False
+KCGM (Fimiston South),WA,112,138,False,2025,2025,True,0,same,False
+KCGM mill expansion,WA,113,106,False,2026,2026,True,0,same,False
+Kevin's Corner,QLD,38,52,False,other,,False,,incomparable_or_missing,False
+Kintyre,WA,476,439,False,other,n/a,False,,incomparable_or_missing,False
+Kipper expansion 1B,VIC,355,287,False,2024,2026,True,2,later,False
+Koongie Park,WA,77,94,False,2026,No date,False,,incomparable_or_missing,False
+Koppamurra,SA,426,376,True,2026,no data,False,,incomparable_or_missing,False
+Kwinana Integrated Battery Material Facility,WA,427,377,False,other,no data,False,,incomparable_or_missing,False
+Lady Julie,WA,114,123,False,2026,2026,True,0,same,False
+Lake Giles iron ore project (Moonshine and Ularring),WA,265,215,False,other,n/a,False,,incomparable_or_missing,False
+Lake Hope HPA Project,WA,11,11,False,2026+,,False,,incomparable_or_missing,False
+Lake Throssell,WA,428,378,False,2028,2028,True,0,same,False
+Lake Vermont Meadowbrook Extension,QLD,39,53,False,2028+,2028+,False,,incomparable_or_missing,False
+Lancewood (formerly Wards Well),QLD,40,54,False,2028+,2028+,False,,incomparable_or_missing,False
+Latrobe magnesium project (Stage 2),VIC,429,381,False,2026,2027,True,1,later,False
+Leigh Creek coal to gas - project stage 2,SA,357,283,False,other,,False,,incomparable_or_missing,False
+Lindfield Vanadium Project,QLD,430,383,False,2028,2029,True,1,later,False
+LNG import terminal - Geelong LNG Regasification Terminal,VIC,358,318,False,2028,2028,True,0,same,False
+LNG import terminal - Outer Harbor Project,SA,359,319,False,2027,2027,True,0,same,False
+LNG import terminal - Port Kembla Gas Terminal,NSW,360,320,False,2025,2025,True,0,same,False
+LNG import terminal - Port Philip Bay,VIC,361,289,False,other,,False,,incomparable_or_missing,False
+Lockyer Gas Project,WA,362,290,False,other,,False,,incomparable_or_missing,False
+Mackay Potash Project,WA,432,384,False,2027+,No date,False,,incomparable_or_missing,False
+"Magnetite Expansion Project, Middleback Ranges",SA,266,219,False,other,n/a,False,,incomparable_or_missing,False
+Mahalo Gas project,QLD,363,291,False,other,,False,,incomparable_or_missing,False
+Maldorky,SA,267,187,False,other,n/a,False,,incomparable_or_missing,False
+Mandilla,WA,115,113,False,2027+,2027+,False,,incomparable_or_missing,False
+Manna Lithium Project,WA,309,248,False,2026,2026,True,0,same,False
+Manta Gas Project,VIC,364,288,False,other,,False,,incomparable_or_missing,False
+Manyingee,WA,477,436,False,other,n/a,False,,incomparable_or_missing,False
+Mardie Salt & Potash Project,WA,433,385,False,2027,2027,True,0,same,False
+Maxwell Underground Mine,NSW,43,55,False,2025+,2025+,False,,incomparable_or_missing,False
+McIntosh,WA,434,386,False,2027,2028,True,1,later,False
+McPhee Creek,WA,268,227,False,2026,2026,True,0,same,False
+McPhillamys,WA,116,124,False,2028+,2028+,False,,incomparable_or_missing,False
+Meandu King 2 East Project,QLD,44,23,False,other,2026,False,,incomparable_or_missing,False
+Mid West Hydrogen DRI Plant,WA,269,194,False,2028,2028,True,0,same,False
+Minhub MSP - stage 1,NT,436,387,True,2026,,False,,incomparable_or_missing,False
+Minhub MSP - stage 2,NT,437,388,True,other,no data,False,,incomparable_or_missing,False
+Minhub MSP - stage 3,NT,438,389,True,other,no data,False,,incomparable_or_missing,False
+Minyango,QLD,45,56,False,other,,False,,incomparable_or_missing,False
+Moolarben CHPP upgrade,NSW,46,28,False,2027,2027,True,0,same,False
+Moorlands,QLD,47,24,False,other,,False,,incomparable_or_missing,False
+Moranbah South,QLD,48,57,False,other,,False,,incomparable_or_missing,False
+Mount Ida,WA,270,188,False,other,n/a,False,,incomparable_or_missing,False
+Mount Isa North Uranium Project,QLD,478,433,False,other,n/a,False,,incomparable_or_missing,False
+Mount Lyell,TAS,78,84,False,2026,2027,True,1,later,False
+Mount Morgan Tailings Project,QLD,117,139,False,2025,2025,True,0,same,False
+Mt Bevan,WA,271,196,False,other,n/a,False,,incomparable_or_missing,False
+Mt Bundy,NT,118,135,False,2025+,2025+,False,,incomparable_or_missing,False
+Mt Chalmers,QLD,79,95,False,other,No date,False,,incomparable_or_missing,False
+Mt Edwards Nickel Project,WA,324,264,False,other,No date,False,,incomparable_or_missing,False
+Mt Forrest,WA,272,189,False,other,n/a,False,,incomparable_or_missing,False
+Mt Gibson Gold Project,WA,119,125,False,2026+,2026+,False,,incomparable_or_missing,False
+Mt Lindsay,TAS,440,392,False,other,no data,False,,incomparable_or_missing,False
+Mt Mulgine,WA,441,393,False,other,no data,False,,incomparable_or_missing,False
+Mt Thirsty,WA,325,261,False,other,No date,False,,incomparable_or_missing,False
+Mt Thorley,NSW,50,38,False,2030,2030,True,0,same,False
+Mt Todd,NT,120,136,False,2027,2027,True,0,same,False
+Mt Weld expansion,WA,442,394,True,2026,2025,True,-1,earlier,False
+Mulga Rock,WA,479,438,False,2028,n/a,False,,incomparable_or_missing,False
+Mungari,WA,121,107,False,2026,2026,True,0,same,False
+Munglinup,WA,443,395,False,2025,no data,False,,incomparable_or_missing,False
+Myponie Point- Iron Ore export facility,SA,226,142,False,other,n/a,False,,incomparable_or_missing,False
+Narrabri (Stage 3),NSW,51,29,False,other,,False,,incomparable_or_missing,False
+Narrabri coal seam gas project,NSW,365,311,False,2025,,False,,incomparable_or_missing,False
+Newstan Mine Extension,NSW,52,39,False,other,,False,,incomparable_or_missing,False
+Nifty,WA,80,73,False,other,2027,False,,incomparable_or_missing,False
+NiWest Nickel-Cobalt Project,WA,326,270,False,2027,2027,True,0,same,False
+Nolans Project,NT,445,396,True,2025,2029,True,4,later,False
+Northern Gas Pipeline extension,QLD,227,159,False,other,,False,,incomparable_or_missing,False
+Northern Silica Project,QLD,446,398,False,2026,2027,True,1,later,False
+Northern Territory LNG/Tamboran,NT,366,304,False,other,,False,,incomparable_or_missing,False
+Northern Water Supply,SA,228,176,False,2029+,2031+,False,,incomparable_or_missing,False
+Nyidinghu,WA,273,190,False,other,2030+,False,,incomparable_or_missing,False
+Nyngan Scandium Project,NSW,447,399,False,other,no data,False,,incomparable_or_missing,False
+Oak Dam,SA,81,65,False,other,No date,False,,incomparable_or_missing,False
+Oakover Project,WA,448,400,False,2025,no data,False,,incomparable_or_missing,False
+Olary Flats,SA,274,201,False,other,n/a,False,,incomparable_or_missing,False
+Panton Project,WA,449,401,False,2027,no data,False,,incomparable_or_missing,False
+Paradise South,QLD,450,402,False,2025,2027,True,2,later,False
+Paris Silver Project,SA,298,238,False,2026,No date,False,,incomparable_or_missing,False
+Paroo Station,WA,299,239,False,other,No date,False,,incomparable_or_missing,False
+Pilbara Hub (Marillana and Ophthalmia - Initial Development),WA,275,191,False,other,n/a,False,,incomparable_or_missing,False
+"Pilbara Iron Super Hub, Port Hedland",WA,276,199,False,other,n/a,False,,incomparable_or_missing,False
+Pilbara Solar and Storage Project - Phase 1,WA,231,172,False,2027,2027,True,0,same,False
+Pilbara Transmission Project,WA,232,166,False,2025,2025,True,0,same,False
+Pilgangoora (P2000),WA,312,254,False,2028,2028,True,0,same,False
+Pilgangoora Lithium Phosphate Demonstration Refinery,WA,313,251,False,other,2026,False,,incomparable_or_missing,False
+Pioneer Dome,WA,315,247,False,2026,2027,True,1,later,False
+Pluto expansion (Train 2),WA,367,277,False,2026,2026,True,0,same,False
+Port Hedland HBI,WA,277,197,False,2027,2031,True,4,later,False
+Port Kembla Blast Furnace Reline,NSW,278,228,False,2026,2026,True,0,same,False
+Port of Ashburton West Quay Facility,WA,237,144,False,other,n/a,False,,incomparable_or_missing,False
+Port of Gladstone Channel Duplication Project,QLD,238,177,False,other,,False,,incomparable_or_missing,False
+Port of Townsville Expansion (Stage 2),QLD,240,170,False,2026+,2026+,False,,incomparable_or_missing,False
+Port of Townsville Expansion (Stage 3),QLD,241,171,False,other,,False,,incomparable_or_missing,False
+Port Playford Export Facility,SA,242,180,False,other,n/a,False,,incomparable_or_missing,False
+Prominent Hill - Wira Hoist Shaft - Life of Mine Extension & Expansion,SA,83,74,False,2024,2027,True,3,later,False
+Ravensthorpe Gold Project,WA,125,137,False,2027,2027,True,0,same,False
+Razorback,SA,279,192,False,other,n/a,False,,incomparable_or_missing,False
+Reindeer CCS,NT,243,158,False,2028,2028,True,0,same,False
+Renison Expansion Project (Rentails),TAS,451,404,False,2029+,2027,False,,incomparable_or_missing,False
+Rhodes Ridge,WA,280,213,False,2030,2030,True,0,same,False
+Richmond-Julia Creek Vanadium Project,QLD,452,405,False,2026,No date,False,,incomparable_or_missing,False
+Ridley Magnetite Project,WA,281,216,False,other,n/a,False,,incomparable_or_missing,False
+Robe Mesa,WA,282,217,False,other,n/a,False,,incomparable_or_missing,False
+Rolleston (phase 2),QLD,53,40,False,2026+,2026+,False,,incomparable_or_missing,False
+Rosemont Underground Stage 3,WA,126,108,False,2026,2026,True,0,same,False
+Rover,NT,84,81,False,other,No date,False,,incomparable_or_missing,False
+Saint Elmo,QLD,453,406,False,other,2025,False,,incomparable_or_missing,False
+Samphire Uranium project,SA,480,437,False,other,n/a,False,,incomparable_or_missing,False
+Sanjiv Ridge (Stage 2),WA,283,193,False,other,n/a,False,,incomparable_or_missing,False
+Saraji East,QLD,54,58,False,2026+,2026+,False,,incomparable_or_missing,False
+Savage River Expansion,TAS,284,218,False,2025+,2029,False,,incomparable_or_missing,False
+Scarborough,WA,368,308,False,2026,2026,True,0,same,False
+Sconi,QLD,327,272,False,2028,2028,True,0,same,False
+Siviour Graphite Project (Stage 1),SA,454,408,False,2025,,False,,incomparable_or_missing,False
+Siviour Graphite Project (Stage 2),SA,455,409,False,2028,,False,,incomparable_or_missing,False
+Siviour Purified Spherical Graphite Facility (Stage 1),SA,456,410,False,2026,,False,,incomparable_or_missing,False
+Siviour Purified Spherical Graphite Facility (Stage 2),SA,457,411,False,2029,,False,,incomparable_or_missing,False
+Sorby Hills,WA,300,241,False,2026,No date,False,,incomparable_or_missing,False
+South Erregulla,WA,369,301,False,2026,2026,True,0,same,False
+Southdown,WA,285,229,False,2026+,n/a,False,,incomparable_or_missing,False
+Speewah Fluorite Project,NT,459,412,False,2027,2027,True,0,same,False
+Springdale Graphite Project,WA,460,414,False,2026,2028,True,2,later,False
+Stockman Project,VIC,85,90,False,other,No date,False,,incomparable_or_missing,False
+Sulphur Springs Copper-Zinc Project,WA,86,80,False,other,No date,False,,incomparable_or_missing,False
+Sunrise Project,NSW,328,271,False,other,No date,False,,incomparable_or_missing,False
+Surat Gas Project (Phase 1),QLD,370,313,False,2025,,False,,incomparable_or_missing,False
+Surat Gas Project (Phases 2-5),QLD,371,309,False,other,,False,,incomparable_or_missing,False
+SWP Expansion,VIC,246,164,False,2024,,False,,incomparable_or_missing,False
+Syerston Scandium Project,NSW,461,416,False,other,no data,False,,incomparable_or_missing,False
+Tanami Expansion 2,NT,128,109,False,2027,2028,True,1,later,False
+Taroborah,QLD,56,59,False,other,,False,,incomparable_or_missing,False
+Taronga Tin Project,NSW,462,417,False,2026,No date,False,,incomparable_or_missing,False
+Thunderbird (Stage 2),WA,464,418,False,2028,2028,True,0,same,False
+Tianqi Kwinana Lithium Refinery (Train 2),WA,316,256,False,other,n/a,False,,incomparable_or_missing,False
+Townsville Energy Chemical Hub - Stage 1,QLD,329,275,False,2025+,No date,False,,incomparable_or_missing,False
+Townsville Energy Chemical Hub - Stage 2,QLD,330,262,False,other,No date,False,,incomparable_or_missing,False
+Transborders Energy's Generic FLNG Solution,WA,372,314,False,other,,False,,incomparable_or_missing,False
+Trefoil Project,VIC,373,286,False,2027,2027,True,0,same,False
+Tubridgi Phase 2,WA,374,293,False,other,,False,,incomparable_or_missing,False
+Tunkillia,SA,129,126,False,2026,2026,True,0,same,False
+Uley 2,SA,465,419,False,2025,2027,True,2,later,False
+Vecco Critical Minerals Project (Stage 1),QLD,466,420,False,2026,2028,True,2,later,False
+Vecco Critical Minerals Project (Stage 2),QLD,467,421,False,other,no data,False,,incomparable_or_missing,False
+Vickery,NSW,57,60,False,2025+,2025+,False,,incomparable_or_missing,False
+WA pCAM Hub (refinery),WA,468,423,False,other,no data,False,,incomparable_or_missing,False
+Waitsia (Stage 2),WA,375,315,False,2025,,False,,incomparable_or_missing,False
+Wallarah 2,NSW,59,62,False,other,,False,,incomparable_or_missing,False
+Washpool,QLD,60,63,False,other,,False,,incomparable_or_missing,False
+Watershed Tungsten project,QLD,469,424,False,other,no data,False,,incomparable_or_missing,False
+Weld Range,WA,286,214,False,other,n/a,False,,incomparable_or_missing,False
+West Erregulla (Phase 1 ),WA,376,306,False,2025,2025,True,0,same,False
+West Musgrave Project,WA,331,267,False,other,No date,False,,incomparable_or_missing,False
+West Pilbara Iron Ore Project,WA,287,230,False,other,n/a,False,,incomparable_or_missing,False
+Western Ridge,WA,289,210,False,2026,2026,True,0,same,False
+Westmoreland,QLD,481,434,False,other,n/a,False,,incomparable_or_missing,False
+Whim Creek,WA,88,85,False,2025,2027,True,2,later,False
+Whyalla Green Iron and Steel,SA,290,198,False,2027,n/a,False,,incomparable_or_missing,False
+Wiggins Island Coal Terminal (Stages 2 and 3),QLD,249,178,False,other,,False,,incomparable_or_missing,False
+Willuna Uranium Project,WA,482,435,False,other,n/a,False,,incomparable_or_missing,False
+Wiluna Growth Project (Stage 2),WA,131,127,False,2026+,2026+,False,,incomparable_or_missing,False
+Wimmera,VIC,470,425,True,2028,2028,True,0,same,False
+Winchelsea Island Manganese Mine Project,NT,471,426,False,2028,2028,True,0,same,False
+Winchester Magnesium Project,NT,472,427,False,other,no data,False,,incomparable_or_missing,False
+Winchester South,QLD,62,64,False,2030,2030,True,0,same,False
+Windimurra,WA,473,428,False,other,no data,False,,incomparable_or_missing,False
+Wingellina,WA,332,276,False,2027,No date,False,,incomparable_or_missing,False
+Winu,WA,89,75,False,2025,2028,True,3,later,False
+Yalgoo (Yogi),WA,291,232,False,other,n/a,False,,incomparable_or_missing,False
+Yeelirrie,WA,483,440,False,other,n/a,False,,incomparable_or_missing,False
+Youanmi,WA,132,128,False,2026,2026,True,0,same,False

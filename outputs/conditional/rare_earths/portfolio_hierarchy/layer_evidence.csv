@@ -1,0 +1,6 @@
+layer,restriction,supporting_basis,unmeasured
+native_outer,all recovered elements in each broad product pool are free of losses,issuer native mass originals,published mass supports the relaxed outer ceiling
+process,stoichiometric elements and serial first-pass losses are required,DOE diagram and explicit oxide-share and recovery assumptions,no facility assay or process flow
+routed,finite common route and complementary material; alternatively separated owner pools,hypothetical route and independent stock caps,no industry flow or contracted transport
+qualified,fixed admitted-output cap for the bundle,hypothetical qualification cap,no receiver-matched lot or repeatable qualified output
+delivery,fixed grade bundle and exogenous demand,hypothetical quarterly target,no measured grade demand or bloc service

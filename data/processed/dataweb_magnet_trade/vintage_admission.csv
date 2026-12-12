@@ -1,0 +1,4 @@
+period,event_period_start,event_period_end,official_underlying_weight_release,historic_edition_verified,workbook_created_utc,created_after_freeze,dataweb_export_printed_download_local,eligible_at_freeze,monthly_kg_identified,quarterly_kg_identified,reason
+2024,2024-01-01,2024-12-31,,False,2026-12-06T04:26:02Z,True,2026-12-05T23:26:02,False,False,False,annual_or_ytd_current_extract_without_preserved_historical_weight_vintage
+2025,2025-01-01,2025-12-31,,False,2026-12-06T04:26:02Z,True,2026-12-05T23:26:02,False,False,False,annual_or_ytd_current_extract_without_preserved_historical_weight_vintage
+January_to_july_year_2026,2026-01-01,2026-07-31,,False,2026-12-06T04:26:02Z,True,2026-12-05T23:26:02,False,False,False,annual_or_ytd_current_extract_without_preserved_historical_weight_vintage

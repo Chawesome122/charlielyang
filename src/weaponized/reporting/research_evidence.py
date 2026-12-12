@@ -15,6 +15,7 @@ CLAIM_TABLES = {
     "permit_surveillance": ("claims",),
     "semiconductor_access": ("claims",),
     "semiconductor_revenue_bounds": ("claims",),
+    "semiconductor_target_bounds": ("claims",),
     "opacity_disclosure": ("claims",),
     "white_mesa_bridge": ("claims",),
     "independence_route": ("claims",),
@@ -23,6 +24,17 @@ CLAIM_TABLES = {
 }
 
 DATA_TABLES = {
+    "australian_cohort": (
+        "sheet_inventory", "native_project_rows", "critical_mineral_view", "completed_stage_rows", "scope",
+        "duplicates", "coverage_links", "rare_earth_links", "completed_window_links", "candidate_links",
+        "progression_bounds", "stage_transitions", "start_target_revisions", "vintage_admission",
+    ),
+    "dataweb_magnet_trade": (
+        "query_parameters", "native_cells", "country_period", "period_rollups", "annual_change",
+        "comtrade_reconciliation", "comtrade_country_reconciliation", "vintage_admission", "comtrade_annual_screen",
+        "comtrade_annual_country_reconciliation",
+    ),
+    "semiconductor_target_bounds": ("claims", "decode_observations", "results", "vintage_replay"),
     "lynas_heavy_supply": ("production_versions", "production_asof_freeze", "production_vintages", "jare_contract_terms"),
     "emt_material": ("source_clocks", "claims", "mass_versions", "origin_replay", "measurement_checks", "route_episodes"),
     "kmp_receivers": ("source_clocks", "claims", "episode_audit", "origin_replay"),
@@ -53,6 +65,21 @@ DATA_TABLES = {
 
 
 ADDITIONAL_ANALYSIS_PATHS = {
+    "outputs/conditional/rare_earths/import_mass_allocation": (
+        "analysis.json", "origin_support.csv", "conditional_mass_bounds.csv", "recorded_origin_removal.csv",
+    ),
+    "outputs/conditional/rare_earths/portfolio_hierarchy": (
+        "hierarchy.csv", "layer_evidence.csv", "process_reference.csv", "replacement_paths.csv",
+        "replacement_summary.csv", "stage_source_inputs.csv",
+    ),
+    "outputs/scenario/stage_feedback_stability": ("analysis.json", "certificates.csv"),
+    "outputs/scenario/feedback_best_response": (
+        "analysis.json", "nested_search.csv", "optimizer_multistarts.csv", "direct_control_offsets.csv",
+        "first_order_correction.csv",
+    ),
+    "outputs/scenario/strategic_regimes": (
+        "analysis.json", "regime_boundaries.csv", "geometry_checks.csv", "timing_cases.csv", "timing_paths.csv",
+    ),
     "outputs/conditional/rare_earths/portfolio_material_bounds": (
         "source_inputs.csv", "recipe_cases.csv", "mass_frontiers.csv",
         "grade_mix_switches.csv", "inverse_service_thresholds.csv", "adaptation_frontier.csv",
@@ -64,15 +91,30 @@ ADDITIONAL_ANALYSIS_PATHS = {
     ),
 }
 
+CONTINUATION_DIAGNOSTICS = {
+    **{module: f"outputs/diagnostics/{module}_validation.json" for module in
+       ("australian_cohort", "dataweb_magnet_trade", "semiconductor_target_bounds", "portfolio_hierarchy")},
+    "import_mass_allocation": "outputs/conditional/rare_earths/import_mass_allocation/analysis.json",
+    **{module: f"outputs/scenario/{module}/analysis.json" for module in
+       ("feedback_best_response", "stage_feedback_stability", "strategic_regimes")},
+}
+
+CONTINUATION_SOURCE_REGISTRIES = ("australian_cohort", "dataweb_magnet_trade", "semiconductor_target_bounds")
+
 
 def research_sources(root):
     """Expose captured source locators through the release's shared registry."""
     for module in CLAIM_TABLES:
-        if module in {"project_population", "china_ree_legal", "semiconductor_revenue_bounds"}:
+        if module in {"project_population", "china_ree_legal", "semiconductor_revenue_bounds", *CONTINUATION_SOURCE_REGISTRIES}:
             continue
         path = root / f"metadata/{module}_sources.json"
         for row in json.loads(path.read_text()):
             yield row | dict(group=module, publication_date=row["info_public_date"])
+
+    for module in CONTINUATION_SOURCE_REGISTRIES:
+        path = root / f"metadata/{module}_sources.json"
+        for row in json.loads(path.read_text()):
+            yield row | dict(group=module, publication_date=row.get("info_public_date"))
 
     path = root / "metadata/project_population_acquisitions.jsonl"
     for row in map(json.loads, path.read_text().splitlines()):

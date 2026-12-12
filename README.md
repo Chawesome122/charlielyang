@@ -6,6 +6,8 @@ This repository contains actual primary-source archives, extracted observations,
 
 The strategic reassessment links new conditional rare-earth frontiers, a two-issuer output replay, a semiconductor accounting bound, selected disclosure timing, and exact zero-response feedback with a signed local regret bound in the unchanged game. Read the [supervisor handoff](RESEARCH_HANDOFF.md), [revised acceptance framework](docs/revised_acceptance_framework.md), and [user actions](ACTION_REQUIRED.md).
 
+The December 6 continuation archives the supplied Australian project and USITC workbooks and analyzes the observed administrative and customs margins. It extends the reciprocal game through a global stage-policy stability theorem, fixed-opponent numerical best responses, local policy corrections and turning-point regimes. [Research handoff](RESEARCH_HANDOFF.md) · [Evidence crosswalk](docs/empirical_strategic_bridge.md)
+
 The October 22–23 continuation admits all eleven supplied document copies and executes
 quarterly, engineering-basis and legal-PDF checks. It resolves MP's latest KPI
 conversion adoption quarter, refines Upton demonstration event definitions,

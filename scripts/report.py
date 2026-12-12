@@ -14,7 +14,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from weaponized.reporting.manifest import write_manifest
 from weaponized.io.archive import sha256_file
-from weaponized.reporting.research_evidence import CLAIM_TABLES, research_sources
+from weaponized.reporting.research_evidence import CLAIM_TABLES, CONTINUATION_DIAGNOSTICS, research_sources
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -282,6 +282,9 @@ def summary_and_tables():
         module: read(f"outputs/diagnostics/{module}_validation.json")
         for module in ("portfolio_material_bounds", "ndpr_output_replay", "semiconductor_revenue_bounds", "opacity_warning")
     } | {"leverage_reversals": read("outputs/scenario/leverage_reversals/analysis.json")}
+    result["empirical_strategic_continuation"] = {
+        name: read(path) for name, path in CONTINUATION_DIAGNOSTICS.items()
+    }
     (ROOT/"outputs/research_summary.json").write_text(json.dumps(result,indent=2))
     macros={"TestCount":test_count,"RareObs":rare["versioned_observations"],"LynasObs":len(lynas),"ProjectCount":projects.project_id.nunique(),"ActivityCount":projects.activity_id.nunique(),"LegalRows":semiconductor["verified_legal_event_rows"],"FinancialRows":len(financial),"GameCandidates":game["claimed_candidate_count"],"GameFailures":game["not_solved_count"],"BenchmarkRoot":f"{benchmark['policy']:.10f}"}
     tariff = result["new_primary_evidence"]["magnet_tariff_trade"]
@@ -499,6 +502,30 @@ def summary_and_tables():
              classification="theoretical_pulse_sign_with_scenario_checks", evidence="outputs/scenario/leverage_reversals/restriction_pulse.csv"),
         dict(claim="For two positive fixed restrictions, a unique positive induced-response threshold switches their limiting gross-leverage ordering under positive growth and depreciation.",
              classification="theoretical_long_run_reversal_with_scenario_checks", evidence="outputs/scenario/leverage_reversals/permanent_reversal_frontier.csv"),
+        dict(claim="The harmonized Australian government rosters provide observed administrative stage endpoints and retain unmatched baseline outcomes.",
+             classification="observed_administrative_roster_endpoints", evidence="data/processed/australian_cohort/stage_transitions.csv"),
+        dict(claim="The active Australian rare-earth cohort gives finite-roster endpoint ranges for advancement and completion with no inferred events from disappearance.",
+             classification="retrospective_partial_identification", evidence="data/processed/australian_cohort/progression_bounds.csv"),
+        dict(claim="The supplied DataWeb export measures two whole years and one partial year of direct import mass by recorded origin.",
+             classification="retrospective_observed_import_mass", evidence="data/processed/dataweb_magnet_trade/period_rollups.csv"),
+        dict(claim="An exact item and FOB value match across seven months leaves wide plausible quarterly weights from the aggregate mass.",
+             classification="conditional_customs_weight_bounds", evidence="outputs/conditional/rare_earths/import_mass_allocation/conditional_mass_bounds.csv"),
+        dict(claim="Excluding recorded origins in the fixed direct-import basket yields conditional ceilings on potentially eligible mass.",
+             classification="conditional_recorded_origin_removal", evidence="outputs/conditional/rare_earths/import_mass_allocation/recorded_origin_removal.csv"),
+        dict(claim="Explicit conversion, route, ownership and qualification constraints progressively narrow the named material envelope.",
+             classification="conditional_material_limits", evidence="outputs/conditional/rare_earths/portfolio_hierarchy/hierarchy.csv"),
+        dict(claim="The specified replacement scenarios distinguish the first threshold crossing from persistent service and separate opening stocks and qualification.",
+             classification="hypothetical_replacement_timelines", evidence="outputs/conditional/rare_earths/portfolio_hierarchy/replacement_summary.csv"),
+        dict(claim="A fixed developer-reported inference workload reveals latency-throughput tradeoffs, alongside a separate issuer-specific H20 accounting share.",
+             classification="observed_workload_and_accounting_arithmetic", evidence="data/processed/semiconductor_target_bounds/results.csv"),
+        dict(claim="Independent fixed-opponent control search produces attainable numerical gains below the analytical ceilings under the original reciprocal game.",
+             classification="hypothetical_numerical_unilateral_payoff_gains", evidence="outputs/scenario/feedback_best_response/nested_search.csv"),
+        dict(claim="A signed-response small-gain condition gives global exponential convergence of the specified instantaneous stage profile.",
+             classification="theoretical_stage_profile_global_stability", evidence="outputs/scenario/stage_feedback_stability/certificates.csv"),
+        dict(claim="Two crossings can occur under the original fixed-action adaptation dynamics despite a positive limiting ranking gap.",
+             classification="theoretical_with_hypothetical_regime_checks", evidence="outputs/scenario/strategic_regimes/timing_cases.csv"),
+        dict(claim="The empirical evidence operates at activity, physical and product scopes with a defined missing bridge to nationally calibrated game states.",
+             classification="audited_empirical_strategic_scope", evidence="metadata/empirical_state_bridge.csv"),
     ])
     for claim in claims:claim["sha256"]=sha256_file(ROOT/claim["evidence"])
     (ROOT/"manuscript/claims.json").write_text(json.dumps(claims,indent=2))

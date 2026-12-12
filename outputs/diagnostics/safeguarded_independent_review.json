@@ -4,7 +4,7 @@
   "attempts": 12,
   "accepted_coarse": 3,
   "accepted_fine": 0,
-  "executed_at": "2026-12-05T19:25:02.923268+00:00",
+  "executed_at": "2026-12-12T16:00:44.453153+00:00",
   "review_type": "internal_independent_original_HJB_and_source_provenance_not_external_certification",
   "failures": [],
   "checks_detail": [

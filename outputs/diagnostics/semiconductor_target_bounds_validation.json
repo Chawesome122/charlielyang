@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "information_freeze": "2026-10-11",
+  "verified_archives": 4,
+  "source_claims": 14,
+  "matched_decode_rows_across_versions": 5,
+  "v2_nameplate_values_not_repeated_in_v3": 2,
+  "results": 10,
+  "vintage_replay_rows": 50,
+  "independently_repeated_workload": false,
+  "population_qualified_chip_supply_identified": false,
+  "h20_units_and_location_identified": false,
+  "national_substitution_identified": false,
+  "causal_effect_identified": false
+}

@@ -188,6 +188,30 @@ def main():
             audit.loc[idx, "evidence_paths"] = ";".join(dict.fromkeys(previous_paths + paths))
     reassessment = summary["strategic_reassessment"]
     new_results = [
+        (["14-07", "14-08", "14-21", "C04", "C05", "C06"],
+         "docs/australian_cohort_review.md", "data/processed/australian_cohort",
+         "Two original Australian workbooks with 348 linked reporting endpoints. Seventeen of 20 active baseline "
+         "rare-earth rows link. The unresolved endpoints bound advancement at 5–20 percent and completed status "
+         "at 0–15 percent. Forecast-origin eligibility and verified physical first exits or censorings remain zero."),
+        (["14-04", "14-06", "14-21", "C02", "C03", "C34"],
+         "docs/dataweb_magnet_trade_review.md", "data/processed/dataweb_magnet_trade",
+         "The supplied annual-aggregation query identifies 6.478m and 6.141m kg in full years 2024 and 2025 "
+         "and 3.684m kg in January–July 2026. Exact overlap is for UN pieces and FOB only. No measured monthly "
+         "or quarterly weights or pre-freeze mass vintage was established."),
+        (["14-04", "14-05", "14-06", "C01", "C02", "C03", "C07", "C09", "C34"],
+         "docs/portfolio_hierarchy_review.md", "outputs/conditional/rare_earths/portfolio_hierarchy",
+         "Conditional process, separately conserved elements, route and qualification layers produce distinct "
+         "physical ceilings. Finite stock and lag scenarios give replacement path sensitivities. "
+         "All empirical grade demand, replacement dates and service forecast cells remain open."),
+        (["14-10", "14-21", "C14", "C15", "C16", "C18", "C19"],
+         "docs/semiconductor_target_bounds_review.md", "data/processed/semiconductor_target_bounds",
+         "Fixed inference workload points and fiscal H20 issuer accounting now quantify specific target and access "
+         "margins. Independently qualified usable shipments, domestic layer coverage and adaptation remain unmeasured."),
+        (["14-16", "14-17", "14-O4", "T13", "C29", "C31", "C32", "C33", "C34"],
+         "docs/feedback_best_response_review.md", "outputs/scenario/feedback_best_response",
+         "Original-game fixed-opponent nested control search and local correction bound the strategic comparison "
+         "at signed response. A separate global stage-feedback stability theorem and double-crossing regime "
+         "analysis give closed-loop and fixed-policy results. General exact nonzero equilibrium remains open."),
         (["14-04", "14-05", "14-06", "C01", "C02", "C03", "C34"],
          "docs/portfolio_material_bounds.md", "outputs/conditional/rare_earths/portfolio_material_bounds",
          "Named portfolio, two independent owners, conditional grade-mix and recipe-change cuts. "
@@ -226,6 +250,10 @@ def main():
 Information freeze: **2026-10-11**. Research execution date: {execution_date} (UTC). Methodological attachment:49pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
 
 ## Implemented and executed
+
+- Two Australian workbooks supply **348** comparable exact reporting links. In **20** active baseline rare-earth labels, 17 link and the three remaining outcomes bound administrative advancement at 5–20% and completed status at 0–15%. Verified physical risk spells and historical exact-binary eligibility remain zero. See [the cohort review](docs/australian_cohort_review.md).
+- The USITC extract measures **3,683,874 kg** of general imports in January–July 2026. Forty-one positive origins match the corresponding monthly UN pieces and FOB totals. The workbook supplies annual aggregation and leaves monthly mass and exact pre-freeze mass vintages open. [Trade](docs/dataweb_magnet_trade_review.md) · [Conditional overlap bounds](docs/import_mass_allocation_review.md)
+- The original dynamic law now has a sufficient global exponential stability condition for the instantaneous stage profile at signed adaptation. Independent nested feasible deviations, first-order correction, fixed-policy reversal regimes, conditional replacement paths and the new semiconductor target evidence are recorded with scope. [Strategic stability](docs/stage_feedback_stability_review.md) · [Empirical integration](docs/empirical_strategic_bridge.md)
 
 - The strategic reassessment proves and checks an exact stable pure feedback MPE at zero induced adaptation. It bounds any unilateral improvement in discounted payoff from the same stage-feedback policy quadratically in small signed targeted adaptation, then executes signed strategic and gross-leverage reversal comparisons. Exact equilibrium existence at nonzero adaptation remains open. See `docs/leverage_reversals_review.md`.
 - Four aligned reported quarters support a conditional material envelope with whole-owner outages. Dysprosium binds at low high-grade shares in the optimistic named portfolio. Bloc China-free and N-1 service remain unidentified over [0,1]. See `docs/portfolio_material_bounds.md`.

@@ -1,0 +1,11 @@
+claim_id,source_id,info_public_date,eligible_from_date,benchmark_date_observed,model,platform,target_ms,prompt_tokens,output_tokens,batch_size,achieved_ms,tokens_per_second_per_npu,independent_workload_replication,domestic_route_and_equipment_origin_verified
+HW-CLOUDMATRIX-V2:decode_1024_1024_50ms,HW-CLOUDMATRIX-V2,2025-06-18,2025-06-30,False,DeepSeek-R1,CloudMatrix-Infer,50,1024,1024,128,46.8,2733,False,False
+HW-CLOUDMATRIX-V2:decode_2048_256_50ms,HW-CLOUDMATRIX-V2,2025-06-18,2025-06-30,False,DeepSeek-R1,CloudMatrix-Infer,50,2048,256,112,47.4,2360,False,False
+HW-CLOUDMATRIX-V2:decode_4096_256_50ms,HW-CLOUDMATRIX-V2,2025-06-18,2025-06-30,False,DeepSeek-R1,CloudMatrix-Infer,50,4096,256,96,49.4,1943,False,False
+HW-CLOUDMATRIX-V2:decode_4096_256_30ms,HW-CLOUDMATRIX-V2,2025-06-18,2025-06-30,False,DeepSeek-R1,CloudMatrix-Infer,30,4096,256,24,24.6,974,False,False
+HW-CLOUDMATRIX-V2:decode_4096_256_15ms,HW-CLOUDMATRIX-V2,2025-06-18,2025-06-30,False,DeepSeek-R1,CloudMatrix-Infer,15,4096,256,8,14.9,538,False,False
+HW-CLOUDMATRIX-V3:decode_1024_1024_50ms,HW-CLOUDMATRIX-V3,2025-06-19,2025-06-30,False,DeepSeek-R1,CloudMatrix-Infer,50,1024,1024,128,46.8,2733,False,False
+HW-CLOUDMATRIX-V3:decode_2048_256_50ms,HW-CLOUDMATRIX-V3,2025-06-19,2025-06-30,False,DeepSeek-R1,CloudMatrix-Infer,50,2048,256,112,47.4,2360,False,False
+HW-CLOUDMATRIX-V3:decode_4096_256_50ms,HW-CLOUDMATRIX-V3,2025-06-19,2025-06-30,False,DeepSeek-R1,CloudMatrix-Infer,50,4096,256,96,49.4,1943,False,False
+HW-CLOUDMATRIX-V3:decode_4096_256_30ms,HW-CLOUDMATRIX-V3,2025-06-19,2025-06-30,False,DeepSeek-R1,CloudMatrix-Infer,30,4096,256,24,24.6,974,False,False
+HW-CLOUDMATRIX-V3:decode_4096_256_15ms,HW-CLOUDMATRIX-V3,2025-06-19,2025-06-30,False,DeepSeek-R1,CloudMatrix-Infer,15,4096,256,8,14.9,538,False,False

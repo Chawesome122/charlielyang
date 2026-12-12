@@ -1,0 +1,10 @@
+scenario,minimum_recovered_elemental_dy_t,minimum_pure_dy_oxide_t,first_quarter_at_ninety_pct,first_quarter_with_four_periods_persistence,maximum_service_fraction,empirical_probability_admitted
+base_ramp,9.45,14.81136159,3,3,1,False
+delayed_qualification,9.45,14.81136159,4,4,1,False
+retain_until_qualification,9.45,14.81136159,2,2,1,False
+finite_stock_only,9.45,14.81136159,0,,0.9114624552,False
+lower_ramp,9.45,14.81136159,,,0.6076416368,False
+closed_route,9.45,14.81136159,,,0,False
+machining_at_lower_reference,9.45,22.21704239,,,0.8506982915,False
+lower_oxide_recovery,9.45,19.04317919,4,4,0.9924813401,False
+double_high_grade_share,18.9,29.62272318,,,0.6380237186,False

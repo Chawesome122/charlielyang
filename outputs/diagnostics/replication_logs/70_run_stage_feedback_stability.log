@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "scenarios": 8,
+  "certified_scenarios": 7,
+  "original_ode_paths": 28,
+  "maximum_allowed_terminal_error": 2e-08,
+  "maximum_allowed_stationary_error": 1e-11,
+  "exact_nonzero_feedback_MPE_certified": false,
+  "empirical_calibration": false
+}

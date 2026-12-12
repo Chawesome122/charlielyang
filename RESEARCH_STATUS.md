@@ -1,8 +1,12 @@
 # Research status — resumable execution ledger
 
-Information freeze: **2026-10-11**. Research execution date: 2026-12-05 (UTC). Methodological attachment: 49 pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
+Information freeze: **2026-10-11**. Research execution date: 2026-12-12 (UTC). Methodological attachment: 49 pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
 
 ## Implemented and executed
+
+- Two Australian workbooks supply **348** comparable exact reporting links. In **20** active baseline rare-earth labels, 17 link and the three remaining outcomes bound administrative advancement at 5–20% and completed status at 0–15%. Verified physical risk spells and historical exact-binary eligibility remain zero. See [the cohort review](docs/australian_cohort_review.md).
+- The USITC extract measures **3,683,874 kg** of general imports in January–July 2026. Forty-one positive origins match the corresponding monthly UN pieces and FOB totals. The workbook supplies annual aggregation and leaves monthly mass and exact pre-freeze mass vintages open. [Trade](docs/dataweb_magnet_trade_review.md) · [Conditional overlap bounds](docs/import_mass_allocation_review.md)
+- The original dynamic law now has a sufficient global exponential stability condition for the instantaneous stage profile at signed adaptation. Independent nested feasible deviations, first-order correction, fixed-policy reversal regimes, conditional replacement paths and the new semiconductor target evidence are recorded with scope. [Strategic stability](docs/stage_feedback_stability_review.md) · [Empirical integration](docs/empirical_strategic_bridge.md)
 
 - The strategic reassessment proves and checks an exact stable pure feedback MPE at zero induced adaptation. It bounds any unilateral improvement in discounted payoff from the same stage-feedback policy quadratically in small signed targeted adaptation, then executes signed strategic and gross-leverage reversal comparisons. Exact equilibrium existence at nonzero adaptation remains open. See `docs/leverage_reversals_review.md`.
 - Four aligned reported quarters support a conditional material envelope with whole-owner outages. Dysprosium binds at low high-grade shares in the optimistic named portfolio. Bloc China-free and N-1 service remain unidentified over [0,1]. See `docs/portfolio_material_bounds.md`.
@@ -45,7 +49,7 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-05 (UTC). M
 - SMIC operations extension: **120 source-vintaged observations**, 12 unit/denominator definitions and four original page-1 release clocks; 9 selected quarters. 24 revenue-share identities, four capacity presentation checks and eight nominal accounting decompositions execute. Two comparative definition-wording changes remain unreconstructed; no advanced-target or access scores assigned.
 - Commercial origin extension: **33 original MP disclosures** separate reported Vietnam equity/management, China sales, reagent/material procurement, divestiture and internal oxide feed. 5 admission cases yield 0 complete routes; nominal purchases and location do not certify all-input independence.
 - VEU scope extension: **18 exact clauses**, 2 facility/item permission entries and 3 named removals. 2025 publication/filing-to-effect leads are 120/124 days; neither notice nor removal measures a rejected license or technology access.
-- Original-source trust chain: **3335 quote/table checks** across 49 tables and 189 originals; single immutable-byte snapshot extraction, derivative exclusion and explicit PDF page enforcement. Present archived-byte support is not historical-release certification.
+- Original-source trust chain: **3349 quote/table checks** across 50 tables and 192 originals; single immutable-byte snapshot extraction, derivative exclusion and explicit PDF page enforcement. Present archived-byte support is not historical-release certification.
 - Publication extension: **18 auxiliary date candidates rejected**; four annual clocks remain unknown. Actual event-date-only look-ahead counts are 15 at December 2025 and 12 at June 2026. Reports-page arrow/title link conflicts are preserved.
 - Selected legal provisions: **41 claims**, 65 operative XML elements and **24 technical bounds** from three originals. Four parameter links do not certify full supersession/current law or numerical access.
 - All 41 additional archived legal originals scope-screened; 4 documents add 5 reviewed phases. Eight procedural records do not add export requirements. Current-law consolidation and numerical access effects remain unverified.
@@ -60,14 +64,14 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-05 (UTC). M
 - Reciprocal constant-commitment benchmark: **9 hypothetical scenarios / 27 starts** satisfy sufficient concavity/contraction bounds within the constant-path strategy class. Full original four-state payoff crosschecks: 54; maximum refined gradient KKT residual 5.74e-12. Not feedback or unrestricted open-loop equilibrium; ordinary numerical ODE integration is not interval certified.
 - Fixed-opponent dynamic audit: **8 unilateral discounted-control solves / 4 original archives**, all converged. Ordinary floating-point comparison bounds leave positive17/21 regret below 5.35e-10 and show explicit gains for failed negative17 policies, maximizing over model grid states, not empirical probabilities.
 - Safeguarded negative-response iteration: **12 registered attempts**, 3 accepted coarse candidates, 0 accepted fine candidates and 9 fine failures. Original gain/action/linear conditions preserved; source-hashed archives separately audited.
-- Strongest supported academic draft written and compiled: **manuscript/main.pdf (74 pages)**; bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
-- Latest suite: **587 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
+- Strongest supported academic draft written and compiled: **manuscript/main.pdf (78 pages)**; bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
+- Latest suite: **626 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
 
 ## Replication outcome
 
 - Current-instance end-to-end passed:True. Scope:rebuild_plus_independent_saved_game_verification. Exact command exits/logs:`outputs/diagnostics/end_to_end_replication.json`.
 - Earlier full clean-container passed:True. Scope:clean_container_full_recomputation. The continuation's additional empirical extraction is separately covered by current-instance replication and `outputs/diagnostics/container_extension_validation.json` when present. A current-host container is not an independent second machine.
-- Earlier/current extension clean-container passed:True. Scope:clean_container_continuation_rebuild_and_saved_game_audit. 294 registered data/document/table artifacts compared byte for byte; consult its code/input hashes to distinguish the current extension from an earlier run. Large games are audited, not re-solved in this check.
+- Earlier/current extension clean-container passed:True. Scope:clean_container_continuation_rebuild_and_saved_game_audit. 352 registered data/document/table artifacts compared byte for byte; consult its code/input hashes to distinguish the current extension from an earlier run. Large games are audited, not re-solved in this check.
 - Environment setup is recorded separately from research publication. Git push is authorized; remote branch history records the actual released commit.
 
 ## Actual empirical findings
