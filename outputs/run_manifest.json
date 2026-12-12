@@ -21,6 +21,7 @@
     "Makefile": "e5f8964d49dbd5d59587b53ae4209cc89ae1acf1b5951109a8eb0a533aa954cc",
     "PLANS.md": "577fcf4f9e060fb2f7638f5f008735fb86789878efc1ca9e05a73d7390641243",
     "README.md": "8471979366d726ce4f500c82bbce21be31a7f10cc8f225b0eb86bec1c79d3c65",
+    "RESEARCH_HANDOFF.md": "034b44b268082f89a726b5e40bb9a78147b0859264ffcc83ca4800dfbd94afe2",
     "RESEARCH_STATUS.md": "2cfedb7731e3f3a30e9bcea23c716114af0e8a23c5beb134c83b0b569780c01f",
     "THIRD_PARTY_NOTICES.md": "286325c775a0442789fe87f8f23f76f3f70d3fe731594d7d4e4b1f1f8e7fe1c3",
     "audit/blueprint_requirements.csv": "ff3e1237cad92c6f5d2fde69a00b669c0d094378bef5c6450787e8a124c8ad53",
@@ -958,6 +959,7 @@
     "docs/forecast_methods.md": "532988d5f7ef49ba70d01bd4702dce5f639253bbf633b92adc9612692d4f2792",
     "docs/game_math.md": "b25df38f51172a17da5e5ef75b5d70ce12f1d5a292c66e0da9c3038c72588015",
     "docs/handoffs/2026-12-05-e456d8d.md": "4fd80cf337606d5d86744e2b9694bd77411f12605f0ceff796d2dfb67ba42d60",
+    "docs/handoffs/2026-12-12-08f8ab5.md": "034b44b268082f89a726b5e40bb9a78147b0859264ffcc83ca4800dfbd94afe2",
     "docs/import_mass_allocation_review.md": "50594f36ba0efb6215cc7248f211c81b94ffb338baba3e3dde08197d342be96a",
     "docs/independence_route_review.md": "a989f3d3c22015e39f52a4b12b37ff78beb860a5e3782ee25240d82c8a877a6f",
     "docs/industrial_evidence_review.md": "4cfbaaa93c3709b1dd6deb1255b1b4f802384016137926dc9e878b7b43bae711",
@@ -2197,7 +2199,7 @@
     "tests/test_white_mesa_bridge.py": "efeb9aefd478a009b7ec1e9c527f9af8fc684617a4eac264533bb591bd0daa07",
     "uv.lock": "734b00cb3137ec51e1e9109a450dff6ec83ecb59598dd13eeac7701770e2e742"
   },
-  "git_commit": "08f8ab51288b674f4d7f9f3c469aaa1f886f72c4",
+  "git_commit": "0b5558bb35e3852797139f05d484748265c90a4b",
   "git_state_note": "git_commit records HEAD at generation time; file digests identify the exact working files, including uncommitted changes",
   "limitations": [
     "Current-host and clean-container results are not an independent second-machine replication",
