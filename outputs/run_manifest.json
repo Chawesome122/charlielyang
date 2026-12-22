@@ -16,6 +16,7 @@
     "ACTION_REQUIRED.md": "3842cc5fd5ec26aff01874237306685ff3559954447fccc83eb3a09376945acb",
     "AGENTS.md": "3c9a83c3448ca22001471d5bf9df49e8a2a9c15037e2c8cadf0bbd05ef30929d",
     "CITATION.cff": "f21ba1cf09d830175f25801eacd81bdf8acea71c931a4736ec7eaa09d5ded424",
+    "CLAUDE_HANDOFF.md": "c30b238d66d4dce263c4b183de6b06e22f833f0d9c91434c9ac09ce99d247c17",
     "Dockerfile": "08d8b0e10d4ab32a6206b870ed4c82c4fb8a66d1f22d3575d2982fcf6a7a7bd6",
     "LICENSE": "66088611b2ddb1c139ace15a0245b3c5a616e862a50f0d2f180449b6cc11e560",
     "Makefile": "e5f8964d49dbd5d59587b53ae4209cc89ae1acf1b5951109a8eb0a533aa954cc",
@@ -2437,7 +2438,7 @@
     "tests/test_white_mesa_bridge.py": "efeb9aefd478a009b7ec1e9c527f9af8fc684617a4eac264533bb591bd0daa07",
     "uv.lock": "734b00cb3137ec51e1e9109a450dff6ec83ecb59598dd13eeac7701770e2e742"
   },
-  "git_commit": "4abbae741353a96d5055bae2136a0baa5d8e6367",
+  "git_commit": "60f8af084149fed51cbeabb76077aba785449ea3",
   "git_state_note": "git_commit records HEAD at generation time; file digests identify the exact working files, including uncommitted changes",
   "limitations": [
     "Current-host and clean-container results are not an independent second-machine replication",
