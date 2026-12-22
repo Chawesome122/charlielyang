@@ -107,7 +107,7 @@ ADDITIONAL_ANALYSIS_PATHS = {
         "grade_requirements.csv", "japan_mechanism.pdf",
     ),
     "outputs/empirical/japan_exports": (
-        "analysis.json", "monthly.csv", "window_levels.csv", "unmatched.csv", "japan_import_origins.csv", "attribution_bounds.csv", "japan_exports.pdf",
+        "analysis.json", "monthly.csv", "window_levels.csv", "unmatched.csv", "japan_import_origins.csv", "attribution_bounds.csv", "third_country_screen.csv", "third_country_exports_to_us.csv", "japan_exports.pdf",
     ),
     "outputs/empirical/equipment_peers": (
         "analysis.json", "quarterly.csv", "contrasts.csv", "supplier_ranking.csv", "equipment_peers.pdf",

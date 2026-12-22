@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 UN = "https://comtradeapi.un.org/public/v1"
 TEL = "https://www.tel.com/ir/library/report/"
 MONTHS = [f"{y}{m:02d}" for y in (2024, 2025, 2026) for m in range(1, 13) if (y, m) <= (2026, 7)]
+EXPORTER_MONTHS = [f"{y}{m:02d}" for y in (2024, 2025) for m in range(6, 13)]
 # (name, flow, code, partner). An empty partner returns every partner.
 SERIES = (("exports_magnets", "X", "850511", ""), ("imports_magnets", "M", "850511", ""),
           ("imports_rare_earth_metals", "M", "280530", ""), ("imports_rare_earth_compounds", "M", "284690", ""))
@@ -84,6 +85,21 @@ def mirror():
     return out
 
 
+def exporters():
+    """Every reporting country's exports of the heading to the United States, with each country's release clock."""
+    out = []
+    for month in EXPORTER_MONTHS:
+        for series, url in (("exports_to_us", f"{UN}/preview/C/M/HS?period={month}&cmdCode=850511&flowCode=X&partnerCode=842"),
+                            ("exporter_clocks", f"{UN}/getDA/C/M/HS?period={month}")):
+            data = get(url)
+            body = json.loads(data)
+            if body.get("error") or (series == "exports_to_us" and body["count"] >= 500):
+                raise ValueError(f"Incomplete answer for {series} {month}")
+            out.append(store("world_magnet_exports", ".json", f"UN-{series}-{month}", url, data, period=month, series=series))
+            time.sleep(1.5)
+    return out
+
+
 def reports():
     out = []
     for quarter, folder in FOLDERS.items():
@@ -95,9 +111,10 @@ def reports():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--only", choices=("trade", "reports", "mirror"))
+    parser.add_argument("--only", choices=("trade", "reports", "mirror", "exporters"))
     args = parser.parse_args()
-    jobs = {"trade": (trade, "japan_magnet_trade"), "reports": (reports, "tokyo_electron"), "mirror": (mirror, "us_magnet_mirror")}
+    jobs = {"trade": (trade, "japan_magnet_trade"), "reports": (reports, "tokyo_electron"), "mirror": (mirror, "us_magnet_mirror"),
+            "exporters": (exporters, "world_magnet_exports")}
     with ThreadPoolExecutor(2) as pool:
         for (_, name), rows in zip([j for k, j in jobs.items() if args.only in (None, k)],
                                    pool.map(lambda j: j[0](), [j for k, j in jobs.items() if args.only in (None, k)])):

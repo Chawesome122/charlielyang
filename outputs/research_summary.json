@@ -1181,6 +1181,13 @@
       "japan_export_mass_change": -0.21939081513792158,
       "japan_export_value_change": -0.1319642204919168,
       "smallest_line_excess_t": 11.996,
+      "third_country_net_change_t": -252.31056099999998,
+      "routes_without_matched_monthly_records": [
+        "China",
+        "Viet Nam",
+        "Taiwan (reported as Other Asia)"
+      ],
+      "dispatch_route_identified": false,
       "cause_of_gap_identified": false,
       "china_content_identified": false,
       "misdeclaration_shown": false,

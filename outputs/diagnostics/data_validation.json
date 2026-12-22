@@ -1,6 +1,6 @@
 {
   "passed": false,
-  "checked_claims_and_artifacts": 15903,
+  "checked_claims_and_artifacts": 15904,
   "failures": [
     "Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"
   ],

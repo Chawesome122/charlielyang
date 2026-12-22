@@ -16,7 +16,7 @@ def cell(body, partner, flow, code):
     if not rows:
         return None
     weight, primary, fob, estimated = rows.pop()
-    return dict(mass_kg=float(weight), value_usd=float(fob if fob is not None else primary), mass_estimated=estimated)
+    return dict(mass_kg=None if weight is None else float(weight), value_usd=float(fob if fob is not None else primary), mass_estimated=estimated)
 
 
 def total(series, months, key="mass_kg"):
@@ -30,3 +30,20 @@ def unmatched(recorded, shipped, months, lag):
     A positive number is mass or value that the direct shipments of that window cannot supply.
     """
     return recorded(months) - shipped([shift_month(m, -lag) for m in months])
+
+
+def exporter_rows(body, partner, code):
+    """One total row per reporting country, with the same duplicate and conflict rule as `cell`."""
+    reporters = {d["reporterCode"] for d in body["data"]}
+    split = {r: dict(data=[d for d in body["data"] if d["reporterCode"] == r]) for r in reporters}
+    rows = {r: cell(b, partner, "X", code) for r, b in split.items()}
+    return {r: v for r, v in rows.items() if v}
+
+
+def matched_change(series, before, after, key="mass_kg"):
+    """Change over calendar months reported in both years, with the number of matched months. None if none match."""
+    pairs = [(a, b) for a, b in zip(before, after)
+             if a in series and b in series and None not in (series[a][key], series[b][key])]
+    if not pairs:
+        return None, 0
+    return sum(series[b][key] - series[a][key] for a, b in pairs), len(pairs)

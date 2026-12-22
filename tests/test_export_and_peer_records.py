@@ -4,7 +4,7 @@ from fractions import Fraction as F
 
 import pytest
 
-from weaponized.rare_earths.japan_exports import cell, shift_month, unmatched
+from weaponized.rare_earths.japan_exports import cell, exporter_rows, matched_change, shift_month, unmatched
 from weaponized.semiconductors.peer_sales import calendar, classify, printed_interval, regional_table, relative_change, share_interval, shift
 
 
@@ -26,6 +26,18 @@ def test_lag_uses_earlier_shipments():
     recorded = {"202408": 50, "202409": 60}
     gap = lambda lag: unmatched(lambda q: sum(recorded[m] for m in q), lambda q: sum(shipped[m] for m in q), ["202408", "202409"], lag)
     assert gap(0) == 0 and gap(1) == 99
+
+
+def test_third_country_change_uses_only_months_reported_in_both_years():
+    row = dict(partnerCode=842, flowCode="X", cmdCode="850511", partner2Code=0, customsCode="C00", motCode=0, isNetWgtEstimated=False, fobvalue=None)
+    body = dict(data=[row | dict(reporterCode=1, netWgt=5, primaryValue=50), row | dict(reporterCode=2, netWgt=None, primaryValue=7)])
+    rows = exporter_rows(body, 842, "850511")
+    assert rows[1]["mass_kg"] == 5 and rows[2]["mass_kg"] is None
+    series = {"202408": rows[1], "202508": dict(mass_kg=8., value_usd=60.), "202409": rows[1], "202410": rows[2], "202510": rows[1]}
+    before, after = ["202408", "202409", "202410"], ["202508", "202509", "202510"]
+    assert matched_change(series, before, after) == (3, 1)
+    assert matched_change(series, before, after, "value_usd") == (53, 2)
+    assert matched_change({}, before, after) == (None, 0)
 
 
 def test_fiscal_quarters():

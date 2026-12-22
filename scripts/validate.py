@@ -288,7 +288,7 @@ def main():
         "adaptation_signal": ("response_estimated_from_data", "common_unit_claimed"),
         "japan_mechanism": ("input_origin_identified", "grade_identified", "qualified_use_identified",
                             "japanese_export_records_acquired", "entire_offered_share_available_to_us_bound_magnets"),
-        "japan_exports": ("cause_of_gap_identified", "china_content_identified", "misdeclaration_shown",
+        "japan_exports": ("cause_of_gap_identified", "dispatch_route_identified", "china_content_identified", "misdeclaration_shown",
                           "main_window_fixed_before_data", "original_at_vintage_bytes_certified"),
         "equipment_peers": ("controlled_tools_identified", "installed_access_identified", "domestic_capability_identified",
                             "causal_effect_identified", "other_peers_acquired"),

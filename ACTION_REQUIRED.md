@@ -32,7 +32,7 @@ Save [Working Paper 33309](https://www.nber.org/system/files/working_papers/w333
 
 ### AR-11 · Dispatch and origin of the added Japanese magnets
 
-The most useful record is U.S. imports of HTS 8505.11.00.70 with Japanese origin, by month and by country of dispatch, from August 2024. An importer, broker or trade-data provider may hold it. The producing plant and melt origin for a share of the added pieces would also help. If 71% of the added flow proved Chinese-made, the measured diversification would vanish. No one was contacted. [Export match](docs/japan_exports_review.md)
+The most useful record is U.S. imports of HTS 8505.11.00.70 with Japanese origin, by month and by country of dispatch, from August 2024. An importer, broker or trade-data provider may hold it. Other reporting countries' exports rose too little to explain the flow, so records for mainland China, Vietnam and Taiwan matter most. The producing plant and melt origin for a share of the added pieces would also help. If 71% of the added flow proved Chinese-made, the measured diversification would vanish. No one was contacted. [Export match](docs/japan_exports_review.md)
 
 ### AR-03 · Matched qualified magnet supply and end use
 

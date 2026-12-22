@@ -9,7 +9,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from weaponized.rare_earths.japan_exports import cell, total, unmatched
+from weaponized.rare_earths.japan_exports import cell, exporter_rows, matched_change, shift_month, total, unmatched
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "outputs/empirical/japan_exports"
@@ -35,8 +35,55 @@ def load(name):
         if sha256(data).hexdigest() != r["sha256"]:
             raise ValueError(f"Changed source {r['source_id']}")
         if r["period"]:
-            out[r["series"], r["period"]] = (json.loads(data), r["last_released"])
+            out[r["series"], r["period"]] = (json.loads(data), r.get("last_released"))
     return out
+
+
+def third_countries(needed):
+    """Could other countries' exports to the United States carry the rise that Japan's direct exports do not show?
+
+    `needed` maps a unit to the rise in Japanese-origin imports less the change in Japan's direct exports.
+    A country counts only if its files for the matched months were last released by the cutoff.
+    """
+    source = load("world_magnet_exports")
+    months = sorted({p for _, p in source})
+    series, late, names = {}, {}, {CHINA: "China", 704: "Viet Nam", 490: "Taiwan (reported as Other Asia)"}
+    for m in months:
+        clock = {r["reporterCode"]: r["lastReleased"][:10] for r in source["exporter_clocks", m][0]["data"]}
+        names |= {r["reporterCode"]: r["reporterDesc"] for r in source["exporter_clocks", m][0]["data"] if r["reporterCode"] not in (CHINA, 704, 490)}
+        for r, row in exporter_rows(source["exports_to_us", m][0], US, "850511").items():
+            if clock[r] <= CUTOFF:
+                series.setdefault(r, {})[m] = row
+            else:
+                late.setdefault(r, {})[m] = row
+    before, after = (ms for _, ms in WINDOWS["August to December"])
+    rows = []
+    for r in sorted(set(series) | set(late)):
+        for pool, eligible in ((series, True), ({r: series.get(r, {}) | late.get(r, {})}, False)):
+            if (r in late) == eligible:
+                continue
+            g = dict(reporter_code=r, reporter=names[r], released_by_cutoff=eligible)
+            for lag in (0, 1, 2):
+                b, a = ([shift_month(m, -lag) for m in ms] for ms in (before, after))
+                for key, unit, scale in (("mass_kg", "t", 1e3), ("value_usd", "usd_m", 1e6)):
+                    change, n = matched_change(pool.get(r, {}), b, a, key)
+                    g[f"change_lag{lag}_{unit}"] = "" if change is None else change / scale
+                    g[f"matched_months_lag{lag}_{unit}"] = n
+            rows.append(g)
+    write("third_country_exports_to_us", rows)
+    others = [r for r in rows if r["reporter_code"] not in (JAPAN, CHINA) and r["released_by_cutoff"]]
+    summary = []
+    for lag in (0, 1, 2):
+        for unit in ("t", "usd_m"):
+            xs = [r[f"change_lag{lag}_{unit}"] for r in others if r[f"matched_months_lag{lag}_{unit}"]]
+            # Same sum with files released after the cutoff added. A sensitivity only.
+            wider = {r["reporter_code"]: r[f"change_lag{lag}_{unit}"] for r in rows if r["reporter_code"] not in (JAPAN, CHINA) and r[f"matched_months_lag{lag}_{unit}"]}
+            summary.append(dict(lag_months=lag, unit=unit, countries=len(xs), rise_not_in_direct_exports=needed[lag, unit], net_change_third_countries=sum(xs),
+                                sum_of_rises_only=sum(x for x in xs if x > 0), sum_of_rises_with_late_files=sum(x for x in wider.values() if x > 0),
+                                rises_cover_the_gap=sum(x for x in xs if x > 0) >= needed[lag, unit]))
+    write("third_country_screen", summary)
+    unread = [names[c] for c in (CHINA, 704, 490) if not matched_change(series.get(c, {}), before, after, "value_usd")[1]]
+    return summary, unread
 
 
 def main():
@@ -105,6 +152,15 @@ def main():
                                 added_flow_fraction_that_cancels_change=(all1 * china0 / all0 - china1) / (japan1 - japan0)))
     write("attribution_bounds", attribution)
 
+    main_ms = [ms for _, ms in WINDOWS["August to December"]]
+    needed = {}
+    for lag in (0, 1, 2):
+        for key, unit, scale in (("mass_kg", "t", 1e3), ("value_usd", "usd_m", 1e6)):
+            seen = total(heading, main_ms[1], key) - total(heading, main_ms[0], key)
+            sent = [total(direct, [shift_month(m, -lag) for m in ms], key) for ms in main_ms]
+            needed[lag, unit] = (seen - sent[1] + sent[0]) / scale
+    screen, unread = third_countries(needed)
+
     late, early = (next(r for r in levels if r["window"] == "August to December" and r["year"] == y) for y in ("2025", "2024"))
     result = dict(classification="empirical_descriptive", passed=True, information_cutoff=CUTOFF,
                   main_window="August to December 2025 against 2024. All national files for these months were last released before the cutoff.",
@@ -113,6 +169,7 @@ def main():
                   japan_export_mass_change=late["japan_exports_to_us_t"] / early["japan_exports_to_us_t"] - 1,
                   japan_export_value_change=late["japan_exports_to_us_usd_m"] / early["japan_exports_to_us_usd_m"] - 1,
                   smallest_line_excess_t=min(g["sintered_line_less_direct_t"] for g in gaps if g["year"] == "2025" and g["window"] == "August to December"),
+                  third_country_net_change_t=screen[0]["net_change_third_countries"], routes_without_matched_monthly_records=unread, dispatch_route_identified=False,
                   cause_of_gap_identified=False, china_content_identified=False, misdeclaration_shown=False,
                   original_at_vintage_bytes_certified=False)
     (OUT / "analysis.json").write_text(json.dumps(result, indent=1) + "\n")
@@ -138,7 +195,7 @@ def main():
     for suffix, meta in (("pdf", {"CreationDate": None, "ModDate": None}), ("png", {"Software": None})):
         fig.savefig(OUT / f"japan_exports.{suffix}", dpi=200, metadata=meta)
     plt.close(fig)
-    for rows in (levels, gaps, upstream, attribution, [result]):
+    for rows in (levels, gaps, upstream, attribution, screen, [result]):
         for r in rows:
             print({k: round(v, 3) if isinstance(v, float) else v for k, v in r.items()})
 

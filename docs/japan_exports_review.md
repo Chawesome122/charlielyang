@@ -25,9 +25,28 @@ U.S. figures are general imports by country of origin. Japanese figures are expo
 - **Relabelling between U.S. lines inside 8505.11.** The whole U.S. heading rose 67% by value, which does not depend on estimated weights.
 - **North American routing as the full answer.** If every kilogram Japan sent to Canada and Mexico had entered the United States, the U.S. heading would still be larger by 21.9 to 25.4 t.
 
+## Could it have come through a third country?
+
+Every reporting country's exports to the United States under 8505.11 were read for the same months. The gap is the rise in imports of Japanese origin less the change in Japan's direct exports.
+
+| Shipping lag | Gap | Net change, other countries | Only the countries that rose | Same, with files revised after the cutoff |
+|---|---:|---:|---:|---:|
+| None | 173 t / USD 6.4m | −252 t / −11.2m | 101 t / 3.6m | 123 t / 5.7m |
+| One month | 156 t / 6.2m | −184 t / −11.0m | 111 t / 4.1m | 131 t / 5.5m |
+| Two months | 152 t / 6.7m | −248 t / −12.4m | 96 t / 4.0m | 129 t / 6.5m |
+
+Even if every rise elsewhere were Japanese product, it would not fill the gap at any lag. Canada's exports to the United States rose by 2 t while Japan's shipments to Canada and Mexico rose by 67 t.
+
+- **What this assumes.** A country with flat or falling exports carried no added Japanese goods. It could have replaced its own sales with them, and totals cannot show that. Mexico's exports fell by 239 t, so there is room.
+- **Who is missing.** China, Vietnam and Taiwan have no matched monthly record. They remain possible places of dispatch. No evidence here points to one of them.
+- **Late files.** Malaysia, Germany, Türkiye, Bulgaria and Greece were revised after the cutoff. They appear only in the last column and support no claim.
+- **Design.** This screen was added after the gap was found. Months are matched by calendar month in both years.
+
+[Screen](../outputs/empirical/japan_exports/third_country_screen.csv) · [By country](../outputs/empirical/japan_exports/third_country_exports_to_us.csv)
+
 ## What it leaves open
 
-Japanese-origin magnets sold on from Asia, different reporting rules, omitted small consignments, and inconsistent origin or product coding are all possible. Japan ships hundreds of tonnes a month to the Philippines, Malaysia, Thailand and Vietnam. The records do not separate these causes. **They do not show misdeclaration.**
+Dispatch from a country without matched records, displacement inside another country's exports, different reporting rules, omitted small consignments, and inconsistent origin or product coding are all possible. The records do not separate these causes. **They do not show misdeclaration.**
 
 By value the 2025 excess of the U.S. line over direct shipments is small: USD 0.02 to 0.46 million. The mass excess and the opposite directions of change carry the finding. U.S. heading weights are partly estimated by the United Nations. The U.S. line comes from the separate USITC export and its weights are not estimated by the United Nations.
 
@@ -53,7 +72,7 @@ These broad headings limit gross availability. They do not trace any exported ma
 ## Vintage and choice of window
 
 - The rules set before acquisition named January–July of 2024, 2025 and 2026 and lags of zero, one and two months. The United Nations last released Japan's 2026 files on 17 to 18 November 2026, after the 11 October cutoff. They are archived and tabulated with `released_by_cutoff = False`. **They support no claim.**
-- August–December was chosen after seeing that the U.S. step began in August 2025. Every file for those months was last released by 1 May 2026.
+- August–December was chosen after seeing that the U.S. step began in August 2025. The Japanese and U.S. files for those months were last released by 1 May 2026.
 - The bytes were retrieved on 22 December 2026. They are not certified as the bytes available earlier.
 - Japan's March 2024 exports of 109.7 t are far above every other month. They fall outside the main window.
 
@@ -61,4 +80,4 @@ These broad headings limit gross availability. They do not trace any exported ma
 
 1. U.S. import records by country of dispatch as well as origin.
 2. The producing plant and melt origin declared for the added pieces.
-3. Japanese export records at shipment level for the Canadian and Asian routes.
+3. Monthly exports to the United States from mainland China, Vietnam and Taiwan, by origin where recorded.

@@ -774,6 +774,12 @@
     "sha256": "22082c9515bf0b23541bbf60e7e576d0e39ad163d682b6691d0c00f8b220b104"
   },
   {
+    "claim": "Rises in other reporting countries' exports to the U.S. are too small to carry the Japanese-origin gain missing from Japan's direct exports.",
+    "classification": "retrospective_trade_screen_assuming_no_displacement",
+    "evidence": "outputs/empirical/japan_exports/third_country_screen.csv",
+    "sha256": "e30864c61e06439b793f561c15a73bc480ba63bf6e94d1c34b51fa63b9791253"
+  },
+  {
     "claim": "Tokyo Electron's China sales fell about 5 percent in the first half of 2026 from a year earlier, against 27 to 35 percent for ASML.",
     "classification": "retrospective_observed_issuer_sales",
     "evidence": "outputs/empirical/equipment_peers/contrasts.csv",

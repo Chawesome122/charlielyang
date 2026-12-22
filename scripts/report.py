@@ -592,6 +592,8 @@ def summary_and_tables():
              classification="conditional_material_bound", evidence="outputs/empirical/japan_mechanism/grade_requirements.csv"),
         dict(claim="U.S. records of Japanese-origin sintered magnets doubled between the last five months of 2024 and 2025 while Japan's reported direct exports to the U.S. fell 22 percent by mass.",
              classification="retrospective_observed_trade_records", evidence="outputs/empirical/japan_exports/window_levels.csv"),
+        dict(claim="Rises in other reporting countries' exports to the U.S. are too small to carry the Japanese-origin gain missing from Japan's direct exports.",
+             classification="retrospective_trade_screen_assuming_no_displacement", evidence="outputs/empirical/japan_exports/third_country_screen.csv"),
         dict(claim="Tokyo Electron's China sales fell about 5 percent in the first half of 2026 from a year earlier, against 27 to 35 percent for ASML.",
              classification="retrospective_observed_issuer_sales", evidence="outputs/empirical/equipment_peers/contrasts.csv"),
         dict(claim="The ranking of equipment and magnet retention changes with the equipment supplier in three of eight same-quarter comparisons.",

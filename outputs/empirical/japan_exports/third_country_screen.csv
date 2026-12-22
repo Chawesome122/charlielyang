@@ -1,0 +1,7 @@
+lag_months,unit,countries,rise_not_in_direct_exports,net_change_third_countries,sum_of_rises_only,sum_of_rises_with_late_files,rises_cover_the_gap
+0,t,42,173.154755,-252.310561,101.491461,123.043306,False
+0,usd_m,42,6.38331446,-11.1863332,3.60465418,5.70149643,False
+1,t,43,156.489755,-184.395069,111.284494,131.350828,False
+1,usd_m,43,6.16969853,-10.9658636,4.1333544,5.5236457,False
+2,t,43,152.313755,-248.114915,96.467168,129.264025,False
+2,usd_m,43,6.69901806,-12.4107971,4.00733421,6.47517065,False
