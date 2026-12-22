@@ -1,0 +1,71 @@
+{
+ "scope": "Second iteration of 22 December 2026. Separate from final_release_validation.json, which covers an earlier release.",
+ "code_commit": "ff54766",
+ "complete_validation_passed": false,
+ "host": {
+  "command": "python scripts/replicate.py",
+  "steps": 107,
+  "failed_steps": [
+   "scripts/validate.py"
+  ],
+  "seconds": 2387,
+  "tests": 709,
+  "test_failures": 0,
+  "validation_checks": 15904,
+  "validation_failures": [
+   "Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"
+  ]
+ },
+ "container": {
+  "command": "python scripts/container_extension_check.py",
+  "network": "none",
+  "image_built_from": "git archive of the code commit, project Dockerfile, pinned base image",
+  "image": "sha256:5f1f946a2cb37967deedddf5b406f433f6b24dd575666742f366c7b4abc6e15e",
+  "exit_code": 1,
+  "steps": 107,
+  "failed_steps": [
+   "scripts/validate.py"
+  ],
+  "seconds": 2610,
+  "tests": 709,
+  "test_failures": 0,
+  "artifacts_compared": 507,
+  "artifacts_identical": 498,
+  "different_artifacts": [
+   "outputs/empirical/magnet_diversification/origin_change.pdf",
+   "outputs/empirical/china_system_sales/china_sales_and_retention.pdf",
+   "outputs/empirical/australian_stage_challenge/stage_and_target.pdf",
+   "outputs/scenario/feedback_certificates/retention_ranking.pdf",
+   "outputs/scenario/adaptation_signal/adaptation_signal.pdf",
+   "outputs/empirical/japan_mechanism/japan_mechanism.pdf",
+   "outputs/empirical/japan_exports/japan_exports.pdf",
+   "outputs/empirical/equipment_peers/equipment_peers.pdf",
+   "outputs/empirical/australian_locked_forecast/next_roster.pdf"
+  ],
+  "difference": "Nine figure PDFs contain the same words in a different font. The host had Inter installed and the container did not.",
+  "action_after_comparison": "The container's nine figures were adopted. No further container run was made after that.",
+  "claims_compared": 135,
+  "claims_scientifically_identical": true,
+  "report": "outputs/diagnostics/claude_iteration2_container_replay.json"
+ },
+ "certificates": {
+  "verified": 188,
+  "refused": 0,
+  "pure_standard_library_isolated": [
+   "common +0.70",
+   "common -0.70"
+  ]
+ },
+ "only_integrity_failure": {
+  "path": "data/raw/literature/R02_pdf.pdf",
+  "sha256": "94c7f7f943ef253244ac54e69ef683f4a55169741d75c0571fa5f7c7802d46f6",
+  "reason": "Not redistributed. The registered address answered HTTP 403."
+ },
+ "failures_kept": [
+  "An earlier host run stopped at analyze_safeguarded_game.py because configs/game.yaml had been edited. The file is pinned and was restored byte for byte.",
+  "Two earlier host runs were cut off by worker restarts."
+ ],
+ "same_machine": true,
+ "second_machine_reproduction": false,
+ "external_specialist_review": false
+}

@@ -221,8 +221,9 @@ The host and network-disabled container each passed 663 tests, 15,850 validation
 
 ## Second December 22 iteration
 
-- **Done.** Corrected and extended the feedback existence proof, with a standalone verifier. Matched Japan's export records. Compared Tokyo Electron with ASML. Locked Australian predictions. Tied the evidence to what the model can and cannot learn from it.
+- **Done.** Corrected and extended the feedback existence proof, with a standalone verifier. Matched Japan's export records and screened third countries. Compared Tokyo Electron with ASML. Locked Australian predictions. Tied the evidence to what the model can and cannot learn from it.
 - **Open.** Existence with binding actions, starting with the complementarity scenario. Global uniqueness. Three of four equipment peers. The 2023 Australian roster. Dispatch country and plant for Japan's added magnets.
+- **Checked.** 107 pipeline steps and 709 tests on host and in a disconnected container on the same machine. The absent NBER original is the one failure. [Record](outputs/diagnostics/claude_iteration2_validation.json)
 - **Unchanged.** All 12 original empirical forecast cells are unestimated. The original audit statuses did not move.
 
 Next in order: outside review of the existence proof, dispatch records for the added magnets, the remaining peers, then an active-set proof. [Handoff](CLAUDE_HANDOFF.md)

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.22)  22 DEC 2026 18:06
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.22)  22 DEC 2026 18:52
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -596,7 +596,7 @@ df  used on input line 208.
 
 [16 <../outputs/empirical/japan_mechanism/japan_mechanism.pdf>] [17]
 <../outputs/conditional/rare_earths/portfolio_material_bounds/2026q2_sh_frontie
-r.pdf, id=1184, 569.88298pt x 252.62144pt>
+r.pdf, id=1185, 569.88298pt x 252.62144pt>
 File: ../outputs/conditional/rare_earths/portfolio_material_bounds/2026q2_sh_fr
 ontier.pdf Graphic file (type pdf)
 <use ../outputs/conditional/rare_earths/portfolio_material_bounds/2026q2_sh_fro
@@ -606,7 +606,7 @@ bounds/2026q2_sh_frontier.pdf  used on input line 247.
 (pdftex.def)             Requested size: 422.77664pt x 187.41106pt.
  [18 <../outputs/conditional/rare_earths/portfolio_material_bounds/2026q2_sh_fr
 ontier.pdf>] [19]
-<../outputs/empirical/rare_earths/lynas_quarterly_baselines.pdf, id=1250, 712.8
+<../outputs/empirical/rare_earths/lynas_quarterly_baselines.pdf, id=1251, 712.8
 8765pt x 292.38222pt>
 File: ../outputs/empirical/rare_earths/lynas_quarterly_baselines.pdf Graphic fi
 le (type pdf)
@@ -616,7 +616,7 @@ ines.pdf  used on input line 280.
 (pdftex.def)             Requested size: 469.75502pt x 192.66502pt.
  (./mp_baselines.tex) [20 <../outputs/empirical/rare_earths/lynas_quarterly_bas
 elines.pdf>] (./mp_separation_ramp_table.tex) [21]
-<../outputs/empirical/rare_earths/ndpr_output_replay.pdf, id=1330, 693.792pt x 
+<../outputs/empirical/rare_earths/ndpr_output_replay.pdf, id=1331, 693.792pt x 
 249.3315pt>
 File: ../outputs/empirical/rare_earths/ndpr_output_replay.pdf Graphic file (typ
 e pdf)
@@ -625,7 +625,7 @@ Package pdftex.def Info: ../outputs/empirical/rare_earths/ndpr_output_replay.pd
 f  used on input line 305.
 (pdftex.def)             Requested size: 455.66293pt x 163.75273pt.
  [22 <../outputs/empirical/rare_earths/ndpr_output_replay.pdf>]
-<../outputs/empirical/australian_stage_challenge/stage_and_target.pdf, id=1400,
+<../outputs/empirical/australian_stage_challenge/stage_and_target.pdf, id=1401,
  693.792pt x 267.39899pt>
 File: ../outputs/empirical/australian_stage_challenge/stage_and_target.pdf Grap
 hic file (type pdf)
@@ -635,7 +635,7 @@ and_target.pdf  used on input line 326.
 (pdftex.def)             Requested size: 469.75502pt x 181.05367pt.
  [23 <../outputs/empirical/australian_stage_challenge/stage_and_target.pdf>] [2
 4] [25] [26]
-<../outputs/empirical/china_system_sales/china_sales_and_retention.pdf, id=1562
+<../outputs/empirical/china_system_sales/china_sales_and_retention.pdf, id=1563
 , 693.792pt x 281.85298pt>
 File: ../outputs/empirical/china_system_sales/china_sales_and_retention.pdf Gra
 phic file (type pdf)
@@ -646,7 +646,7 @@ d_retention.pdf  used on input line 377.
  [27 <../outputs/empirical/china_system_sales/china_sales_and_retention.pdf>] [
 28] [29] [30]
 (./constant_controls_table.tex)
-<../outputs/scenario/constant_controls/scenario_controls.pdf, id=1715, 773.0162
+<../outputs/scenario/constant_controls/scenario_controls.pdf, id=1721, 773.0162
 8pt x 314.54185pt>
 File: ../outputs/scenario/constant_controls/scenario_controls.pdf Graphic file 
 (type pdf)
@@ -654,7 +654,7 @@ File: ../outputs/scenario/constant_controls/scenario_controls.pdf Graphic file
 Package pdftex.def Info: ../outputs/scenario/constant_controls/scenario_control
 s.pdf  used on input line 475.
 (pdftex.def)             Requested size: 469.75502pt x 191.14551pt.
-<../outputs/scenario/constant_controls/commitment_payoffs.pdf, id=1716, 700.480
+<../outputs/scenario/constant_controls/commitment_payoffs.pdf, id=1722, 700.480
 27pt x 266.83955pt>
 File: ../outputs/scenario/constant_controls/commitment_payoffs.pdf Graphic file
  (type pdf)
@@ -664,7 +664,7 @@ fs.pdf  used on input line 479.
 (pdftex.def)             Requested size: 469.75502pt x 178.9485pt.
  [31 <../outputs/scenario/constant_controls/scenario_controls.pdf>] [32 <../out
 puts/scenario/constant_controls/commitment_payoffs.pdf>] [33] [34]
-<../outputs/scenario/feedback_certificates/retention_ranking.pdf, id=1840, 390.
+<../outputs/scenario/feedback_certificates/retention_ranking.pdf, id=1846, 390.
 25798pt x 310.761pt>
 File: ../outputs/scenario/feedback_certificates/retention_ranking.pdf Graphic f
 ile (type pdf)
@@ -673,7 +673,7 @@ Package pdftex.def Info: ../outputs/scenario/feedback_certificates/retention_ra
 nking.pdf  used on input line 560.
 (pdftex.def)             Requested size: 291.2458pt x 231.91791pt.
  [35]
-<../outputs/scenario/leverage_reversals/feedback_and_pulse.pdf, id=1850, 657.26
+<../outputs/scenario/leverage_reversals/feedback_and_pulse.pdf, id=1856, 657.26
 321pt x 241.54506pt>
 File: ../outputs/scenario/leverage_reversals/feedback_and_pulse.pdf Graphic fil
 e (type pdf)
@@ -682,7 +682,7 @@ Package pdftex.def Info: ../outputs/scenario/leverage_reversals/feedback_and_pu
 lse.pdf  used on input line 575.
 (pdftex.def)             Requested size: 446.26582pt x 164.0052pt.
  [36 <../outputs/scenario/feedback_certificates/retention_ranking.pdf>]
-<../outputs/scenario/strategic_regimes/regime_geometry.pdf, id=1901, 679.33798p
+<../outputs/scenario/strategic_regimes/regime_geometry.pdf, id=1910, 679.33798p
 t x 274.626pt>
 File: ../outputs/scenario/strategic_regimes/regime_geometry.pdf Graphic file (t
 ype pdf)
@@ -692,7 +692,7 @@ pdf  used on input line 584.
 (pdftex.def)             Requested size: 436.86871pt x 176.61069pt.
  [37 <../outputs/scenario/leverage_reversals/feedback_and_pulse.pdf> <../output
 s/scenario/strategic_regimes/regime_geometry.pdf>]
-<../outputs/scenario/relative_leverage/retention.pdf, id=2025, 650.43pt x 278.2
+<../outputs/scenario/relative_leverage/retention.pdf, id=2033, 650.43pt x 278.2
 3952pt>
 File: ../outputs/scenario/relative_leverage/retention.pdf Graphic file (type pd
 f)
@@ -701,7 +701,7 @@ Package pdftex.def Info: ../outputs/scenario/relative_leverage/retention.pdf  u
 sed on input line 601.
 (pdftex.def)             Requested size: 469.75502pt x 200.95639pt.
  [38]
-<../outputs/scenario/adaptation_signal/adaptation_signal.pdf, id=2031, 664.8840
+<../outputs/scenario/adaptation_signal/adaptation_signal.pdf, id=2039, 664.8840
 2pt x 245.718pt>
 File: ../outputs/scenario/adaptation_signal/adaptation_signal.pdf Graphic file 
 (type pdf)
@@ -710,7 +710,7 @@ Package pdftex.def Info: ../outputs/scenario/adaptation_signal/adaptation_signa
 l.pdf  used on input line 614.
 (pdftex.def)             Requested size: 469.75502pt x 173.60614pt.
  [39 <../outputs/scenario/relative_leverage/retention.pdf>]
-<../outputs/scenario/game/constant_control_benchmark.pdf, id=2119, 397.485pt x 
+<../outputs/scenario/game/constant_control_benchmark.pdf, id=2127, 397.485pt x 
 238.49101pt>
 File: ../outputs/scenario/game/constant_control_benchmark.pdf Graphic file (typ
 e pdf)
@@ -718,7 +718,7 @@ e pdf)
 Package pdftex.def Info: ../outputs/scenario/game/constant_control_benchmark.pd
 f  used on input line 628.
 (pdftex.def)             Requested size: 366.40834pt x 219.85107pt.
-<../outputs/scenario/game/adaptation_positive_n21_trajectories.pdf, id=2120, 57
+<../outputs/scenario/game/adaptation_positive_n21_trajectories.pdf, id=2128, 57
 8.16pt x 397.485pt>
 File: ../outputs/scenario/game/adaptation_positive_n21_trajectories.pdf Graphic
  file (type pdf)
@@ -742,7 +742,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (./supplementary_cases.tex [65
 
 ] (./lynas_heavy_supply_table.tex) [66]
-<../outputs/empirical/rare_earths/mp_native_production_sales.pdf, id=2813, 713.
+<../outputs/empirical/rare_earths/mp_native_production_sales.pdf, id=2821, 713.
 10765pt x 291.00908pt>
 File: ../outputs/empirical/rare_earths/mp_native_production_sales.pdf Graphic f
 ile (type pdf)
@@ -750,7 +750,7 @@ ile (type pdf)
 Package pdftex.def Info: ../outputs/empirical/rare_earths/mp_native_production_
 sales.pdf  used on input line 39.
 (pdftex.def)             Requested size: 469.75502pt x 191.70245pt.
-<../outputs/empirical/rare_earths/mp_native_quarterly_production.pdf, id=2814, 
+<../outputs/empirical/rare_earths/mp_native_quarterly_production.pdf, id=2822, 
 712.7841pt x 291.00908pt>
 File: ../outputs/empirical/rare_earths/mp_native_quarterly_production.pdf Graph
 ic file (type pdf)
@@ -759,7 +759,7 @@ Package pdftex.def Info: ../outputs/empirical/rare_earths/mp_native_quarterly_p
 roduction.pdf  used on input line 43.
 (pdftex.def)             Requested size: 469.75502pt x 191.78683pt.
  [67 <../outputs/empirical/rare_earths/mp_native_production_sales.pdf>]
-<../outputs/empirical/rare_earths/mountain_pass_concentrator_flows.pdf, id=2883
+<../outputs/empirical/rare_earths/mountain_pass_concentrator_flows.pdf, id=2891
 , 614.295pt x 245.718pt>
 File: ../outputs/empirical/rare_earths/mountain_pass_concentrator_flows.pdf Gra
 phic file (type pdf)
@@ -770,7 +770,7 @@ rator_flows.pdf  used on input line 54.
  [68 <../outputs/empirical/rare_earths/mp_native_quarterly_production.pdf>]
 (./operating_origin_extension_table.tex)
 <../outputs/empirical/rare_earths/operating_origin_extension/ownership_and_docu
-mentary_clocks.pdf, id=2951, 823.19122pt x 297.04834pt>
+mentary_clocks.pdf, id=2959, 823.19122pt x 297.04834pt>
 File: ../outputs/empirical/rare_earths/operating_origin_extension/ownership_and
 _documentary_clocks.pdf Graphic file (type pdf)
 <use ../outputs/empirical/rare_earths/operating_origin_extension/ownership_and_
@@ -781,7 +781,7 @@ nsion/ownership_and_documentary_clocks.pdf  used on input line 69.
  [69 <../outputs/empirical/rare_earths/mountain_pass_concentrator_flows.pdf>] [
 70 <../outputs/empirical/rare_earths/operating_origin_extension/ownership_and_d
 ocumentary_clocks.pdf>]
-<../outputs/empirical/rare_earths/white_mesa_native_flows.pdf, id=3090, 678.651
+<../outputs/empirical/rare_earths/white_mesa_native_flows.pdf, id=3098, 678.651
 21pt x 292.57027pt>
 File: ../outputs/empirical/rare_earths/white_mesa_native_flows.pdf Graphic file
  (type pdf)
@@ -789,7 +789,7 @@ File: ../outputs/empirical/rare_earths/white_mesa_native_flows.pdf Graphic file
 Package pdftex.def Info: ../outputs/empirical/rare_earths/white_mesa_native_flo
 ws.pdf  used on input line 87.
 (pdftex.def)             Requested size: 469.75502pt x 202.52101pt.
-<../outputs/empirical/rare_earths/white_mesa_capacity_components.pdf, id=3091, 
+<../outputs/empirical/rare_earths/white_mesa_capacity_components.pdf, id=3099, 
 642.39516pt x 288.68619pt>
 File: ../outputs/empirical/rare_earths/white_mesa_capacity_components.pdf Graph
 ic file (type pdf)
@@ -801,7 +801,7 @@ omponents.pdf  used on input line 95.
 (./white_mesa_followup_table.tex) [72 <../outputs/empirical/rare_earths/white_m
 esa_capacity_components.pdf>] (./kmp_shipments_table.tex) [73]
 (./donald_materials_table.tex) [74] [75]
-<../outputs/empirical/supplied_evidence/quarterly_observations.pdf, id=3290, 74
+<../outputs/empirical/supplied_evidence/quarterly_observations.pdf, id=3298, 74
 3.6942pt x 276.91643pt>
 File: ../outputs/empirical/supplied_evidence/quarterly_observations.pdf Graphic
  file (type pdf)
@@ -810,7 +810,7 @@ Package pdftex.def Info: ../outputs/empirical/supplied_evidence/quarterly_obser
 vations.pdf  used on input line 162.
 (pdftex.def)             Requested size: 469.75502pt x 174.91461pt.
  [76]
-<../outputs/empirical/rare_earths/mp_halfyear_cash_ppe.pdf, id=3296, 497.97621p
+<../outputs/empirical/rare_earths/mp_halfyear_cash_ppe.pdf, id=3304, 497.97621p
 t x 275.3885pt>
 File: ../outputs/empirical/rare_earths/mp_halfyear_cash_ppe.pdf Graphic file (t
 ype pdf)
@@ -819,7 +819,7 @@ Package pdftex.def Info: ../outputs/empirical/rare_earths/mp_halfyear_cash_ppe.
 pdf  used on input line 172.
 (pdftex.def)             Requested size: 469.75502pt x 259.78127pt.
  [77 <../outputs/empirical/supplied_evidence/quarterly_observations.pdf>]
-<../outputs/empirical/rare_earths/project_finance_categories.pdf, id=3367, 711.
+<../outputs/empirical/rare_earths/project_finance_categories.pdf, id=3375, 711.
 46571pt x 308.1991pt>
 File: ../outputs/empirical/rare_earths/project_finance_categories.pdf Graphic f
 ile (type pdf)
@@ -827,7 +827,7 @@ ile (type pdf)
 Package pdftex.def Info: ../outputs/empirical/rare_earths/project_finance_categ
 ories.pdf  used on input line 184.
 (pdftex.def)             Requested size: 469.75502pt x 203.49667pt.
-<../outputs/empirical/rare_earths/eneabba_feedstock_comparison.pdf, id=3370, 50
+<../outputs/empirical/rare_earths/eneabba_feedstock_comparison.pdf, id=3378, 50
 5.14941pt x 269.1733pt>
 File: ../outputs/empirical/rare_earths/eneabba_feedstock_comparison.pdf Graphic
  file (type pdf)
@@ -838,7 +838,7 @@ parison.pdf  used on input line 191.
  [78 <../outputs/empirical/rare_earths/mp_halfyear_cash_ppe.pdf>] [79 <../outpu
 ts/empirical/rare_earths/project_finance_categories.pdf> <../outputs/empirical/
 rare_earths/eneabba_feedstock_comparison.pdf>]
-<../outputs/calibrated/engineering/recovery_assumption_versions.pdf, id=3567, 6
+<../outputs/calibrated/engineering/recovery_assumption_versions.pdf, id=3575, 6
 06.50227pt x 282.77911pt>
 File: ../outputs/calibrated/engineering/recovery_assumption_versions.pdf Graphi
 c file (type pdf)
@@ -847,7 +847,7 @@ Package pdftex.def Info: ../outputs/calibrated/engineering/recovery_assumption_
 versions.pdf  used on input line 207.
 (pdftex.def)             Requested size: 469.75502pt x 219.01778pt.
  [80 <../outputs/calibrated/engineering/recovery_assumption_versions.pdf>]
-<../outputs/empirical/rare_earths/upton_milestone_vintages.pdf, id=3642, 714.54
+<../outputs/empirical/rare_earths/upton_milestone_vintages.pdf, id=3650, 714.54
 956pt x 332.04817pt>
 File: ../outputs/empirical/rare_earths/upton_milestone_vintages.pdf Graphic fil
 e (type pdf)
@@ -857,7 +857,7 @@ ges.pdf  used on input line 221.
 (pdftex.def)             Requested size: 469.75502pt x 218.2962pt.
  [81 <../outputs/empirical/rare_earths/upton_milestone_vintages.pdf>] [82]
 (./entity_schedules_table.tex)
-<../outputs/empirical/semiconductors/entity_review_policies.pdf, id=3734, 772.6
+<../outputs/empirical/semiconductors/entity_review_policies.pdf, id=3742, 772.6
 0219pt x 324.5967pt>
 File: ../outputs/empirical/semiconductors/entity_review_policies.pdf Graphic fi
 le (type pdf)
@@ -865,7 +865,7 @@ le (type pdf)
 Package pdftex.def Info: ../outputs/empirical/semiconductors/entity_review_poli
 cies.pdf  used on input line 245.
 (pdftex.def)             Requested size: 469.75502pt x 197.3598pt.
-<../outputs/empirical/semiconductors/entity_publication_clocks.pdf, id=3735, 59
+<../outputs/empirical/semiconductors/entity_publication_clocks.pdf, id=3743, 59
 8.76071pt x 317.42856pt>
 File: ../outputs/empirical/semiconductors/entity_publication_clocks.pdf Graphic
  file (type pdf)
@@ -876,7 +876,7 @@ _clocks.pdf  used on input line 251.
  [83 <../outputs/empirical/semiconductors/entity_review_policies.pdf>] [84 <../
 outputs/empirical/semiconductors/entity_publication_clocks.pdf>]
 (../outputs/empirical/semiconductors/veu_extension/scope_table.tex)
-<../outputs/empirical/semiconductors/veu_extension/document_clocks.pdf, id=3862
+<../outputs/empirical/semiconductors/veu_extension/document_clocks.pdf, id=3870
 , 582.94974pt x 223.47757pt>
 File: ../outputs/empirical/semiconductors/veu_extension/document_clocks.pdf Gra
 phic file (type pdf)
@@ -885,7 +885,7 @@ Package pdftex.def Info: ../outputs/empirical/semiconductors/veu_extension/docu
 ment_clocks.pdf  used on input line 269.
 (pdftex.def)             Requested size: 469.75502pt x 180.0849pt.
  [85 <../outputs/empirical/semiconductors/veu_extension/document_clocks.pdf>]
-<../outputs/empirical/semiconductors/smic_reported_inputs.pdf, id=3926, 664.884
+<../outputs/empirical/semiconductors/smic_reported_inputs.pdf, id=3934, 664.884
 02pt x 245.718pt>
 File: ../outputs/empirical/semiconductors/smic_reported_inputs.pdf Graphic file
  (type pdf)
@@ -893,7 +893,7 @@ File: ../outputs/empirical/semiconductors/smic_reported_inputs.pdf Graphic file
 Package pdftex.def Info: ../outputs/empirical/semiconductors/smic_reported_inpu
 ts.pdf  used on input line 280.
 (pdftex.def)             Requested size: 469.75502pt x 173.60614pt.
-<../outputs/empirical/semiconductors/smic_operating_scale.pdf, id=3932, 772.271
+<../outputs/empirical/semiconductors/smic_operating_scale.pdf, id=3940, 772.271
 91pt x 301.42476pt>
 File: ../outputs/empirical/semiconductors/smic_operating_scale.pdf Graphic file
  (type pdf)
@@ -905,7 +905,7 @@ le.pdf  used on input line 290.
 tputs/empirical/semiconductors/smic_operating_scale.pdf>] (./supplied_smic_chan
 ges.tex)
 (./smic_operating_changes.tex)
-<../outputs/empirical/semiconductors/smic_revenue_decomposition.pdf, id=4072, 6
+<../outputs/empirical/semiconductors/smic_revenue_decomposition.pdf, id=4080, 6
 41.93893pt x 294.20602pt>
 File: ../outputs/empirical/semiconductors/smic_revenue_decomposition.pdf Graphi
 c file (type pdf)
@@ -916,7 +916,7 @@ position.pdf  used on input line 316.
  (./game_table.tex) [88] [89 <../outputs/empirical/semiconductors/smic_revenue_
 decomposition.pdf>]
 (./negative_extension_table.tex)
-<../outputs/scenario/negative_beta_extension/solver_diagnostics.pdf, id=4148, 6
+<../outputs/scenario/negative_beta_extension/solver_diagnostics.pdf, id=4156, 6
 79.25534pt x 279.5059pt>
 File: ../outputs/scenario/negative_beta_extension/solver_diagnostics.pdf Graphi
 c file (type pdf)
@@ -926,7 +926,7 @@ gnostics.pdf  used on input line 342.
 (pdftex.def)             Requested size: 469.75502pt x 193.29857pt.
  [90 <../outputs/scenario/negative_beta_extension/solver_diagnostics.pdf>]
 (../outputs/scenario/safeguarded_analysis/scenario_table.tex)
-<../outputs/scenario/safeguarded_analysis/convergence.pdf, id=4206, 715.39034pt
+<../outputs/scenario/safeguarded_analysis/convergence.pdf, id=4214, 715.39034pt
  x 286.58836pt>
 File: ../outputs/scenario/safeguarded_analysis/convergence.pdf Graphic file (ty
 pe pdf)
@@ -936,7 +936,7 @@ df  used on input line 360.
 (pdftex.def)             Requested size: 469.75502pt x 188.18683pt.
  [91]
 (../outputs/scenario/dynamic_deviation_audit/table.tex)
-<../outputs/scenario/dynamic_deviation_audit/value_bounds.pdf, id=4215, 713.616
+<../outputs/scenario/dynamic_deviation_audit/value_bounds.pdf, id=4223, 713.616
 87pt x 273.71222pt>
 File: ../outputs/scenario/dynamic_deviation_audit/value_bounds.pdf Graphic file
  (type pdf)
@@ -983,10 +983,10 @@ s/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1
 ts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
 cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/m
 sbm10.pfb>
-Output written on main.pdf (93 pages, 1522263 bytes).
+Output written on main.pdf (93 pages, 1453283 bytes).
 PDF statistics:
- 4542 PDF objects out of 5155 (max. 8388607)
- 2235 compressed objects within 23 object streams
+ 4550 PDF objects out of 5155 (max. 8388607)
+ 2240 compressed objects within 23 object streams
  450 named destinations out of 1000 (max. 500000)
  42384 words of extra memory for PDF output out of 42996 (max. 10000000)
 

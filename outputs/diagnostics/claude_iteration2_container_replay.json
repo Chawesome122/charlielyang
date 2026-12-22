@@ -1,0 +1,2222 @@
+{
+  "passed": false,
+  "scope": "clean_container_continuation_rebuild_and_saved_game_audit",
+  "network": "none",
+  "independent_machine": false,
+  "pipeline_exit_code": 1,
+  "tables_byte_identity": [
+    {
+      "path": "data/processed/rare_earths/project_state_evidence.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earths/activity_discovery_registry.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earths_additional/lynas_project_history.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earths_additional/lynas_quarterly_production_versions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earths_additional/lynas_quarterly_annual_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/rare_earths/lynas_quarterly_baseline_predictions.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/rare_earths/lynas_quarterly_baseline_scores.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/industrial_evidence/project_milestones.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/industrial_evidence/technical_claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/industrial_evidence/activity_coverage.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/rare_earths/evidence_coverage_by_stage.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/rare_earths/finite_batch_evidence.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductors/legal_events.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductors/legal_discovery_screening.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/industrial_evidence/mp_cash_ppe_versions.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/rare_earths/mp_halfyear_cash_ppe.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/project_histories/milestone_versions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/project_histories/state_observations.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/project_histories/milestone_revision_audit.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/project_histories/latest_visible_milestones.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/project_histories/state_pair_audit.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/project_histories/quarterly_disclosure_inventory.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/finance_material/publication_clock_audit.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/finance_material/observations.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/finance_material/prospective_product_comparisons.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/engineering_inputs/observations.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/engineering_inputs/conditional_oxide_constraints.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/engineering_inputs/recovery_assumption_versions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/publication_extension/annual_clock_blockers.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/publication_extension/rejected_date_candidates.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/publication_extension/source_origin_readiness.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/publication_extension/claim_origin_masking.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/legal_provisions/provisions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/legal_provisions/quoted_elements.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/legal_provisions/technical_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/legal_provisions/amendment_links.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/legal_provisions/issued_phase_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/source_integrity/original_quote_audit.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/entity_schedules/entries.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/entity_schedules/source_rows.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/entity_schedules/table_notes.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/entity_schedules/amendatory_instructions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/entity_schedules/source_clocks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/entity_schedules/publication_vintage_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/semiconductors/entity_review_counts.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/semiconductors/entity_source_quality_flags.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/semiconductors/entity_schedule_summary_table.csv",
+      "passed": true
+    },
+    {
+      "path": "manuscript/entity_schedules_table.tex",
+      "passed": true
+    },
+    {
+      "path": "data/processed/smic_operations/observations.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/smic_operations/observations_asof_freeze.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/smic_operations/source_clocks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/smic_operations/definitions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/smic_operations/revenue_share_identities.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/smic_operations/capacity_presentation_audit.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/smic_operations/comparative_vintages.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/semiconductors/smic_wafer_revenue_ratios.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/semiconductors/smic_revenue_decompositions.csv",
+      "passed": true
+    },
+    {
+      "path": "manuscript/smic_operating_changes.tex",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductors/reported_financial_inputs.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_measurement/native_cell_versions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_measurement/definitions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_measurement/quarter_annual_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_measurement/currency_inventory_identities.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_measurement/comparative_vintage_audit.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_measurement/production_sales_comparisons.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_measurement/annual_asof_freeze.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/rare_earths/mp_quarterly_baseline_predictions.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/rare_earths/mp_quarterly_baseline_scores.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/rare_earths/mp_quarterly_origin_audit.csv",
+      "passed": true
+    },
+    {
+      "path": "manuscript/mp_baselines.tex",
+      "passed": true
+    },
+    {
+      "path": "data/processed/white_mesa/observations.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/white_mesa/reported_flow_ratios.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/white_mesa/stock_origin_audit.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/white_mesa/capacity_component_identities.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/white_mesa/product_form_versions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/white_mesa/basis_corrections.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earths/observations.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earths/observations_asof_freeze.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/negative_beta_extension/registered_attempts.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/negative_beta_extension/largest_action_residual_nodes.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/negative_beta_extension/iteration_history.csv",
+      "passed": true
+    },
+    {
+      "path": "manuscript/negative_extension_table.tex",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/constant_controls/equilibria.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/constant_controls/initializations.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/constant_controls/unilateral_deviations.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/constant_controls/validation.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/constant_controls/full_payoff_crosschecks.csv",
+      "passed": true
+    },
+    {
+      "path": "manuscript/constant_controls_table.tex",
+      "passed": true
+    },
+    {
+      "path": "data/processed/operating_origin_extension/observations.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/operating_origin_extension/procurement_comparative_versions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/operating_origin_extension/reported_equity_closure.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/operating_origin_extension/publication_vintage_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/operating_origin_extension/route_evidence_admission.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/rare_earths/operating_origin_extension/event_clock_table.csv",
+      "passed": true
+    },
+    {
+      "path": "manuscript/operating_origin_extension_table.tex",
+      "passed": true
+    },
+    {
+      "path": "data/processed/veu_extension/clauses.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/veu_extension/issued_events.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/veu_extension/source_clocks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/veu_extension/permission_removal_links.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/veu_extension/origin_phase_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/semiconductors/veu_extension/scope_summary.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/semiconductors/veu_extension/scope_table.tex",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/dynamic_deviation_audit/value_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/dynamic_deviation_audit/source_archives.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/dynamic_deviation_audit/policy_iteration_history.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/dynamic_deviation_audit/diagnostic_states.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/dynamic_deviation_audit/table.tex",
+      "passed": true
+    },
+    {
+      "path": "metadata/priority_source_requests.csv",
+      "passed": true
+    },
+    {
+      "path": "docs/INPUTS_NEEDED.md",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/safeguarded_analysis/attempts.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/safeguarded_analysis/iteration_history.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/safeguarded_analysis/archive_integrity.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/safeguarded_analysis/summary_table.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/safeguarded_analysis/scenario_table.tex",
+      "passed": true
+    },
+    {
+      "path": "data/processed/supplied_evidence/source_admissions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/supplied_evidence/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/supplied_evidence/smic_quarterly_versions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/supplied_evidence/legal_pdf_correspondence.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/supplied_evidence/smic_comparative_versions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/supplied_evidence/publication_origin_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/supplied_evidence/event_definition_windows.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/supplied_evidence/white_mesa_design_versions.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/supplied_evidence/vara_conditional_oxide_composition.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/supplied_evidence/smic_revenue_ratios.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/supplied_evidence/smic_accounting_decompositions.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/supplied_evidence/numerical_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "manuscript/supplied_smic_changes.tex",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/supplied_evidence/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/supplied_evidence/smic_guidance_evaluation.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/supplied_evidence/guidance_analysis.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/donald/source_claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/donald/nested_material_coefficients.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/donald/conditional_reec_composition.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/donald/target_vintage_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/donald/fid_target_revision.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/donald/cross_report_composition_versions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/donald/route_readiness.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/donald/source_numerical_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/donald_validation.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/donald_partial_lp.json",
+      "passed": true
+    },
+    {
+      "path": "manuscript/donald_materials_table.tex",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earth_followup/source_clocks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earth_followup/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earth_followup/capacity_native_cells.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earth_followup/capacity_comparisons.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earth_followup/donald_target_vintages.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earth_followup/stock_at_freeze.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earth_followup/project_snapshots.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/rare_earth_followup/qualification_and_export_vintages.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/rare_earth_followup_validation.json",
+      "passed": true
+    },
+    {
+      "path": "manuscript/white_mesa_followup_table.tex",
+      "passed": true
+    },
+    {
+      "path": "data/processed/kmp_shipments/source_clocks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/kmp_shipments/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/kmp_shipments/dispatch_asof_freeze.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/kmp_shipments/origin_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/kmp_shipments/native_comparisons.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/kmp_shipments/route_episodes.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/kmp_shipments_validation.json",
+      "passed": true
+    },
+    {
+      "path": "manuscript/kmp_shipments_table.tex",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_endpoint_followup/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_endpoint_followup/adjudications.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_endpoint_followup/resolved_panel.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_endpoint_followup/endpoint_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_endpoint_followup/contract_constraints.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/australian_endpoint_followup_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/query_parameters.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/native_rows.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/country_month.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/monthly_rollups.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/quarterly_rollups.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/annual_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/un_monthly_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/un_origin_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/yoy_comparisons.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/origin_exposure.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/origin_shares.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/origin_exclusion_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/national_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/historical_country_month.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/event_timing.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/policy_windows.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/design_screen.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/vintage_admission.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/monthly_magnet_trade_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_longitudinal/annual_context.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_longitudinal/chart_readings.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_longitudinal/quarterly_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_longitudinal/pairwise_changes.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_longitudinal/vintage_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/semiconductor_longitudinal_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/sheet_inventory.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/native_project_rows.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/critical_mineral_view.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/completed_stage_rows.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/scope.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/duplicates.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/coverage_links.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/rare_earth_links.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/completed_window_links.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/candidate_links.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/progression_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/stage_transitions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/start_target_revisions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_cohort/vintage_admission.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/australian_cohort_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/dataweb_magnet_trade/query_parameters.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/dataweb_magnet_trade/native_cells.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/dataweb_magnet_trade/country_period.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/dataweb_magnet_trade/period_rollups.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/dataweb_magnet_trade/annual_change.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/dataweb_magnet_trade/comtrade_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/dataweb_magnet_trade/comtrade_country_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/dataweb_magnet_trade/vintage_admission.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/dataweb_magnet_trade/comtrade_annual_screen.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/dataweb_magnet_trade/comtrade_annual_country_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/dataweb_magnet_trade_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_target_bounds/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_target_bounds/decode_observations.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_target_bounds/results.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_target_bounds/vintage_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/semiconductor_target_bounds_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/lynas_heavy_supply/production_versions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/lynas_heavy_supply/production_asof_freeze.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/lynas_heavy_supply/production_vintages.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/lynas_heavy_supply/jare_contract_terms.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/lynas_heavy_supply_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/emt_material/source_clocks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/emt_material/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/emt_material/mass_versions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/emt_material/origin_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/emt_material/measurement_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/emt_material/route_episodes.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/emt_material_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/kmp_receivers/source_clocks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/kmp_receivers/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/kmp_receivers/episode_audit.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/kmp_receivers/origin_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/kmp_receivers_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/project_population/selection_rows.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/project_population/selection_groups.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/project_population/selection_vintages.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/project_population_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/china_ree_legal/clauses.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/china_ree_legal/no18_code_buckets.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/china_ree_legal/source_clocks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/china_ree_legal/phases.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/china_ree_legal/phase_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/china_ree_legal/catalog_tb_dy_rows.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/china_ree_legal_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mountain_pass_flows/concentrator_flows.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mountain_pass_flows/assays.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mountain_pass_flows/original_quarter_kpis.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mountain_pass_flows/prose_table_comparison.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mountain_pass_flows/recovery_and_partition.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mountain_pass_flows/rollup_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mountain_pass_flows/quarter_kpi_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/mountain_pass_flows_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_demand/application_demand.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_demand/application_reproduction.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_demand/application_additivity.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_demand/reference_grades.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_demand/direct_import_quote.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_demand/global_element_demand.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_demand/public_origin_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_demand/conditional_ev_dy.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/magnet_demand_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_tariff_trade/classification_claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_tariff_trade/national_tariff_lines.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_tariff_trade/month_admission.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_tariff_trade/quarter_rollups.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_tariff_trade/quarter_yoy.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/magnet_tariff_trade/origin_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/magnet_tariff_trade_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/permit_surveillance/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/permit_surveillance/administrative_spells.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/permit_surveillance/origin_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/permit_surveillance/discovery_frame.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/permit_surveillance_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_access/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_access/source_clocks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_access/measurement_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_access/vintage_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/semiconductor_access_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_revenue_bounds/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_revenue_bounds/geography_comparison.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_revenue_bounds/attribution_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_revenue_bounds/origin_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/semiconductor_revenue_bounds_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/ndpr_output_replay/point_scores.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/ndpr_output_replay/distribution_scores.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/ndpr_output_replay/interval_scores.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/ndpr_output_replay/calendar_coverage.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/ndpr_output_replay/origin_eligibility.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/ndpr_output_replay/point_predictions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/ndpr_output_replay/distributions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/ndpr_output_replay/intervals.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/ndpr_output_replay_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/opacity_warning/selected_phase_paths.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/opacity_warning/vintage_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/opacity_warning/omitted_event_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/opacity_warning/policy_weight_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/opacity_warning/conditional_score_envelopes.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/opacity_warning_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/opacity_disclosure/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/opacity_disclosure/agency_annual_reporting.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/opacity_disclosure/source_clocks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/opacity_disclosure/selected_policy_lead_times.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/opacity_disclosure/selected_amendments.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/opacity_disclosure_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/white_mesa_bridge/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/white_mesa_bridge/source_clocks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/white_mesa_bridge/stock_sales_bridges.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/white_mesa_bridge/origin_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/white_mesa_bridge/stock_disclosure_screen.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/white_mesa_bridge/emt_october_crosscheck.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/white_mesa_bridge_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/independence_route/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/independence_route/revenue_vintages.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/independence_route/contract_balance.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/independence_route/dollar_rollup_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/independence_route/qualification_scope.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/independence_route/origin_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/independence_route_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_separation_ramp/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_separation_ramp/archived_quarters.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_separation_ramp/comparative_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_separation_ramp/annual_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_separation_ramp/rolling_origin_audit.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_separation_ramp/predictions.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_separation_ramp/scores.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/mp_separation_ramp/leave_one_target_out.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/mp_separation_ramp_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/vital_project_history/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/vital_project_history/case_duration_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/vital_project_history/origin_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/vital_project_history/project_snapshots.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/vital_project_history_validation.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/january_july_levels.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/window_contrasts.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/window_summary.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/rolling_twelve_months.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/rolling_pair_summary.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/origin_decomposition.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/unit_ratio_screen.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/germany_flagged_cells.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/un_line_weight_check.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/eligibility_breakeven.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/disputed_mass_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/leading_origin_unit_values.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/magnet_diversification/origin_change.pdf",
+      "passed": false
+    },
+    {
+      "path": "outputs/empirical/china_system_sales/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/china_system_sales/quarterly_intervals.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/china_system_sales/pairwise_changes.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/china_system_sales/pairwise_summary.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/china_system_sales/rolling_four_quarters.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/china_system_sales/peak_quarters.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/china_system_sales/annual_containment.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/china_system_sales/relative_retention.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/china_system_sales/relative_retention_summary.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/china_system_sales/breakeven_errors.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/china_system_sales/china_sales_and_retention.pdf",
+      "passed": false
+    },
+    {
+      "path": "outputs/empirical/australian_stage_challenge/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_stage_challenge/target_stage_cells.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_stage_challenge/model_scores.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_stage_challenge/paired_gains.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_stage_challenge/gain_attribution.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_stage_challenge/stratified_stage_tests.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_stage_challenge/composition_split.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_stage_challenge/missing_outcome_gain_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_stage_challenge/missing_outcome_tilts.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_stage_challenge/within_target_permutation.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_stage_challenge/coefficients.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_stage_challenge/stage_and_target.pdf",
+      "passed": false
+    },
+    {
+      "path": "outputs/scenario/response_continuation/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/response_continuation/characteristics.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/response_continuation/polynomial_solvability.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/response_continuation/existence_certificates.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/response_continuation/equilibrium_start.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/response_continuation/regret_continuation.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_certificates/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_certificates/certificates.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_certificates/equilibrium_points.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_certificates/numerical_paths.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_certificates/response_slopes.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_certificates/search_log_points.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_certificates/search_log_square.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_certificates/search_log_regions.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_certificates/retention_ties.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_certificates/retention_ranking.pdf",
+      "passed": false
+    },
+    {
+      "path": "outputs/scenario/adaptation_signal/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/adaptation_signal/equilibrium_signal.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/adaptation_signal/measured_retention.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/adaptation_signal/observational_twins.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/adaptation_signal/adaptation_signal.pdf",
+      "passed": false
+    },
+    {
+      "path": "outputs/empirical/japan_mechanism/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_mechanism/log_splits.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_mechanism/monthly_step.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_mechanism/added_flow.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_mechanism/reference_unit_values.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_mechanism/grade_requirements.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_mechanism/japan_mechanism.pdf",
+      "passed": false
+    },
+    {
+      "path": "outputs/empirical/japan_exports/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_exports/monthly.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_exports/window_levels.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_exports/unmatched.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_exports/japan_import_origins.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_exports/attribution_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_exports/third_country_screen.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_exports/third_country_exports_to_us.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/japan_exports/japan_exports.pdf",
+      "passed": false
+    },
+    {
+      "path": "outputs/empirical/equipment_peers/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/equipment_peers/quarterly.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/equipment_peers/contrasts.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/equipment_peers/supplier_ranking.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/equipment_peers/equipment_peers.pdf",
+      "passed": false
+    },
+    {
+      "path": "outputs/empirical/australian_locked_forecast/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_locked_forecast/state_scores.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_locked_forecast/state_gains.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_locked_forecast/predictions.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_locked_forecast/expected_counts.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_locked_forecast/expected_by_cell.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_locked_forecast/next_edition_power.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_locked_forecast/next_roster.pdf",
+      "passed": false
+    },
+    {
+      "path": "outputs/empirical/australian_progression/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/baseline_panel.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/stratified_endpoint_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/stratified_endpoint_contrasts.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/schedule_selection.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/schedule_revisions.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/model_coefficients.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/model_validation.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/ridge_penalty_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/missing_outcome_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/nested_progression.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/reviewed_link_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/retrospective_inputs.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/retrospective_scenarios.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/retrospective_paths.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/retrospective_mass_impact.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/forward_scenarios.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/forward_paths.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/forward_windows.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/goschen_thresholds.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/joint_mass_impact.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/joint_feedback_correction/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/joint_feedback_correction/certificate.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/joint_feedback_correction/profile_comparison.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/joint_feedback_correction/deviation_search.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/joint_feedback_correction/first_order_coefficients.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/joint_feedback_correction/regret_brackets.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/relative_leverage/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/relative_leverage/settled_comparisons.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/relative_leverage/advance_notice_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/relative_leverage/feedback_interaction.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/relative_leverage/matched_margin_retention.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/relative_leverage/retention.pdf",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/import_mass_allocation/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/import_mass_allocation/origin_support.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/import_mass_allocation/conditional_mass_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/import_mass_allocation/recorded_origin_removal.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/portfolio_hierarchy/hierarchy.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/portfolio_hierarchy/layer_evidence.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/portfolio_hierarchy/process_reference.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/portfolio_hierarchy/replacement_paths.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/portfolio_hierarchy/replacement_summary.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/portfolio_hierarchy/stage_source_inputs.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/stage_feedback_stability/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/stage_feedback_stability/certificates.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_best_response/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_best_response/nested_search.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_best_response/optimizer_multistarts.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_best_response/direct_control_offsets.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/feedback_best_response/first_order_correction.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/strategic_regimes/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/strategic_regimes/regime_boundaries.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/strategic_regimes/geometry_checks.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/strategic_regimes/timing_cases.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/strategic_regimes/timing_paths.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/portfolio_material_bounds/source_inputs.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/portfolio_material_bounds/recipe_cases.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/portfolio_material_bounds/mass_frontiers.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/portfolio_material_bounds/grade_mix_switches.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/portfolio_material_bounds/inverse_service_thresholds.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/portfolio_material_bounds/adaptation_frontier.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/leverage_reversals/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/leverage_reversals/zero_beta_feedback.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/leverage_reversals/zero_beta_trajectories.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/leverage_reversals/zero_beta_time_path_deviations.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/leverage_reversals/feedback_regret_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/leverage_reversals/unilateral_adaptation.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/leverage_reversals/restriction_pulse.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/leverage_reversals/permanent_reversal_frontier.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/portfolio_hierarchy_validation.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/rare_earth_service_envelopes_validation.json",
+      "passed": true
+    },
+    {
+      "path": "metadata/empirical_state_bridge.csv",
+      "passed": true
+    },
+    {
+      "path": "metadata/australian_cohort_sources.json",
+      "passed": true
+    },
+    {
+      "path": "metadata/dataweb_magnet_trade_sources.json",
+      "passed": true
+    },
+    {
+      "path": "metadata/semiconductor_target_bounds_sources.json",
+      "passed": true
+    },
+    {
+      "path": "metadata/monthly_magnet_trade_sources.json",
+      "passed": true
+    },
+    {
+      "path": "metadata/semiconductor_longitudinal_sources.json",
+      "passed": true
+    },
+    {
+      "path": "metadata/australian_endpoint_followup_sources.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/portfolio_material_bounds_validation.json",
+      "passed": true
+    },
+    {
+      "path": "manuscript/lynas_heavy_supply_table.tex",
+      "passed": true
+    },
+    {
+      "path": "manuscript/mp_separation_ramp_table.tex",
+      "passed": true
+    },
+    {
+      "path": "metadata/parameter_registry.csv",
+      "passed": true
+    },
+    {
+      "path": "metadata/claims_to_sources.csv",
+      "passed": true
+    }
+  ],
+  "claim_manifest_comparison": {
+    "passed": true,
+    "claims": 135,
+    "distinct_evidence_files": 135,
+    "per_environment_exact_SHA256_checks": 270,
+    "raw_claim_manifests_identical": false,
+    "scientific_claims_exactly_identical": true,
+    "numerical_acceptance_tolerances_changed": false,
+    "timing_bearing_evidence": [
+      {
+        "evidence": "outputs/scenario/game/independent_saved_candidate_audit.json",
+        "only_excluded_fields": [
+          "grid_refinement[0].heldout_policy_evaluation.elapsed_seconds",
+          "grid_refinement[1].heldout_policy_evaluation.elapsed_seconds",
+          "grid_refinement[2].heldout_policy_evaluation.elapsed_seconds",
+          "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
+          "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
+        ],
+        "before_sha256": "0d250bf8a05a6518f89f6cc08592bc6ca1d42bbfdd7093371c5d47b35df6211a",
+        "after_sha256": "a0cdcd23d803811c7e05a1aa5cf9b08add4798f702a0fe2b2ff965c61cdee3f8",
+        "scientific_fields_exactly_identical": true
+      }
+    ]
+  },
+  "large_games_recomputed": false,
+  "full_prior_numerical_run": "outputs/diagnostics/container_validation.json",
+  "current_numerical_core_comparison": "outputs/diagnostics/scientific_code_comparison.json",
+  "test_results": {
+    "tests": 709,
+    "test_failures": 0
+  },
+  "extension_scope": "Lynas heavy output/JARE terms, EM&T shipment versions, buyer milestones, bounded DOE selections and selected Chinese export rules; KMP operating disclosures and named route episodes; Donald final supplied source, four-element partial finite-feed process, missed target, routes and ownership; all eleven requested document identities; MP operating origin/ownership/routing and VEU facility/item permissions/removals; independently recomputed fixed-opponent dynamic deviations and request readiness; Nine reciprocal constant-commitment scenario solves with analytic bounds and exact/full-payoff checks; three additional saved 17^4 negative-beta failures independently re-audited; nine Entity List original schedules: printed party/address versions, exact review conditions, source notes/instructions, filing/effective/publication clocks and XML quality flags; prior SMIC, MP, White Mesa, engineering/legal, vintage and scenario modules",
+  "strategic_reassessment_modules": [
+    "leverage_reversals",
+    "ndpr_output_replay",
+    "opacity_warning",
+    "portfolio_material_bounds",
+    "semiconductor_revenue_bounds"
+  ],
+  "empirical_strategic_continuation_modules": [
+    "adaptation_signal",
+    "australian_cohort",
+    "australian_endpoint_followup",
+    "australian_locked_forecast",
+    "australian_progression",
+    "australian_stage_challenge",
+    "china_system_sales",
+    "dataweb_magnet_trade",
+    "equipment_peers",
+    "feedback_best_response",
+    "feedback_certificates",
+    "import_mass_allocation",
+    "japan_exports",
+    "japan_mechanism",
+    "joint_feedback_correction",
+    "magnet_diversification",
+    "monthly_magnet_trade",
+    "portfolio_hierarchy",
+    "rare_earth_service_envelopes",
+    "relative_leverage",
+    "response_continuation",
+    "semiconductor_longitudinal",
+    "semiconductor_target_bounds",
+    "stage_feedback_stability",
+    "strategic_regimes"
+  ],
+  "executed_script_sha256": {
+    "scripts/analyze_australian_progression.py": "e37bb74d8a8d24f936a755eb1da7c9bac085352a6201d5878433f0dd7b10aea6",
+    "scripts/analyze_donald.py": "3a0a42ea7c9589036f81389c158cc6622734e09edc6fa8f7e94ccef80343616c",
+    "scripts/analyze_entity_schedules.py": "219e9895c116429c261a5354072ca3277b896b2bcd386c5a3509e15c0337fc7b",
+    "scripts/analyze_mp_measurement.py": "6e1da58b76cae7bb73c56fb7a53c43c1922cadd98eea91c651272e98b3810163",
+    "scripts/analyze_negative_extension.py": "80ac24a121ca01e873f84d72e44f2649d0ae3d53aa1473825c3ccfec83e74c79",
+    "scripts/analyze_operating_origin_extension.py": "f7e96b6fcdd6df7ebd69f345c45e94e15866b65d327ebf2e211e8b36cd95aeac",
+    "scripts/analyze_safeguarded_game.py": "43325da53b491c66e24938239bc5fa7f0a21e543d7bcb1e1ade35d35437596da",
+    "scripts/analyze_smic_operations.py": "0c685dffd27aad4029cc5c5738337f2b31dd5cde18da67710021ad738a2669b6",
+    "scripts/analyze_supplied_evidence.py": "422e9bf42e99c644e566c3bceed7db1f8220ef8f7a88ad59ace2277837bef855",
+    "scripts/analyze_veu_extension.py": "7d9a0f6e57c799fb1f078d3b5da6aed82804ac6fe7442ced76a5397c0eda66b7",
+    "scripts/audit_game.py": "aa7be615ee091d97890e9494eba378cd70ef52d9671396e231a36dd86565dffa",
+    "scripts/audit_original_quotes.py": "e6f124a599a2776d9ff0df803aac47ccd157a7e5b9e67ae1438b37ac22cb2377",
+    "scripts/audit_project_observations.py": "34a842713f0ba51d2ef7785f16affdc615cfd7d68837171ad0e1d435fed58f2b",
+    "scripts/build_australian_cohort.py": "5c701fa0dfcea17e272be2e669568b520a04462afee6de40bf709532a554bcea",
+    "scripts/build_australian_endpoint_followup.py": "349b6fabb8dc99ba89edfa253f11ad81fad5af87345e4a8af1370e9051ac4a8c",
+    "scripts/build_china_ree_legal.py": "79acc72daa63f5ffd8d69a0e998d4757e0853f990fcaa2181f19357cf3665c31",
+    "scripts/build_citation_audit.py": "2080bedc97dd23026936e281777f1b9df66afc72d5a4c8457ff6864a112bab04",
+    "scripts/build_container.py": "5d1ea16834abb7d3303ee48a2c78450c9a4e28bfd88c278ef5860b79baabc7c3",
+    "scripts/build_dataweb_magnet_trade.py": "112005f74a35e8b8681135766fff5ff4ac1a0e50fb72f0c09cdaaeaa4270169f",
+    "scripts/build_emt_material.py": "c69a26a76eec427d05a231b802e525bb6dd0392bca94fac1a7738eaa0864896f",
+    "scripts/build_engineering_inputs.py": "6fc3b345950ad2e4d029f94b09bc596ad6db88d1d7f5197d5aaefab534faf868",
+    "scripts/build_entity_schedules.py": "797c91ad4d57fc8ed54c4f908ea41da96ca96f2ed6d742f023487d619e203394",
+    "scripts/build_evidence_coverage.py": "615db9c96bed2bb0d7dab3c134428e21d4138a278c50589f6786b613197e9efb",
+    "scripts/build_feedback_certificates.py": "c06f1b6720ef05b70406276554af5c6ff388bc4e393ab910c9030defa8fadacb",
+    "scripts/build_finance_material.py": "36c0ca9964548af7e22d59ae1546d1d09da94f73354d93a212649ab8f372ff14",
+    "scripts/build_import_mass_allocation.py": "0a714e692218b02ca704a9fac60244240cae883c7211e921fd78ce212220677d",
+    "scripts/build_independence_route.py": "0c492c44e906e709cbdee1a44f342ccb5806d7cdbbbc67d2fd1bba68fb3ecf77",
+    "scripts/build_industrial_evidence.py": "6b11735a4ba733d409ecc63753b33afa3c17338398365c3854483bffd30cef4a",
+    "scripts/build_kmp_receivers.py": "ff5c39c88410347a9c08877ef1a47cbcda78af5b42974e846ed0e35d2149f197",
+    "scripts/build_kmp_shipments.py": "05de118ce570babeead748daeaafb34eb4c1e976a1bb96c794ff6da3528131be",
+    "scripts/build_legal_provisions.py": "55c9fbf19464f27e3c29d9507ec0739978e7f400227764f901607fb85802803f",
+    "scripts/build_lynas_heavy_supply.py": "58d012ea0f90dbc73f10414e9a46d414d3dc07c0d26bca0daf2aff7586e46a23",
+    "scripts/build_lynas_history.py": "580afce6518337e023fc8629275adbcce88e2847705466bbf4186b65544e12a9",
+    "scripts/build_lynas_revisions.py": "7d0a12f80209940bcf88ce06cacc9df40e9e7c172a3be16e819037896dd08858",
+    "scripts/build_magnet_demand.py": "ea720cdd0b33669f256d16f538235c4210fc140572d1623dc7c926145f1d0ff1",
+    "scripts/build_magnet_tariff_trade.py": "a65c1274a557abdaba7692e5eb24a9a73d5239614df94b687103151ff8383a79",
+    "scripts/build_manuscript.py": "d16861d25b786dfd49d684b1f81514275d0d493edcefc568503cfceea2d4e27f",
+    "scripts/build_monthly_magnet_trade.py": "49c28663885413fe39cf4faa5a46fdf17d34100f762ebf45eee3b677ac46bb25",
+    "scripts/build_mountain_pass_flows.py": "13b2a6359be1161a7a3ab3e409480a0ac4d4a7cde7421b011070b27d8baf0853",
+    "scripts/build_mp_investment.py": "26789c69e523bc79f6eeb1dbe59fb5982e30f731f32dc38267d216c2da4709fe",
+    "scripts/build_mp_measurement.py": "4b8f9cd00a14a32fcb04918fa099058a0da6c0be0435b8295dd0edf1887c09cc",
+    "scripts/build_mp_separation_ramp.py": "6cb6980935164756f5101fa3032f22e5eef48ceb31fc19ceadac432c6103d1ca",
+    "scripts/build_ndpr_output_replay.py": "e36dc0e4d427c7b28c5fe7e4bcd52c550cdec3674f6d67793b24c1c51280a853",
+    "scripts/build_opacity_disclosure.py": "41796aa95f7f4398cf91e739a196b2dd4dc3639d3124b9fb966fda01c7660f1e",
+    "scripts/build_opacity_warning.py": "a73df96da6be5dcc7ec1678e26613c12f01d1c291c39540f29ff8a2daadfc3b1",
+    "scripts/build_operating_origin_extension.py": "d55237ab3eb82225737a5b565ce4e4d76a8a0082c6c852c62465167741f69888",
+    "scripts/build_parameter_regions.py": "9bfc4e7a4f22525976ae21428f7d2334f7e3210710fbb4b645c1a54e4155b104",
+    "scripts/build_permit_surveillance.py": "1c3ecf1610e6ad2155c0b3e981f34f0fd5c78be0a0623e4db0adf8f485308d8c",
+    "scripts/build_portfolio_hierarchy.py": "60d0fa1caff6ed7552543bb32c8c7c6a65bae466b09fa8feedb9854f39934d59",
+    "scripts/build_portfolio_material_bounds.py": "15f9db17237aef33c4477f129b4a4eedda1d04f35c77bb3ed34e1fcf3b5739b1",
+    "scripts/build_project_histories.py": "b53b40fd46446298c89e067c39abfe93538b8b4f38486b3652315d57f0e19499",
+    "scripts/build_project_population_evidence.py": "8031f0af65661773038ad256825fccfa34ccc118b90e958cf2b915996d7bb7a4",
+    "scripts/build_project_registry.py": "ab56b1f8bb74d259741937988eef0ebc31d26347ae22cbaf42851b254f48325a",
+    "scripts/build_publication_extension.py": "b2bdb47a653b9518ab2141aa69a545003b46f45629219db656fea495012dc954",
+    "scripts/build_rare_earth_followup.py": "41ed43ece2bf5116d0250f02152fa91f94b75ad3481bbdc0be54b0d363d9cc82",
+    "scripts/build_rare_earths.py": "206f6b95e264186fdcc9d65c6fa0744d8fd76ac9f8f550e8eed499232db86733",
+    "scripts/build_semiconductor_access.py": "7e1fbe20411502ca2d5846f0f3a659bf760e81b7707ffd53ef3725968f1b63af",
+    "scripts/build_semiconductor_longitudinal.py": "7517c8d27c2db91b6b4e0982ce34a8b9e2a1f89bc361a56385e10b4ddd6f31a0",
+    "scripts/build_semiconductor_revenue_bounds.py": "86b667a4bfe24df8b393d4d651f68909aa1d65f9b2cf30fd7fbdcd1518ce5f44",
+    "scripts/build_semiconductor_target_bounds.py": "7d78e1763e33380074a220f6eb4d6b7e317166e9b5bc026b1c6c7cf47b197639",
+    "scripts/build_smic_operations.py": "97ae77fcdf34066f3fd29cc36cde85b2860bc5eb6b56f11ac17443ac115c19f3",
+    "scripts/build_source_requests.py": "c1ec77e80ed6f04bb133fc3511e647374703264de67681d49dcd4fe46032cb41",
+    "scripts/build_supplied_evidence.py": "947d2ac1d4dfd2c11d4ba63f57dd075efefbfb4aa59569cf2664cf38425cebf8",
+    "scripts/build_veu_extension.py": "264f73440eeede9a659051f4244e2ee8506a0d5733d6fb7f96a421f2d0a8db25",
+    "scripts/build_vital_project_history.py": "67b03188d47533edd831bcc14c87a48670a18cdfa189561415ff90c4b67fcd34",
+    "scripts/build_white_mesa.py": "f2c2eaa1f7216e0a8c84987ad839066a0e8ec354f31786695641365e40ca97f2",
+    "scripts/build_white_mesa_bridge.py": "c5516f1721f090d35988181f8939ada3a399049946d63a6ccbafd96bc2a92c10",
+    "scripts/container_check.py": "3417b2ab667d2358201057d52f7404b2cf9ff5889a6790d7376177783a10e87d",
+    "scripts/container_extension_check.py": "fd358e195b19bd6eb5d4e71fd19c2037c540cd6783c98f08e4c8b8ba8ad9f181",
+    "scripts/discover_legal.py": "a3bf6b00969ffc61b2a643cc06a3db5328766ac852aa0c8b8ae552a66afef06e",
+    "scripts/evaluate_supplied_guidance.py": "9712009525d191426d601b06ae8aeaf5d2292253f86444a3982cb67347526f5b",
+    "scripts/export_first_certificates.py": "97dce072ce939072190232796c1d1d12d410e1016f3fcef1f318989f36528265",
+    "scripts/fetch.py": "4028b5a286c5e09cb623f7714d0dafdbe71692d000b72cd8fc50d6cb792ea230",
+    "scripts/fetch_additional_rare_earths.py": "05c2cee491d1c68095872fcc1fb3833f2b03ff5d2536342794a18ceee170e31d",
+    "scripts/fetch_literature.py": "04d70e6fc16415a005c43420fbaccf5a9ecc3ff471ed17a0b54873bd840b9297",
+    "scripts/fetch_second_iteration_sources.py": "7bcd72b27383649b56d70f554c4b0ab1ac2670199ae7af35c6d3aac8b2019605",
+    "scripts/plot_evidence_extensions.py": "88b1f21da16b042fdf7ceac174bc3bb62ab1c3a66a1b2e9a64e7a03e9b3d2fdd",
+    "scripts/plot_white_mesa.py": "3e5e2de9be57d87cc2ea7a1974bfbc9e40defeabe14ceddeef0573ac34d20707",
+    "scripts/replicate.py": "ec65b8bbb824887b8885e66ec17d1e573958cca30836bed2668d403f5875618b",
+    "scripts/report.py": "737a2f18e4ab4bd09f138f6f14e8f82e781546daebec2c2ed68a7e68b53f5f55",
+    "scripts/resolve_publication_clocks.py": "6799d90918f8c8a0664dace94e9c2182a3d1c3e71edd0ff05ca77c393b545de7",
+    "scripts/restore_omitted_sources.py": "94f1249c60204f0832f974f2ef52bb2ee4447de87d304559c1253574d11fc000",
+    "scripts/review_legal_discovery.py": "219b0fd83ee501267fc1f3aa111cd12c13967ee5bdeea7ac8006be0f36203acf",
+    "scripts/review_operating_origin_independent.py": "6832566aeb14cec33e7bcfb6b8db3c31385a507495c050b3c9c36e4b4718d452",
+    "scripts/review_safeguarded_independent.py": "d1ad3afff150adb0adbf142818b59c75945c37f9208621b406eaff644e0a34b2",
+    "scripts/review_veu_independent.py": "506173f0c5f495efb2577f00b65f229cd70fedbd3fb7bccdf8ccbf49aad16604",
+    "scripts/run_adaptation_signal.py": "1d7da6a7262f120bf5908bbc45f30396253de2d470b5e05262b90dd474f50b96",
+    "scripts/run_australian_locked_forecast.py": "54a58579b7f1eadfe3335ed492b163f40bf96a5552710bb92ae0b362d0131d91",
+    "scripts/run_australian_stage_challenge.py": "513fb55017346a10ac4edc85670b219793eeab4104da16a12524016e18df1902",
+    "scripts/run_china_system_sales.py": "78585f404b0d83a5c68331282415d9e915c3ca17d1f5250f4544ad7fd3bbe601",
+    "scripts/run_constant_controls.py": "c44cb793999b8537300f8a53ad72cedba1e5c4309fc55479165be46215dacfd3",
+    "scripts/run_dynamic_deviation_audit.py": "cc1ac4f5c6b8ef1dbe4d534880f592e109583aa094a8e5251f99777a9ad69108",
+    "scripts/run_empirical_baselines.py": "d69d309bf50270b342933048a4c7cc3a7fdb187e2c3447e6c24c04bce548c219",
+    "scripts/run_equipment_peers.py": "48ac185955a9a8225e9ec42f6ae2ef28805ee784e8c58845d10669e8c7e53ef2",
+    "scripts/run_feedback_best_response.py": "db2c542c76c3d1601b07658d627b6f5d47803b32d30105c955aeb77c47d2d939",
+    "scripts/run_feedback_certificates.py": "7b8cf2ab3521f49fc590cf2b83a75ecd93ac600d65b698fb0160af66e1b1a0f0",
+    "scripts/run_forecast.py": "8cafafa11c20e904f9c29281716ab2a4d1608acf7dca082586cbe19ffbe14333",
+    "scripts/run_game.py": "a43a54c44f16e91e1e128884fb47b564633b35ee1bc2f0301326c73c34ecafa9",
+    "scripts/run_japan_exports.py": "2f63348b5bd3b5d739f2dd3560176ef98c5d3a2915c660e256f8e84da7b993fd",
+    "scripts/run_japan_mechanism.py": "5fa097e316f92f714d516922c42473dc269fc3c19e69138897f1911eb2e52de1",
+    "scripts/run_joint_feedback_correction.py": "478e4fa843862530219bd2878b96f8d2dcdd775c417d077fa199ad310fdc61a1",
+    "scripts/run_leverage_reversals.py": "026dd433fc97a5e1377d3a4111f9721394609fcdb959dd974982c78dbc1e913d",
+    "scripts/run_lynas_baselines.py": "182a39c270e5917282cf4666547141391b5288360e379992c77f276ce1e05580",
+    "scripts/run_magnet_diversification.py": "cfad7a581558c833f09a797d2131887ce6855ec0a4b76c6a53aeef1ba065d571",
+    "scripts/run_opacity.py": "54c4b0d26aaf6af99b417eab9b8c723822e5873d6d277794079f785249eec4a1",
+    "scripts/run_physical.py": "820201133a104fa6db645162bc6eab0fca9f4ca4f2994c93aeeca3baf3926ea9",
+    "scripts/run_rare_earth_service_envelopes.py": "1c1210d7df02134249407e8d9b35974f0ffb848d5f2eba26826b9a9fbaae615b",
+    "scripts/run_relative_leverage.py": "b7e518e9a7e94f24bb67283c9f1e4a62508a0ff246f14d262a90c33c42524adc",
+    "scripts/run_response_continuation.py": "dd6d0b8a5c5507c8417299b40d7760e6a31e108da35343b76700a0d71850c2a0",
+    "scripts/run_response_ties.py": "d048ad8a9dfee57fb6133ab34875b9eb4943c1e38d63db9a55d945d474d2d936",
+    "scripts/run_safeguarded_game.py": "7d9f07c44d746ff615a0b5b2c6819eae29fdf52f274b30e97f6791c9cded5879",
+    "scripts/run_semiconductors.py": "663467db0cecf400c472a289e92324aebfdfc23cbe61529558d58ce8787ff06b",
+    "scripts/run_stage_feedback_stability.py": "0ec916503957ce0d30e491b71e975f620acf1a7a700955a29a1749d9a058933c",
+    "scripts/run_strategic_regimes.py": "32665ef179c4a5bd17027e319a1266c2f41893eb9de97e92bb5626e729548656",
+    "scripts/update_status.py": "4d946e85e5c7feeed18e166e917754d4da97a0e868107375183f5bd8c4593dec",
+    "scripts/validate.py": "c61251f520870ddc5884c58ace81b278d31e122816b1b88483628a92ba2b7b2b",
+    "scripts/verify_release.py": "29f31bf4593da4ba1189ad8d9f31f2687841bf2aa466a05c8e8460061aeec91f"
+  }
+}

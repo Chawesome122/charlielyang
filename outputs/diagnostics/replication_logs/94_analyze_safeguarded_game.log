@@ -1,10 +1,14 @@
-Traceback (most recent call last):
-  File "/home/user/charlielyang/scripts/analyze_safeguarded_game.py", line 78, in <module>
-    if __name__=='__main__':main()
-                            ^^^^^^
-  File "/home/user/charlielyang/scripts/analyze_safeguarded_game.py", line 24, in main
-    os.chdir(ROOT);source_manifest=json.loads(Path('configs/safeguarded_reference_sources.json').read_text());reference_checks=verify_source_manifest(ROOT,source_manifest);rows=[];histories=[];nodes=[];source_checks=[]
-                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/user/charlielyang/src/weaponized/game/safeguarded_archive.py", line 41, in verify_source_manifest
-    raise ValueError(f'Registered source checksum mismatch: {path}')
-ValueError: Registered source checksum mismatch: configs/game.yaml
+{
+  "passed": true,
+  "classification": "hypothetical_numerical_method_robustness_not_empirical",
+  "registered_attempts": 12,
+  "accepted_coarse_candidates": 3,
+  "accepted_fine_candidates": 0,
+  "not_solved": 9,
+  "archive_integrity_checks": 12,
+  "reference_source_checks": 8,
+  "continuous_mpe_certified": false,
+  "nonexistence_proved": false,
+  "thresholds_relaxed": false,
+  "original_core_modified": false
+}
