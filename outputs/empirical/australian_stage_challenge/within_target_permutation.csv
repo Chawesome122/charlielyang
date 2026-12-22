@@ -1,0 +1,3 @@
+outcome,metric,observed_stage_after_target_gain,permutation_draws,permutation_median,permutation_p95,tail_share,sponsor_dependence_ignored
+outcome_completed,log_loss,0.0072553185,500,-0.000471868568,0.00487119761,0.0179640719,True
+outcome_higher,log_loss,-0.00200485215,500,-0.0012388689,0.0039183143,0.680638723,True

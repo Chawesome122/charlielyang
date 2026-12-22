@@ -1,0 +1,7 @@
+definition,error_points,quarters_that_could_be_peak,peak_quarter_unique
+china_total_system_sales,0.5,2024Q3;2025Q4,False
+china_total_system_sales,1,2024Q3;2025Q4,False
+china_total_system_sales,2,2024Q3;2025Q4,False
+china_arfi_euv_intersection,0.5,2023Q3;2023Q4;2024Q1;2024Q2;2024Q3;2024Q4;2025Q3;2025Q4,False
+china_arfi_euv_intersection,1,2023Q3;2023Q4;2024Q1;2024Q2;2024Q3;2024Q4;2025Q3;2025Q4,False
+china_arfi_euv_intersection,2,2023Q2;2023Q3;2023Q4;2024Q1;2024Q2;2024Q3;2024Q4;2025Q1;2025Q2;2025Q3;2025Q4,False

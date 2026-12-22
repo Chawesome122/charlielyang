@@ -1,0 +1,13 @@
+{
+  "scope": "scripts/validate.py run in a clone without one nonredistributed source",
+  "checks": 15872,
+  "failures": [
+    "Artifact hash mismatch:data/raw/literature/R02_pdf.pdf"
+  ],
+  "unverified_sources": [
+    "data/raw/literature/R02_pdf.pdf"
+  ],
+  "reason": "Publisher host blocked by the session network policy on one attempt",
+  "every_other_check_passed": true,
+  "complete_validation_passed": false
+}

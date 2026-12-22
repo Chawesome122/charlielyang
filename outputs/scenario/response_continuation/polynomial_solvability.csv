@@ -1,0 +1,11 @@
+degree,unknowns,exactly_nonsingular,largest_real_transport_eigenvalue
+1,8,True,-0.17
+2,20,True,-0.34
+3,40,True,-0.51
+4,70,True,-0.68
+5,112,True,-0.85
+6,168,True,-1.02
+7,240,True,-1.19
+8,330,True,-1.36
+9,440,True,-1.53
+10,572,True,-1.7

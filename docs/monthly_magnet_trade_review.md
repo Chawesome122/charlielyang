@@ -1,5 +1,7 @@
 # Direct magnet imports by month and origin
 
+> **Later extension.** [Matched January to July imports](magnet_diversification_review.md) adds 2024 to 2026 comparisons, window tests, an origin decomposition and a check of the two unusual German months. The findings below are unchanged.
+
 ## Question and admission rule
 
 How much did the weight and composition of U.S. general imports change around the 2025 licensing measures? Completion requires an unchanged export, one complete tuple of pieces, kilograms and nominal customs dollars per reported country-month, all available annual totals reconciled, an explicit discrepancy ledger against the archived UN series, and a separate historical-information test. A change in origin share is informative about the recorded import basket. To interpret it as a change in exposure to independent supply would require tracing upstream inputs, ownership and qualified end use.

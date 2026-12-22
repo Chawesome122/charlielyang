@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "reproduced_published_extended_brier": 0.0457502936,
+  "causal_stage_effect": false,
+  "physical_hazard_identified": false,
+  "out_of_time_validation": false,
+  "roster_intervals": 1,
+  "completed_events": 19,
+  "target_groups": [
+    "due",
+    "later",
+    "inexact"
+  ],
+  "workbook_2023_available": false
+}

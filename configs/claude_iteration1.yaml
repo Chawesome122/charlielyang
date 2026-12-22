@@ -1,0 +1,74 @@
+# Specification for the first Claude Code research iteration.
+# Written before the module code was run. It is NOT a preregistration: the
+# author had already computed, in uncommitted scratch work, the January-July
+# all-origin and Germany-excluded magnet comparison, the 2024Q2-2026Q2 China
+# system-sales bound, the four-quarter totals, and the completion counts by
+# target-year group. Entries marked seen: true were chosen with that knowledge.
+freeze: '2026-10-11'
+baseline_commit: 4abbae741353a96d5055bae2136a0baa5d8e6367
+magnet_diversification:
+  seen: true
+  primary: all recorded origins, January-July, original kilograms retained
+  measures: [mass, customs_value, pieces, china_share, herfindahl]
+  variants:
+    all_origins: {drop: []}
+    germany_excluded: {drop: [276]}
+    germany_two_cells_removed: {cells: ['2024-04', '2024-06'], partner: 276}
+    germany_april_june_all_years: {calendar_months: [4, 6], partner: 276}
+    japan_excluded: {drop: [392]}
+    germany_and_japan_excluded: {drop: [276, 392]}
+  windows:
+    two_year: every contiguous calendar-month window inside January-July
+    one_year_2024_2025: every contiguous window inside January-December
+    one_year_2025_2026: every contiguous window inside January-July
+    rolling: every pair of non-overlapping or overlapping twelve-month windows
+  anomaly_screen:
+    applies_to: every origin with at least twelve positive-mass months
+    statistic: absolute robust z of log usd_per_kg, grams_per_item, usd_per_item
+    flag_threshold: 3.5
+    influence_mass_kg: 1000
+china_system_sales:
+  seen: true
+  display_error_points: [0.5, 1.0, 2.0]
+  quarters: all eighteen, plus the fifteen with one common amount label
+  definitions: [china_total_system_sales, china_arfi_euv_intersection]
+  date_treatments: [own_reporting_periods, unrestricted, 1, 2, 4, 8]
+  contrasts: [same_quarter, all_pairs, rolling_four_quarter]
+australian_stage_challenge:
+  seen: partly (counts by target group; no predictive comparison)
+  outcomes: {primary: outcome_completed, secondary: outcome_higher}
+  target_groups: {due: exact year 2025 or earlier, later: exact year 2026 or later, inexact: qualified, other or missing}
+  ridge_penalty: 4.0
+  penalty_sensitivity: [1.0, 16.0]
+  folds: 5
+  random_partitions: 200
+  bootstrap_draws: 2000
+  seed: 20261011
+  incremental_estimand: held-out loss of target-only minus held-out loss of target-plus-stage on identical sponsor folds
+response_continuation:
+  seen: partly (equal-response certificates to .5; characteristic roots)
+  equal_responses: [0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.5]
+  start: [0.25, 0.25, 0, 0]
+  existence:
+    # Added after scratch tuning showed that these orders and radii pass or fail.
+    # Radii are in centered state units. An empty list uses the module's grid.
+    seen: yes (float tuning and single exact runs for most entries)
+    equal_responses:
+      - {beta: 0.0, order: 1}
+      - {beta: 0.05, order: 4}
+      - {beta: 0.1, order: 4}
+      - {beta: 0.2, order: 6}
+      - {beta: 0.3, order: 6}
+      - {beta: 0.4, order: 7}
+      - {beta: 0.5, order: 7}
+      - {beta: 0.6, order: 8}
+      - {beta: 0.7, order: 9, radii: [0.422, 0.419, 0.838, 0.838]}
+      - {beta: -0.1, order: 4}
+      - {beta: -0.2, order: 6}
+      - {beta: -0.3, order: 6}
+      - {beta: -0.4, order: 7}
+      - {beta: -0.5, order: 7}
+      - {beta: -0.6, order: 8}
+      - {beta: -0.7, order: 8}
+    interval:
+      - {beta: 0.1, order: 4, half_width: 0.002}

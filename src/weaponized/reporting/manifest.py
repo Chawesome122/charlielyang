@@ -18,7 +18,7 @@ def create_manifest(root: Path) -> dict:
             if path.suffix in {".aux", ".log", ".out", ".fls", ".fdb_latexmk", ".blg"}:
                 continue
             files.append(path)
-    files += [root/f for f in ["pyproject.toml", "uv.lock", "Dockerfile", "README.md", "AGENTS.md", "PLANS.md", "RESEARCH_STATUS.md", "ACTION_REQUIRED.md", "RESEARCH_HANDOFF.md", "Makefile", "LICENSE", "CITATION.cff", "THIRD_PARTY_NOTICES.md"] if (root/f).is_file()]
+    files += [root/f for f in ["pyproject.toml", "uv.lock", "Dockerfile", "README.md", "AGENTS.md", "PLANS.md", "RESEARCH_STATUS.md", "ACTION_REQUIRED.md", "RESEARCH_HANDOFF.md", "CLAUDE_HANDOFF.md", "Makefile", "LICENSE", "CITATION.cff", "THIRD_PARTY_NOTICES.md"] if (root/f).is_file()]
     return dict(research_freeze="2026-10-11", git_commit=commit.stdout.strip() if commit is not None and commit.returncode == 0 else None,
                 git_state_note="git_commit records HEAD at generation time; file digests identify the exact working files, including uncommitted changes",
                 python=platform.python_version(), platform=platform.platform(),

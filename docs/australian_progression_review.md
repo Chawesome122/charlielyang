@@ -1,5 +1,7 @@
 # What the Australian rosters predict about administrative progress
 
+> **Later challenge.** [Target date and stage benchmarks](australian_stage_challenge_review.md) shows that the printed target date accounts for most of the predictive gain reported below.
+
 A project already reported as Committed had a higher chance of appearing as Completed in the next edition than a project at either earlier stage. This ordering survives every assignment of unresolved outcomes within the registered roster. By contrast, the evidence does not order rare earths and other critical minerals by administrative completion. The strongest schedule signal comes from projects whose targets were already near the observation window.
 
 ## Population and clocks

@@ -8,6 +8,8 @@ The strategic reassessment links new conditional rare-earth frontiers, a two-iss
 
 The latest continuation reconciles [monthly customs weights](docs/monthly_magnet_trade_review.md), estimates [Australian administrative transitions](docs/australian_progression_review.md), and traces [conditional replacement paths](docs/rare_earth_service_envelopes_review.md). [Quarterly lithography bounds](docs/semiconductor_longitudinal_review.md) and [relative leverage](docs/relative_leverage_review.md) show why calendar alignment matters. A [joint correction](docs/joint_feedback_correction_review.md) reduces local unilateral regret to fourth order under explicit state and parameter restrictions. [Draft](manuscript/main.pdf) · [Supporting cases](manuscript/supplementary_cases.tex)
 
+The December 22 iteration adds [matched magnet imports](docs/magnet_diversification_review.md), [total ASML China system sales](docs/china_system_sales_review.md), an [Australian model challenge](docs/australian_stage_challenge_review.md) and [exact feedback equilibria at moderate response](docs/response_continuation_review.md). [Iteration handoff](CLAUDE_HANDOFF.md)
+
 The December 6 continuation archives the supplied Australian project and USITC workbooks and analyzes the observed administrative and customs margins. It extends the reciprocal game through a global stage-policy stability theorem, fixed-opponent numerical best responses, local policy corrections and turning-point regimes. [Research handoff](RESEARCH_HANDOFF.md) · [Evidence crosswalk](docs/empirical_strategic_bridge.md)
 
 The October 22–23 continuation admits all eleven supplied document copies and executes

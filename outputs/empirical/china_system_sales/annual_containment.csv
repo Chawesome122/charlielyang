@@ -1,0 +1,4 @@
+year,china_system_sales_lower_eur_m,china_system_sales_upper_eur_m,annual_china_total_net_sales_eur_m,implied_other_china_sales_lower_eur_m,implied_other_china_sales_upper_eur_m,annual_source_sha256,annual_total_includes_installed_base_sales
+2023,6320.58,6541.14,7251.8,710.66,931.22,03028b86994ff3b86cbed123764ff8b0a16cbccba4100419a3e6b7b7c3fd890f,True
+2024,8873.075,9092.485,10195.1,1102.615,1322.025,03028b86994ff3b86cbed123764ff8b0a16cbccba4100419a3e6b7b7c3fd890f,True
+2025,8000.62,8246.68,9519.7,1273.02,1519.08,03028b86994ff3b86cbed123764ff8b0a16cbccba4100419a3e6b7b7c3fd890f,True

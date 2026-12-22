@@ -1,0 +1,13 @@
+variant,pair_set,pairs,mass_share_falls,value_share_falls,nonchina_mass_rises,first_mass_share,last_mass_share,peak_mass_share,peak_window_end
+all_origins,all,190,137,180,130,0.889262074,0.851730412,0.916543019,2025-08
+all_origins,at_most_five_shared_months,91,69,91,65,0.889262074,0.851730412,0.916543019,2025-08
+germany_excluded,all,190,183,182,176,0.932088343,0.860966268,0.935285862,2025-03
+germany_excluded,at_most_five_shared_months,91,91,91,91,0.932088343,0.860966268,0.935285862,2025-03
+germany_two_cells_removed,all,190,181,181,176,0.924695697,0.851730412,0.927838477,2025-03
+germany_two_cells_removed,at_most_five_shared_months,91,91,91,91,0.924695697,0.851730412,0.927838477,2025-03
+germany_april_june_all_years,all,190,181,180,173,0.924695697,0.853225814,0.927838477,2025-03
+germany_april_june_all_years,at_most_five_shared_months,91,91,91,90,0.924695697,0.853225814,0.927838477,2025-03
+japan_excluded,all,190,90,168,92,0.914284585,0.93027562,0.955123829,2025-09
+japan_excluded,at_most_five_shared_months,91,38,91,38,0.914284585,0.93027562,0.955123829,2025-09
+germany_and_japan_excluded,all,190,146,170,129,0.959616328,0.94130448,0.965708165,2025-09
+germany_and_japan_excluded,at_most_five_shared_months,91,78,91,72,0.959616328,0.94130448,0.965708165,2025-09

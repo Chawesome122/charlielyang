@@ -1,0 +1,15 @@
+outcome,richer,simpler,metric,observed_n,missing_n,observed_gain,gain_lower_any_assignment,gain_upper_any_assignment,sign_identified,observed_predictions_out_of_fold,missing_predictions_from_link_fit
+outcome_completed,target_only,pooled,brier,347,39,0.00693833586,0.000706883187,0.0099848729,True,True,True
+outcome_completed,target_groups_only,pooled,brier,347,39,0.00526480774,0.0011568534,0.00692924422,True,True,True
+outcome_completed,stage_only,pooled,brier,347,39,0.00255440163,-0.000260492901,0.0041158375,False,True,True
+outcome_completed,target_plus_stage,target_only,brier,347,39,0.000263118663,-0.000964296031,0.000876457585,False,True,True
+outcome_completed,target_groups_plus_stage,target_groups_only,brier,347,39,0.00112296035,-0.000651661986,0.00216221893,False,True,True
+outcome_completed,target_plus_stage,stage_only,brier,347,39,0.0046470529,-0.000427756139,0.00717632918,False,True,True
+outcome_completed,target_groups_plus_stage,stage_only,brier,347,39,0.00383336646,0.00059380064,0.00514750932,True,True,True
+outcome_higher,target_only,pooled,brier,347,39,0.00748186025,-0.000422197158,0.0119021526,False,True,True
+outcome_higher,target_groups_only,pooled,brier,347,39,0.00590321639,-0.000406854831,0.00899210846,False,True,True
+outcome_higher,stage_only,pooled,brier,347,39,0.000375508016,-0.00188316342,0.00197294876,False,True,True
+outcome_higher,target_plus_stage,target_only,brier,347,39,-0.00078733674,-0.00155789615,-0.000109168603,True,True,True
+outcome_higher,target_groups_plus_stage,target_groups_only,brier,347,39,-0.00067658532,-0.0016055222,0.000128326581,False,True,True
+outcome_higher,target_plus_stage,stage_only,brier,347,39,0.00631901549,-0.000443638652,0.010166744,False,True,True
+outcome_higher,target_groups_plus_stage,stage_only,brier,347,39,0.00485112305,-0.000575282966,0.00759355563,False,True,True

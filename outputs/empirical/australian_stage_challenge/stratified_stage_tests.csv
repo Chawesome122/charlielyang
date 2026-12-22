@@ -1,0 +1,33 @@
+outcome,comparison,scope,missing_outcomes,tables,mantel_haenszel_odds_ratio,mantel_haenszel_risk_difference,exact_one_sided_p,exact_two_sided_p,assumes_independent_projects,causal_stage_effect
+outcome_completed,announced,due_only,linked_only,10/29 v 3/12,1.57894737,0.0948275862,0.418876645,0.718648922,True,False
+outcome_completed,announced,due_only,missing_least_favourable_to_committed,10/31 v 4/13,1.07142857,0.0148883375,0.607902762,1,True,False
+outcome_completed,announced,due_only,missing_most_favourable_to_committed,12/31 v 3/13,2.10526316,0.156327543,0.261822886,0.488403661,True,False
+outcome_completed,announced,due_only,missing_all_nonevents,10/31 v 3/13,1.58730159,0.0918114144,0.410859354,0.722347925,True,False
+outcome_completed,announced,all_target_groups,linked_only,10/29 v 3/12;0/18 v 1/68;2/10 v 2/151,2.38153736,0.0731209883,0.106848603,0.180430704,True,False
+outcome_completed,announced,all_target_groups,missing_least_favourable_to_committed,10/31 v 4/13;0/20 v 7/74;2/11 v 22/171,0.820891174,-0.022802831,0.732147016,0.810761564,True,False
+outcome_completed,announced,all_target_groups,missing_most_favourable_to_committed,12/31 v 3/13;2/20 v 1/74;3/11 v 2/171,4.48687278,0.155831107,0.00156466505,0.00254420422,True,False
+outcome_completed,announced,all_target_groups,missing_all_nonevents,10/31 v 3/13;0/20 v 1/74;2/11 v 2/171,2.36874396,0.0677201165,0.105085866,0.185772209,True,False
+outcome_completed,all_other_stages,due_only,linked_only,10/29 v 4/21,2.23684211,0.154351396,0.190111082,0.340838455,True,False
+outcome_completed,all_other_stages,due_only,missing_least_favourable_to_committed,10/31 v 6/23,1.34920635,0.0617110799,0.427380419,0.765707448,True,False
+outcome_completed,all_other_stages,due_only,missing_most_favourable_to_committed,12/31 v 4/23,3,0.213183731,0.080076165,0.133177477,True,False
+outcome_completed,all_other_stages,due_only,missing_all_nonevents,10/31 v 4/23,2.26190476,0.148667602,0.179765349,0.346956948,True,False
+outcome_completed,all_other_stages,all_target_groups,linked_only,10/29 v 4/21;0/18 v 1/94;2/10 v 2/175,2.98227024,0.0953304327,0.0357295336,0.0707303501,True,False
+outcome_completed,all_other_stages,all_target_groups,missing_least_favourable_to_committed,10/31 v 6/23;0/20 v 11/104;2/11 v 24/197,0.935021476,-0.00827748677,0.635626677,1,True,False
+outcome_completed,all_other_stages,all_target_groups,missing_most_favourable_to_committed,12/31 v 4/23;2/20 v 1/104;3/11 v 2/197,5.33664096,0.174930479,0.000207406394,0.000331974967,True,False
+outcome_completed,all_other_stages,all_target_groups,missing_all_nonevents,10/31 v 4/23;0/20 v 1/104;2/11 v 2/197,2.99077595,0.0888731405,0.0335043589,0.0429729431,True,False
+outcome_higher,announced,due_only,linked_only,10/29 v 4/12,1.05263158,0.0114942529,0.619841701,1,True,False
+outcome_higher,announced,due_only,missing_least_favourable_to_committed,10/31 v 5/13,0.761904762,-0.0620347395,0.773419225,0.736678355,True,False
+outcome_higher,announced,due_only,missing_most_favourable_to_committed,12/31 v 4/13,1.42105263,0.0794044665,0.44342402,0.738494366,True,False
+outcome_higher,announced,due_only,missing_all_nonevents,10/31 v 4/13,1.07142857,0.0148883375,0.607902762,1,True,False
+outcome_higher,announced,all_target_groups,linked_only,10/29 v 4/12;0/18 v 10/68;2/10 v 4/151,0.911195645,-0.0114685902,0.668889989,1,True,False
+outcome_higher,announced,all_target_groups,missing_least_favourable_to_committed,10/31 v 5/13;0/20 v 16/74;2/11 v 24/171,0.492095998,-0.100566761,0.960429847,0.145733755,True,False
+outcome_higher,announced,all_target_groups,missing_most_favourable_to_committed,12/31 v 4/13;2/20 v 10/74;3/11 v 4/171,1.72053723,0.0780671774,0.138443679,0.227638548,True,False
+outcome_higher,announced,all_target_groups,missing_all_nonevents,10/31 v 4/13;0/20 v 10/74;2/11 v 4/171,0.916417783,-0.0100438133,0.664358887,1,True,False
+outcome_higher,all_other_stages,due_only,linked_only,10/29 v 5/21,1.68421053,0.106732348,0.310834179,0.536817508,True,False
+outcome_higher,all_other_stages,due_only,missing_least_favourable_to_committed,10/31 v 7/23,1.08843537,0.0182328191,0.563023476,1,True,False
+outcome_higher,all_other_stages,due_only,missing_most_favourable_to_committed,12/31 v 5/23,2.27368421,0.16970547,0.151161831,0.241792843,True,False
+outcome_higher,all_other_stages,due_only,missing_all_nonevents,10/31 v 5/23,1.71428571,0.105189341,0.294729489,0.541376823,True,False
+outcome_higher,all_other_stages,all_target_groups,linked_only,10/29 v 5/21;0/18 v 13/94;2/10 v 4/175,1.21295888,0.0241216849,0.420868725,0.811892918,True,False
+outcome_higher,all_other_stages,all_target_groups,missing_least_favourable_to_committed,10/31 v 7/23;0/20 v 23/104;2/11 v 26/197,0.609667185,-0.0730194513,0.91255488,0.331659895,True,False
+outcome_higher,all_other_stages,all_target_groups,missing_most_favourable_to_committed,12/31 v 5/23;2/20 v 13/104;3/11 v 4/197,2.17130441,0.110188515,0.0407237071,0.0722002718,True,False
+outcome_higher,all_other_stages,all_target_groups,missing_all_nonevents,10/31 v 5/23;0/20 v 13/104;2/11 v 4/197,1.2313096,0.024131176,0.405731501,0.644839657,True,False

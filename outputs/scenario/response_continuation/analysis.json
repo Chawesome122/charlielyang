@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "classification": "theoretical_with_hypothetical_parameters",
+  "characteristic_identity_symbolic": true,
+  "discriminant_indefinite_symbolic": true,
+  "cross_effect_ranges_on_registered_box": [
+    [
+      -0.35544556083302886,
+      -0.08952183152121418
+    ],
+    [
+      -0.35529943874934616,
+      -0.08952596110908131
+    ]
+  ],
+  "numerical_symbol_maximum_error": 7.9e-12,
+  "certified_equal_responses": [
+    -0.6,
+    -0.5,
+    -0.4,
+    -0.3,
+    -0.2,
+    -0.1,
+    0.0,
+    0.05,
+    0.1,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+  ],
+  "not_certified_equal_responses": [
+    -0.7
+  ],
+  "default_response_equilibrium_exists": true,
+  "equilibrium_domain": "every state in the printed invariant box, including the registered start",
+  "uniqueness_claimed": false,
+  "equilibrium_outside_box_claimed": false,
+  "nonexistence_claimed": false,
+  "every_response_between_grid_points_certified": false,
+  "empirical_calibration": false,
+  "ill_posedness_scope": "frozen linearized terminal-value problem in Sobolev or smooth classes",
+  "strict_start_improvement_betas": [
+    -0.35,
+    -0.3,
+    -0.25,
+    -0.2,
+    -0.15,
+    -0.1,
+    -0.05,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3
+  ]
+}

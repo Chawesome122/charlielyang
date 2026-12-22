@@ -682,5 +682,59 @@
     "classification": "audited_empirical_strategic_scope",
     "evidence": "metadata/empirical_state_bridge.csv",
     "sha256": "b7eb1dd54041018ec84ac9522aaa588ebfcdcda04fa2c705ce288f79b4accab3"
+  },
+  {
+    "claim": "With every origin retained, China's January to July share of direct magnet imports fell from 2024 to 2026 by mass and value.",
+    "classification": "retrospective_observed_import_mass",
+    "evidence": "outputs/empirical/magnet_diversification/january_july_levels.csv",
+    "sha256": "0eb034d84f16fb9a25da93420ccd428e15c8c9a9a60997dab6e0cecd9b2a617e"
+  },
+  {
+    "claim": "Japan's recorded gain exceeds the whole net increase outside China, and the mass share decline reverses without Japan.",
+    "classification": "retrospective_origin_decomposition",
+    "evidence": "outputs/empirical/magnet_diversification/origin_decomposition.csv",
+    "sha256": "326fb6757b17f24f214e7d1c96c7e665a47e451963d21c0657e813a100b91e90"
+  },
+  {
+    "claim": "The sign of the 2024 to 2026 share change survives any true mass for two anomalous German cells between zero and the record.",
+    "classification": "retrospective_partial_identification",
+    "evidence": "outputs/empirical/magnet_diversification/disputed_mass_bounds.csv",
+    "sha256": "fb74887528a42c5143be559b8f28e1c9b61538f943e73c0450df36b02e617ad0"
+  },
+  {
+    "claim": "Rounded issuer margins bound total system sales shipped to China in each quarter, with a late-2025 level near the 2024 peak.",
+    "classification": "issuer_margin_partial_identification",
+    "evidence": "outputs/empirical/china_system_sales/quarterly_intervals.csv",
+    "sha256": "22d46d361212d492a1b7cfc814f4f804ec31eef0d92d41fb8d9b93382e368c1d"
+  },
+  {
+    "claim": "The broad sales ordering against magnet retention survives most same-quarter tests and reverses for 2024Q4 to 2025Q4.",
+    "classification": "conditional_calendar_sensitivity",
+    "evidence": "outputs/empirical/china_system_sales/relative_retention_summary.csv",
+    "sha256": "1108a18b488dcd8ea731d81dbe9062456a858de9e0f2267c40cc1336b2c3eeb9"
+  },
+  {
+    "claim": "Baseline target dates account for most held-out completion skill, and stage adds an unresolved gain beyond them.",
+    "classification": "retrospective_administrative_prediction",
+    "evidence": "outputs/empirical/australian_stage_challenge/paired_gains.csv",
+    "sha256": "5cfd2364848ec1fb59b3df826cd68d050bf872bbf3302cafd7ec173339be4420"
+  },
+  {
+    "claim": "Stage differences within the imminent-target cohort are not resolved at the observed sample size.",
+    "classification": "retrospective_small_sample_test",
+    "evidence": "outputs/empirical/australian_stage_challenge/stratified_stage_tests.csv",
+    "sha256": "eb9d086fbe63b672dee4c6d0ba6adcf8bac6771a90de71c258835e53bf04d237"
+  },
+  {
+    "claim": "Exact interior feedback equilibria exist on printed invariant boxes at fifteen of sixteen registered common responses, including .7.",
+    "classification": "theoretical_computer_assisted_existence",
+    "evidence": "outputs/scenario/response_continuation/existence_certificates.csv",
+    "sha256": "7e6ce8fb2d1fcddbf012593cb6b8964de1841f73117fb19cdcf3f72f2b2ebe24"
+  },
+  {
+    "claim": "Complex characteristic directions make the frozen linearized terminal-value problem ill-posed without excluding stationary equilibria.",
+    "classification": "theoretical_linearization_scope",
+    "evidence": "outputs/scenario/response_continuation/characteristics.csv",
+    "sha256": "d42137790d04379315bd7f7b9a3b3a62f72139780f05051f99752ee2187ab8bb"
   }
 ]

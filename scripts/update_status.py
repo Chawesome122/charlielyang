@@ -262,6 +262,23 @@ def main():
          "Uniform analytical unilateral regret is quadratic for weak nonzero signed response. "
          "Hypothetical time-path deviations, signed-response comparisons and reversal cases executed. "
          "General nonzero-response existence, unrestricted uniqueness and empirical calibration remain open."),
+        (["14-04", "14-06", "14-21", "C02", "C03"],
+         "docs/magnet_diversification_review.md", "outputs/empirical/magnet_diversification",
+         "Matched January to July imports in 2024, 2025 and 2026 with every origin retained, 28 windows, bounded anomalous German "
+         "mass and an origin decomposition. The 2024 to 2026 mass share fall depends on Japan. Qualified independent supply is unidentified."),
+        (["14-01", "14-10", "14-21", "C14", "C16", "C18"],
+         "docs/china_system_sales_review.md", "outputs/empirical/china_system_sales",
+         "Total ASML China ship-to system sales bounded in every quarter beside the ArFi and EUV intersection. Orderings against "
+         "magnet retention are reported where they survive and where they fail. No controlled-tool or installed-access inference."),
+        (["14-07", "14-08", "14-21", "C04", "C05", "C06"],
+         "docs/australian_stage_challenge_review.md", "outputs/empirical/australian_stage_challenge",
+         "Target date explains most held-out administrative completion skill. The further stage gain is unresolved across sponsors "
+         "and under missing outcomes. No physical hazard, stage effect or out-of-time validation."),
+        (["14-16", "14-17", "14-O4", "T13", "C29", "C33", "C34"],
+         "docs/response_continuation_review.md", "outputs/scenario/response_continuation",
+         "Computer-assisted exact interior feedback equilibria on printed invariant boxes at 15 of 16 registered common responses, "
+         "including .7. This supersedes earlier entries that call every nonzero case open. Response -.7, asymmetric responses, "
+         "uniqueness, clipping, fine-grid action failures and calibration remain open."),
     ]
     for ids, document, result_path, description in new_results:
         for key in ids:
@@ -283,9 +300,13 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - [Two reviewed links](docs/australian_endpoint_followup_review.md) yield 19 of 20 rare-earth follow-ups and bound advancement at 5–10% and administrative completion at 0–5%. [Nested estimates](docs/australian_progression_review.md) and schedule revisions retain the fixed 386 baseline. No physical risk interval is identified.
 - [Conditional physical paths](docs/rare_earth_service_envelopes_review.md) tighten the two-quarter common ceiling from 67.33% to 51.34% with strong eligibility assumptions. The Goschen contract permits an input threshold comparison. Measured qualified delivery and the 12 original empirical service forecasts remain open.
 - [ASML issuer margins](docs/semiconductor_longitudinal_review.md) span 18 quarters. The minimum 2024Q2 to 2026Q2 combined ship-to sales decline is EUR 392.4925m under the stated rounding model. This leaves usable equipment and domestic capability unmeasured.
+- [Matched January to July imports](docs/magnet_diversification_review.md): China's mass share fell from 87.43% to 81.97% between 2024 and 2026 with all origins retained. The fall depends on Japan. Qualified independent supply remains unidentified.
+- [Total ASML China system sales](docs/china_system_sales_review.md) fell EUR 1,345m to 1,473m from 2024Q2 to 2026Q2 after a 2025Q4 level near the 2024 peak. The ordering against magnet retention holds in most same-quarter tests and reverses in one.
+- [Australian model challenge](docs/australian_stage_challenge_review.md): target dates explain most held-out completion skill. Stage adds an unresolved gain.
+- [Exact feedback at moderate response](docs/response_continuation_review.md): certified at 15 of 16 registered common responses, including .7, on printed boxes. Existence at -.7 is unresolved.
 - [Joint policy correction](docs/joint_feedback_correction_review.md) gives fourth-order local regret on checked invariant domains and a strict counterexample to uniform improvement. [Reciprocal leverage](docs/relative_leverage_review.md) connects exposure timing, an analytical crossing rule and the sensitivity of relative observed margins to date alignment. [Measurement bridge](docs/empirical_strategic_bridge.md)
 
-- The strategic reassessment proves and checks an exact stable pure feedback MPE at zero induced adaptation. It bounds any unilateral improvement in discounted payoff from the same stage-feedback policy quadratically in small signed targeted adaptation, then executes signed strategic and gross-leverage reversal comparisons. Exact equilibrium existence at nonzero adaptation remains open. See `docs/leverage_reversals_review.md`.
+- The strategic reassessment proves and checks an exact stable pure feedback MPE at zero induced adaptation. It bounds any unilateral improvement in discounted payoff from the same stage-feedback policy quadratically in small signed targeted adaptation, then executes signed strategic and gross-leverage reversal comparisons. See `docs/leverage_reversals_review.md`. Exact equilibria at listed nonzero responses are now proved separately in `docs/response_continuation_review.md`.
 - Four aligned reported quarters support a conditional material envelope with whole-owner outages. Dysprosium binds at low high-grade shares in the optimistic named portfolio. Bloc China-free and N-1 service remain unidentified over [0,1]. See `docs/portfolio_material_bounds.md`.
 - Two separate issuer output series have **{reassessment['ndpr_output_replay']['shared_calendar_targets']}** common point targets and **{reassessment['ndpr_output_replay']['scored_distribution_target_quarters']}** distribution targets. No finite 95% interval was supported by the source-vintage sample. See `docs/ndpr_output_replay_review.md`.
 - On the headquarters basis, more than USD 3.00477 billion of NVIDIA's displayed China/Hong Kong rebound lies outside the named H200 programme. This is an accounting restriction. Usable access, domestic capability and causal effects remain open. See `docs/semiconductor_revenue_bounds_review.md`.
@@ -411,7 +432,7 @@ No action is required simply to prompt another continuation. All eleven requeste
 
 ## Exact next milestone
 
-1. Challenge the coupled feedback correction on boxes near clipping and test a higher-order joint policy against the rational bounds. Separate exact existence from approximate payoff criteria.
+1. Obtain specialist review of the computer-assisted existence proof. Then cover response intervals and unequal responses, and study policies that reach an action bound.
 2. Match one grade-specific lot, origin ledger, operating yield and buyer acceptance with demand. Preserve zero empirical service cells until the forecast scope is identified. Seek archived weight vintages only for genuine historical evaluation.
 3. Extend administrative comparisons into a second post-redesign interval where a compatible 2023 roster is available. Seek physical surveillance with independently dated adverse outcomes. No physical commissioning probability follows from a roster alone.
 4. Reconcile product-level equipment clearance, installation and operating evidence with ASML sales bounds. Obtain independent engineering review and blinded disclosure coding before national or causal claims.

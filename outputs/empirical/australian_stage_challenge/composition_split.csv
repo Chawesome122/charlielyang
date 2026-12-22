@@ -1,0 +1,5 @@
+outcome,first,second,raw_gap,target_composition_part,within_target_part,composition_share_of_gap,committed_due_share,other_due_share,within_due_gap,linked_only,causal
+outcome_completed,committed,announced,0.18455229,0.0850319365,0.0995203533,0.460747123,0.50877193,0.0519480519,0.0948275862,True,False
+outcome_completed,committed,feasibility,0.193577163,0.0580753136,0.13550185,0.300011182,0.50877193,0.152542373,0.233716475,True,False
+outcome_higher,committed,announced,0.132604238,0.102316419,0.0302878191,0.771592375,0.50877193,0.0519480519,0.0114942529,True,False
+outcome_higher,committed,feasibility,0.142729706,0.0508702083,0.0918594973,0.356409397,0.50877193,0.152542373,0.233716475,True,False

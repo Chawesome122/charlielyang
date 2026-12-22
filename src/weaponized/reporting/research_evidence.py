@@ -75,6 +75,26 @@ DATA_TABLES = {
 
 
 ADDITIONAL_ANALYSIS_PATHS = {
+    "outputs/empirical/magnet_diversification": (
+        "analysis.json", "january_july_levels.csv", "window_contrasts.csv", "window_summary.csv", "rolling_twelve_months.csv",
+        "rolling_pair_summary.csv", "origin_decomposition.csv", "unit_ratio_screen.csv", "germany_flagged_cells.csv",
+        "un_line_weight_check.csv", "eligibility_breakeven.csv", "disputed_mass_bounds.csv", "leading_origin_unit_values.csv",
+        "origin_change.pdf",
+    ),
+    "outputs/empirical/china_system_sales": (
+        "analysis.json", "quarterly_intervals.csv", "pairwise_changes.csv", "pairwise_summary.csv", "rolling_four_quarters.csv",
+        "peak_quarters.csv", "annual_containment.csv", "relative_retention.csv", "relative_retention_summary.csv",
+        "breakeven_errors.csv", "china_sales_and_retention.pdf",
+    ),
+    "outputs/empirical/australian_stage_challenge": (
+        "analysis.json", "target_stage_cells.csv", "model_scores.csv", "paired_gains.csv", "gain_attribution.csv",
+        "stratified_stage_tests.csv", "composition_split.csv", "missing_outcome_gain_bounds.csv", "missing_outcome_tilts.csv",
+        "within_target_permutation.csv", "coefficients.csv", "stage_and_target.pdf",
+    ),
+    "outputs/scenario/response_continuation": (
+        "analysis.json", "characteristics.csv", "polynomial_solvability.csv", "existence_certificates.csv",
+        "equilibrium_start.csv", "regret_continuation.csv",
+    ),
     "outputs/empirical/australian_progression": (
         "analysis.json", "baseline_panel.csv", "stratified_endpoint_bounds.csv", "stratified_endpoint_contrasts.csv",
         "schedule_selection.csv", "schedule_revisions.csv", "model_coefficients.csv", "model_validation.csv",
@@ -125,9 +145,11 @@ CONTINUATION_DIAGNOSTICS = {
        ("australian_cohort", "dataweb_magnet_trade", "semiconductor_target_bounds", "portfolio_hierarchy",
         "monthly_magnet_trade", "semiconductor_longitudinal", "australian_endpoint_followup", "rare_earth_service_envelopes")},
     "australian_progression": "outputs/empirical/australian_progression/analysis.json",
+    **{module: f"outputs/empirical/{module}/analysis.json" for module in
+       ("magnet_diversification", "china_system_sales", "australian_stage_challenge")},
     "import_mass_allocation": "outputs/conditional/rare_earths/import_mass_allocation/analysis.json",
     **{module: f"outputs/scenario/{module}/analysis.json" for module in
-       ("feedback_best_response", "stage_feedback_stability", "strategic_regimes", "joint_feedback_correction", "relative_leverage")},
+       ("feedback_best_response", "stage_feedback_stability", "strategic_regimes", "joint_feedback_correction", "relative_leverage", "response_continuation")},
 }
 
 CONTINUATION_SOURCE_REGISTRIES = (

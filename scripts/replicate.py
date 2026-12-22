@@ -92,6 +92,10 @@ def main():
         ["scripts/build_semiconductor_longitudinal.py"],
         ["scripts/run_joint_feedback_correction.py"],
         ["scripts/run_relative_leverage.py"],
+        ["scripts/run_magnet_diversification.py"],
+        ["scripts/run_china_system_sales.py"],
+        ["scripts/run_australian_stage_challenge.py"],
+        ["scripts/run_response_continuation.py"],
     ]
     if args.full:
         commands += [

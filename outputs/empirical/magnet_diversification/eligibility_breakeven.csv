@@ -1,0 +1,13 @@
+before_year,after_year,variant,nonchina_before_kg,nonchina_after_kg,growth_ratio,breakeven_eligibility_ratio,qualified_independent_mass_after_lower_kg,qualified_independent_mass_after_upper_kg,eligibility_observed
+2024,2026,all_origins,499844,664048,1.3285105,0.752722695,0,664048,False
+2024,2026,germany_excluded,231579,615710,2.65874712,0.376117003,0,615710,False
+2024,2026,germany_two_cells_removed,251617,664048,2.63912216,0.378913874,0,664048,False
+2024,2026,germany_april_june_all_years,251617,652460,2.59306804,0.385643564,0,652460,False
+2024,2026,japan_excluded,419479,299638,0.714309894,1.39995261,0,299638,False
+2024,2026,germany_and_japan_excluded,151214,251300,1.66188316,0.601727019,0,251300,False
+2025,2026,all_origins,277507,664048,2.3929054,0.417902019,0,664048,False
+2025,2026,germany_excluded,237599,615710,2.59138296,0.385894333,0,615710,False
+2025,2026,germany_two_cells_removed,277507,664048,2.3929054,0.417902019,0,664048,False
+2025,2026,germany_april_june_all_years,260039,652460,2.50908518,0.398551635,0,652460,False
+2025,2026,japan_excluded,160296,299638,1.86927933,0.534965525,0,299638,False
+2025,2026,germany_and_japan_excluded,120388,251300,2.08741735,0.479060883,0,251300,False

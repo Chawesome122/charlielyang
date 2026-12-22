@@ -1,5 +1,7 @@
 # A jointly corrected feedback policy with continuous-state regret brackets
 
+> **Later result.** [Exact equilibria at moderate response](response_continuation_review.md) proves existence at 15 of 16 registered common responses. Statements below that exact nonzero equilibria were open describe the earlier state of the work.
+
 The earlier [unilateral clock offsets](feedback_best_response_review.md) hold the other actor's stage rule fixed. Here **both actors change their stationary rules**. Each rule depends on the actual four-dimensional state, including implementation pipelines. Both actors then face fresh unilateral incentive tests against the new opponent. The test of success is a rigorous reduction in the best possible deviation gain at a common start wherever the bounds separate. A different comparison, reduction of an upper bound alone, is weaker.
 
 At equal positive responses of 0.05, the largest possible discounted gains under the joint policy are at most $5.301441688\times10^{-9}$ and $6.535054657\times10^{-9}$ for the US and China. Particular feasible departures from the stage policy gain at least $8.744793203\times10^{-7}$ and $7.799141266\times10^{-7}$ from the registered start. These inequalities prove strict improvement for both actors. Positive lower bounds on joint-policy regret also rule out exact optimality there. The proof uses no numerical integration. The game parameters are hypothetical.

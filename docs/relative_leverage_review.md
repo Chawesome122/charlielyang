@@ -1,5 +1,7 @@
 # Reciprocal leverage persistence on a comparable scale
 
+> **Later extension.** [Relative retention for both sales definitions](china_system_sales_review.md) states where the ordering below survives and fails.
+
 Cross-country comparisons of payoff levels require a common scale for strategic utilities, which the evidence does not provide. Instead compare each restriction's gross coercive flow relative to its own initial positive flow. Write \(d_i(t)=1-r_i(t)\) for vulnerability to channel \(i\). At a fixed action \(v_i>0\) with positive loading, first-normalized leverage is \(R_i(t)=d_i(t)/d_i(0)\). The scale factors \(a_i v_i\) cancel. The time comparisons therefore have a shared dimensionless meaning.
 
 ## Relative speed and long-run erosion

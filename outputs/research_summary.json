@@ -1,6 +1,6 @@
 {
   "freeze": "2026-10-11",
-  "tests": 663,
+  "tests": 682,
   "test_failures": 0,
   "rare_earth_versioned_observations": 87,
   "rare_earth_latest_observations": 53,
@@ -1072,6 +1072,67 @@
       "physical_commissioning_hazard_estimated": false,
       "out_of_vintage_backtest_claimed": false
     },
+    "magnet_diversification": {
+      "passed": true,
+      "causal_effect_identified": false,
+      "qualified_independence_identified": false,
+      "historical_forecast_origin_eligible": false,
+      "reporting_error_established": false,
+      "original_cells_altered": 0,
+      "origin_months": 724,
+      "screened_origin_months": 642,
+      "cells_pointing_to_kilograms": [
+        "Denmark 2025-10",
+        "Denmark 2025-11",
+        "Denmark 2025-12",
+        "Germany 2024-04",
+        "Germany 2024-06"
+      ],
+      "un_line_months": [
+        "2024-01",
+        "2024-02",
+        "2024-03",
+        "2025-08",
+        "2025-09",
+        "2025-10"
+      ],
+      "un_compared_origin_months": 128,
+      "un_kg_exact": 116,
+      "un_all_three_exact": 116,
+      "un_germany_kg_exact_months": [
+        "2024-01",
+        "2024-02",
+        "2024-03",
+        "2025-08"
+      ],
+      "window_contrasts": 2412
+    },
+    "china_system_sales": {
+      "passed": true,
+      "quarters": 18,
+      "pairwise_rows": 918,
+      "relative_rows": 4752,
+      "controlled_tools_identified": false,
+      "installed_access_identified": false,
+      "domestic_capability_identified": false,
+      "adaptation_identified": false,
+      "causal_effect_identified": false
+    },
+    "australian_stage_challenge": {
+      "passed": true,
+      "reproduced_published_extended_brier": 0.0457502936,
+      "causal_stage_effect": false,
+      "physical_hazard_identified": false,
+      "out_of_time_validation": false,
+      "roster_intervals": 1,
+      "completed_events": 19,
+      "target_groups": [
+        "due",
+        "later",
+        "inexact"
+      ],
+      "workbook_2023_available": false
+    },
     "import_mass_allocation": {
       "passed": true,
       "positive_origins": 41,
@@ -1171,6 +1232,67 @@
       "observed_legal_timing_only": true,
       "empirical_calibration": false,
       "cross_country_welfare_order_claimed": false
+    },
+    "response_continuation": {
+      "passed": true,
+      "classification": "theoretical_with_hypothetical_parameters",
+      "characteristic_identity_symbolic": true,
+      "discriminant_indefinite_symbolic": true,
+      "cross_effect_ranges_on_registered_box": [
+        [
+          -0.35544556083302886,
+          -0.08952183152121418
+        ],
+        [
+          -0.35529943874934616,
+          -0.08952596110908131
+        ]
+      ],
+      "numerical_symbol_maximum_error": 7.9e-12,
+      "certified_equal_responses": [
+        -0.6,
+        -0.5,
+        -0.4,
+        -0.3,
+        -0.2,
+        -0.1,
+        0.0,
+        0.05,
+        0.1,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7
+      ],
+      "not_certified_equal_responses": [
+        -0.7
+      ],
+      "default_response_equilibrium_exists": true,
+      "equilibrium_domain": "every state in the printed invariant box, including the registered start",
+      "uniqueness_claimed": false,
+      "equilibrium_outside_box_claimed": false,
+      "nonexistence_claimed": false,
+      "every_response_between_grid_points_certified": false,
+      "empirical_calibration": false,
+      "ill_posedness_scope": "frozen linearized terminal-value problem in Sobolev or smooth classes",
+      "strict_start_improvement_betas": [
+        -0.35,
+        -0.3,
+        -0.25,
+        -0.2,
+        -0.15,
+        -0.1,
+        -0.05,
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3
+      ]
     }
   }
 }
