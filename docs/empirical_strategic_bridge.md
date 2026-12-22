@@ -22,6 +22,14 @@ For fixed action \(v\) in either channel, eventual capability is \(S_i(v)=g_i e^
 
 The normalized comparison derives an exact single-crossing criterion for initially settled pipelines, and a scale-free interaction result in the exact zero-response feedback equilibrium. This identifies a mechanism for shorter-horizon advantage to reverse even with fully stable capabilities. The minimum physical supply equation and the lithography sales overlap measure different dimensions. Their separate units are necessary for identification and no observed flows are summed across these margins. [Relative leverage](relative_leverage_review.md)
 
+### What the second December 22 iteration adds
+
+- **Substitution.** Japan's reported direct exports do not contain the added U.S. flow. The two-year change in China's mass share runs from −5.5 to +2.2 points, depending on where that flow was made. Neither sign of a substitution effect can be fixed from customs origin. [Export match](japan_exports_review.md)
+- **Relative vulnerability.** Two-year retention of China equipment sales is about 40% for ASML and 80% for Tokyo Electron. A national access state cannot be read from one supplier. [Peer comparison](equipment_peers_review.md)
+- **Timing.** The modelled two-year adaptation effect is 5.2 points. Both ranges above are larger. [Signal review](adaptation_signal_review.md)
+
+No structural parameter is calibrated, and all 12 national forecast cells stay empty.
+
 ### Where the industries actually meet
 
 ASML's FY2025 filing describes preparations for restrictions on magnets used in its own systems starting in early 2024. By the report date it described no material customer impact observed. This is a named input dependence and evidence of earlier preparation. It leaves open whether any grades match the U.S. import basket and how many tools would have been affected without mitigation. No observation supports setting that exposure to a positive point value or to zero. Field upgrades moving revenue to installed-base accounting also give a specific reason sales and installed function can diverge. [Annual evidence](../data/processed/semiconductor_longitudinal/annual_context.csv)

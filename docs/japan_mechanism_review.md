@@ -51,7 +51,7 @@ These figures give the most favorable case for independence. The whole Japanese 
 
 ## What stays unresolved
 
-- **Japanese export records were not obtained.** The Japanese customs and UN data hosts are blocked here. Shipment timing, Japan's narrower or broader export code, and valuation basis remain unreconciled.
+- **Japanese export records came later.** This review was written before they were available. They do not show the added flow as direct shipments: see [the export match](japan_exports_review.md). The feed calculation here therefore assumes a Japanese plant that those records do not confirm.
 - **Upstream origin.** Japanese customs origin follows the last substantial processing. It says nothing about the alloy, metal or oxide.
 - **Capacity and qualification.** No archived original gives Japanese magnet output, order books or U.S. buyer approvals.
 

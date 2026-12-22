@@ -1,0 +1,9 @@
+before,after,magnet_mass_retained,asml_lower,asml_upper,asml_ranking,tokyo_electron_lower,tokyo_electron_upper,tokyo_electron_ranking
+2024Q1,2025Q1,0.991108,0.774653,0.82081,equipment_kept_less,0.866319,0.8674,equipment_kept_less
+2024Q1,2026Q1,0.884777,0.588897,0.643826,equipment_kept_less,0.735532,0.736537,equipment_kept_less
+2024Q2,2025Q2,0.703429,0.629123,0.666584,equipment_kept_less,0.765247,0.766203,equipment_kept_more
+2024Q2,2026Q2,0.874427,0.375168,0.417634,equipment_kept_less,0.804222,0.805199,equipment_kept_less
+2024Q3,2025Q3,1.0488,0.818697,0.856754,equipment_kept_less,1.08568,1.08702,equipment_kept_more
+2024Q4,2025Q4,1.13546,1.37562,1.46814,equipment_kept_more,0.627728,0.628602,equipment_kept_less
+2025Q1,2026Q1,0.892715,0.732435,0.81412,equipment_kept_less,0.848465,0.849699,equipment_kept_less
+2025Q2,2026Q2,1.24309,0.574547,0.650287,equipment_kept_less,1.05019,1.05164,equipment_kept_less

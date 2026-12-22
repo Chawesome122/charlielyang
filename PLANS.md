@@ -218,3 +218,11 @@ Starting from `4160bce`, a substantive result is complete when its estimand, sco
 The monthly DataWeb file resolves retrospective weights and all 141 annual or cumulative triples. Cell editions remain unverified. The linked administrative fit improves on pooled sponsor-held-out comparisons, while physical first exits remain unidentified. The measured import timing tightens the conditional common service ceiling, and 18 ASML quarters bound a two-year equipment sales decline. Simultaneous policy correction establishes fourth-order local regret and a counterexample to uniform improvement. The normalized leverage comparison identifies a crossing condition and an empirical failure of robustness to date alignment. All original grades remain unchanged. The 12 real service cells are still unestimated. [Results and scope](RESEARCH_HANDOFF.md)
 
 The host and network-disabled container each passed 663 tests, 15,850 validation checks and 3,386 original-source checks. All 420 registered artifacts matched byte for byte, all 336 registered code and configuration files matched, and all 114 manuscript claims matched under the evidence comparison. The 83-page manuscripts converged with identical normalized extracted text. The host took 584.99 seconds and the container took 673.80 seconds. Both runs recomputed the new numerical exercises and re-audited the archived large games. The paired executions used one machine. [Release evidence](outputs/diagnostics/final_release_validation.json)
+
+## Second December 22 iteration
+
+- **Done.** Corrected and extended the feedback existence proof, with a standalone verifier. Matched Japan's export records. Compared Tokyo Electron with ASML. Locked Australian predictions. Tied the evidence to what the model can and cannot learn from it.
+- **Open.** Existence with binding actions, starting with the complementarity scenario. Global uniqueness. Three of four equipment peers. The 2023 Australian roster. Dispatch country and plant for Japan's added magnets.
+- **Unchanged.** All 12 original empirical forecast cells are unestimated. The original audit statuses did not move.
+
+Next in order: outside review of the existence proof, dispatch records for the added magnets, the remaining peers, then an active-set proof. [Handoff](CLAUDE_HANDOFF.md)

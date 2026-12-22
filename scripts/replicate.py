@@ -7,6 +7,7 @@ paths and manuscript, and independently verifies saved large-grid game arrays.
 """
 from pathlib import Path
 import argparse
+import hashlib
 import json
 import os
 import subprocess
@@ -24,10 +25,21 @@ def only_absent_original(command):
     return failures == ["Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"]
 
 
+def inputs_digest():
+    """Code and configuration state. A changed file makes earlier steps unusable for resuming."""
+    digest = hashlib.sha256()
+    for folder in ("src", "scripts", "configs", "codebooks", "certificates", "tests"):
+        for path in sorted((ROOT/folder).rglob("*")):
+            if path.is_file() and "__pycache__" not in path.parts:
+                digest.update(str(path.relative_to(ROOT)).encode() + path.read_bytes())
+    return digest.hexdigest()
+
+
 def main():
     parser = argparse.ArgumentParser(__doc__)
     parser.add_argument("--full", action="store_true")
     parser.add_argument("--no-pdf", action="store_true")
+    parser.add_argument("--resume", action="store_true", help="skip steps that finished in an interrupted run of identical code")
     args = parser.parse_args()
     os.chdir(ROOT)
     for key in ["OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"]:
@@ -108,6 +120,8 @@ def main():
         ["scripts/run_response_ties.py"],
         ["scripts/run_adaptation_signal.py"],
         ["scripts/run_japan_mechanism.py"],
+        ["scripts/run_japan_exports.py"],
+        ["scripts/run_equipment_peers.py"],
         ["scripts/run_australian_locked_forecast.py"],
     ]
     if args.full:
@@ -132,16 +146,30 @@ def main():
                  ["scripts/report.py"]]
     steps = []
     start = time.monotonic()
+    progress, digest = ROOT/".cache/replication_progress.json", inputs_digest()
+    progress.parent.mkdir(exist_ok=True)
+    finished = []
+    if args.resume and progress.exists():
+        saved = json.loads(progress.read_text())
+        if saved["inputs_sha256"] == digest and saved["full"] == args.full:
+            finished = saved["steps"]
+        else:
+            print("Code or configuration changed since the interrupted run. Starting again.", flush=True)
     logdir = ROOT/"outputs/diagnostics/replication_logs"
     logdir.mkdir(parents=True, exist_ok=True)
     for i, command in enumerate(commands):
         logpath = logdir/f"{i:02d}_{Path(command[0]).stem}.log"
         stamp = time.monotonic()
+        if i < len(finished) and finished[i]["command"] == command:
+            steps.append(finished[i])
+            continue
         print("RUN", " ".join(command), flush=True)
         with logpath.open("w") as log:
             result = subprocess.run([sys.executable, *command], stdout=log, stderr=subprocess.STDOUT)
         steps.append(dict(command=command, exit_code=result.returncode,
                           seconds=time.monotonic()-stamp, log=str(logpath.relative_to(ROOT))))
+        if not result.returncode:
+            progress.write_text(json.dumps(dict(inputs_sha256=digest, full=args.full, steps=steps)))
         if result.returncode and only_absent_original(command):
             print("Validation incomplete: the omitted NBER original is absent. Continuing without a pass.", flush=True)
             continue
@@ -163,6 +191,7 @@ def main():
             print(logpath.read_text()[-6000:], file=sys.stderr)
     summary = dict(passed=passed, complete_except_absent_original=complete, absent_original=absent, scope="full_recomputation" if args.full else "rebuild_plus_independent_saved_game_verification",
                    freeze="2026-10-11", network_required=False, steps=steps,
+                   steps_reused_from_interrupted_run=len(finished), inputs_unchanged_during_run=inputs_digest() == digest,
                    total_seconds=time.monotonic()-start,
                    independent_machine=False,
                    note="Expected negative-beta nonconvergence is a scientific result recorded by successful scripts, not a passing equilibrium.")

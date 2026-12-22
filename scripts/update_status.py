@@ -287,7 +287,15 @@ def main():
         (["14-04", "14-06", "14-21", "C02", "C03"],
          "docs/japan_mechanism_review.md", "outputs/empirical/japan_mechanism",
          "Japan's added mass is piece weight. Archived feed terms bound the grades that non-Chinese heavy output could have supplied. "
-         "Japanese export records, grades, input lots and buyer qualification were not obtained."),
+         "Grades, input lots and buyer qualification were not obtained."),
+        (["14-04", "14-06", "14-21", "C02", "C03"],
+         "docs/japan_exports_review.md", "outputs/empirical/japan_exports",
+         "Japan's reported direct exports fell while U.S. records of Japanese origin doubled, August to December 2024 to 2025. "
+         "The route, plant and melt origin of the added flow are not identified, and no misdeclaration is shown."),
+        (["14-10", "14-21", "C14", "C15"],
+         "docs/equipment_peers_review.md", "outputs/empirical/equipment_peers",
+         "One of four chosen peers was readable, so the rule fixed in advance gives no classification. Tokyo Electron's China sales fell "
+         "about 5 percent in the first half of 2026 against 27 to 35 percent for ASML. Neither series measures controlled tools or capability."),
         (["14-07", "14-08", "14-21", "C04", "C05", "C06"],
          "docs/australian_locked_forecast_review.md", "outputs/empirical/australian_locked_forecast",
          "Cross-state scoring repeats the target-date result. Predictions for the next roster are fixed and hashed before it is opened. "
@@ -322,6 +330,8 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - [Australian model challenge](docs/australian_stage_challenge_review.md): target dates explain most held-out completion skill. Stage adds an unresolved gain.
 - [Exact feedback for every response pair](docs/feedback_certificates_review.md) between -.7 and .7, on printed boxes, with a [standalone verifier](certificates/README.md). This corrects a gap in the [first-iteration proof](docs/response_continuation_review.md) and settles -.7. The complementarity scenario stays open because an action limit binds.
 - [Japan's added magnets](docs/japan_mechanism_review.md) are weight per piece, priced near Chinese product. Offered Lynas heavy output could cover them up to grade UH and not at EH or AH.
+- [Japan's export records do not show the gain](docs/japan_exports_review.md). From August to December 2024 to the same months of 2025, U.S. records of Japanese-origin sintered magnets rose 100% by mass. Japan's exports to the U.S. under the wider heading fell 22%.
+- [Tokyo Electron's China sales](docs/equipment_peers_review.md) fell about 5% in the first half of 2026 from a year earlier, against 27% to 35% for ASML. Swapping the supplier changes three of eight equipment and magnet rankings.
 - [Locked Australian predictions](docs/australian_locked_forecast_review.md) for 411 projects precede any look at the next roster. Resolving stage against date would need about 9,200 project-years.
 - [Observed erosion cannot reveal adaptation](docs/adaptation_signal_review.md) from one intensity level. The modelled two-year effect is smaller than the ambiguity in the magnet records.
 - [Joint policy correction](docs/joint_feedback_correction_review.md) gives fourth-order local regret on checked invariant domains and a strict counterexample to uniform improvement. [Reciprocal leverage](docs/relative_leverage_review.md) connects exposure timing, an analytical crossing rule and the sensitivity of relative observed margins to date alignment. [Measurement bridge](docs/empirical_strategic_bridge.md)
@@ -440,7 +450,7 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - Four positive fine-grid starts originally hit an80-iteration budget; original attempts preserved and budget extended to120with unchanged thresholds. Negative-beta fine-grid nonlinear failures remain unresolved.
 - The first iteration's existence proof inferred surjectivity from a lower norm bound. That step was incomplete. A Neumann-series argument from the same checked quantities closes it, and all 15 earlier polynomials pass the new verifier.
 - Wider atlas cells, three six-parameter regions near the corners and the complementarity scenario were refused. Subdivision replaced every refused atlas cell. All refusals stay in `outputs/scenario/feedback_certificates/search_log_*.csv`.
-- The 2023 Australian workbook, peer equipment releases, Japanese trade data and the NBER PDF were refused by the network policy. Page-reader access to the workbook was denied. No value was taken from search summaries.
+- After the user allowed the hosts, Japan's trade records and Tokyo Electron's reports were obtained. The Australian site closed the connection twice and was not tried again. NBER, SEC and the Applied Materials site refused the automated request (HTTP 403). No value was taken from search summaries.
 - Initial Docker setup failed because its default config path was read-only and proxy DNS was unavailable inside Docker. Supported writable configuration, the same proxy route and the platform-provided public CA were used; TLS verification was never disabled.
 
 ## Unresolved scientific requirements

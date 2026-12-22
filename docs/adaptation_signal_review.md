@@ -43,6 +43,7 @@ This needs capability in levels. A retained share alone identifies $\lambda$ and
 | China's magnet share retained, 2024 to 2026: change from the treatment of two German records | 5.9 |
 | Same, all six registered origin treatments (.879 to 1.020) | 14.0 |
 | ASML China sales retained, 2024Q2 to 2026Q2, display rounding (.375 to .418) | 4.2 |
+| Equipment China sales retained, ASML against Tokyo Electron (.375–.418 against .804–.805) | 38.6 to 43.0 |
 
 Even with a perfect mapping from these flows to vulnerability, the choice of how to treat two customs records would matter as much as the whole assumed adaptation effect. The six treatments are sensitivities and not a confidence interval. No such mapping is available, so this is a favorable case for the data.
 
@@ -52,6 +53,8 @@ Even with a perfect mapping from these flows to vulnerability, the choice of how
 |---|---|---|
 | Direct trade in the two channels | **Measured** | U.S. magnet imports by origin and month |
 | ASML system sales shipped to China | **Partially identified** | Quarterly intervals from rounded shares |
+| Tokyo Electron net sales in China | **Measured** in yen, to one display unit | Includes parts and services |
+| Fraction of Japan's added flow made in China | **Unidentified** | A fraction of 71% would cancel the two-year decline in China's share |
 | Feasible non-Chinese heavy feed for Japan's added flow | **Partially identified** | Depends on grade: possible to UH, impossible at EH and AH from Lynas alone |
 | Speed of new supply | **Administrative only** | Australian reported completion. Physical commissioning is unobserved |
 | Capability levels $r_1,r_2$ | **Unidentified** | No qualified national denominator in either channel |

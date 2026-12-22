@@ -100,6 +100,13 @@
    "share_after": 0.3180523343266871
   }
  ],
+ "same_quarter_rankings": 8,
+ "rankings_that_depend_on_supplier": 3,
+ "controlled_tools_identified": false,
+ "installed_access_identified": false,
+ "domestic_capability_identified": false,
+ "causal_effect_identified": false,
+ "other_peers_acquired": false,
  "category_difference": "ASML's split covers net system sales. Tokyo Electron's split covers all net sales, including parts and services.",
  "nonidentification": "Sales by destination do not measure controlled tools, installed access, yield or domestic capability."
 }

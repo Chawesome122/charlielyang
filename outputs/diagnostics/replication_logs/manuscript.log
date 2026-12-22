@@ -98,66 +98,55 @@ puts/empirical/rare_earths/reported_ndpr_output.pdf>] [12 <../outputs/empirical
 /rare_earths/stage_constraints.pdf>] [13 <../outputs/empirical/rare_earths/evid
 ence_coverage.pdf>] [14 <../outputs/empirical/rare_earths/magnet_tariff_trade.p
 df>] [15 <../outputs/empirical/magnet_diversification/origin_change.pdf>]
-[16 <../outputs/empirical/japan_mechanism/japan_mechanism.pdf>] [17 <../outputs
-/conditional/rare_earths/portfolio_material_bounds/2026q2_sh_frontier.pdf>]
-[18] (./mp_baselines.tex) [19 <../outputs/empirical/rare_earths/lynas_quarterly
-_baselines.pdf>] (./mp_separation_ramp_table.tex) [20] [21 <../outputs/empirica
-l/rare_earths/ndpr_output_replay.pdf>] [22 <../outputs/empirical/australian_sta
-ge_challenge/stage_and_target.pdf>] [23] [24] [25] [26 <../outputs/empirical/ch
-ina_system_sales/china_sales_and_retention.pdf>] [27] [28]
-(./constant_controls_table.tex) [29] [30 <../outputs/scenario/constant_controls
-/scenario_controls.pdf> <../outputs/scenario/constant_controls/commitment_payof
-fs.pdf>] [31] [32] [33]
-
-LaTeX Warning: Reference `fig:ranking' on page 34 undefined on input line 516.
-
-[34] [35 <../outputs/scenario/feedback_certificates/retention_ranking.pdf> <../
-outputs/scenario/leverage_reversals/feedback_and_pulse.pdf>] [36 <../outputs/sc
-enario/strategic_regimes/regime_geometry.pdf>] [37 <../outputs/scenario/relativ
-e_leverage/retention.pdf>] [38 <../outputs/scenario/adaptation_signal/adaptatio
-n_signal.pdf>] [39 <../outputs/scenario/game/constant_control_benchmark.pdf>]
-[40 <../outputs/scenario/game/adaptation_positive_n21_trajectories.pdf>]
-[41] (./main.bbl [42] [43] [44] [45] [46] [47] [48] [49] [50] [51] [52]
-[53] [54] [55]) [56] [57] [58] [59] [60] [61] [62] (./supplementary_cases.tex
-[63] (./lynas_heavy_supply_table.tex) [64] [65 <../outputs/empirical/rare_earth
-s/mp_native_production_sales.pdf>] [66 <../outputs/empirical/rare_earths/mp_nat
-ive_quarterly_production.pdf>] (./operating_origin_extension_table.tex)
-[67 <../outputs/empirical/rare_earths/mountain_pass_concentrator_flows.pdf>]
-[68 <../outputs/empirical/rare_earths/operating_origin_extension/ownership_and_
-documentary_clocks.pdf>] [69 <../outputs/empirical/rare_earths/white_mesa_nativ
-e_flows.pdf>] (./white_mesa_followup_table.tex) [70 <../outputs/empirical/rare_
-earths/white_mesa_capacity_components.pdf>] (./kmp_shipments_table.tex)
-[71] (./donald_materials_table.tex) [72] [73] [74] [75 <../outputs/empirical/su
-pplied_evidence/quarterly_observations.pdf>] [76 <../outputs/empirical/rare_ear
-ths/mp_halfyear_cash_ppe.pdf>] [77 <../outputs/empirical/rare_earths/project_fi
-nance_categories.pdf> <../outputs/empirical/rare_earths/eneabba_feedstock_compa
-rison.pdf>] [78 <../outputs/calibrated/engineering/recovery_assumption_versions
-.pdf>] [79 <../outputs/empirical/rare_earths/upton_milestone_vintages.pdf>]
-[80] (./entity_schedules_table.tex) [81 <../outputs/empirical/semiconductors/en
-tity_review_policies.pdf>] [82 <../outputs/empirical/semiconductors/entity_publ
-ication_clocks.pdf>]
-(../outputs/empirical/semiconductors/veu_extension/scope_table.tex) [83 <../out
-puts/empirical/semiconductors/veu_extension/document_clocks.pdf>] [84 <../outpu
-ts/empirical/semiconductors/smic_reported_inputs.pdf>] [85 <../outputs/empirica
+[16 <../outputs/empirical/japan_mechanism/japan_mechanism.pdf>] [17] [18 <../ou
+tputs/conditional/rare_earths/portfolio_material_bounds/2026q2_sh_frontier.pdf>
+] [19] (./mp_baselines.tex) [20 <../outputs/empirical/rare_earths/lynas_quarter
+ly_baselines.pdf>] (./mp_separation_ramp_table.tex) [21] [22 <../outputs/empiri
+cal/rare_earths/ndpr_output_replay.pdf>] [23 <../outputs/empirical/australian_s
+tage_challenge/stage_and_target.pdf>] [24] [25] [26] [27 <../outputs/empirical/
+china_system_sales/china_sales_and_retention.pdf>] [28] [29]
+(./constant_controls_table.tex) [30] [31 <../outputs/scenario/constant_controls
+/scenario_controls.pdf>] [32 <../outputs/scenario/constant_controls/commitment_
+payoffs.pdf>] [33] [34] [35] [36 <../outputs/scenario/feedback_certificates/ret
+ention_ranking.pdf>] [37 <../outputs/scenario/leverage_reversals/feedback_and_p
+ulse.pdf> <../outputs/scenario/strategic_regimes/regime_geometry.pdf>] [38]
+[39 <../outputs/scenario/relative_leverage/retention.pdf>] [40 <../outputs/scen
+ario/adaptation_signal/adaptation_signal.pdf> <../outputs/scenario/game/constan
+t_control_benchmark.pdf>] [41 <../outputs/scenario/game/adaptation_positive_n21
+_trajectories.pdf>] [42] [43] (./main.bbl [44] [45] [46] [47] [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57]) [58] [59] [60] [61] [62] [63] [64]
+(./supplementary_cases.tex [65] (./lynas_heavy_supply_table.tex) [66] [67 <../o
+utputs/empirical/rare_earths/mp_native_production_sales.pdf>] [68 <../outputs/e
+mpirical/rare_earths/mp_native_quarterly_production.pdf>]
+(./operating_origin_extension_table.tex) [69 <../outputs/empirical/rare_earths/
+mountain_pass_concentrator_flows.pdf>] [70 <../outputs/empirical/rare_earths/op
+erating_origin_extension/ownership_and_documentary_clocks.pdf>] [71 <../outputs
+/empirical/rare_earths/white_mesa_native_flows.pdf>]
+(./white_mesa_followup_table.tex) [72 <../outputs/empirical/rare_earths/white_m
+esa_capacity_components.pdf>] (./kmp_shipments_table.tex) [73]
+(./donald_materials_table.tex) [74] [75] [76] [77 <../outputs/empirical/supplie
+d_evidence/quarterly_observations.pdf>] [78 <../outputs/empirical/rare_earths/m
+p_halfyear_cash_ppe.pdf>] [79 <../outputs/empirical/rare_earths/project_finance
+_categories.pdf> <../outputs/empirical/rare_earths/eneabba_feedstock_comparison
+.pdf>] [80 <../outputs/calibrated/engineering/recovery_assumption_versions.pdf>
+] [81 <../outputs/empirical/rare_earths/upton_milestone_vintages.pdf>] [82]
+(./entity_schedules_table.tex) [83 <../outputs/empirical/semiconductors/entity_
+review_policies.pdf>] [84 <../outputs/empirical/semiconductors/entity_publicati
+on_clocks.pdf>]
+(../outputs/empirical/semiconductors/veu_extension/scope_table.tex) [85 <../out
+puts/empirical/semiconductors/veu_extension/document_clocks.pdf>] [86 <../outpu
+ts/empirical/semiconductors/smic_reported_inputs.pdf>] [87 <../outputs/empirica
 l/semiconductors/smic_operating_scale.pdf>] (./supplied_smic_changes.tex)
-(./smic_operating_changes.tex) (./game_table.tex) [86] [87 <../outputs/empirica
+(./smic_operating_changes.tex) (./game_table.tex) [88] [89 <../outputs/empirica
 l/semiconductors/smic_revenue_decomposition.pdf>]
-(./negative_extension_table.tex) [88 <../outputs/scenario/negative_beta_extensi
+(./negative_extension_table.tex) [90 <../outputs/scenario/negative_beta_extensi
 on/solver_diagnostics.pdf>]
-(../outputs/scenario/safeguarded_analysis/scenario_table.tex) [89]
-(../outputs/scenario/dynamic_deviation_audit/table.tex)) [90 <../outputs/scenar
-io/safeguarded_analysis/convergence.pdf>] [91 <../outputs/scenario/dynamic_devi
+(../outputs/scenario/safeguarded_analysis/scenario_table.tex) [91]
+(../outputs/scenario/dynamic_deviation_audit/table.tex)) [92 <../outputs/scenar
+io/safeguarded_analysis/convergence.pdf>] [93 <../outputs/scenario/dynamic_devi
 ation_audit/value_bounds.pdf>] (./main.aux)
 
-LaTeX Warning: There were undefined references.
-
-
 LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
-
-Package rerunfilecheck Warning: File `main.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
 
  ) </root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/tcrm1000.600pk></u
 sr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/sha
@@ -167,24 +156,28 @@ exmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-d
 ist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fon
 ts/type1/public/amsfonts/cm/cmmi7.pfb></usr/share/texlive/texmf-dist/fonts/type
 1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
-c/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
-nts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
-cmr17.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pf
-b></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/
-share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/te
-xlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/
-texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-d
-ist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fon
-ts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/typ
-e1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
-lic/amsfonts/symbols/msbm10.pfb>
-Output written on main.pdf (91 pages, 1485725 bytes).
+c/amsfonts/cm/cmmi9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
+cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.p
+fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr
+/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/t
+exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/t
+exmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texlive/texmf-dis
+t/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/font
+s/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
+ts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
+cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/m
+sbm10.pfb>
+Output written on main.pdf (93 pages, 1527326 bytes).
 Transcript written on main.log.
 Latexmk: Getting log file 'main.log'
 Latexmk: Examining 'main.fls'
 Latexmk: Examining 'main.log'
 Latexmk: Found input bbl file 'main.bbl'
-Latexmk: References changed.
+Latexmk: Found input bbl file 'main.bbl'
+Latexmk: Found input bbl file 'main.bbl'
 Latexmk: References changed.
 Latexmk: Log file says output to 'main.pdf'
 Latexmk: Found bibliography file(s):
@@ -210,7 +203,6 @@ Latexmk: applying rule 'pdflatex'...
 Rule 'pdflatex':  Reasons for rerun
 Changed files or newly in use/created:
   main.aux
-  main.out
   main.toc
 
 ------------
@@ -303,52 +295,52 @@ puts/empirical/rare_earths/reported_ndpr_output.pdf>] [12 <../outputs/empirical
 /rare_earths/stage_constraints.pdf>] [13 <../outputs/empirical/rare_earths/evid
 ence_coverage.pdf>] [14 <../outputs/empirical/rare_earths/magnet_tariff_trade.p
 df>] [15 <../outputs/empirical/magnet_diversification/origin_change.pdf>]
-[16 <../outputs/empirical/japan_mechanism/japan_mechanism.pdf>] [17 <../outputs
-/conditional/rare_earths/portfolio_material_bounds/2026q2_sh_frontier.pdf>]
-[18] (./mp_baselines.tex) [19 <../outputs/empirical/rare_earths/lynas_quarterly
-_baselines.pdf>] (./mp_separation_ramp_table.tex) [20] [21 <../outputs/empirica
-l/rare_earths/ndpr_output_replay.pdf>] [22 <../outputs/empirical/australian_sta
-ge_challenge/stage_and_target.pdf>] [23] [24] [25] [26 <../outputs/empirical/ch
-ina_system_sales/china_sales_and_retention.pdf>] [27] [28]
-(./constant_controls_table.tex) [29] [30 <../outputs/scenario/constant_controls
-/scenario_controls.pdf> <../outputs/scenario/constant_controls/commitment_payof
-fs.pdf>] [31] [32] [33] [34] [35 <../outputs/scenario/feedback_certificates/ret
-ention_ranking.pdf> <../outputs/scenario/leverage_reversals/feedback_and_pulse.
-pdf>] [36 <../outputs/scenario/strategic_regimes/regime_geometry.pdf>] [37 <../
-outputs/scenario/relative_leverage/retention.pdf>] [38 <../outputs/scenario/ada
-ptation_signal/adaptation_signal.pdf>] [39 <../outputs/scenario/game/constant_c
-ontrol_benchmark.pdf>] [40 <../outputs/scenario/game/adaptation_positive_n21_tr
-ajectories.pdf>] [41] (./main.bbl [42] [43] [44] [45] [46] [47] [48] [49]
-[50] [51] [52] [53] [54] [55]) [56] [57] [58] [59] [60] [61] [62]
-(./supplementary_cases.tex [63] (./lynas_heavy_supply_table.tex) [64] [65 <../o
-utputs/empirical/rare_earths/mp_native_production_sales.pdf>] [66 <../outputs/e
+[16 <../outputs/empirical/japan_mechanism/japan_mechanism.pdf>] [17] [18 <../ou
+tputs/conditional/rare_earths/portfolio_material_bounds/2026q2_sh_frontier.pdf>
+] [19] (./mp_baselines.tex) [20 <../outputs/empirical/rare_earths/lynas_quarter
+ly_baselines.pdf>] (./mp_separation_ramp_table.tex) [21] [22 <../outputs/empiri
+cal/rare_earths/ndpr_output_replay.pdf>] [23 <../outputs/empirical/australian_s
+tage_challenge/stage_and_target.pdf>] [24] [25] [26] [27 <../outputs/empirical/
+china_system_sales/china_sales_and_retention.pdf>] [28] [29]
+(./constant_controls_table.tex) [30] [31 <../outputs/scenario/constant_controls
+/scenario_controls.pdf>] [32 <../outputs/scenario/constant_controls/commitment_
+payoffs.pdf>] [33] [34] [35] [36 <../outputs/scenario/feedback_certificates/ret
+ention_ranking.pdf>] [37 <../outputs/scenario/leverage_reversals/feedback_and_p
+ulse.pdf> <../outputs/scenario/strategic_regimes/regime_geometry.pdf>] [38]
+[39 <../outputs/scenario/relative_leverage/retention.pdf>] [40 <../outputs/scen
+ario/adaptation_signal/adaptation_signal.pdf> <../outputs/scenario/game/constan
+t_control_benchmark.pdf>] [41 <../outputs/scenario/game/adaptation_positive_n21
+_trajectories.pdf>] [42] [43] (./main.bbl [44] [45] [46] [47] [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57]) [58] [59] [60] [61] [62] [63] [64]
+(./supplementary_cases.tex [65] (./lynas_heavy_supply_table.tex) [66] [67 <../o
+utputs/empirical/rare_earths/mp_native_production_sales.pdf>] [68 <../outputs/e
 mpirical/rare_earths/mp_native_quarterly_production.pdf>]
-(./operating_origin_extension_table.tex) [67 <../outputs/empirical/rare_earths/
-mountain_pass_concentrator_flows.pdf>] [68 <../outputs/empirical/rare_earths/op
-erating_origin_extension/ownership_and_documentary_clocks.pdf>] [69 <../outputs
+(./operating_origin_extension_table.tex) [69 <../outputs/empirical/rare_earths/
+mountain_pass_concentrator_flows.pdf>] [70 <../outputs/empirical/rare_earths/op
+erating_origin_extension/ownership_and_documentary_clocks.pdf>] [71 <../outputs
 /empirical/rare_earths/white_mesa_native_flows.pdf>]
-(./white_mesa_followup_table.tex) [70 <../outputs/empirical/rare_earths/white_m
-esa_capacity_components.pdf>] (./kmp_shipments_table.tex) [71]
-(./donald_materials_table.tex) [72] [73] [74] [75 <../outputs/empirical/supplie
-d_evidence/quarterly_observations.pdf>] [76 <../outputs/empirical/rare_earths/m
-p_halfyear_cash_ppe.pdf>] [77 <../outputs/empirical/rare_earths/project_finance
+(./white_mesa_followup_table.tex) [72 <../outputs/empirical/rare_earths/white_m
+esa_capacity_components.pdf>] (./kmp_shipments_table.tex) [73]
+(./donald_materials_table.tex) [74] [75] [76] [77 <../outputs/empirical/supplie
+d_evidence/quarterly_observations.pdf>] [78 <../outputs/empirical/rare_earths/m
+p_halfyear_cash_ppe.pdf>] [79 <../outputs/empirical/rare_earths/project_finance
 _categories.pdf> <../outputs/empirical/rare_earths/eneabba_feedstock_comparison
-.pdf>] [78 <../outputs/calibrated/engineering/recovery_assumption_versions.pdf>
-] [79 <../outputs/empirical/rare_earths/upton_milestone_vintages.pdf>] [80]
-(./entity_schedules_table.tex) [81 <../outputs/empirical/semiconductors/entity_
-review_policies.pdf>] [82 <../outputs/empirical/semiconductors/entity_publicati
+.pdf>] [80 <../outputs/calibrated/engineering/recovery_assumption_versions.pdf>
+] [81 <../outputs/empirical/rare_earths/upton_milestone_vintages.pdf>] [82]
+(./entity_schedules_table.tex) [83 <../outputs/empirical/semiconductors/entity_
+review_policies.pdf>] [84 <../outputs/empirical/semiconductors/entity_publicati
 on_clocks.pdf>]
-(../outputs/empirical/semiconductors/veu_extension/scope_table.tex) [83 <../out
-puts/empirical/semiconductors/veu_extension/document_clocks.pdf>] [84 <../outpu
-ts/empirical/semiconductors/smic_reported_inputs.pdf>] [85 <../outputs/empirica
+(../outputs/empirical/semiconductors/veu_extension/scope_table.tex) [85 <../out
+puts/empirical/semiconductors/veu_extension/document_clocks.pdf>] [86 <../outpu
+ts/empirical/semiconductors/smic_reported_inputs.pdf>] [87 <../outputs/empirica
 l/semiconductors/smic_operating_scale.pdf>] (./supplied_smic_changes.tex)
-(./smic_operating_changes.tex) (./game_table.tex) [86] [87 <../outputs/empirica
+(./smic_operating_changes.tex) (./game_table.tex) [88] [89 <../outputs/empirica
 l/semiconductors/smic_revenue_decomposition.pdf>]
-(./negative_extension_table.tex) [88 <../outputs/scenario/negative_beta_extensi
+(./negative_extension_table.tex) [90 <../outputs/scenario/negative_beta_extensi
 on/solver_diagnostics.pdf>]
-(../outputs/scenario/safeguarded_analysis/scenario_table.tex) [89]
-(../outputs/scenario/dynamic_deviation_audit/table.tex)) [90 <../outputs/scenar
-io/safeguarded_analysis/convergence.pdf>] [91 <../outputs/scenario/dynamic_devi
+(../outputs/scenario/safeguarded_analysis/scenario_table.tex) [91]
+(../outputs/scenario/dynamic_deviation_audit/table.tex)) [92 <../outputs/scenar
+io/safeguarded_analysis/convergence.pdf>] [93 <../outputs/scenario/dynamic_devi
 ation_audit/value_bounds.pdf>] (./main.aux) ) </root/.texlive2023/texmf-var/fon
 ts/pk/ljfour/jknappen/ec/tcrm1000.600pk></usr/share/texlive/texmf-dist/fonts/ty
 pe1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
@@ -357,22 +349,26 @@ msfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
 s/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/c
 mmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pf
 b></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr
-/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/
-texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive
-/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-
-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fon
-ts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1
-/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/
-amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
-ts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/c
-msy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.p
-fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></u
-sr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on main.pdf (91 pages, 1486064 bytes).
+/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/share/
+texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-
+dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type
+1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
+s/cm/cmr9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cms
+y10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb
+></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/
+share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/t
+exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on main.pdf (93 pages, 1527313 bytes).
 Transcript written on main.log.
 Latexmk: Getting log file 'main.log'
 Latexmk: Examining 'main.fls'
 Latexmk: Examining 'main.log'
+Latexmk: Found input bbl file 'main.bbl'
 Latexmk: Found input bbl file 'main.bbl'
 Latexmk: Found input bbl file 'main.bbl'
 Latexmk: Log file says output to 'main.pdf'
@@ -465,52 +461,52 @@ puts/empirical/rare_earths/reported_ndpr_output.pdf>] [12 <../outputs/empirical
 /rare_earths/stage_constraints.pdf>] [13 <../outputs/empirical/rare_earths/evid
 ence_coverage.pdf>] [14 <../outputs/empirical/rare_earths/magnet_tariff_trade.p
 df>] [15 <../outputs/empirical/magnet_diversification/origin_change.pdf>]
-[16 <../outputs/empirical/japan_mechanism/japan_mechanism.pdf>] [17 <../outputs
-/conditional/rare_earths/portfolio_material_bounds/2026q2_sh_frontier.pdf>]
-[18] (./mp_baselines.tex) [19 <../outputs/empirical/rare_earths/lynas_quarterly
-_baselines.pdf>] (./mp_separation_ramp_table.tex) [20] [21 <../outputs/empirica
-l/rare_earths/ndpr_output_replay.pdf>] [22 <../outputs/empirical/australian_sta
-ge_challenge/stage_and_target.pdf>] [23] [24] [25] [26 <../outputs/empirical/ch
-ina_system_sales/china_sales_and_retention.pdf>] [27] [28]
-(./constant_controls_table.tex) [29] [30 <../outputs/scenario/constant_controls
-/scenario_controls.pdf> <../outputs/scenario/constant_controls/commitment_payof
-fs.pdf>] [31] [32] [33] [34] [35 <../outputs/scenario/feedback_certificates/ret
-ention_ranking.pdf> <../outputs/scenario/leverage_reversals/feedback_and_pulse.
-pdf>] [36 <../outputs/scenario/strategic_regimes/regime_geometry.pdf>] [37 <../
-outputs/scenario/relative_leverage/retention.pdf>] [38 <../outputs/scenario/ada
-ptation_signal/adaptation_signal.pdf>] [39 <../outputs/scenario/game/constant_c
-ontrol_benchmark.pdf>] [40 <../outputs/scenario/game/adaptation_positive_n21_tr
-ajectories.pdf>] [41] (./main.bbl [42] [43] [44] [45] [46] [47] [48] [49]
-[50] [51] [52] [53] [54] [55]) [56] [57] [58] [59] [60] [61] [62]
-(./supplementary_cases.tex [63] (./lynas_heavy_supply_table.tex) [64] [65 <../o
-utputs/empirical/rare_earths/mp_native_production_sales.pdf>] [66 <../outputs/e
+[16 <../outputs/empirical/japan_mechanism/japan_mechanism.pdf>] [17] [18 <../ou
+tputs/conditional/rare_earths/portfolio_material_bounds/2026q2_sh_frontier.pdf>
+] [19] (./mp_baselines.tex) [20 <../outputs/empirical/rare_earths/lynas_quarter
+ly_baselines.pdf>] (./mp_separation_ramp_table.tex) [21] [22 <../outputs/empiri
+cal/rare_earths/ndpr_output_replay.pdf>] [23 <../outputs/empirical/australian_s
+tage_challenge/stage_and_target.pdf>] [24] [25] [26] [27 <../outputs/empirical/
+china_system_sales/china_sales_and_retention.pdf>] [28] [29]
+(./constant_controls_table.tex) [30] [31 <../outputs/scenario/constant_controls
+/scenario_controls.pdf>] [32 <../outputs/scenario/constant_controls/commitment_
+payoffs.pdf>] [33] [34] [35] [36 <../outputs/scenario/feedback_certificates/ret
+ention_ranking.pdf>] [37 <../outputs/scenario/leverage_reversals/feedback_and_p
+ulse.pdf> <../outputs/scenario/strategic_regimes/regime_geometry.pdf>] [38]
+[39 <../outputs/scenario/relative_leverage/retention.pdf>] [40 <../outputs/scen
+ario/adaptation_signal/adaptation_signal.pdf> <../outputs/scenario/game/constan
+t_control_benchmark.pdf>] [41 <../outputs/scenario/game/adaptation_positive_n21
+_trajectories.pdf>] [42] [43] (./main.bbl [44] [45] [46] [47] [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57]) [58] [59] [60] [61] [62] [63] [64]
+(./supplementary_cases.tex [65] (./lynas_heavy_supply_table.tex) [66] [67 <../o
+utputs/empirical/rare_earths/mp_native_production_sales.pdf>] [68 <../outputs/e
 mpirical/rare_earths/mp_native_quarterly_production.pdf>]
-(./operating_origin_extension_table.tex) [67 <../outputs/empirical/rare_earths/
-mountain_pass_concentrator_flows.pdf>] [68 <../outputs/empirical/rare_earths/op
-erating_origin_extension/ownership_and_documentary_clocks.pdf>] [69 <../outputs
+(./operating_origin_extension_table.tex) [69 <../outputs/empirical/rare_earths/
+mountain_pass_concentrator_flows.pdf>] [70 <../outputs/empirical/rare_earths/op
+erating_origin_extension/ownership_and_documentary_clocks.pdf>] [71 <../outputs
 /empirical/rare_earths/white_mesa_native_flows.pdf>]
-(./white_mesa_followup_table.tex) [70 <../outputs/empirical/rare_earths/white_m
-esa_capacity_components.pdf>] (./kmp_shipments_table.tex) [71]
-(./donald_materials_table.tex) [72] [73] [74] [75 <../outputs/empirical/supplie
-d_evidence/quarterly_observations.pdf>] [76 <../outputs/empirical/rare_earths/m
-p_halfyear_cash_ppe.pdf>] [77 <../outputs/empirical/rare_earths/project_finance
+(./white_mesa_followup_table.tex) [72 <../outputs/empirical/rare_earths/white_m
+esa_capacity_components.pdf>] (./kmp_shipments_table.tex) [73]
+(./donald_materials_table.tex) [74] [75] [76] [77 <../outputs/empirical/supplie
+d_evidence/quarterly_observations.pdf>] [78 <../outputs/empirical/rare_earths/m
+p_halfyear_cash_ppe.pdf>] [79 <../outputs/empirical/rare_earths/project_finance
 _categories.pdf> <../outputs/empirical/rare_earths/eneabba_feedstock_comparison
-.pdf>] [78 <../outputs/calibrated/engineering/recovery_assumption_versions.pdf>
-] [79 <../outputs/empirical/rare_earths/upton_milestone_vintages.pdf>] [80]
-(./entity_schedules_table.tex) [81 <../outputs/empirical/semiconductors/entity_
-review_policies.pdf>] [82 <../outputs/empirical/semiconductors/entity_publicati
+.pdf>] [80 <../outputs/calibrated/engineering/recovery_assumption_versions.pdf>
+] [81 <../outputs/empirical/rare_earths/upton_milestone_vintages.pdf>] [82]
+(./entity_schedules_table.tex) [83 <../outputs/empirical/semiconductors/entity_
+review_policies.pdf>] [84 <../outputs/empirical/semiconductors/entity_publicati
 on_clocks.pdf>]
-(../outputs/empirical/semiconductors/veu_extension/scope_table.tex) [83 <../out
-puts/empirical/semiconductors/veu_extension/document_clocks.pdf>] [84 <../outpu
-ts/empirical/semiconductors/smic_reported_inputs.pdf>] [85 <../outputs/empirica
+(../outputs/empirical/semiconductors/veu_extension/scope_table.tex) [85 <../out
+puts/empirical/semiconductors/veu_extension/document_clocks.pdf>] [86 <../outpu
+ts/empirical/semiconductors/smic_reported_inputs.pdf>] [87 <../outputs/empirica
 l/semiconductors/smic_operating_scale.pdf>] (./supplied_smic_changes.tex)
-(./smic_operating_changes.tex) (./game_table.tex) [86] [87 <../outputs/empirica
+(./smic_operating_changes.tex) (./game_table.tex) [88] [89 <../outputs/empirica
 l/semiconductors/smic_revenue_decomposition.pdf>]
-(./negative_extension_table.tex) [88 <../outputs/scenario/negative_beta_extensi
+(./negative_extension_table.tex) [90 <../outputs/scenario/negative_beta_extensi
 on/solver_diagnostics.pdf>]
-(../outputs/scenario/safeguarded_analysis/scenario_table.tex) [89]
-(../outputs/scenario/dynamic_deviation_audit/table.tex)) [90 <../outputs/scenar
-io/safeguarded_analysis/convergence.pdf>] [91 <../outputs/scenario/dynamic_devi
+(../outputs/scenario/safeguarded_analysis/scenario_table.tex) [91]
+(../outputs/scenario/dynamic_deviation_audit/table.tex)) [92 <../outputs/scenar
+io/safeguarded_analysis/convergence.pdf>] [93 <../outputs/scenario/dynamic_devi
 ation_audit/value_bounds.pdf>] (./main.aux) ) </root/.texlive2023/texmf-var/fon
 ts/pk/ljfour/jknappen/ec/tcrm1000.600pk></usr/share/texlive/texmf-dist/fonts/ty
 pe1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
@@ -519,16 +515,19 @@ msfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
 s/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/c
 mmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pf
 b></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr
-/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/
-texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive
-/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-
-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fon
-ts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1
-/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/
-amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
-ts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/c
-msy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.p
-fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></u
-sr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on main.pdf (91 pages, 1486064 bytes).
+/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/share/
+texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-
+dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type
+1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
+s/cm/cmr9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cms
+y10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb
+></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/
+share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/t
+exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on main.pdf (93 pages, 1527313 bytes).
 Transcript written on main.log.

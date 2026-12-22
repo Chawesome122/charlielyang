@@ -90,6 +90,21 @@ def main():
                                  released_by_cutoff=all(source[name, m][1] <= CUTOFF for m in ms)))
     write("japan_import_origins", upstream)
 
+    # China's mass share of the sintered line when Japan's added flow is taken as recorded, or as Chinese-made material.
+    mass = {}
+    with (ROOT / "data/processed/monthly_magnet_trade/country_month.csv").open() as f:
+        for r in csv.DictReader(f):
+            mass[r["month"].replace("-", ""), int(r["partner_code"])] = float(r["mass_kg"])
+    attribution = []
+    for window, years in WINDOWS.items():
+        (y0, first), (y1, last) = years[0], years[-1]
+        china0, china1, japan0, japan1 = (sum(mass.get((m, p), 0) for m in ms) for p in (CHINA, JAPAN) for ms in (first, last))
+        all0, all1 = (sum(v for (m, _), v in mass.items() if m in ms) for ms in (first, last))
+        attribution.append(dict(window=window, before=y0, after=y1, japan_added_t=(japan1 - japan0) / 1000, share_before=china0 / all0,
+                                share_after_as_recorded=china1 / all1, share_after_if_added_flow_is_chinese=(china1 + japan1 - japan0) / all1,
+                                added_flow_fraction_that_cancels_change=(all1 * china0 / all0 - china1) / (japan1 - japan0)))
+    write("attribution_bounds", attribution)
+
     late, early = (next(r for r in levels if r["window"] == "August to December" and r["year"] == y) for y in ("2025", "2024"))
     result = dict(classification="empirical_descriptive", passed=True, information_cutoff=CUTOFF,
                   main_window="August to December 2025 against 2024. All national files for these months were last released before the cutoff.",
@@ -123,7 +138,7 @@ def main():
     for suffix, meta in (("pdf", {"CreationDate": None, "ModDate": None}), ("png", {"Software": None})):
         fig.savefig(OUT / f"japan_exports.{suffix}", dpi=200, metadata=meta)
     plt.close(fig)
-    for rows in (levels, gaps, upstream, [result]):
+    for rows in (levels, gaps, upstream, attribution, [result]):
         for r in rows:
             print({k: round(v, 3) if isinstance(v, float) else v for k, v in r.items()})
 

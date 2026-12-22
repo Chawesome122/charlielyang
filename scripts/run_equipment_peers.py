@@ -126,6 +126,28 @@ def main():
                 primary.append(china)
     write("contrasts", contrasts)
 
+    # Does the choice of supplier change which side kept more of its flow?
+    magnets = {}
+    with (ROOT / "data/processed/monthly_magnet_trade/country_month.csv").open() as f:
+        for r in csv.DictReader(f):
+            if r["partner_code"] == "156":
+                q = f"{r['month'][:4]}Q{(int(r['month'][5:]) + 2) // 3}"
+                magnets[q] = magnets.get(q, 0) + float(r["mass_kg"])
+    ranking = []
+    for a in magnets:
+        for b in magnets:
+            if a < b and a[-1] == b[-1] and all(q in series["ASML"] for q in (a, b)):
+                kept = magnets[b] / magnets[a]
+                row = dict(before=a, after=b, magnet_mass_retained=kept)
+                for issuer, s in series.items():
+                    lo, hi = (1 + x for x in relative_change([s[a][:2]], [s[b][:2]]))
+                    key = issuer.lower().replace(" ", "_")
+                    row |= {f"{key}_lower": lo, f"{key}_upper": hi,
+                            f"{key}_ranking": "equipment_kept_less" if hi < kept else "equipment_kept_more" if lo > kept else "unresolved"}
+                ranking.append(row)
+    write("supplier_ranking", ranking)
+    disagree = sum(r["asml_ranking"] != r["tokyo_electron_ranking"] for r in ranking)
+
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.0), constrained_layout=True)
     quarters = list(tel)
     for (issuer, s), color in zip(series.items(), ("#257de0", "#f47230")):
@@ -150,11 +172,15 @@ def main():
     result = dict(classification="empirical_descriptive", passed=True, peers_available=["Tokyo Electron"], peers_missing=MISSING,
                   predefined_rule="configs/claude_iteration2.yaml, equipment_peers", rule_outcome=classify(primary),
                   quarters=[quarters[0], quarters[-1]], later_reports_revised_a_value=False, reports_with_table=sum(int(r["quarters"]) > 0 for r in reports), information_cutoff=CUTOFF, contrasts=contrasts,
+                  same_quarter_rankings=len(ranking), rankings_that_depend_on_supplier=disagree,
+                  controlled_tools_identified=False, installed_access_identified=False, domestic_capability_identified=False, causal_effect_identified=False,
+                  other_peers_acquired=False,
                   category_difference="ASML's split covers net system sales. Tokyo Electron's split covers all net sales, including parts and services.",
                   nonidentification="Sales by destination do not measure controlled tools, installed access, yield or domestic capability.")
     (OUT / "analysis.json").write_text(json.dumps(result, indent=1) + "\n")
     for c in contrasts:
         print({k: round(v, 4) if isinstance(v, float) else v for k, v in c.items()})
+    print("rankings that change with supplier:", disagree, "of", len(ranking))
     print(result["rule_outcome"], "original reports reread:", reread)
 
 
