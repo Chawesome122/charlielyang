@@ -1,0 +1,10 @@
+target,stage,projects,expected_pooled,expected_stage_only,expected_target_only,expected_target_plus_stage
+due by 2026,announced,19,1.04035,0.804859,4.17235,3.32853
+due by 2026,feasibility,8,0.43804,0.267959,1.69694,1.07738
+due by 2026,committed,36,1.97118,4.57162,10.0239,11.4773
+due later,announced,71,3.88761,3.00763,2.31189,2.09161
+due later,feasibility,23,1.25937,0.770383,1.09503,0.740297
+due later,committed,15,0.821326,1.90484,0.7151,1.03534
+no exact year,announced,190,10.4035,8.04859,4.22385,4.13624
+no exact year,feasibility,37,2.02594,1.23931,0.822539,0.614097
+no exact year,committed,12,0.657061,1.52387,0.266769,0.436287

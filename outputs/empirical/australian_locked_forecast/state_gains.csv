@@ -1,0 +1,9 @@
+richer,simpler,metric,mean_gain,sponsor_p025,sponsor_p975,states_improved,states
+target_only,pooled,brier,0.00666215,0.000726358,0.0135771,5,7
+target_only,pooled,log_loss,0.0462819,0.016883,0.0788948,5,7
+stage_only,pooled,brier,0.00224357,0.000549777,0.00415493,5,7
+stage_only,pooled,log_loss,0.0183157,0.00541756,0.0322374,7,7
+target_plus_stage,target_only,brier,0.000226037,-0.00101571,0.00148975,4,7
+target_plus_stage,target_only,log_loss,0.00140836,-0.00337734,0.00596391,4,7
+target_plus_stage,stage_only,brier,0.00464462,-0.00094264,0.0109335,5,7
+target_plus_stage,stage_only,log_loss,0.0293746,0.00467871,0.0547458,5,7

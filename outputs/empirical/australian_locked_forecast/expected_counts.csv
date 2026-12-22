@@ -1,0 +1,5 @@
+model,projects,expected_completed,predictive_p05,predictive_p95
+pooled,411,22.5043,11,33
+stage_only,411,22.1391,12,33.05
+target_only,411,25.3283,15,36
+target_plus_stage,411,24.9371,14,36
