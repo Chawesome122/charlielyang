@@ -1,0 +1,17 @@
+{
+ "classification": "empirical_descriptive",
+ "passed": true,
+ "information_cutoff": "2026-10-11",
+ "main_window": "August to December 2025 against 2024. All national files for these months were last released before the cutoff.",
+ "main_window_fixed_before_data": false,
+ "predefined_windows": "January to July of 2024, 2025 and 2026. The 2026 files were last released after the cutoff.",
+ "us_line_change": 0.9998349222070899,
+ "us_heading_value_change": 0.6668775393405637,
+ "japan_export_mass_change": -0.21939081513792158,
+ "japan_export_value_change": -0.1319642204919168,
+ "smallest_line_excess_t": 11.996,
+ "cause_of_gap_identified": false,
+ "china_content_identified": false,
+ "misdeclaration_shown": false,
+ "original_at_vintage_bytes_certified": false
+}

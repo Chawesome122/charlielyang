@@ -17,3 +17,6 @@ data/raw/literature/R02_pdf.txt
 # Local publication/transport logs are not source data.
 outputs/diagnostics/git_push.log
 data/quarantine/
+
+# Copyrighted issuer reports: fetched by scripts/fetch_second_iteration_sources.py, never committed
+data/raw/tokyo_electron/

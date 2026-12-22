@@ -1,0 +1,105 @@
+{
+ "classification": "empirical_descriptive",
+ "passed": true,
+ "peers_available": [
+  "Tokyo Electron"
+ ],
+ "peers_missing": {
+  "Applied Materials": "ir.appliedmaterials.com refused the automated request (HTTP 403)",
+  "Lam Research": "www.sec.gov refused the undeclared automated request (HTTP 403)",
+  "KLA": "investor site not reachable and www.sec.gov refused the automated request (HTTP 403)"
+ },
+ "predefined_rule": "configs/claude_iteration2.yaml, equipment_peers",
+ "rule_outcome": "undetermined_missing_peers",
+ "quarters": [
+  "2023Q2",
+  "2026Q2"
+ ],
+ "later_reports_revised_a_value": false,
+ "reports_with_table": 7,
+ "information_cutoff": "2026-10-11",
+ "contrasts": [
+  {
+   "contrast": "2026H1 against 2025H1",
+   "issuer": "ASML",
+   "china_change_lower": -0.3455058657493164,
+   "china_change_upper": -0.2667559987016337,
+   "elsewhere_change_lower": 0.27587773223428913,
+   "elsewhere_change_upper": 0.32972331655081155,
+   "share_before": 0.27,
+   "share_after": 0.1644186046511628
+  },
+  {
+   "contrast": "2026H1 against 2025H1",
+   "issuer": "Tokyo Electron",
+   "china_change_lower": -0.05355916685740436,
+   "china_change_upper": -0.052221713238662426,
+   "elsewhere_change_lower": 0.3390998959417275,
+   "elsewhere_change_upper": 0.34458930899608853,
+   "share_before": 0.36255310654166567,
+   "share_after": 0.2864514940285776
+  },
+  {
+   "contrast": "2026H1 against 2025H2",
+   "issuer": "ASML",
+   "china_change_lower": -0.6021645523839418,
+   "china_change_upper": -0.5592218689993385,
+   "elsewhere_change_lower": 0.30585889255943544,
+   "elsewhere_change_upper": 0.3644391752306999,
+   "share_before": 0.3853645912619881,
+   "share_after": 0.1644186046511628
+  },
+  {
+   "contrast": "2026H1 against 2025H2",
+   "issuer": "Tokyo Electron",
+   "china_change_lower": -0.03792461610051179,
+   "china_change_upper": -0.03655413271245633,
+   "elsewhere_change_lower": 0.36719787516600255,
+   "elsewhere_change_upper": 0.37287007454739074,
+   "share_before": 0.36357203593208176,
+   "share_after": 0.2864514940285776
+  },
+  {
+   "contrast": "2026Q2 against 2024Q2",
+   "issuer": "ASML",
+   "china_change_lower": -0.6248317470621367,
+   "china_change_upper": -0.5823664888358562,
+   "elsewhere_change_lower": 1.2837912096314592,
+   "elsewhere_change_upper": 1.3927306080046091,
+   "share_before": 0.49,
+   "share_after": 0.14
+  },
+  {
+   "contrast": "2026Q2 against 2024Q2",
+   "issuer": "Tokyo Electron",
+   "china_change_lower": -0.1957776975821004,
+   "china_change_upper": -0.19480050550640904,
+   "elsewhere_change_lower": 0.8279454022988506,
+   "elsewhere_change_upper": 0.8371171171171172,
+   "share_before": 0.49916694835221015,
+   "share_after": 0.30442811357703514
+  },
+  {
+   "contrast": "2025Q4 against 2024Q3",
+   "issuer": "ASML",
+   "china_change_lower": -0.04367359806755566,
+   "china_change_upper": 0.0047126371078889395,
+   "elsewhere_change_lower": 0.5187676766243179,
+   "elsewhere_change_upper": 0.5725424014851066,
+   "share_before": 0.47,
+   "share_after": 0.36
+  },
+  {
+   "contrast": "2025Q4 against 2024Q3",
+   "issuer": "Tokyo Electron",
+   "china_change_lower": -0.2502136752136752,
+   "china_change_upper": -0.249091297840496,
+   "elsewhere_change_lower": 0.12916791829378194,
+   "elsewhere_change_upper": 0.13493975903614452,
+   "share_before": 0.41302167681639,
+   "share_after": 0.3180523343266871
+  }
+ ],
+ "category_difference": "ASML's split covers net system sales. Tokyo Electron's split covers all net sales, including parts and services.",
+ "nonidentification": "Sales by destination do not measure controlled tools, installed access, yield or domestic capability."
+}
