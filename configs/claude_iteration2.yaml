@@ -1,0 +1,69 @@
+# Rules fixed before the second iteration acquired any peer-equipment, Japanese
+# export or 2023 Australian data. Fields named "seen" state prior exposure.
+recorded: 2026-12-22
+information_cutoff: 2026-10-11
+eligibility: >-
+  A document counts only if its own first public date is on or before the cutoff.
+  Retrieval date is stored separately. A document read through a page-reading
+  service without original bytes is labelled "transcribed_without_original_bytes".
+
+equipment_peers:
+  seen: ASML series only. No peer value was looked up before this file.
+  issuers: [Applied Materials, Lam Research, KLA, Tokyo Electron]
+  reference: ASML
+  revenue_category:
+    primary: >-
+      China as a share of the revenue total to which the issuer itself applies its
+      quarterly geographic split. This is total revenue for Applied Materials, Lam
+      and KLA, and new-equipment sales for Tokyo Electron if that is the only split.
+      ASML's quarterly split applies to net system sales.
+    never: [adding issuers together, calling any series controlled-tool sales, inferring installed access]
+  geography: Mainland China as each issuer defines it. Record whether Hong Kong is included or unstated.
+  currency: >-
+    Issuer reporting currency. Compare each series only with its own baseline. No
+    exchange-rate conversion.
+  rounding: Half of one displayed unit on every share and every sales total, as for ASML.
+  period: Fiscal quarters ending from October 2022 to July 2026. Keep native period ends.
+  calendar_label: The calendar quarter containing most days of the fiscal quarter.
+  primary_contrast: Sum of calendar 2026Q1 and 2026Q2 against the sum of 2025Q1 and 2025Q2.
+  secondary_contrasts:
+    - 2026Q1+Q2 against 2025Q3+Q4
+    - 2026Q2 against 2024Q2
+    - 2025Q4 against 2024Q3
+  decision_rule:
+    multi_firm_decline: at least three of the four peers have an upper change bound below zero in the primary contrast
+    asml_specific_decline: at most one peer has an upper change bound below zero and at least three lower bounds are above zero
+    otherwise: mixed
+  missing_peer: Report it as missing. Do not relax the rule.
+
+japan_magnets:
+  seen: U.S. import side only
+  export_measure: Japan's reported exports to the United States, by month, kilograms and value
+  product_order:
+    - the narrowest Japanese export code covering sintered neodymium magnets
+    - otherwise heading 8505.11, permanent magnets of metal, as an upper product scope
+  periods: January to July of 2024, 2025 and 2026, then all common months
+  timing: Compare totals at export-to-import lags of zero, one and two months. Do not select a best lag.
+  direction: >-
+    If the broader Japanese heading grows by less than the recorded U.S. gain in
+    the narrower line, some of the gain cannot be ordinary growth in directly
+    shipped goods recorded at export under that heading.
+  upstream: >-
+    Japanese imports of neodymium-containing metal, alloy, oxide and magnets by origin
+    constrain gross availability only. They do not trace any exported magnet.
+
+australian_time_test:
+  seen: >-
+    The 2024 to 2025 outcomes have been analysed at length. The 2023 roster has not
+    been seen. The models below are therefore fixed in form, but not chosen blind to
+    the evaluation interval.
+  train: 2023 baseline to 2024 roster
+  evaluate: 2024 baseline to 2025 roster
+  models: [pooled, stage_only, target_only, target_plus_stage]
+  target_term: printed start year minus baseline year, plus an indicator for no exact year
+  penalty: 4
+  outcome: reported Completed one roster later
+  scores: [Brier, log loss, calibration in the large]
+  uncertainty: sponsor bootstrap on the evaluation set with training coefficients fixed
+  missing: every assignment of unlinked evaluation outcomes
+  attempts: one through the ordinary network and one through the page-reading service
