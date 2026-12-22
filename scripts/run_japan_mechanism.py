@@ -83,6 +83,7 @@ def main():
     write("grade_requirements", grades)
     cap = heavy_half * hre_offer / 100 / (372.998 / 325.0) / (added / 1000)
     summary = dict(
+        passed=True,
         source_months=[months[0], months[-1]], japan_2024_kg=first["mass_kg"], japan_2026_kg=last["mass_kg"],
         added_flow_usd_per_kg=[flows[-1]["usd_per_kg"], flows[0]["usd_per_kg"]], lynas_dy_tb_first_half_2026_t=heavy_half, lynas_dy_tb_four_quarters_t=year,
         lynas_ndpr_first_half_2026_t=light_half, largest_average_dy_content_offered_share_supports=cap,

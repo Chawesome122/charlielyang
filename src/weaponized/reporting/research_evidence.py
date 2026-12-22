@@ -95,6 +95,21 @@ ADDITIONAL_ANALYSIS_PATHS = {
         "analysis.json", "characteristics.csv", "polynomial_solvability.csv", "existence_certificates.csv",
         "equilibrium_start.csv", "regret_continuation.csv",
     ),
+    "outputs/scenario/feedback_certificates": (
+        "analysis.json", "certificates.csv", "equilibrium_points.csv", "numerical_paths.csv", "response_slopes.csv",
+        "search_log_points.csv", "search_log_square.csv", "search_log_regions.csv",
+    ),
+    "outputs/scenario/adaptation_signal": (
+        "analysis.json", "equilibrium_signal.csv", "measured_retention.csv", "observational_twins.csv", "adaptation_signal.pdf",
+    ),
+    "outputs/empirical/japan_mechanism": (
+        "analysis.json", "log_splits.csv", "monthly_step.csv", "added_flow.csv", "reference_unit_values.csv",
+        "grade_requirements.csv", "japan_mechanism.pdf",
+    ),
+    "outputs/empirical/australian_locked_forecast": (
+        "analysis.json", "state_scores.csv", "state_gains.csv", "predictions.csv", "expected_counts.csv", "expected_by_cell.csv",
+        "next_edition_power.csv", "next_roster.pdf",
+    ),
     "outputs/empirical/australian_progression": (
         "analysis.json", "baseline_panel.csv", "stratified_endpoint_bounds.csv", "stratified_endpoint_contrasts.csv",
         "schedule_selection.csv", "schedule_revisions.csv", "model_coefficients.csv", "model_validation.csv",
@@ -146,10 +161,11 @@ CONTINUATION_DIAGNOSTICS = {
         "monthly_magnet_trade", "semiconductor_longitudinal", "australian_endpoint_followup", "rare_earth_service_envelopes")},
     "australian_progression": "outputs/empirical/australian_progression/analysis.json",
     **{module: f"outputs/empirical/{module}/analysis.json" for module in
-       ("magnet_diversification", "china_system_sales", "australian_stage_challenge")},
+       ("magnet_diversification", "china_system_sales", "australian_stage_challenge", "japan_mechanism", "australian_locked_forecast")},
     "import_mass_allocation": "outputs/conditional/rare_earths/import_mass_allocation/analysis.json",
     **{module: f"outputs/scenario/{module}/analysis.json" for module in
-       ("feedback_best_response", "stage_feedback_stability", "strategic_regimes", "joint_feedback_correction", "relative_leverage", "response_continuation")},
+       ("feedback_best_response", "stage_feedback_stability", "strategic_regimes", "joint_feedback_correction", "relative_leverage", "response_continuation",
+        "feedback_certificates", "adaptation_signal")},
 }
 
 CONTINUATION_SOURCE_REGISTRIES = (

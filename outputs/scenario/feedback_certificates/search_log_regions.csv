@@ -1,0 +1,8 @@
+name,accepted,reason
+"region: responses (+0.00,+0.00) +-0.2, rates +-10.00%",True,contraction 5.30e-01
+"region: responses (+0.70,+0.70) +-0.025, rates +-2.50%",False,"transport does not dominate: one-step 1.0874, two-step 1.0063"
+"region: responses (-0.70,-0.70) +-0.025, rates +-2.50%",False,"transport does not dominate: one-step 1.2056, two-step 1.0883"
+"region: responses (+0.70,-0.70) +-0.01, rates +-1.00%",False,"transport does not dominate: one-step 1.2035, two-step 1.0257"
+"region: responses (+0.70,+0.70) +-0.01, rates +-1.00%",True,contraction 1.31e-01
+"region: responses (-0.70,-0.70) +-0.005, rates +-0.50%",True,contraction 4.75e-01
+"region: responses (+0.70,-0.70) +-0.0025, rates +-0.25%",True,contraction 3.12e-01

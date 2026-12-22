@@ -1,0 +1,8 @@
+series,treatment,period,retained_low,retained_high
+China share of recorded magnet mass,all_origins,Jan-Jul 2024 to Jan-Jul 2026,0.9376039,0.9376039
+China share of recorded magnet mass,germany_excluded,Jan-Jul 2024 to Jan-Jul 2026,0.885973,0.885973
+China share of recorded magnet mass,germany_two_cells_removed,Jan-Jul 2024 to Jan-Jul 2026,0.8790726,0.8790726
+China share of recorded magnet mass,germany_april_june_all_years,Jan-Jul 2024 to Jan-Jul 2026,0.8818465,0.8818465
+China share of recorded magnet mass,japan_excluded,Jan-Jul 2024 to Jan-Jul 2026,1.019504,1.019504
+China share of recorded magnet mass,germany_and_japan_excluded,Jan-Jul 2024 to Jan-Jul 2026,0.9633312,0.9633312
+ASML system sales shipped to China,display rounding only,2024Q2 to 2026Q2,0.3751683,0.4176335

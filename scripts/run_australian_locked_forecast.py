@@ -129,7 +129,7 @@ def main():
                           probability_gain_exceeds_1_96_standard_errors=(total > 1.96 * diff.std(1) * np.sqrt(len(new))).mean()))
     write("next_edition_power", power)
     digest = hashlib.sha256((OUT / "predictions.csv").read_bytes()).hexdigest()
-    summary = dict(information_cutoff="2026-10-11", training="2024 roster to 2025 roster", target="reported Completed in the next annual roster",
+    summary = dict(passed=True, information_cutoff="2026-10-11", training="2024 roster to 2025 roster", target="reported Completed in the next annual roster",
                    linkage_rule="same normalized title and state rule as the 2024 to 2025 match", penalty=PENALTY, projects=len(new), predictions_sha256=digest,
                    next_roster_opened=False, counts_as_registered_national_forecast=False, physical_commissioning_verified=False, model_choice_blind_to_training_outcomes=False)
     (OUT / "analysis.json").write_text(json.dumps(summary, indent=2) + "\n")

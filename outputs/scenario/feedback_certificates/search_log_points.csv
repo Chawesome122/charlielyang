@@ -1,0 +1,32 @@
+name,degree,accepted,reason
+common +0.00,9,True,contraction 1.05e-10
+common +0.05,9,True,contraction 1.54e-10
+common +0.10,9,True,contraction 1.14e-09
+common +0.20,9,True,contraction 3.03e-08
+common +0.30,9,True,contraction 2.48e-07
+common +0.40,9,True,contraction 1.84e-06
+common +0.50,9,True,contraction 1.26e-05
+common +0.60,9,True,contraction 1.10e-04
+common +0.65,9,True,contraction 3.02e-04
+common +0.70,9,True,contraction 2.05e-03
+common -0.05,9,True,contraction 1.54e-10
+common -0.10,9,True,contraction 2.11e-09
+common -0.20,9,True,contraction 3.03e-08
+common -0.30,9,True,contraction 1.64e-07
+common -0.40,9,True,contraction 9.18e-07
+common -0.50,9,True,contraction 5.32e-06
+common -0.60,9,True,contraction 3.62e-05
+common -0.65,9,True,contraction 1.66e-04
+common -0.70,9,True,contraction 1.17e-03
+scenario complementarity,9,False,"transport does not dominate: one-step 1.2044, two-step 1.2455"
+scenario foreign_licensing_relaxation,9,True,contraction 6.66e-04
+scenario impatient,9,True,contraction 1.70e-03
+scenario industrial_subsidy_growth,9,True,contraction 1.15e-02
+scenario patient,9,True,contraction 1.93e-03
+scenario substitution,9,True,contraction 2.31e-02
+"unequal +0.00,+0.70",9,True,contraction 1.14e-04
+"unequal +0.00,-0.70",9,True,contraction 5.32e-05
+"unequal +0.70,+0.00",9,True,contraction 2.10e-04
+"unequal +0.70,-0.70",9,True,contraction 1.05e-02
+"unequal -0.70,+0.00",9,True,contraction 8.88e-05
+"unequal -0.70,+0.70",9,True,contraction 2.41e-02

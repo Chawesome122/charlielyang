@@ -1,0 +1,291 @@
+name,degree,accepted,reason
+"square[-203/320,-203/320]+-7/320",7,True,contraction 1.56e-02
+"square[-203/320,-217/320]+-7/320",7,True,contraction 8.88e-02
+"square[-203/320,-217/320]+-7/320",8,True,contraction 1.22e-02
+"square[-203/320,147/320]+-7/320",7,True,contraction 1.04e-02
+"square[-203/320,161/320]+-7/320",7,True,contraction 1.49e-02
+"square[-203/320,189/320]+-7/320",7,True,contraction 6.52e-02
+"square[-203/320,189/320]+-7/320",8,True,contraction 1.08e-02
+"square[-203/320,203/320]+-7/320",7,True,contraction 3.32e-02
+"square[-203/320,217/320]+-7/320",7,True,contraction 9.78e-02
+"square[-203/320,217/320]+-7/320",8,True,contraction 1.73e-02
+"square[-203/320,35/64]+-7/320",7,True,contraction 1.88e-02
+"square[-21/160,-21/32]+-7/160",7,True,contraction 3.27e-02
+"square[-21/160,-91/160]+-7/160",7,True,contraction 2.50e-03
+"square[-21/32,-21/160]+-7/160",7,True,contraction 8.01e-02
+"square[-21/32,-21/160]+-7/160",8,True,contraction 2.28e-02
+"square[-21/32,-21/32]+-7/160",7,False,"transport does not dominate: one-step 1.1933, two-step 1.0041"
+"square[-21/32,-49/160]+-7/160",7,True,contraction 1.46e-01
+"square[-21/32,-49/160]+-7/160",8,True,contraction 4.35e-02
+"square[-21/32,-63/160]+-7/160",7,True,contraction 2.06e-01
+"square[-21/32,-63/160]+-7/160",8,True,contraction 5.81e-02
+"square[-21/32,-63/160]+-7/160",9,True,contraction 3.80e-02
+"square[-21/32,-7/160]+-7/160",7,True,contraction 4.18e-02
+"square[-21/32,-7/32]+-7/160",7,True,contraction 8.13e-02
+"square[-21/32,-7/32]+-7/160",8,True,contraction 2.47e-02
+"square[-21/32,-77/160]+-7/160",7,True,contraction 4.55e-01
+"square[-21/32,-77/160]+-7/160",8,True,contraction 1.23e-01
+"square[-21/32,-77/160]+-7/160",9,True,contraction 7.80e-02
+"square[-21/32,-91/160]+-7/160",7,False,the residual is too large: 4 q G^2 E = 1.26
+"square[-21/32,-91/160]+-7/160",8,True,contraction 3.16e-01
+"square[-21/32,-91/160]+-7/160",9,True,contraction 1.92e-01
+"square[-21/32,21/160]+-7/160",7,True,contraction 6.63e-02
+"square[-21/32,21/160]+-7/160",8,True,contraction 2.20e-02
+"square[-21/32,21/32]+-7/160",7,False,"transport does not dominate: one-step 1.1705, two-step 1.0250"
+"square[-21/32,49/160]+-7/160",7,True,contraction 3.16e-01
+"square[-21/32,49/160]+-7/160",8,True,contraction 8.53e-02
+"square[-21/32,49/160]+-7/160",9,True,contraction 5.30e-02
+"square[-21/32,63/160]+-7/160",7,True,contraction 9.49e-01
+"square[-21/32,63/160]+-7/160",8,True,contraction 2.62e-01
+"square[-21/32,63/160]+-7/160",9,True,contraction 1.67e-01
+"square[-21/32,7/160]+-7/160",7,True,contraction 4.56e-02
+"square[-21/32,7/32]+-7/160",7,True,contraction 1.49e-01
+"square[-21/32,7/32]+-7/160",8,True,contraction 4.48e-02
+"square[-21/32,77/160]+-7/160",7,False,"transport does not dominate: one-step 1.1792, two-step 1.0018"
+"square[-21/32,91/160]+-7/160",7,False,"transport does not dominate: one-step 1.1788, two-step 1.0073"
+"square[-21/40,-21/40]+-7/40",7,False,"transport does not dominate: one-step 1.2559, two-step 1.2110"
+"square[-21/40,-7/40]+-7/40",7,False,"transport does not dominate: one-step 1.2130, two-step 1.2186"
+"square[-21/40,21/40]+-7/40",7,False,"transport does not dominate: one-step 1.2737, two-step 1.2415"
+"square[-21/40,7/40]+-7/40",7,False,"transport does not dominate: one-step 1.2397, two-step 1.2010"
+"square[-21/80,-49/80]+-7/80",7,False,"transport does not dominate: one-step 1.1742, two-step 1.0129"
+"square[-21/80,-7/16]+-7/80",7,True,contraction 8.98e-03
+"square[-21/80,49/80]+-7/80",7,True,contraction 5.65e-01
+"square[-21/80,49/80]+-7/80",8,True,contraction 3.98e-01
+"square[-21/80,49/80]+-7/80",9,True,contraction 3.67e-01
+"square[-21/80,7/16]+-7/80",7,True,contraction 7.72e-03
+"square[-217/320,-203/320]+-7/320",7,True,contraction 1.14e-01
+"square[-217/320,-203/320]+-7/320",8,True,contraction 1.60e-02
+"square[-217/320,-217/320]+-7/320",7,True,contraction 3.14e-01
+"square[-217/320,-217/320]+-7/320",8,True,contraction 4.47e-02
+"square[-217/320,147/320]+-7/320",7,True,contraction 1.01e-01
+"square[-217/320,147/320]+-7/320",8,True,contraction 1.48e-02
+"square[-217/320,161/320]+-7/320",7,True,contraction 2.01e-01
+"square[-217/320,161/320]+-7/320",8,True,contraction 2.94e-02
+"square[-217/320,189/320]+-7/320",7,False,the residual is too large: 4 q G^2 E = 7.24
+"square[-217/320,189/320]+-7/320",8,False,the residual is too large: 4 q G^2 E = 1.16
+"square[-217/320,189/320]+-7/320",9,True,contraction 2.23e-01
+"square[-217/320,203/320]+-7/320",7,False,the residual is too large: 4 q G^2 E = 702
+"square[-217/320,203/320]+-7/320",8,False,the residual is too large: 4 q G^2 E = 124
+"square[-217/320,203/320]+-7/320",9,False,the residual is too large: 4 q G^2 E = 24
+"square[-217/320,217/320]+-7/320",7,False,the residual is too large: 4 q G^2 E = 927
+"square[-217/320,217/320]+-7/320",8,False,the residual is too large: 4 q G^2 E = 163
+"square[-217/320,217/320]+-7/320",9,False,the residual is too large: 4 q G^2 E = 31.3
+"square[-217/320,35/64]+-7/320",7,True,contraction 4.35e-01
+"square[-217/320,35/64]+-7/320",8,True,contraction 6.58e-02
+"square[-217/320,35/64]+-7/320",9,True,contraction 1.33e-02
+"square[-427/640,399/640]+-7/640",7,True,contraction 5.49e-02
+"square[-427/640,399/640]+-7/640",8,True,contraction 8.03e-03
+"square[-427/640,413/640]+-7/640",7,True,contraction 6.82e-02
+"square[-427/640,413/640]+-7/640",8,True,contraction 1.03e-02
+"square[-427/640,427/640]+-7/640",7,True,contraction 9.86e-02
+"square[-427/640,427/640]+-7/640",8,True,contraction 1.57e-02
+"square[-427/640,441/640]+-7/640",7,True,contraction 1.64e-01
+"square[-427/640,441/640]+-7/640",8,True,contraction 2.79e-02
+"square[-441/640,399/640]+-7/640",7,True,contraction 5.99e-01
+"square[-441/640,399/640]+-7/640",8,True,contraction 9.39e-02
+"square[-441/640,399/640]+-7/640",9,True,contraction 1.50e-02
+"square[-441/640,413/640]+-7/640",7,False,the residual is too large: 4 q G^2 E = 1.16
+"square[-441/640,413/640]+-7/640",8,True,contraction 1.94e-01
+"square[-441/640,413/640]+-7/640",9,True,contraction 3.27e-02
+"square[-441/640,427/640]+-7/640",7,False,the residual is too large: 4 q G^2 E = 1.06
+"square[-441/640,427/640]+-7/640",8,True,contraction 1.73e-01
+"square[-441/640,427/640]+-7/640",9,True,contraction 2.89e-02
+"square[-441/640,441/640]+-7/640",7,False,the residual is too large: 4 q G^2 E = 1.57
+"square[-441/640,441/640]+-7/640",8,True,contraction 2.64e-01
+"square[-441/640,441/640]+-7/640",9,True,contraction 4.47e-02
+"square[-49/160,-21/32]+-7/160",7,True,contraction 5.02e-02
+"square[-49/160,-21/32]+-7/160",8,True,contraction 1.97e-02
+"square[-49/160,-91/160]+-7/160",7,True,contraction 3.34e-03
+"square[-49/80,-21/80]+-7/80",7,False,"transport does not dominate: one-step 1.1733, two-step 1.0211"
+"square[-49/80,-49/80]+-7/80",7,False,"transport does not dominate: one-step 1.1957, two-step 1.0638"
+"square[-49/80,-7/16]+-7/80",7,False,"transport does not dominate: one-step 1.1852, two-step 1.0407"
+"square[-49/80,-7/80]+-7/80",7,False,"transport does not dominate: one-step 1.1677, two-step 1.0093"
+"square[-49/80,21/80]+-7/80",7,False,"transport does not dominate: one-step 1.1788, two-step 1.0328"
+"square[-49/80,49/80]+-7/80",7,False,"transport does not dominate: one-step 1.2162, two-step 1.0906"
+"square[-49/80,7/16]+-7/80",7,False,"transport does not dominate: one-step 1.1986, two-step 1.0594"
+"square[-49/80,7/80]+-7/80",7,False,"transport does not dominate: one-step 1.1737, two-step 1.0124"
+"square[-63/160,-21/32]+-7/160",7,True,contraction 9.49e-02
+"square[-63/160,-21/32]+-7/160",8,True,contraction 3.39e-02
+"square[-63/160,-91/160]+-7/160",7,True,contraction 3.74e-03
+"square[-63/160,21/32]+-7/160",7,True,contraction 2.59e-02
+"square[-63/160,91/160]+-7/160",7,True,contraction 3.56e-03
+"square[-7/16,-21/80]+-7/80",7,True,contraction 9.73e-03
+"square[-7/16,-49/80]+-7/80",7,False,"transport does not dominate: one-step 1.1933, two-step 1.0335"
+"square[-7/16,-7/16]+-7/80",7,True,contraction 1.27e-02
+"square[-7/16,-7/80]+-7/80",7,True,contraction 8.58e-03
+"square[-7/16,21/80]+-7/80",7,True,contraction 1.12e-02
+"square[-7/16,49/80]+-7/80",7,False,the residual is too large: 4 q G^2 E = 3.56
+"square[-7/16,49/80]+-7/80",8,False,the residual is too large: 4 q G^2 E = 2.38
+"square[-7/16,49/80]+-7/80",9,False,the residual is too large: 4 q G^2 E = 2.17
+"square[-7/16,7/16]+-7/80",7,True,contraction 1.42e-02
+"square[-7/16,7/80]+-7/80",7,True,contraction 8.84e-03
+"square[-7/160,-21/32]+-7/160",7,True,contraction 2.76e-02
+"square[-7/160,-91/160]+-7/160",7,True,contraction 2.28e-03
+"square[-7/32,-21/32]+-7/160",7,True,contraction 4.07e-02
+"square[-7/32,-91/160]+-7/160",7,True,contraction 2.70e-03
+"square[-7/40,-21/40]+-7/40",7,False,"transport does not dominate: one-step 1.2301, two-step 1.1952"
+"square[-7/40,-7/40]+-7/40",7,True,contraction 6.25e-02
+"square[-7/40,-7/40]+-7/40",8,True,contraction 6.24e-02
+"square[-7/40,-7/40]+-7/40",9,True,contraction 6.24e-02
+"square[-7/40,21/40]+-7/40",7,False,"transport does not dominate: one-step 1.1521, two-step 1.1707"
+"square[-7/40,7/40]+-7/40",7,True,contraction 6.48e-02
+"square[-7/40,7/40]+-7/40",8,True,contraction 6.47e-02
+"square[-7/40,7/40]+-7/40",9,True,contraction 6.47e-02
+"square[-7/80,-49/80]+-7/80",7,False,"transport does not dominate: one-step 1.1746, two-step 1.0036"
+"square[-7/80,-7/16]+-7/80",7,True,contraction 8.01e-03
+"square[-7/80,49/80]+-7/80",7,True,contraction 2.89e-01
+"square[-7/80,49/80]+-7/80",8,True,contraction 1.96e-01
+"square[-7/80,49/80]+-7/80",9,True,contraction 1.79e-01
+"square[-7/80,7/16]+-7/80",7,True,contraction 6.33e-03
+"square[-77/160,-21/32]+-7/160",7,True,contraction 1.33e-01
+"square[-77/160,-21/32]+-7/160",8,True,contraction 4.31e-02
+"square[-77/160,-91/160]+-7/160",7,True,contraction 5.37e-03
+"square[-77/160,21/32]+-7/160",7,True,contraction 4.11e-02
+"square[-77/160,91/160]+-7/160",7,True,contraction 4.85e-03
+"square[-91/160,-21/160]+-7/160",7,True,contraction 3.45e-03
+"square[-91/160,-21/32]+-7/160",7,True,contraction 3.46e-01
+"square[-91/160,-21/32]+-7/160",8,True,contraction 9.80e-02
+"square[-91/160,-21/32]+-7/160",9,True,contraction 6.75e-02
+"square[-91/160,-49/160]+-7/160",7,True,contraction 4.67e-03
+"square[-91/160,-63/160]+-7/160",7,True,contraction 5.33e-03
+"square[-91/160,-7/160]+-7/160",7,True,contraction 3.29e-03
+"square[-91/160,-7/32]+-7/160",7,True,contraction 3.70e-03
+"square[-91/160,-77/160]+-7/160",7,True,contraction 6.38e-03
+"square[-91/160,-91/160]+-7/160",7,True,contraction 7.52e-03
+"square[-91/160,21/160]+-7/160",7,True,contraction 3.43e-03
+"square[-91/160,21/32]+-7/160",7,True,contraction 6.75e-02
+"square[-91/160,21/32]+-7/160",8,True,contraction 1.52e-02
+"square[-91/160,49/160]+-7/160",7,True,contraction 4.45e-03
+"square[-91/160,63/160]+-7/160",7,True,contraction 6.25e-03
+"square[-91/160,7/160]+-7/160",7,True,contraction 3.29e-03
+"square[-91/160,7/32]+-7/160",7,True,contraction 3.81e-03
+"square[-91/160,77/160]+-7/160",7,True,contraction 9.08e-03
+"square[-91/160,91/160]+-7/160",7,True,contraction 1.95e-02
+"square[189/320,-203/320]+-7/320",7,True,contraction 2.61e-02
+"square[189/320,-217/320]+-7/320",7,False,the residual is too large: 4 q G^2 E = 1.38
+"square[189/320,-217/320]+-7/320",8,True,contraction 2.25e-01
+"square[189/320,-217/320]+-7/320",9,True,contraction 4.29e-02
+"square[203/320,-203/320]+-7/320",7,True,contraction 5.35e-02
+"square[203/320,-203/320]+-7/320",8,True,contraction 9.09e-03
+"square[203/320,-217/320]+-7/320",7,False,the residual is too large: 4 q G^2 E = 36.5
+"square[203/320,-217/320]+-7/320",8,False,the residual is too large: 4 q G^2 E = 6.41
+"square[203/320,-217/320]+-7/320",9,False,the residual is too large: 4 q G^2 E = 1.32
+"square[21/160,-21/32]+-7/160",7,True,contraction 4.52e-02
+"square[21/160,-91/160]+-7/160",7,True,contraction 2.54e-03
+"square[21/32,-21/32]+-7/160",7,False,"transport does not dominate: one-step 1.1903, two-step 1.0162"
+"square[21/32,-91/160]+-7/160",7,True,contraction 6.28e-02
+"square[21/32,-91/160]+-7/160",8,True,contraction 1.37e-02
+"square[21/32,21/32]+-7/160",7,True,contraction 2.88e-01
+"square[21/32,21/32]+-7/160",8,True,contraction 6.27e-02
+"square[21/32,21/32]+-7/160",9,True,contraction 1.91e-02
+"square[21/32,63/160]+-7/160",7,True,contraction 3.28e-02
+"square[21/32,77/160]+-7/160",7,True,contraction 3.97e-02
+"square[21/32,91/160]+-7/160",7,True,contraction 8.75e-02
+"square[21/32,91/160]+-7/160",8,True,contraction 1.93e-02
+"square[21/40,-21/40]+-7/40",7,False,"transport does not dominate: one-step 1.2752, two-step 1.2429"
+"square[21/40,-7/40]+-7/40",7,False,"transport does not dominate: one-step 1.1445, two-step 1.1928"
+"square[21/40,21/40]+-7/40",7,False,"transport does not dominate: one-step 1.1831, two-step 1.2330"
+"square[21/40,7/40]+-7/40",7,False,"transport does not dominate: one-step 1.1482, two-step 1.1597"
+"square[21/80,-49/80]+-7/80",7,False,"transport does not dominate: one-step 1.1837, two-step 1.0236"
+"square[21/80,-7/16]+-7/80",7,True,contraction 9.00e-03
+"square[21/80,49/80]+-7/80",7,True,contraction 6.70e-01
+"square[21/80,49/80]+-7/80",8,True,contraction 4.61e-01
+"square[21/80,49/80]+-7/80",9,True,contraction 4.23e-01
+"square[21/80,7/16]+-7/80",7,True,contraction 7.68e-03
+"square[217/320,-203/320]+-7/320",7,True,contraction 7.57e-02
+"square[217/320,-203/320]+-7/320",8,True,contraction 1.34e-02
+"square[217/320,-217/320]+-7/320",7,False,"transport does not dominate: one-step 1.1819, two-step 1.0007"
+"square[35/64,-203/320]+-7/320",7,True,contraction 2.40e-02
+"square[35/64,-217/320]+-7/320",7,True,contraction 2.90e-01
+"square[35/64,-217/320]+-7/320",8,True,contraction 4.31e-02
+"square[399/640,-427/640]+-7/640",7,True,contraction 1.63e-01
+"square[399/640,-427/640]+-7/640",8,True,contraction 2.79e-02
+"square[399/640,-441/640]+-7/640",7,True,contraction 1.06e-01
+"square[399/640,-441/640]+-7/640",8,True,contraction 1.48e-02
+"square[413/640,-427/640]+-7/640",7,True,contraction 7.68e-02
+"square[413/640,-427/640]+-7/640",8,True,contraction 1.20e-02
+"square[413/640,-441/640]+-7/640",7,True,contraction 9.31e-02
+"square[413/640,-441/640]+-7/640",8,True,contraction 1.31e-02
+"square[427/640,-427/640]+-7/640",7,True,contraction 1.15e-01
+"square[427/640,-427/640]+-7/640",8,True,contraction 1.86e-02
+"square[427/640,-441/640]+-7/640",7,True,contraction 3.88e-01
+"square[427/640,-441/640]+-7/640",8,True,contraction 6.11e-02
+"square[427/640,-441/640]+-7/640",9,True,contraction 1.06e-02
+"square[441/640,-427/640]+-7/640",7,True,contraction 2.97e-01
+"square[441/640,-427/640]+-7/640",8,True,contraction 5.31e-02
+"square[441/640,-427/640]+-7/640",9,True,contraction 1.05e-02
+"square[441/640,-441/640]+-7/640",7,False,the residual is too large: 4 q G^2 E = 3.58
+"square[441/640,-441/640]+-7/640",8,True,contraction 6.26e-01
+"square[441/640,-441/640]+-7/640",9,True,contraction 1.23e-01
+"square[49/160,-21/32]+-7/160",7,True,contraction 8.97e-02
+"square[49/160,-21/32]+-7/160",8,True,contraction 3.09e-02
+"square[49/160,-91/160]+-7/160",7,True,contraction 3.64e-03
+"square[49/80,-21/80]+-7/80",7,True,contraction 3.40e-01
+"square[49/80,-21/80]+-7/80",8,True,contraction 2.45e-01
+"square[49/80,-21/80]+-7/80",9,True,contraction 2.29e-01
+"square[49/80,-49/80]+-7/80",7,False,"transport does not dominate: one-step 1.2088, two-step 1.0754"
+"square[49/80,-7/16]+-7/80",7,False,the residual is too large: 4 q G^2 E = 1.26
+"square[49/80,-7/16]+-7/80",8,True,contraction 7.77e-01
+"square[49/80,-7/16]+-7/80",9,True,contraction 6.93e-01
+"square[49/80,-7/80]+-7/80",7,True,contraction 2.07e-01
+"square[49/80,-7/80]+-7/80",8,True,contraction 1.48e-01
+"square[49/80,-7/80]+-7/80",9,True,contraction 1.38e-01
+"square[49/80,21/80]+-7/80",7,True,contraction 5.48e-01
+"square[49/80,21/80]+-7/80",8,True,contraction 3.49e-01
+"square[49/80,21/80]+-7/80",9,True,contraction 3.13e-01
+"square[49/80,49/80]+-7/80",7,False,"transport does not dominate: one-step 1.0923, two-step 1.0277"
+"square[49/80,7/16]+-7/80",7,False,the residual is too large: 4 q G^2 E = 5.43
+"square[49/80,7/16]+-7/80",8,False,the residual is too large: 4 q G^2 E = 3.22
+"square[49/80,7/16]+-7/80",9,False,the residual is too large: 4 q G^2 E = 2.83
+"square[49/80,7/80]+-7/80",7,True,contraction 3.16e-01
+"square[49/80,7/80]+-7/80",8,True,contraction 1.98e-01
+"square[49/80,7/80]+-7/80",9,True,contraction 1.77e-01
+"square[63/160,-21/32]+-7/160",7,True,contraction 2.87e-01
+"square[63/160,-21/32]+-7/160",8,True,contraction 9.12e-02
+"square[63/160,-21/32]+-7/160",9,True,contraction 6.57e-02
+"square[63/160,-91/160]+-7/160",7,True,contraction 4.22e-03
+"square[63/160,21/32]+-7/160",7,True,contraction 2.49e-02
+"square[63/160,91/160]+-7/160",7,True,contraction 3.05e-03
+"square[7/16,-21/80]+-7/80",7,True,contraction 7.16e-03
+"square[7/16,-49/80]+-7/80",7,False,"transport does not dominate: one-step 1.2093, two-step 1.0613"
+"square[7/16,-7/16]+-7/80",7,True,contraction 1.21e-02
+"square[7/16,-7/80]+-7/80",7,True,contraction 6.38e-03
+"square[7/16,21/80]+-7/80",7,True,contraction 8.05e-03
+"square[7/16,49/80]+-7/80",7,False,the residual is too large: 4 q G^2 E = 3.37
+"square[7/16,49/80]+-7/80",8,False,the residual is too large: 4 q G^2 E = 2.22
+"square[7/16,49/80]+-7/80",9,False,the residual is too large: 4 q G^2 E = 2.02
+"square[7/16,7/16]+-7/80",7,True,contraction 8.99e-03
+"square[7/16,7/80]+-7/80",7,True,contraction 5.64e-03
+"square[7/160,-21/32]+-7/160",7,True,contraction 2.90e-02
+"square[7/160,-91/160]+-7/160",7,True,contraction 2.35e-03
+"square[7/32,-21/32]+-7/160",7,True,contraction 6.41e-02
+"square[7/32,-21/32]+-7/160",8,True,contraction 2.20e-02
+"square[7/32,-91/160]+-7/160",7,True,contraction 2.99e-03
+"square[7/40,-21/40]+-7/40",7,False,"transport does not dominate: one-step 1.2201, two-step 1.2259"
+"square[7/40,-7/40]+-7/40",7,True,contraction 6.29e-02
+"square[7/40,-7/40]+-7/40",8,True,contraction 6.27e-02
+"square[7/40,-7/40]+-7/40",9,True,contraction 6.27e-02
+"square[7/40,21/40]+-7/40",7,False,"transport does not dominate: one-step 1.1529, two-step 1.1475"
+"square[7/40,7/40]+-7/40",7,True,contraction 7.03e-02
+"square[7/40,7/40]+-7/40",8,True,contraction 7.02e-02
+"square[7/40,7/40]+-7/40",9,True,contraction 7.02e-02
+"square[7/80,-49/80]+-7/80",7,False,"transport does not dominate: one-step 1.1719, two-step 1.0082"
+"square[7/80,-7/16]+-7/80",7,True,contraction 7.91e-03
+"square[7/80,49/80]+-7/80",7,True,contraction 1.74e-01
+"square[7/80,49/80]+-7/80",8,True,contraction 1.26e-01
+"square[7/80,49/80]+-7/80",9,True,contraction 1.18e-01
+"square[7/80,7/16]+-7/80",7,True,contraction 5.97e-03
+"square[77/160,-21/32]+-7/160",7,True,contraction 9.27e-01
+"square[77/160,-21/32]+-7/160",8,True,contraction 2.60e-01
+"square[77/160,-21/32]+-7/160",9,True,contraction 1.71e-01
+"square[77/160,-91/160]+-7/160",7,True,contraction 6.83e-03
+"square[77/160,21/32]+-7/160",7,True,contraction 5.16e-02
+"square[77/160,21/32]+-7/160",8,True,contraction 1.23e-02
+"square[77/160,91/160]+-7/160",7,True,contraction 5.22e-03
+"square[91/160,-21/32]+-7/160",7,False,"transport does not dominate: one-step 1.1861, two-step 1.0128"
+"square[91/160,-91/160]+-7/160",7,True,contraction 1.27e-02
+"square[91/160,21/32]+-7/160",7,True,contraction 7.51e-02
+"square[91/160,21/32]+-7/160",8,True,contraction 1.68e-02
+"square[91/160,63/160]+-7/160",7,True,contraction 4.50e-03
+"square[91/160,77/160]+-7/160",7,True,contraction 5.29e-03
+"square[91/160,91/160]+-7/160",7,True,contraction 1.03e-02

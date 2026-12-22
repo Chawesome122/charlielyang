@@ -96,6 +96,10 @@ def main():
         ["scripts/run_china_system_sales.py"],
         ["scripts/run_australian_stage_challenge.py"],
         ["scripts/run_response_continuation.py"],
+        ["scripts/run_feedback_certificates.py"],
+        ["scripts/run_adaptation_signal.py"],
+        ["scripts/run_japan_mechanism.py"],
+        ["scripts/run_australian_locked_forecast.py"],
     ]
     if args.full:
         commands += [
