@@ -1,0 +1,38 @@
+{
+  "annual_context_claims": 3,
+  "causal_effect_identified": false,
+  "china_unit_counts_identified": false,
+  "comparative_rechecks": 17,
+  "cutoff": "2026-10-11",
+  "first": "2022Q1",
+  "last": "2026Q2",
+  "manual_chart_rows": 36,
+  "matching_season_net_label_directions": {
+    "decrease": 2,
+    "increase": 5,
+    "unresolved": 14
+  },
+  "matching_season_net_label_stress": {
+    "decrease": 1,
+    "increase": 4,
+    "unresolved": 16
+  },
+  "national_substitution_identified": false,
+  "net_label_directions": {
+    "decrease": 14,
+    "increase": 30,
+    "unresolved": 61
+  },
+  "original_at_vintage_bytes_certified": false,
+  "pairwise_changes": 153,
+  "passed": true,
+  "policy_effect_identified": false,
+  "positive_arfi_lower_bounds": 0,
+  "positive_combined_lower_bounds": 13,
+  "positive_euv_lower_bounds": 0,
+  "public_clock_tests": 72,
+  "quarters": 18,
+  "source_files": 56,
+  "statistical_confidence_intervals": false,
+  "usable_access_identified": false
+}

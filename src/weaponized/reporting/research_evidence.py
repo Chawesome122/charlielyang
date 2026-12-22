@@ -4,6 +4,8 @@ import csv
 import json
 
 CLAIM_TABLES = {
+    "semiconductor_longitudinal": ("annual_context",),
+    "australian_endpoint_followup": ("claims",),
     "lynas_heavy_supply": ("jare_contract_terms", "production_versions"),
     "emt_material": ("claims",),
     "kmp_receivers": ("claims",),
@@ -24,6 +26,14 @@ CLAIM_TABLES = {
 }
 
 DATA_TABLES = {
+    "australian_endpoint_followup": ("claims", "adjudications", "resolved_panel", "endpoint_bounds", "contract_constraints"),
+    "monthly_magnet_trade": (
+        "query_parameters", "native_rows", "country_month", "monthly_rollups", "quarterly_rollups",
+        "annual_reconciliation", "un_monthly_reconciliation", "un_origin_reconciliation", "yoy_comparisons",
+        "origin_exposure", "origin_shares", "origin_exclusion_sensitivity", "national_reconciliation",
+        "historical_country_month", "event_timing", "policy_windows", "design_screen", "vintage_admission",
+    ),
+    "semiconductor_longitudinal": ("annual_context", "chart_readings", "quarterly_bounds", "pairwise_changes", "vintage_replay"),
     "australian_cohort": (
         "sheet_inventory", "native_project_rows", "critical_mineral_view", "completed_stage_rows", "scope",
         "duplicates", "coverage_links", "rare_earth_links", "completed_window_links", "candidate_links",
@@ -65,6 +75,25 @@ DATA_TABLES = {
 
 
 ADDITIONAL_ANALYSIS_PATHS = {
+    "outputs/empirical/australian_progression": (
+        "analysis.json", "baseline_panel.csv", "stratified_endpoint_bounds.csv", "stratified_endpoint_contrasts.csv",
+        "schedule_selection.csv", "schedule_revisions.csv", "model_coefficients.csv", "model_validation.csv",
+        "ridge_penalty_sensitivity.csv", "missing_outcome_sensitivity.csv", "nested_progression.csv",
+        "reviewed_link_sensitivity.csv",
+    ),
+    "outputs/conditional/rare_earths/service_envelopes": (
+        "retrospective_inputs.csv", "retrospective_scenarios.csv", "retrospective_paths.csv",
+        "retrospective_mass_impact.csv", "forward_scenarios.csv", "forward_paths.csv", "forward_windows.csv",
+        "goschen_thresholds.csv", "joint_mass_impact.csv",
+    ),
+    "outputs/scenario/joint_feedback_correction": (
+        "analysis.json", "certificate.csv", "profile_comparison.csv", "deviation_search.csv", "first_order_coefficients.csv",
+        "regret_brackets.csv",
+    ),
+    "outputs/scenario/relative_leverage": (
+        "analysis.json", "settled_comparisons.csv", "advance_notice_sensitivity.csv", "feedback_interaction.csv",
+        "matched_margin_retention.csv", "retention.pdf",
+    ),
     "outputs/conditional/rare_earths/import_mass_allocation": (
         "analysis.json", "origin_support.csv", "conditional_mass_bounds.csv", "recorded_origin_removal.csv",
     ),
@@ -93,13 +122,18 @@ ADDITIONAL_ANALYSIS_PATHS = {
 
 CONTINUATION_DIAGNOSTICS = {
     **{module: f"outputs/diagnostics/{module}_validation.json" for module in
-       ("australian_cohort", "dataweb_magnet_trade", "semiconductor_target_bounds", "portfolio_hierarchy")},
+       ("australian_cohort", "dataweb_magnet_trade", "semiconductor_target_bounds", "portfolio_hierarchy",
+        "monthly_magnet_trade", "semiconductor_longitudinal", "australian_endpoint_followup", "rare_earth_service_envelopes")},
+    "australian_progression": "outputs/empirical/australian_progression/analysis.json",
     "import_mass_allocation": "outputs/conditional/rare_earths/import_mass_allocation/analysis.json",
     **{module: f"outputs/scenario/{module}/analysis.json" for module in
-       ("feedback_best_response", "stage_feedback_stability", "strategic_regimes")},
+       ("feedback_best_response", "stage_feedback_stability", "strategic_regimes", "joint_feedback_correction", "relative_leverage")},
 }
 
-CONTINUATION_SOURCE_REGISTRIES = ("australian_cohort", "dataweb_magnet_trade", "semiconductor_target_bounds")
+CONTINUATION_SOURCE_REGISTRIES = (
+    "australian_cohort", "dataweb_magnet_trade", "semiconductor_target_bounds",
+    "monthly_magnet_trade", "semiconductor_longitudinal", "australian_endpoint_followup",
+)
 
 
 def research_sources(root):

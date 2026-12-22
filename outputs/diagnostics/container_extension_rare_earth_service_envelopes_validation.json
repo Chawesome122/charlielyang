@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "original_information_cutoff": "2026-10-11",
+  "source_quarters": 4,
+  "joint_cut_lp_checks": 6,
+  "goschen_conditional_thresholds": 12,
+  "goschen_grade_mix_lp_checks": 12,
+  "goschen_measured_delivery_admitted": false,
+  "retrospective_common_90pct_witnesses": 0,
+  "retrospective_scenarios": 216,
+  "conditional_forward_scenarios": 48,
+  "conditional_forward_90pct_witnesses": 11,
+  "forward_four_quarter_windows": 240,
+  "no_storage_independent_identities": 108,
+  "no_storage_max_disagreement": "5.55e-17",
+  "actual_monthly_weight_replay_allowed": false,
+  "actual_qualified_independent_imports_identified": false,
+  "measured_grade_demand_identified": false,
+  "empirical_service_cells_filled": 0,
+  "national_service_region_after": [
+    0.0,
+    1.0
+  ]
+}

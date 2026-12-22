@@ -1,0 +1,90 @@
+[
+  {
+    "source_id": "re23",
+    "source_url": "https://www.industry.gov.au/publications/resources-and-energy-major-projects-2023",
+    "retrieved_utc": "2026-12-14T17:26:21.011891+00:00",
+    "error": "HTTPSConnectionPool(host='www.industry.gov.au', port=443): Max retries exceeded with url: /publications/resources-and-energy-major-projects-2023 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))",
+    "disposition": "failed_request_no_source_or_release_verified",
+    "purpose": "check_extra_roster_vintage_candidate"
+  },
+  {
+    "source_id": "re23dl",
+    "source_url": "https://www.industry.gov.au/sites/default/files/2023-12/resources-and-energy-major-projects-2023-data.xlsx",
+    "retrieved_utc": "2026-12-14T17:26:21.015798+00:00",
+    "error": "HTTPSConnectionPool(host='www.industry.gov.au', port=443): Max retries exceeded with url: /sites/default/files/2023-12/resources-and-energy-major-projects-2023-data.xlsx (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))",
+    "disposition": "failed_request_no_source_or_release_verified",
+    "purpose": "check_extra_roster_vintage_candidate"
+  },
+  {
+    "source_id": "remp-index",
+    "source_url": "https://www.industry.gov.au/publications?page=0&pub-topic=2909",
+    "retrieved_utc": "2026-12-14T17:26:49.309614+00:00",
+    "error": "HTTPSConnectionPool(host='www.industry.gov.au', port=443): Max retries exceeded with url: /publications?page=0&pub-topic=2909 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))",
+    "disposition": "failed_request_no_source_or_release_verified",
+    "purpose": "check_extra_roster_vintage_candidate"
+  },
+  {
+    "source_id": "remp-index1",
+    "source_url": "https://www.industry.gov.au/publications?page=1&pub-topic=2909",
+    "retrieved_utc": "2026-12-14T17:26:49.321247+00:00",
+    "error": "HTTPSConnectionPool(host='www.industry.gov.au', port=443): Max retries exceeded with url: /publications?page=1&pub-topic=2909 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))",
+    "disposition": "failed_request_no_source_or_release_verified",
+    "purpose": "check_extra_roster_vintage_candidate"
+  },
+  {
+    "source_id": "remp-index2",
+    "source_url": "https://www.industry.gov.au/publications?field_date_value=All&items_per_page=25&order=title&page=1&pub-category=All&pub-search=&pub-topic=2941&publisher=All&sort=desc",
+    "retrieved_utc": "2026-12-14T17:26:49.329775+00:00",
+    "error": "HTTPSConnectionPool(host='www.industry.gov.au', port=443): Max retries exceeded with url: /publications?field_date_value=All&items_per_page=25&order=title&page=1&pub-category=All&pub-search=&pub-topic=2941&publisher=All&sort=desc (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))",
+    "disposition": "failed_request_no_source_or_release_verified",
+    "purpose": "check_extra_roster_vintage_candidate"
+  },
+  {
+    "source_id": "remp-publications",
+    "source_url": "https://www.industry.gov.au/publications/resources-and-energy-major-projects",
+    "retrieved_utc": "2026-12-14T17:26:49.340919+00:00",
+    "error": "HTTPSConnectionPool(host='www.industry.gov.au', port=443): Max retries exceeded with url: /publications/resources-and-energy-major-projects (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))",
+    "disposition": "failed_request_no_source_or_release_verified",
+    "purpose": "check_extra_roster_vintage_candidate"
+  },
+  {
+    "source_id": "remp-data",
+    "source_url": "https://data.gov.au/data/api/3/action/package_search?q=resources%20and%20energy%20major%20projects",
+    "retrieved_utc": "2026-12-14T17:26:49.334613+00:00",
+    "error": "HTTPSConnectionPool(host='data.gov.au', port=443): Max retries exceeded with url: /data/api/3/action/package_search?q=resources%20and%20energy%20major%20projects (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))",
+    "disposition": "failed_request_no_source_or_release_verified",
+    "purpose": "check_extra_roster_vintage_candidate"
+  },
+  {
+    "source_id": "re26",
+    "source_url": "https://www.industry.gov.au/publications/resources-and-energy-major-projects-2026",
+    "retrieved_utc": "2026-12-14T17:26:21.024295+00:00",
+    "error": "HTTPSConnectionPool(host='www.industry.gov.au', port=443): Max retries exceeded with url: /publications/resources-and-energy-major-projects-2026 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))",
+    "disposition": "failed_request_no_source_or_release_verified",
+    "purpose": "check_extra_roster_vintage_candidate"
+  },
+  {
+    "source_id": "hast-pdf24",
+    "source_url": "https://hermes-cdn.investorhub.com/announcement-pdfs/asx/6553272.pdf",
+    "retrieved_utc": "2026-12-14T17:26:21.030843+00:00",
+    "error": "HTTPSConnectionPool(host='hermes-cdn.investorhub.com', port=443): Max retries exceeded with url: /announcement-pdfs/asx/6553272.pdf (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))",
+    "disposition": "failed_request_no_source_or_release_verified",
+    "purpose": "issuer_cdn_annual_pdf_alternative_to_visible_announcement_html"
+  },
+  {
+    "source_id": "hast-pdf25",
+    "source_url": "https://hermes-cdn.investorhub.com/announcement-pdfs/asx/7176761.pdf",
+    "retrieved_utc": "2026-12-14T17:26:21.038434+00:00",
+    "error": "HTTPSConnectionPool(host='hermes-cdn.investorhub.com', port=443): Max retries exceeded with url: /announcement-pdfs/asx/7176761.pdf (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))",
+    "disposition": "failed_request_no_source_or_release_verified",
+    "purpose": "issuer_cdn_annual_pdf_alternative_to_visible_announcement_html"
+  },
+  {
+    "source_id": "hast-pdf26",
+    "source_url": "https://hermes-cdn.investorhub.com/announcement-pdfs/asx/7763164.pdf",
+    "retrieved_utc": "2026-12-14T17:26:21.041870+00:00",
+    "error": "HTTPSConnectionPool(host='hermes-cdn.investorhub.com', port=443): Max retries exceeded with url: /announcement-pdfs/asx/7763164.pdf (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))",
+    "disposition": "failed_request_no_source_or_release_verified",
+    "purpose": "issuer_cdn_annual_pdf_alternative_to_visible_announcement_html"
+  }
+]

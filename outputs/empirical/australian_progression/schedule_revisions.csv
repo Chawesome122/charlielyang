@@ -1,0 +1,40 @@
+stratum,group,exact_ongoing_pairs,earlier_n,later_n,unchanged_n,later_share,mean_calendar_revision_years,median_calendar_revision_years,mean_among_later_years,median_among_later_years
+all,all,110,1,30,79,0.272727273,0.481818182,0,1.8,2
+baseline_stage,announced,57,0,17,40,0.298245614,0.456140351,0,1.52941176,1
+baseline_stage,committed,32,1,6,25,0.1875,0.34375,0,2,2
+baseline_stage,feasibility,21,0,7,14,0.333333333,0.761904762,0,2.28571429,2
+commodity_group,"Aluminium, Alumina, Bauxite",1,0,1,0,1,2,2,2,2
+commodity_group,Coal,7,0,1,6,0.142857143,0.285714286,0,2,2
+commodity_group,Copper,8,0,5,3,0.625,1.5,1.5,2.4,3
+commodity_group,Gold,19,0,2,17,0.105263158,0.157894737,0,1.5,1.5
+commodity_group,Infrastructure,7,0,0,7,0,0,0,,
+commodity_group,Iron Ore,8,0,2,6,0.25,0.625,0,2.5,2.5
+commodity_group,"Lead, Zinc, Silver",1,0,0,1,0,0,0,,
+commodity_group,Lithium,7,0,2,5,0.285714286,0.571428571,0,2,2
+commodity_group,"Nickel, cobalt",4,0,0,4,0,0,0,,
+commodity_group,Oil & gas,15,0,2,13,0.133333333,0.2,0,1.5,1.5
+commodity_group,Other Commodities,33,1,15,17,0.454545455,0.666666667,0,1.53333333,1
+mineral_group,other,69,0,13,56,0.188405797,0.391304348,0,2.07692308,2
+mineral_group,other_critical_mineral,34,0,14,20,0.411764706,0.617647059,0,1.5,1
+mineral_group,rare_earth,7,1,3,3,0.428571429,0.714285714,0,2,1
+state,NSW,8,0,1,7,0.125,0.125,0,1,1
+state,NT,11,0,2,9,0.181818182,0.454545455,0,2.5,2.5
+state,QLD,23,0,10,13,0.434782609,0.652173913,0,1.5,1.5
+state,SA,6,0,3,3,0.5,1.33333333,1,2.66666667,3
+state,TAS,1,0,1,0,1,1,1,1,1
+state,VIC,6,0,2,4,0.333333333,0.5,0,1.5,1.5
+state,WA,55,1,11,43,0.2,0.363636364,0,1.90909091,2
+project_type,Expansion,34,1,10,23,0.294117647,0.529411765,0,1.9,2
+project_type,New project,69,0,18,51,0.260869565,0.449275362,0,1.72222222,1
+project_type,Reactivation,7,0,2,5,0.285714286,0.571428571,0,2,2
+followup_stage_higher,0,100,1,27,72,0.27,0.48,0,1.81481481,2
+followup_stage_higher,1,10,0,3,7,0.3,0.5,0,1.66666667,1
+unknown_capex,0,100,1,27,72,0.27,0.44,0,1.66666667,1
+unknown_capex,1,10,0,3,7,0.3,0.9,0,3,3
+baseline_target_printed,2024,3,0,3,0,1,2.33333333,2,2.33333333,2
+baseline_target_printed,2025,23,0,8,15,0.347826087,0.739130435,0,2.125,2
+baseline_target_printed,2026,35,1,9,25,0.257142857,0.371428571,0,1.55555556,1
+baseline_target_printed,2027,23,0,5,18,0.217391304,0.434782609,0,2,1
+baseline_target_printed,2028,16,0,3,13,0.1875,0.1875,0,1,1
+baseline_target_printed,2029,5,0,2,3,0.4,0.6,0,1.5,1.5
+baseline_target_printed,2030,5,0,0,5,0,0,0,,

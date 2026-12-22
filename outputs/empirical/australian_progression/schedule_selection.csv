@@ -1,0 +1,50 @@
+stratum,group,fixed_baseline_n,absent_followup_n,administrative_completed_n,ongoing_at_both_n,ongoing_baseline_exact_year_n,ongoing_baseline_exact_but_followup_not_n,ongoing_both_exact_year_n,exact_pair_share_ongoing,later_among_exact_pairs_n,additional_later_if_plus_is_year_floor,lower_if_plus_is_year_floor,latent_exact_target_later_lower,latent_exact_target_later_upper
+all,all,386,39,19,328,147,37,110,0.335365854,30,1,0.210884354,0.204081633,0.455782313
+baseline_stage,announced,258,27,6,225,76,19,57,0.253333333,17,1,0.236842105,0.223684211,0.473684211
+baseline_stage,committed,62,5,12,45,37,5,32,0.711111111,6,0,0.162162162,0.162162162,0.297297297
+baseline_stage,feasibility,66,7,1,58,34,13,21,0.362068966,7,0,0.205882353,0.205882353,0.588235294
+commodity_group,"Aluminium, Alumina, Bauxite",5,2,0,3,1,0,1,0.333333333,1,0,1,1,1
+commodity_group,Coal,47,4,4,39,7,0,7,0.179487179,1,0,0.142857143,0.142857143,0.142857143
+commodity_group,Copper,28,4,1,23,13,5,8,0.347826087,5,0,0.384615385,0.384615385,0.769230769
+commodity_group,Gold,38,3,3,32,19,0,19,0.59375,2,0,0.105263158,0.105263158,0.105263158
+commodity_group,Infrastructure,44,12,3,29,10,3,7,0.24137931,0,1,0.1,0,0.3
+commodity_group,Iron Ore,41,3,2,36,9,1,8,0.222222222,2,0,0.222222222,0.222222222,0.333333333
+commodity_group,"Lead, Zinc, Silver",8,0,0,8,6,5,1,0.125,0,0,0,0,0.833333333
+commodity_group,Lithium,12,0,2,10,7,0,7,0.7,2,0,0.285714286,0.285714286,0.285714286
+commodity_group,"Nickel, cobalt",16,1,0,15,6,2,4,0.266666667,0,0,0,0,0.333333333
+commodity_group,Oil & gas,44,0,3,41,18,3,15,0.365853659,2,0,0.111111111,0.111111111,0.277777778
+commodity_group,Other Commodities,95,10,1,84,50,17,33,0.392857143,15,0,0.3,0.3,0.64
+commodity_group,Uranium,8,0,0,8,1,1,0,0,0,0,0,0,1
+mineral_group,other,273,26,17,230,91,22,69,0.3,13,1,0.153846154,0.142857143,0.384615385
+mineral_group,other_critical_mineral,93,10,2,81,47,13,34,0.419753086,14,0,0.29787234,0.29787234,0.574468085
+mineral_group,rare_earth,20,3,0,17,9,2,7,0.411764706,3,0,0.333333333,0.333333333,0.555555556
+state,NSW,37,4,2,31,12,4,8,0.258064516,1,0,0.0833333333,0.0833333333,0.416666667
+state,NT,29,4,2,23,12,1,11,0.47826087,2,0,0.166666667,0.166666667,0.25
+state,QLD,86,8,6,72,29,6,23,0.319444444,10,0,0.344827586,0.344827586,0.551724138
+state,SA,34,5,0,29,15,9,6,0.206896552,3,0,0.2,0.2,0.8
+state,TAS,7,1,0,6,2,1,1,0.166666667,1,0,0.5,0.5,1
+state,VIC,21,2,0,19,8,2,6,0.315789474,2,1,0.375,0.25,0.5
+state,WA,172,15,9,148,69,14,55,0.371621622,11,0,0.15942029,0.15942029,0.362318841
+project_type,Expansion,88,4,6,78,40,6,34,0.435897436,10,0,0.25,0.25,0.4
+project_type,New project,277,33,10,234,99,30,69,0.294871795,18,1,0.191919192,0.181818182,0.484848485
+project_type,Reactivation,21,2,3,16,8,1,7,0.4375,2,0,0.25,0.25,0.375
+followup_stage_higher,0,313,0,0,313,134,34,100,0.319488818,27,0,0.201492537,0.201492537,0.455223881
+followup_stage_higher,1,34,0,19,15,13,3,10,0.666666667,3,1,0.307692308,0.230769231,0.461538462
+followup_stage_higher,unresolved,39,39,0,0,0,0,0,,0,0,,,
+unknown_capex,0,311,26,15,270,132,32,100,0.37037037,27,0,0.204545455,0.204545455,0.446969697
+unknown_capex,1,75,13,4,58,15,5,10,0.172413793,3,1,0.266666667,0.2,0.533333333
+baseline_target_printed,2024,8,1,3,4,4,1,3,0.75,3,0,0.75,0.75,1
+baseline_target_printed,2025,46,3,11,32,32,9,23,0.71875,8,0,0.25,0.25,0.53125
+baseline_target_printed,2025+,8,0,0,8,0,0,0,0,0,0,,,
+baseline_target_printed,2026,54,6,1,47,47,12,35,0.744680851,9,0,0.191489362,0.191489362,0.446808511
+baseline_target_printed,2026+,21,5,2,14,0,0,0,0,0,0,,,
+baseline_target_printed,2027,34,4,0,30,30,7,23,0.766666667,5,0,0.166666667,0.166666667,0.4
+baseline_target_printed,2027+,11,1,0,10,0,0,0,0,0,0,,,
+baseline_target_printed,2028,23,2,0,21,21,5,16,0.761904762,3,0,0.142857143,0.142857143,0.380952381
+baseline_target_printed,2028+,7,0,0,7,0,0,0,0,0,0,,,
+baseline_target_printed,2029,7,0,0,7,7,2,5,0.714285714,2,0,0.285714286,0.285714286,0.571428571
+baseline_target_printed,2029+,3,1,0,2,0,0,0,0,0,0,,,
+baseline_target_printed,2030,6,0,0,6,6,1,5,0.833333333,0,1,0.166666667,0,0.166666667
+baseline_target_printed,2030+,2,1,0,1,0,0,0,0,0,0,,,
+baseline_target_printed,3500,1,1,0,0,0,0,0,,0,0,,,
+baseline_target_printed,other,155,14,2,139,0,0,0,0,0,0,,,

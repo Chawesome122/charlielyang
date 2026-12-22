@@ -1,0 +1,7 @@
+calendar_phase_id,legal_wait_days,beta_u,pipeline_speed_per_year,hypothetical_control_change,peak_early_minus_delayed_retention,analytic_uniform_gap_ceiling,actual_adaptation_measured
+MOFCOM-2025-56:full,29,-0.7,0.25,0.5,0.000904468774,0.00574869205,False
+MOFCOM-2025-56:full,29,-0.7,1.0,0.5,0.0014445413,0.0223257078,False
+MOFCOM-2025-56:full,29,0.0,0.25,0.5,0,0,False
+MOFCOM-2025-56:full,29,0.0,1.0,0.5,0,0,False
+MOFCOM-2025-56:full,29,0.7,0.25,0.5,-0.00122106044,0.0081483547,False
+MOFCOM-2025-56:full,29,0.7,1.0,0.5,-0.0022735657,0.0316450741,False

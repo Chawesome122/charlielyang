@@ -1,0 +1,36 @@
+[
+  {
+    "source_id": "USITC-DATAWEB-8505110070-MONTHLY-USER-EXPORT",
+    "name": "AR-02_USITC_Magnet_Imports_Monthly_2024-01_to_2026-07.xlsx",
+    "archive_path": "data/raw/monthly_magnet_trade/f012c75be098c93c56560de8d2106d55fb8424ff3c32187e07c19d7dc23e41f1.xlsx",
+    "source_url": "https://dataweb.usitc.gov/",
+    "source_role": "user_supplied_monthly_export",
+    "retrieved_utc": "2026-12-13T00:31:36Z",
+    "sha256": "f012c75be098c93c56560de8d2106d55fb8424ff3c32187e07c19d7dc23e41f1",
+    "bytes": 86176,
+    "workbook_created_utc": "2026-12-13T00:28:48Z",
+    "printed_download_timestamp_local": "2026-12-12T19:28:49.004000",
+    "info_public_date": null,
+    "exact_source_revision_verified": false,
+    "workbook_creator": "Apache POI",
+    "workbook_application": "Apache POI",
+    "workbook_date1904": false,
+    "printed_download_timezone": null,
+    "observation_start": "2024-01-01",
+    "observation_end": "2026-07-31",
+    "monthly_national_totals_printed": false,
+    "printed_grand_total_cell": "Query Results!H2180",
+    "printed_grand_total_measure": "General Customs Value"
+  },
+  {
+    "source_id": "FR-2025-06063-RECIPROCAL-TARIFF-METADATA",
+    "name": "Federal Register executive order publication metadata",
+    "archive_path": "data/raw/monthly_magnet_trade/558067417f17a21c19bb35ec02327cf07eae27eed6b3ad9c7a4b488c27d3ee63.json",
+    "source_url": "https://www.federalregister.gov/api/v1/documents/2025-06063.json",
+    "source_role": "concurrent_trade_policy_clock_only",
+    "sha256": "558067417f17a21c19bb35ec02327cf07eae27eed6b3ad9c7a4b488c27d3ee63",
+    "info_public_date": "2025-04-07",
+    "bytes": 64083,
+    "retrieved_utc": "2026-12-13T00:32:13Z"
+  }
+]

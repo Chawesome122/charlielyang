@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "source_count": 13,
+  "verified_claims": 34,
+  "cutoff": "2026-10-11",
+  "candidate_pairs": 5,
+  "strict_links_added": 2,
+  "runs": {
+    "strict": {
+      "rare_counts": {
+        "unchanged": 17,
+        "advanced": 1,
+        "receded": 1,
+        "baseline_only": 1
+      },
+      "active_counts": {
+        "unchanged": 308,
+        "baseline_only": 37,
+        "advanced": 34,
+        "receded": 7
+      },
+      "planned_revisions": {
+        "same": 80,
+        "incomparable_or_missing": 218,
+        "later": 31,
+        "earlier": 1
+      }
+    },
+    "lineage": {
+      "rare_counts": {
+        "unchanged": 18,
+        "advanced": 1,
+        "receded": 1
+      },
+      "active_counts": {
+        "unchanged": 309,
+        "baseline_only": 36,
+        "advanced": 34,
+        "receded": 7
+      },
+      "planned_revisions": {
+        "same": 80,
+        "incomparable_or_missing": 219,
+        "later": 31,
+        "earlier": 1
+      }
+    }
+  },
+  "physical_hazard_intervals_admitted": 0,
+  "forecast_origins_admitted": 0,
+  "realized_flow_verified": false
+}

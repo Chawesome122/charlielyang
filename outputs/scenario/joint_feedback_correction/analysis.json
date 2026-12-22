@@ -1,0 +1,28 @@
+{
+  "analytic_brackets": 40,
+  "strict_improvements_at_registered_start": 12,
+  "optimizer_non_successes": 20,
+  "passed": true,
+  "classification": "hypothetical_coupled_polynomial_feedback",
+  "rational_linear_equations": 30,
+  "exogenous_response_directions": 2,
+  "centered_state_anchor": [
+    "3/5",
+    "10/17",
+    "2512/6647",
+    "12832/33235"
+  ],
+  "certified_signed_boxes": 10,
+  "certified_actor_policy_bounds": 40,
+  "nested_clock_searches": 60,
+  "distinct_integrator_gain_checks": 20,
+  "sampled_state_profile_residual_checks": 160,
+  "infinite_horizon_regret_certificate_uses_ode": false,
+  "approximate_gain_search_uses_ode": true,
+  "global_over_the_unit_cube": false,
+  "exact_nonzero_feedback_mpe": false,
+  "empirical_calibration": false,
+  "coupled_hamiltonian_first_derivative_matches_exactly_for_approximate_value": true,
+  "asymptotic_uniform_regret_upper_order": 4,
+  "round_upper_decimal_digits": 10
+}

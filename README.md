@@ -6,6 +6,8 @@ This repository contains actual primary-source archives, extracted observations,
 
 The strategic reassessment links new conditional rare-earth frontiers, a two-issuer output replay, a semiconductor accounting bound, selected disclosure timing, and exact zero-response feedback with a signed local regret bound in the unchanged game. Read the [supervisor handoff](RESEARCH_HANDOFF.md), [revised acceptance framework](docs/revised_acceptance_framework.md), and [user actions](ACTION_REQUIRED.md).
 
+The latest continuation reconciles [monthly customs weights](docs/monthly_magnet_trade_review.md), estimates [Australian administrative transitions](docs/australian_progression_review.md), and traces [conditional replacement paths](docs/rare_earth_service_envelopes_review.md). [Quarterly lithography bounds](docs/semiconductor_longitudinal_review.md) and [relative leverage](docs/relative_leverage_review.md) show why calendar alignment matters. A [joint correction](docs/joint_feedback_correction_review.md) reduces local unilateral regret to fourth order under explicit state and parameter restrictions. [Draft](manuscript/main.pdf) · [Supporting cases](manuscript/supplementary_cases.tex)
+
 The December 6 continuation archives the supplied Australian project and USITC workbooks and analyzes the observed administrative and customs margins. It extends the reciprocal game through a global stage-policy stability theorem, fixed-opponent numerical best responses, local policy corrections and turning-point regimes. [Research handoff](RESEARCH_HANDOFF.md) · [Evidence crosswalk](docs/empirical_strategic_bridge.md)
 
 The October 22–23 continuation admits all eleven supplied document copies and executes

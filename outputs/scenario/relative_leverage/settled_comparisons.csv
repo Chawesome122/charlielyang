@@ -1,0 +1,5 @@
+case,US_plateau,China_plateau,US_decay_rate,China_decay_rate,US_initial_loss_slope,China_initial_loss_slope,ranking,positive_crossing_years,common_horizon_discount_tie_per_year
+advantage_reverses,0.65,0.45,0.36,0.16,0.126,0.08800000000000001,one_crossing,4.412894602,0.3031578947
+speed_and_plateau_agree,0.4,0.55,0.36,0.16,0.216,0.072,first_at_most_second,,
+fast_rate_small_total_erosion,0.8,0.45,0.36,0.16,0.07199999999999998,0.08800000000000001,first_at_least_second,,
+equal_speed,0.45,0.55,0.16,0.16,0.08800000000000001,0.072,first_at_most_second,,

@@ -1,6 +1,6 @@
 {
   "exit_code": 0,
-  "tag": "weaponized-empirical-strategic-dec06",
+  "tag": "weaponized-empirical-strategic-dec21",
   "target": "research",
   "existing_proxy_forwarded": {
     "http": true,
@@ -10,5 +10,5 @@
   "platform_public_ca_used": true,
   "tls_verification_disabled": false,
   "log": "outputs/diagnostics/docker_build.log",
-  "image_id": "sha256:2f4ad917b1085f7a56918419828c2425e4fb99d9b0a04a158aff8ffbe159694c"
+  "image_id": "sha256:72730cb4a00535fb0bcb7aab8d265a86e6f0fc9fb586d6e833a85d3b5520b69c"
 }

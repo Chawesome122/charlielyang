@@ -1,6 +1,6 @@
 {
   "freeze": "2026-10-11",
-  "tests": 626,
+  "tests": 663,
   "test_failures": 0,
   "rare_earth_versioned_observations": 87,
   "rare_earth_latest_observations": 53,
@@ -24,7 +24,7 @@
   "engineering_conditional_constraints": 4,
   "selected_legal_provisions": 41,
   "structured_legal_bounds": 24,
-  "original_quote_checks": 3349,
+  "original_quote_checks": 3386,
   "rejected_auxiliary_date_candidates": 18,
   "white_mesa_claims": 49,
   "white_mesa_stock_checks": 20,
@@ -40,8 +40,8 @@
   "smic_operating_source_clocks": 4,
   "smic_operating_identity_checks": 8,
   "smic_definition_wording_changes": 2,
-  "original_quote_tables": 50,
-  "original_quote_sources": 192,
+  "original_quote_tables": 52,
+  "original_quote_sources": 206,
   "documentary_coverage": {
     "public_clock_eligible": 39,
     "native_capacity_documented": 10,
@@ -161,6 +161,96 @@
     "representative_first_exit_identified": false
   },
   "new_primary_evidence": {
+    "semiconductor_longitudinal": {
+      "annual_context_claims": 3,
+      "causal_effect_identified": false,
+      "china_unit_counts_identified": false,
+      "comparative_rechecks": 17,
+      "cutoff": "2026-10-11",
+      "first": "2022Q1",
+      "last": "2026Q2",
+      "manual_chart_rows": 36,
+      "matching_season_net_label_directions": {
+        "decrease": 2,
+        "increase": 5,
+        "unresolved": 14
+      },
+      "matching_season_net_label_stress": {
+        "decrease": 1,
+        "increase": 4,
+        "unresolved": 16
+      },
+      "national_substitution_identified": false,
+      "net_label_directions": {
+        "decrease": 14,
+        "increase": 30,
+        "unresolved": 61
+      },
+      "original_at_vintage_bytes_certified": false,
+      "pairwise_changes": 153,
+      "passed": true,
+      "policy_effect_identified": false,
+      "positive_arfi_lower_bounds": 0,
+      "positive_combined_lower_bounds": 13,
+      "positive_euv_lower_bounds": 0,
+      "public_clock_tests": 72,
+      "quarters": 18,
+      "source_files": 56,
+      "statistical_confidence_intervals": false,
+      "usable_access_identified": false
+    },
+    "australian_endpoint_followup": {
+      "passed": true,
+      "source_count": 13,
+      "verified_claims": 34,
+      "cutoff": "2026-10-11",
+      "candidate_pairs": 5,
+      "strict_links_added": 2,
+      "runs": {
+        "strict": {
+          "rare_counts": {
+            "unchanged": 17,
+            "advanced": 1,
+            "receded": 1,
+            "baseline_only": 1
+          },
+          "active_counts": {
+            "unchanged": 308,
+            "baseline_only": 37,
+            "advanced": 34,
+            "receded": 7
+          },
+          "planned_revisions": {
+            "same": 80,
+            "incomparable_or_missing": 218,
+            "later": 31,
+            "earlier": 1
+          }
+        },
+        "lineage": {
+          "rare_counts": {
+            "unchanged": 18,
+            "advanced": 1,
+            "receded": 1
+          },
+          "active_counts": {
+            "unchanged": 309,
+            "baseline_only": 36,
+            "advanced": 34,
+            "receded": 7
+          },
+          "planned_revisions": {
+            "same": 80,
+            "incomparable_or_missing": 219,
+            "later": 31,
+            "earlier": 1
+          }
+        }
+      },
+      "physical_hazard_intervals_admitted": 0,
+      "forecast_origins_admitted": 0,
+      "realized_flow_verified": false
+    },
     "lynas_heavy_supply": {
       "passed": true,
       "production_sources": 4,
@@ -796,6 +886,192 @@
       "empirical_forecast_cells_filled": 0,
       "empirical_replacement_date_estimated": false
     },
+    "monthly_magnet_trade": {
+      "passed": true,
+      "native_granularity": "Monthly",
+      "source_sha256": "f012c75be098c93c56560de8d2106d55fb8424ff3c32187e07c19d7dc23e41f1",
+      "months": 31,
+      "quarters_complete": 10,
+      "quarters_partial": 1,
+      "country_month_rows": 724,
+      "countries": 47,
+      "native_amount_rows": 2172,
+      "nonzero_suppression_flags": 0,
+      "quantity_suppression_flags": 1448,
+      "national_printed_customs_grand_total_usd": 629984330,
+      "annual_or_ytd_exact_country_matches": 141,
+      "annual_or_ytd_country_comparisons": 141,
+      "annual_or_ytd_periods_compared": 3,
+      "national_period_totals_tied": 3,
+      "printed_monthly_national_totals": 0,
+      "zero_value_mass_and_count_rows": 4,
+      "safe_un_months": 25,
+      "exact_un_national_items_and_fob_months": 7,
+      "exact_un_national_items_and_fob_month_keys": [
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07"
+      ],
+      "exact_un_national_weight_months": 0,
+      "observed_monthly_yoy_pairs": 19,
+      "observed_quarterly_yoy_pairs": 6,
+      "china_exclusion_or_n_minus_1_recorded_origin_scenarios": 252,
+      "q2_2025_single_other_origin_sign_reversals": [
+        "Germany"
+      ],
+      "historical_usitc_monthly_mass_admitted_rows": 0,
+      "causal_timing_effect_identified": false,
+      "eligible_grade_demand_rows": 0,
+      "qualified_supply_routes_identified": false,
+      "empirical_service_cells_filled": 0
+    },
+    "semiconductor_longitudinal": {
+      "annual_context_claims": 3,
+      "causal_effect_identified": false,
+      "china_unit_counts_identified": false,
+      "comparative_rechecks": 17,
+      "cutoff": "2026-10-11",
+      "first": "2022Q1",
+      "last": "2026Q2",
+      "manual_chart_rows": 36,
+      "matching_season_net_label_directions": {
+        "decrease": 2,
+        "increase": 5,
+        "unresolved": 14
+      },
+      "matching_season_net_label_stress": {
+        "decrease": 1,
+        "increase": 4,
+        "unresolved": 16
+      },
+      "national_substitution_identified": false,
+      "net_label_directions": {
+        "decrease": 14,
+        "increase": 30,
+        "unresolved": 61
+      },
+      "original_at_vintage_bytes_certified": false,
+      "pairwise_changes": 153,
+      "passed": true,
+      "policy_effect_identified": false,
+      "positive_arfi_lower_bounds": 0,
+      "positive_combined_lower_bounds": 13,
+      "positive_euv_lower_bounds": 0,
+      "public_clock_tests": 72,
+      "quarters": 18,
+      "source_files": 56,
+      "statistical_confidence_intervals": false,
+      "usable_access_identified": false
+    },
+    "australian_endpoint_followup": {
+      "passed": true,
+      "source_count": 13,
+      "verified_claims": 34,
+      "cutoff": "2026-10-11",
+      "candidate_pairs": 5,
+      "strict_links_added": 2,
+      "runs": {
+        "strict": {
+          "rare_counts": {
+            "unchanged": 17,
+            "advanced": 1,
+            "receded": 1,
+            "baseline_only": 1
+          },
+          "active_counts": {
+            "unchanged": 308,
+            "baseline_only": 37,
+            "advanced": 34,
+            "receded": 7
+          },
+          "planned_revisions": {
+            "same": 80,
+            "incomparable_or_missing": 218,
+            "later": 31,
+            "earlier": 1
+          }
+        },
+        "lineage": {
+          "rare_counts": {
+            "unchanged": 18,
+            "advanced": 1,
+            "receded": 1
+          },
+          "active_counts": {
+            "unchanged": 309,
+            "baseline_only": 36,
+            "advanced": 34,
+            "receded": 7
+          },
+          "planned_revisions": {
+            "same": 80,
+            "incomparable_or_missing": 219,
+            "later": 31,
+            "earlier": 1
+          }
+        }
+      },
+      "physical_hazard_intervals_admitted": 0,
+      "forecast_origins_admitted": 0,
+      "realized_flow_verified": false
+    },
+    "rare_earth_service_envelopes": {
+      "passed": true,
+      "original_information_cutoff": "2026-10-11",
+      "source_quarters": 4,
+      "joint_cut_lp_checks": 6,
+      "goschen_conditional_thresholds": 12,
+      "goschen_grade_mix_lp_checks": 12,
+      "goschen_measured_delivery_admitted": false,
+      "retrospective_common_90pct_witnesses": 0,
+      "retrospective_scenarios": 216,
+      "conditional_forward_scenarios": 48,
+      "conditional_forward_90pct_witnesses": 11,
+      "forward_four_quarter_windows": 240,
+      "no_storage_independent_identities": 108,
+      "no_storage_max_disagreement": "5.55e-17",
+      "actual_monthly_weight_replay_allowed": false,
+      "actual_qualified_independent_imports_identified": false,
+      "measured_grade_demand_identified": false,
+      "empirical_service_cells_filled": 0,
+      "national_service_region_after": [
+        0.0,
+        1.0
+      ]
+    },
+    "australian_progression": {
+      "passed": true,
+      "freeze": "2026-10-11",
+      "administrative_baseline_rows": 386,
+      "actively_linked_rows": 347,
+      "unresolved_followup_rows": 39,
+      "observed_higher_status": 34,
+      "observed_receded_status": 7,
+      "observed_completed_status": 19,
+      "ongoing_below_completed_rows": 328,
+      "observed_both_target_years": 110,
+      "ongoing_baseline_exact_year_rows": 147,
+      "observed_postponed_targets": 30,
+      "observed_postponement_mean_years": 1.8,
+      "fitted_retrospective_specs": 20,
+      "original_empirical_forecast_cells_estimated": 0,
+      "marginal_completion_above_advance_n": 11,
+      "marginal_committed_max_disagreement": 0.151308199,
+      "evaluated_nested_profiles": 4,
+      "reviewed_link_refits": 3,
+      "reviewed_linked_rows": 349,
+      "reviewed_target_pairs": 112,
+      "reviewed_postponements": 31,
+      "risk_intervals_admitted": 0,
+      "forecast_origin_rows_admitted": 0,
+      "causal_effect_estimated": false,
+      "physical_commissioning_hazard_estimated": false,
+      "out_of_vintage_backtest_claimed": false
+    },
     "import_mass_allocation": {
       "passed": true,
       "positive_origins": 41,
@@ -856,6 +1132,45 @@
       "bifurcation_claimed": false,
       "strategic_equilibrium_claimed": false,
       "empirical_policy_or_probabilities_claimed": false
+    },
+    "joint_feedback_correction": {
+      "analytic_brackets": 40,
+      "strict_improvements_at_registered_start": 12,
+      "optimizer_non_successes": 20,
+      "passed": true,
+      "classification": "hypothetical_coupled_polynomial_feedback",
+      "rational_linear_equations": 30,
+      "exogenous_response_directions": 2,
+      "centered_state_anchor": [
+        "3/5",
+        "10/17",
+        "2512/6647",
+        "12832/33235"
+      ],
+      "certified_signed_boxes": 10,
+      "certified_actor_policy_bounds": 40,
+      "nested_clock_searches": 60,
+      "distinct_integrator_gain_checks": 20,
+      "sampled_state_profile_residual_checks": 160,
+      "infinite_horizon_regret_certificate_uses_ode": false,
+      "approximate_gain_search_uses_ode": true,
+      "global_over_the_unit_cube": false,
+      "exact_nonzero_feedback_mpe": false,
+      "empirical_calibration": false,
+      "coupled_hamiltonian_first_derivative_matches_exactly_for_approximate_value": true,
+      "asymptotic_uniform_regret_upper_order": 4,
+      "round_upper_decimal_digits": 10
+    },
+    "relative_leverage": {
+      "passed": true,
+      "matched_margin_checks": 48,
+      "observed_structural_mapping": false,
+      "settled_comparisons": 4,
+      "delay_comparisons": 6,
+      "feedback_interaction_rows": 18,
+      "observed_legal_timing_only": true,
+      "empirical_calibration": false,
+      "cross_country_welfare_order_claimed": false
     }
   }
 }

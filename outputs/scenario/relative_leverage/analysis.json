@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "matched_margin_checks": 48,
+  "observed_structural_mapping": false,
+  "settled_comparisons": 4,
+  "delay_comparisons": 6,
+  "feedback_interaction_rows": 18,
+  "observed_legal_timing_only": true,
+  "empirical_calibration": false,
+  "cross_country_welfare_order_claimed": false
+}

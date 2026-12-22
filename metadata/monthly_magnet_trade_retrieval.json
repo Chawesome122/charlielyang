@@ -1,0 +1,79 @@
+[
+  {
+    "source_url": "https://www.census.gov/foreign-trade/schedule.html",
+    "purpose": "official U.S. monthly trade release calendar",
+    "result": "proxy CONNECT 403",
+    "rechecked_utc": "2026-12-14T17:25:36Z",
+    "recheck_result": "proxy CONNECT 403"
+  },
+  {
+    "source_url": "https://www.census.gov/foreign-trade/statistics/corrections/index.html",
+    "purpose": "official U.S. historical revision notices",
+    "result": "proxy CONNECT 403",
+    "rechecked_utc": "2026-12-14T17:25:36Z",
+    "recheck_result": "proxy CONNECT 403"
+  },
+  {
+    "source_url": "https://dataweb.usitc.gov/",
+    "purpose": "USITC release/revision metadata beyond the export",
+    "result": "proxy CONNECT 403",
+    "rechecked_utc": "2026-12-14T17:25:36Z",
+    "recheck_result": "proxy CONNECT 403"
+  },
+  {
+    "source_url": "https://api.census.gov/data/timeseries/intltrade/imports/hs?get=GEN_QY1_MO%2CGEN_QY2_MO%2CGEN_VAL_MO%2CI_COMMODITY%2CCTY_CODE&time=2026-07&I_COMMODITY=8505110070",
+    "purpose": "independent national and country customs series crosscheck",
+    "result": "proxy CONNECT 403",
+    "rechecked_utc": "2026-12-14T17:25:36Z",
+    "recheck_result": "proxy CONNECT 403"
+  },
+  {
+    "source_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-july-2026",
+    "purpose": "joint BEA/Census monthly trade release timing",
+    "result": "proxy CONNECT 403",
+    "rechecked_utc": "2026-12-14T17:25:36Z",
+    "recheck_result": "proxy CONNECT 403"
+  },
+  {
+    "source_url": "https://www.census.gov/foreign-trade/Press-Release/current_press_release/index.html",
+    "purpose": "U.S. joint monthly release archive",
+    "checked_utc": "2026-12-14T17:25:36Z",
+    "result": "proxy CONNECT 403"
+  },
+  {
+    "source_url": "https://www.bea.gov/news/schedule",
+    "purpose": "U.S. joint monthly release archive",
+    "checked_utc": "2026-12-14T17:25:36Z",
+    "result": "proxy CONNECT 403"
+  },
+  {
+    "source_url": "https://www.census.gov/foreign-trade/Press-Release/2026pr/07/ft900.pdf",
+    "purpose": "U.S. joint monthly release archive",
+    "checked_utc": "2026-12-14T17:25:36Z",
+    "result": "proxy CONNECT 403"
+  },
+  {
+    "source_url": "https://fred.stlouisfed.org/release?rid=51",
+    "purpose": "alternative U.S. aggregate release clock",
+    "checked_utc": "2026-12-14T17:25:48Z",
+    "result": "proxy CONNECT 403"
+  },
+  {
+    "source_url": "https://alfred.stlouisfed.org/series?seid=BOPGSTB",
+    "purpose": "alternative U.S. aggregate release clock",
+    "checked_utc": "2026-12-14T17:25:48Z",
+    "result": "proxy CONNECT 403"
+  },
+  {
+    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=usitc%20dataweb%20revisions",
+    "purpose": "targeted Federal Register search for customs release/revision metadata",
+    "checked_utc": "2026-12-14T17:25:48Z",
+    "result": "HTTP 200, first-page screening did not yield vintage of monthly kilogram cells"
+  },
+  {
+    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Foreign%20Trade%22%20%22Census%20Bureau%22%20revisions",
+    "purpose": "targeted Federal Register search for customs release/revision metadata",
+    "checked_utc": "2026-12-14T17:25:48Z",
+    "result": "HTTP 200, first-page screening did not yield vintage of monthly kilogram cells"
+  }
+]

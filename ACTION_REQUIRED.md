@@ -1,18 +1,24 @@
 # User actions for the research project
 
-**No immediate action is required for analysis to continue.** The two Australian workbooks and the USITC export are archived and analyzed. The restricted evidence and independent reviews matter at the specified research or publication gates. All 11 documents from the earlier request list have already been admitted and analyzed. The information cutoff remains October 11, 2026. An export made later needs separately documented observation and publication dates before use at a historical origin. [Earlier requests](docs/INPUTS_NEEDED.md) · [Original acceptance audit](audit/blueprint_requirements.csv)
+**No immediate action is required for analysis to continue.** The two Australian workbooks and both USITC exports are archived and analyzed. The restricted evidence and independent reviews matter at the specified research or publication gates. All 11 documents from the earlier request list have already been admitted and analyzed. The information cutoff remains October 11, 2026. An export made later needs separately documented observation and publication dates before use at a historical origin. [Earlier requests](docs/INPUTS_NEEDED.md) · [Original acceptance audit](audit/blueprint_requirements.csv)
 
-## Supplied public files and the remaining detailed export
+## Fulfilled uploads
 
 ### AR-01 · Australian project workbooks
 
-Acquisition fulfilled. Both supplied XLSX originals were read and preserved unchanged. The repeat roster yields 17 linked endpoints among 20 baseline active rare-earth labels. Physical first exits and censoring remain unresolved under **14-07 and C04–C06**. The exact binary's historical public clock remains unverified. No repeat upload is needed. [Analysis](docs/australian_cohort_review.md) · [Source registry](metadata/australian_cohort_sources.json)
+Both original 2024 and 2025 workbooks are archived unchanged. The [identity review](docs/australian_endpoint_followup_review.md) raises rare-earth coverage to 19 of 20 active labels. Goschen changed phase scope. [Administrative estimates](docs/australian_progression_review.md) leave physical commissioning, first exits and censoring unresolved under **14-07 and C04–C06**. [Workbook registry](metadata/australian_cohort_sources.json)
 
 ### AR-02 · U.S. tariff-line imports in kilograms
 
-The supplied DataWeb query verifies U.S. **general imports** under **HTS 8505.11.00.70**, both quantity units and customs value. It aggregates annually, including January–July 2026 as a single cumulative period. An optional detailed export can resolve the time aggregation. Rerun the same query with **Timeframe Aggregation → Monthly** for January 2024 through July 2026. Keep all countries disaggregated, both native quantities, customs value and quantity suppression indicators. Export national totals separately if the interface supports it. Include any public release or revision identifiers and keep the query metadata. An official Census monthly archive with the matching fields and vintage metadata is an alternative.
+Both annual and monthly requests are fulfilled. The monthly DataWeb export supplies 724 origin-months from January 2024 through July 2026 and ties all 423 annual or cumulative measures for general imports under HTS 8505.11.00.70. The [release calendar](metadata/monthly_magnet_trade_release_calendar.csv) dates the aggregate bulletins. A historical weight backtest would require contemporaneous cell versions or an official change log. Rerunning the current query would not establish those versions. No repeat upload is requested. [Monthly review](docs/monthly_magnet_trade_review.md) · [Trade registry](metadata/monthly_magnet_trade_sources.json)
 
-The prior direct routes returned CONNECT 403. The supplied annual copy advances **14-04, 14-06 and C02–C03**. A monthly copy resolves the observed time frequency. Historical-clock certification and grade-specific demand need separate evidence. [DataWeb](https://dataweb.usitc.gov/) · [Query instructions](https://www.usitc.gov/faq/question/how_do_i_use_sitequery_data.htm) · [Trade review](docs/dataweb_magnet_trade_review.md)
+## Optional public file to test projection across reporting years
+
+### AR-08 · Australian 2023 roster
+
+The department lists the [2023 data workbook](https://www.industry.gov.au/sites/default/files/2023-12/resources-and-energy-major-projects-2023-data.xlsx) but this environment could not retrieve the binary. If accessible, open the [official report](https://www.industry.gov.au/publications/resources-and-energy-major-projects-2023), go to **Download the data** and save **Resources and energy major projects 2023 data** (1.98 MB) unchanged. Include any displayed publication and revision dates and the download date. Keep all worksheets, especially the consolidated roster, completion entries, definitions and notes. An official edition with all sheets exported as CSV and the corresponding definitions and edition metadata would also work. We need project and site identifiers, owner, state, commodity, project type, stage, capacity, units, expenditure and planned start.
+
+This would add a second interval for testing whether a model fit on 2023–24 transfers to 2024–25. We must first reconcile the 2023 stage and early-cost methodology, inclusion windows, completed annex and hydrogen exclusions. Earlier pre-change editions cannot automatically substitute. No physical completion hazard follows from three rosters. [Scope and access](docs/australian_endpoint_followup_review.md)
 
 ## Conditional institutional or industrial evidence
 

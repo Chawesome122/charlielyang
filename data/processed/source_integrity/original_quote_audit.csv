@@ -658,6 +658,43 @@ data/processed/supplied_evidence/smic_quarterly_versions.csv,52,UP-SC-SMIC-Q2202
 data/processed/supplied_evidence/smic_quarterly_versions.csv,53,UP-SC-SMIC-Q22026-EARNINGS,3063946fe4c171a40db0deb4f80cae0e9215dc1ec9142292c7062fb740b3d9dc,5.0,normalized verbatim quote in hash-verified supplied copy,True
 data/processed/supplied_evidence/smic_quarterly_versions.csv,54,UP-SC-SMIC-Q22026-EARNINGS,3063946fe4c171a40db0deb4f80cae0e9215dc1ec9142292c7062fb740b3d9dc,5.0,normalized verbatim quote in hash-verified supplied copy,True
 data/processed/supplied_evidence/smic_quarterly_versions.csv,55,UP-SC-SMIC-Q22026-EARNINGS,3063946fe4c171a40db0deb4f80cae0e9215dc1ec9142292c7062fb740b3d9dc,5.0,normalized verbatim quote in hash-verified supplied copy,True
+data/processed/semiconductor_longitudinal/annual_context.csv,0,ASML-FY25-report,03028b86994ff3b86cbed123764ff8b0a16cbccba4100419a3e6b7b7c3fd890f,,normalized verbatim quote in hash-verified original,True
+data/processed/semiconductor_longitudinal/annual_context.csv,1,ASML-FY25-report,03028b86994ff3b86cbed123764ff8b0a16cbccba4100419a3e6b7b7c3fd890f,,normalized verbatim quote in hash-verified original,True
+data/processed/semiconductor_longitudinal/annual_context.csv,2,ASML-FY25-report,03028b86994ff3b86cbed123764ff8b0a16cbccba4100419a3e6b7b7c3fd890f,,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,0,AUE-ILUKA-FID,a6e2fa97c20c518447818f6a9cd838aaf483c3957bf36525eca0ad837e77bfb7,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,1,AUE-ILUKA-FID,a6e2fa97c20c518447818f6a9cd838aaf483c3957bf36525eca0ad837e77bfb7,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,2,AUE-ILUKA-FID,a6e2fa97c20c518447818f6a9cd838aaf483c3957bf36525eca0ad837e77bfb7,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,3,AUE-ILUKA-FID,a6e2fa97c20c518447818f6a9cd838aaf483c3957bf36525eca0ad837e77bfb7,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,4,AUE-ILUKA-Q3-25,4527f65b3ee3562b58f1034ddf097cdeb87b8bdd26502ee34b7e96030f07b1f4,4.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,5,AUE-ILUKA-VHM26,b40e90345756f9a687a9a4953ce3bb2a77665c31e9609ed0a8f63359ed5ff8e1,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,6,AUE-HAST-AR24,78e42c42c144ef61a8fb389c8bb05ccffe12c34b6d54dc1a95c8c9ef2219fbc2,,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,7,AUE-HAST-AR25,2490b5b37b57be8e8a6de61cceb067139fef708645128add9fd5cf8ed44608ca,,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,8,AUE-HAST-AR25,2490b5b37b57be8e8a6de61cceb067139fef708645128add9fd5cf8ed44608ca,,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,9,AUE-HAST-AR25,2490b5b37b57be8e8a6de61cceb067139fef708645128add9fd5cf8ed44608ca,,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,10,AUE-HAST-AR26,24b6636daae753c6f7be0a3f290a97fe33059730e9cd7bdad011536503044c0b,,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,11,AUE-HAST-AR26,24b6636daae753c6f7be0a3f290a97fe33059730e9cd7bdad011536503044c0b,,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,12,AUE-HAST-AR26,24b6636daae753c6f7be0a3f290a97fe33059730e9cd7bdad011536503044c0b,,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,13,AUE-HAST-AR26,24b6636daae753c6f7be0a3f290a97fe33059730e9cd7bdad011536503044c0b,,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,14,AUE-VHM-JUN24,0a5ab9c593f39db56444b7ace15226193038442f7bf140dd2a402cffd5d66adb,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,15,AUE-VHM-PATH,9f506e7cac48c411d7c332ffce1cc3864dc56e953e9a7056e0857f2b6fb2fd35,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,16,AUE-VHM-WORK,d181c33ce9b4155c3a55c83a0fe50c44c59a8d734ef673b9d3d787e8c2d60c37,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,17,AUE-VHM-SCALE26,ae260cf5da654b0ee00ac1cf5b2637f7c4360a6e5bc73fedd8c23ad84bd27151,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,18,AUE-VHM-ILU26,3cd2e2eb8f681926b8e8169c1ee350e6c1a612ddb329bebd7bdfb84d33a96b13,3.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,19,AUE-VHM-PLAN26,ace42e64d328aed8e5db0f08aa6e9f62649a216a891ccc3502a890ae974bb3f4,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,20,AUE-VHM-ELEMENTS26,24b51d42286d81acd98a277c021973021345d823589b4faedecb5c05a4b7e6bb,5.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,21,AUE-VHM-ELEMENTS26,24b51d42286d81acd98a277c021973021345d823589b4faedecb5c05a4b7e6bb,5.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,22,AUE-VHM-ELEMENTS26,24b51d42286d81acd98a277c021973021345d823589b4faedecb5c05a4b7e6bb,5.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,23,AUE-VHM-ELEMENTS26,24b51d42286d81acd98a277c021973021345d823589b4faedecb5c05a4b7e6bb,5.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,24,AUE-VHM-ELEMENTS26,24b51d42286d81acd98a277c021973021345d823589b4faedecb5c05a4b7e6bb,4.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,25,AUE-VHM-ILU26,3cd2e2eb8f681926b8e8169c1ee350e6c1a612ddb329bebd7bdfb84d33a96b13,4.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,26,AUE-VHM-ILU26,3cd2e2eb8f681926b8e8169c1ee350e6c1a612ddb329bebd7bdfb84d33a96b13,4.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,27,AUE-VHM-ILU26,3cd2e2eb8f681926b8e8169c1ee350e6c1a612ddb329bebd7bdfb84d33a96b13,4.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,28,AUE-VHM-ILU26,3cd2e2eb8f681926b8e8169c1ee350e6c1a612ddb329bebd7bdfb84d33a96b13,4.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,29,AUE-ILUKA-VHM26,b40e90345756f9a687a9a4953ce3bb2a77665c31e9609ed0a8f63359ed5ff8e1,3.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,30,AUE-ILUKA-VHM26,b40e90345756f9a687a9a4953ce3bb2a77665c31e9609ed0a8f63359ed5ff8e1,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,31,AUE-ILUKA-VHM26,b40e90345756f9a687a9a4953ce3bb2a77665c31e9609ed0a8f63359ed5ff8e1,1.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,32,AUE-ILUKA-VHM26,b40e90345756f9a687a9a4953ce3bb2a77665c31e9609ed0a8f63359ed5ff8e1,3.0,normalized verbatim quote in hash-verified original,True
+data/processed/australian_endpoint_followup/claims.csv,33,AUE-ILUKA-VHM26,b40e90345756f9a687a9a4953ce3bb2a77665c31e9609ed0a8f63359ed5ff8e1,3.0,normalized verbatim quote in hash-verified original,True
 data/processed/lynas_heavy_supply/jare_contract_terms.csv,0,LYNAS-JARE-2026-03-10,de9d44f3bcead530fc4d57734e51256d09c3c3118a1d5bd2e2e0cb4bcd415059,1.0,normalized verbatim quote in hash-verified original,True
 data/processed/lynas_heavy_supply/jare_contract_terms.csv,1,LYNAS-JARE-2026-03-10,de9d44f3bcead530fc4d57734e51256d09c3c3118a1d5bd2e2e0cb4bcd415059,1.0,normalized verbatim quote in hash-verified original,True
 data/processed/lynas_heavy_supply/jare_contract_terms.csv,2,LYNAS-JARE-2026-03-10,de9d44f3bcead530fc4d57734e51256d09c3c3118a1d5bd2e2e0cb4bcd415059,1.0,normalized verbatim quote in hash-verified original,True

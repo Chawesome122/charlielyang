@@ -1,5 +1,7 @@
 # Conditional mass bounds from matched customs records
 
+The [monthly workbook](monthly_magnet_trade_review.md) supersedes these allocation intervals for retrospective calendar weights. They remain the information baseline for measuring the [improvement in conditional service bounds](rare_earth_service_envelopes_review.md).
+
 The later DataWeb workbook reports 3,683,874 kg of U.S. general imports under HTS 8505.11.00.70 over January–July 2026. All 41 positive-mass countries match exactly across that interval on separate measures of UN pieces and FOB value. The matching months have archived publication clocks by October 11. The DataWeb workbook itself has a December 6 UTC creation clock. Its weights are retrospective and enter no forecasts at earlier information origins.
 
 Let \(K_p\) be a partner's seven-month kilograms and \(S_p\) the months in which it records positive UN pieces or FOB value. The conditional support assumption for matching partners is that their kilograms can be allocated arbitrarily across \(S_p\). All months remain possible for an unmatched partner. The model uses no pieces-to-weight or value-to-weight conversion. A matched positive reporting month can have zero allocated kilograms in this relaxed set. For any window \(T\), the sharp total minimum and maximum are

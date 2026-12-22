@@ -188,6 +188,34 @@ def main():
             audit.loc[idx, "evidence_paths"] = ";".join(dict.fromkeys(previous_paths + paths))
     reassessment = summary["strategic_reassessment"]
     new_results = [
+        (["14-04", "14-06", "14-21", "C02", "C03", "C34"],
+         "docs/monthly_magnet_trade_review.md", "data/processed/monthly_magnet_trade",
+         "The subsequent monthly export supplies 31 months and ten complete quarters. All 141 origin-period "
+         "triples tie. Zero historical weight versions enter forecasts. The Q2 2025 China share rise reverses excluding Germany."),
+        (["14-07", "14-08", "14-21", "C04", "C05", "C06"],
+         "docs/australian_endpoint_followup_review.md", "data/processed/australian_endpoint_followup",
+         "Two additional same-phase matches raise rare-earth coverage to 19 of 20 and tighten administrative "
+         "advancement to 5–10 percent and completion to 0–5 percent. Goschen remains unresolved by phase."),
+        (["14-07", "14-08", "14-21", "C04", "C05", "C06"],
+         "docs/australian_progression_review.md", "outputs/empirical/australian_progression",
+         "Fixed 386 active baseline, coherent nested administrative transition fit, sponsor-held-out comparisons "
+         "and planned-date regressions. The models have no verified physical risk interval or historical forecast origin."),
+        (["14-04", "14-05", "14-06", "14-07", "C01", "C02", "C03", "C07", "C09", "C34"],
+         "docs/rare_earth_service_envelopes_review.md", "outputs/conditional/rare_earths/service_envelopes",
+         "Quarterly arrivals tighten a joint two-quarter physical ceiling from 67.33 to 51.34 percent under full "
+         "assumed eligibility. Conditional Goschen light and heavy cuts and 48 forward paths leave 0/12 empirical cells."),
+        (["14-01", "14-10", "14-21", "C14", "C15", "C16", "C18", "C19"],
+         "docs/semiconductor_longitudinal_review.md", "data/processed/semiconductor_longitudinal",
+         "Eighteen issuer quarters and 17 comparative checks. ASML China ship-to net system sales of ArFi plus EUV "
+         "fell by at least EUR 392.4925m from 2024Q2 to 2026Q2 under nearest-display assumptions. Usable installed tools unknown."),
+        (["14-16", "14-17", "14-O4", "T13", "C29", "C32", "C33", "C34"],
+         "docs/joint_feedback_correction_review.md", "outputs/scenario/joint_feedback_correction",
+         "Coupled first-order feedback gives locally fourth-order unilateral regret with invariant-box rational "
+         "certificates, lower bounds and signed counterexamples. Exact general nonzero feedback remains open."),
+        (["14-01", "14-12", "14-16", "14-O4", "C20", "C31", "C32", "C33", "C34"],
+         "docs/relative_leverage_review.md", "outputs/scenario/relative_leverage",
+         "Settled normalized leverage ranking criterion and legal delay sensitivity. Eight same-season measured "
+         "margin comparisons include date alignment sensitivity. No common welfare scale or empirical beta inferred."),
         (["14-07", "14-08", "14-21", "C04", "C05", "C06"],
          "docs/australian_cohort_review.md", "data/processed/australian_cohort",
          "Two original Australian workbooks with 348 linked reporting endpoints. Seventeen of 20 active baseline "
@@ -196,8 +224,8 @@ def main():
         (["14-04", "14-06", "14-21", "C02", "C03", "C34"],
          "docs/dataweb_magnet_trade_review.md", "data/processed/dataweb_magnet_trade",
          "The supplied annual-aggregation query identifies 6.478m and 6.141m kg in full years 2024 and 2025 "
-         "and 3.684m kg in January–July 2026. Exact overlap is for UN pieces and FOB only. No measured monthly "
-         "or quarterly weights or pre-freeze mass vintage was established."),
+         "and 3.684m kg in January–July 2026. Exact overlap is for UN pieces and FOB only. The annual export alone leaves "
+         "monthly weights unresolved. The later monthly release is separately audited."),
         (["14-04", "14-05", "14-06", "C01", "C02", "C03", "C07", "C09", "C34"],
          "docs/portfolio_hierarchy_review.md", "outputs/conditional/rare_earths/portfolio_hierarchy",
          "Conditional process, separately conserved elements, route and qualification layers produce distinct "
@@ -251,9 +279,11 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 
 ## Implemented and executed
 
-- Two Australian workbooks supply **348** comparable exact reporting links. In **20** active baseline rare-earth labels, 17 link and the three remaining outcomes bound administrative advancement at 5–20% and completed status at 0–15%. Verified physical risk spells and historical exact-binary eligibility remain zero. See [the cohort review](docs/australian_cohort_review.md).
-- The USITC extract measures **3,683,874 kg** of general imports in January–July 2026. Forty-one positive origins match the corresponding monthly UN pieces and FOB totals. The workbook supplies annual aggregation and leaves monthly mass and exact pre-freeze mass vintages open. [Trade](docs/dataweb_magnet_trade_review.md) · [Conditional overlap bounds](docs/import_mass_allocation_review.md)
-- The original dynamic law now has a sufficient global exponential stability condition for the instantaneous stage profile at signed adaptation. Independent nested feasible deviations, first-order correction, fixed-policy reversal regimes, conditional replacement paths and the new semiconductor target evidence are recorded with scope. [Strategic stability](docs/stage_feedback_stability_review.md) · [Empirical integration](docs/empirical_strategic_bridge.md)
+- The [monthly customs export](docs/monthly_magnet_trade_review.md) supplies **31 months**, 724 origin-months and ten complete quarters. All 141 origin-period triples reconcile. The annual export alone could not recover monthly mass. No original weight vintage is certified. The 2025Q2 China share rise reverses if Germany is excluded.
+- [Two reviewed links](docs/australian_endpoint_followup_review.md) yield 19 of 20 rare-earth follow-ups and bound advancement at 5–10% and administrative completion at 0–5%. [Nested estimates](docs/australian_progression_review.md) and schedule revisions retain the fixed 386 baseline. No physical risk interval is identified.
+- [Conditional physical paths](docs/rare_earth_service_envelopes_review.md) tighten the two-quarter common ceiling from 67.33% to 51.34% with strong eligibility assumptions. The Goschen contract permits an input threshold comparison. Measured qualified delivery and the 12 original empirical service forecasts remain open.
+- [ASML issuer margins](docs/semiconductor_longitudinal_review.md) span 18 quarters. The minimum 2024Q2 to 2026Q2 combined ship-to sales decline is EUR 392.4925m under the stated rounding model. This leaves usable equipment and domestic capability unmeasured.
+- [Joint policy correction](docs/joint_feedback_correction_review.md) gives fourth-order local regret on checked invariant domains and a strict counterexample to uniform improvement. [Reciprocal leverage](docs/relative_leverage_review.md) connects exposure timing, an analytical crossing rule and the sensitivity of relative observed margins to date alignment. [Measurement bridge](docs/empirical_strategic_bridge.md)
 
 - The strategic reassessment proves and checks an exact stable pure feedback MPE at zero induced adaptation. It bounds any unilateral improvement in discounted payoff from the same stage-feedback policy quadratically in small signed targeted adaptation, then executes signed strategic and gross-leverage reversal comparisons. Exact equilibrium existence at nonzero adaptation remains open. See `docs/leverage_reversals_review.md`.
 - Four aligned reported quarters support a conditional material envelope with whole-owner outages. Dysprosium binds at low high-grade shares in the optimistic named portfolio. Bloc China-free and N-1 service remain unidentified over [0,1]. See `docs/portfolio_material_bounds.md`.
@@ -381,10 +411,10 @@ No action is required simply to prompt another continuation. All eleven requeste
 
 ## Exact next milestone
 
-1. Compare optimal unilateral gains with the quadratic feedback-regret certificate and test whether a first-order policy correction extends useful bounds to larger signed responses. See `docs/leverage_reversals_review.md` and the ranked priorities in `RESEARCH_HANDOFF.md`. For the physical gate, read `docs/mountain_pass_flows_review.md`, `docs/white_mesa_bridge_review.md`, `docs/magnet_demand_review.md`, `docs/permit_surveillance_review.md` and `docs/vital_project_history_review.md`. Match concentrate and White Mesa stock to measured separation charges and grades, close qualified routes, and obtain quarterly finished-magnet demand by grade and bloc. Reconcile U.S. tariff-line items with the original customs kilograms using a verified district and vintage crosswalk. Resolve EM&T/KMP lot identity, Upton plant acceptance and Donald FID and shipments. Recover pre-freeze NRCan or comparable annual portfolio vintages, link site-level inspections and exit records with known clocks, then determine physical-stage entries, outcomes and last confirmed exposure for an inclusive cohort. Annual-report release clocks and historical byte certification remain separate gaps.
-2.Obtain engineering review and qualified semiconductor z/f observations; finish primary legal consolidation.
-3.Establish opacity obligations and blinded independent coding before estimating project associations.
-4.Fit empirical transitions/state laws only when these gates pass; continue negative-beta solver work with truthful failure labels.
+1. Challenge the coupled feedback correction on boxes near clipping and test a higher-order joint policy against the rational bounds. Separate exact existence from approximate payoff criteria.
+2. Match one grade-specific lot, origin ledger, operating yield and buyer acceptance with demand. Preserve zero empirical service cells until the forecast scope is identified. Seek archived weight vintages only for genuine historical evaluation.
+3. Extend administrative comparisons into a second post-redesign interval where a compatible 2023 roster is available. Seek physical surveillance with independently dated adverse outcomes. No physical commissioning probability follows from a roster alone.
+4. Reconcile product-level equipment clearance, installation and operating evidence with ASML sales bounds. Obtain independent engineering review and blinded disclosure coding before national or causal claims.
 5.Run`uv sync --frozen` then`uv run python scripts/replicate.py`; inspect each diagnostic and the manuscript claim manifest. Use`--full` when changing game primitives/solvers or independently recomputing the numerical release.
 
 Use the existing isolated checkout, not a new worktree. Every unfinished input stays missing rather than being replaced with a synthetic coefficient.

@@ -23,33 +23,33 @@
     "manuscript_builds_converged": true,
     "source_and_document_whitespace": true
   },
-  "execution_timestamp": "2026-12-12T16:04:18.372435+00:00",
+  "execution_timestamp": "2026-12-22T01:32:55.651353+00:00",
   "freeze": "2026-10-11",
   "tests": {
-    "tests": 626,
+    "tests": 663,
     "failures": 0,
     "errors": 0,
     "skipped": 0
   },
-  "provenance_checks": 15637,
-  "compared_artifacts": 352,
-  "code_and_configuration_files_compared": 317,
+  "provenance_checks": 15850,
+  "compared_artifacts": 420,
+  "code_and_configuration_files_compared": 336,
   "test_files_included": true,
   "code_mismatches": [],
   "artifact_mismatches": [],
   "core_mismatches": [],
-  "manuscript_pages": 78,
-  "container_manuscript_pages": 78,
+  "manuscript_pages": 83,
+  "container_manuscript_pages": 83,
   "manuscript_extracted_text_identical": true,
   "host_container_manuscript_bytes_identical": false,
   "manuscript_pdf_byte_identity_required": false,
-  "container_seconds": 578.5888997169968,
+  "container_seconds": 673.796237093,
   "independent_machine": false,
   "large_hjb_recomputed": false,
   "original_at_vintage_source_bytes_independently_certified": false,
   "publication_ready": false,
   "remaining_requirements": "audit/remaining_requirements.md",
-  "original_quote_checks": 3349,
+  "original_quote_checks": 3386,
   "mp_native_cell_versions": 174,
   "mp_definition_claims": 19,
   "mp_baseline_origin_metric_pairs": 9,
@@ -128,6 +128,96 @@
     "representative_first_exit_identified": false
   },
   "new_primary_evidence": {
+    "semiconductor_longitudinal": {
+      "annual_context_claims": 3,
+      "causal_effect_identified": false,
+      "china_unit_counts_identified": false,
+      "comparative_rechecks": 17,
+      "cutoff": "2026-10-11",
+      "first": "2022Q1",
+      "last": "2026Q2",
+      "manual_chart_rows": 36,
+      "matching_season_net_label_directions": {
+        "decrease": 2,
+        "increase": 5,
+        "unresolved": 14
+      },
+      "matching_season_net_label_stress": {
+        "decrease": 1,
+        "increase": 4,
+        "unresolved": 16
+      },
+      "national_substitution_identified": false,
+      "net_label_directions": {
+        "decrease": 14,
+        "increase": 30,
+        "unresolved": 61
+      },
+      "original_at_vintage_bytes_certified": false,
+      "pairwise_changes": 153,
+      "passed": true,
+      "policy_effect_identified": false,
+      "positive_arfi_lower_bounds": 0,
+      "positive_combined_lower_bounds": 13,
+      "positive_euv_lower_bounds": 0,
+      "public_clock_tests": 72,
+      "quarters": 18,
+      "source_files": 56,
+      "statistical_confidence_intervals": false,
+      "usable_access_identified": false
+    },
+    "australian_endpoint_followup": {
+      "passed": true,
+      "source_count": 13,
+      "verified_claims": 34,
+      "cutoff": "2026-10-11",
+      "candidate_pairs": 5,
+      "strict_links_added": 2,
+      "runs": {
+        "strict": {
+          "rare_counts": {
+            "unchanged": 17,
+            "advanced": 1,
+            "receded": 1,
+            "baseline_only": 1
+          },
+          "active_counts": {
+            "unchanged": 308,
+            "baseline_only": 37,
+            "advanced": 34,
+            "receded": 7
+          },
+          "planned_revisions": {
+            "same": 80,
+            "incomparable_or_missing": 218,
+            "later": 31,
+            "earlier": 1
+          }
+        },
+        "lineage": {
+          "rare_counts": {
+            "unchanged": 18,
+            "advanced": 1,
+            "receded": 1
+          },
+          "active_counts": {
+            "unchanged": 309,
+            "baseline_only": 36,
+            "advanced": 34,
+            "receded": 7
+          },
+          "planned_revisions": {
+            "same": 80,
+            "incomparable_or_missing": 219,
+            "later": 31,
+            "earlier": 1
+          }
+        }
+      },
+      "physical_hazard_intervals_admitted": 0,
+      "forecast_origins_admitted": 0,
+      "realized_flow_verified": false
+    },
     "lynas_heavy_supply": {
       "passed": true,
       "production_sources": 4,
@@ -528,19 +618,26 @@
   ],
   "empirical_strategic_continuation_modules": [
     "australian_cohort",
+    "australian_endpoint_followup",
+    "australian_progression",
     "dataweb_magnet_trade",
     "feedback_best_response",
     "import_mass_allocation",
+    "joint_feedback_correction",
+    "monthly_magnet_trade",
     "portfolio_hierarchy",
+    "rare_earth_service_envelopes",
+    "relative_leverage",
+    "semiconductor_longitudinal",
     "semiconductor_target_bounds",
     "stage_feedback_stability",
     "strategic_regimes"
   ],
   "claim_manifest_comparison": {
     "passed": true,
-    "claims": 96,
-    "distinct_evidence_files": 96,
-    "per_environment_exact_SHA256_checks": 192,
+    "claims": 114,
+    "distinct_evidence_files": 114,
+    "per_environment_exact_SHA256_checks": 228,
     "raw_claim_manifests_identical": false,
     "scientific_claims_exactly_identical": true,
     "numerical_acceptance_tolerances_changed": false,
@@ -554,17 +651,17 @@
           "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
           "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
         ],
-        "before_sha256": "aac5fe4d9a849e2706609057833bc3c53bd11f6e58188cecf8dbcac5981fc45f",
-        "after_sha256": "632f1b0fa91f29a0bb94a831620453fb62c29d29e72c3dcec6cd7a61ef41a640",
+        "before_sha256": "2fb68eabb11da562b7e773360e1ff89b2adcc8ec94624e291356051c781183f4",
+        "after_sha256": "bbbbb3bafca9495a5dacdfd58956e4e4b0e03c23f98d4ed15661fca08900b2b0",
         "scientific_fields_exactly_identical": true
       }
     ]
   },
   "host_container_claim_comparison": {
     "passed": true,
-    "claims": 96,
-    "distinct_evidence_files": 96,
-    "per_environment_exact_SHA256_checks": 192,
+    "claims": 114,
+    "distinct_evidence_files": 114,
+    "per_environment_exact_SHA256_checks": 228,
     "raw_claim_manifests_identical": false,
     "scientific_claims_exactly_identical": true,
     "numerical_acceptance_tolerances_changed": false,
@@ -578,8 +675,8 @@
           "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
           "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
         ],
-        "before_sha256": "3eb598fbb861fda27e658896c58db019658927048bdba0e176d30b1f2e8782ec",
-        "after_sha256": "632f1b0fa91f29a0bb94a831620453fb62c29d29e72c3dcec6cd7a61ef41a640",
+        "before_sha256": "d6ffb4724dc05a2f5a5c6c8fe9f837e242647d364e1b9111a77a34fa0d932b3c",
+        "after_sha256": "bbbbb3bafca9495a5dacdfd58956e4e4b0e03c23f98d4ed15661fca08900b2b0",
         "scientific_fields_exactly_identical": true
       }
     ]

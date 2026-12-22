@@ -1,0 +1,4 @@
+period,start,end,months,items,mass_kg,customs_value_usd,china_mass_kg,items_difference,mass_kg_difference,customs_value_usd_difference,china_mass_kg_difference,exact_match,independent_national_monthly_series
+2024,2024-01-01,2024-12-31,12,337027431,6477871,246670623,5760525,0,0,0,0,True,False
+2025,2025-01-01,2025-12-31,12,344524009,6141276,225107602,5547500,0,0,0,0,True,False
+January_to_july_year_2026,2026-01-01,2026-07-31,7,218976068,3683874,158206105,3019826,0,0,0,0,True,False

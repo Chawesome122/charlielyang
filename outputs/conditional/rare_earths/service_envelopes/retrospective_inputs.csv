@@ -1,0 +1,5 @@
+quarter,mp_reported_oxide_t,lynas_reported_oxide_t,combined_lynas_heavy_t,named_portfolio_latest_public_by,excluding_recorded_china_t,excluding_recorded_china_and_japan_t,direct_trade_xlsx_sha256,direct_trade_historical_origin_eligible
+2025Q3,721,2003,9,2025-11-06,171.452,72.21,f012c75be098c93c56560de8d2106d55fb8424ff3c32187e07c19d7dc23e41f1,False
+2025Q4,718,1404,26,2026-02-26,193.355,80.075,f012c75be098c93c56560de8d2106d55fb8424ff3c32187e07c19d7dc23e41f1,False
+2026Q1,917,1996,8,2026-05-07,270.336,121.678,f012c75be098c93c56560de8d2106d55fb8424ff3c32187e07c19d7dc23e41f1,False
+2026Q2,840,1857,19,2026-08-06,307.935,143.393,f012c75be098c93c56560de8d2106d55fb8424ff3c32187e07c19d7dc23e41f1,False

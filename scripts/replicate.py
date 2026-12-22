@@ -85,6 +85,13 @@ def main():
         ["scripts/run_stage_feedback_stability.py"],
         ["scripts/run_strategic_regimes.py"],
         ["scripts/run_feedback_best_response.py"],
+        ["scripts/build_monthly_magnet_trade.py"],
+        ["scripts/build_australian_endpoint_followup.py"],
+        ["scripts/analyze_australian_progression.py"],
+        ["scripts/run_rare_earth_service_envelopes.py"],
+        ["scripts/build_semiconductor_longitudinal.py"],
+        ["scripts/run_joint_feedback_correction.py"],
+        ["scripts/run_relative_leverage.py"],
     ]
     if args.full:
         commands += [

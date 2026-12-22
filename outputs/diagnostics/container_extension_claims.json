@@ -165,7 +165,7 @@
     "claim": "Legacy quotes and quarterly cells rechecked against immutable hash-verified original byte snapshots with PDF page enforcement",
     "classification": "original_source_integrity_audit",
     "evidence": "data/processed/source_integrity/original_quote_audit.csv",
-    "sha256": "aefc6f66b7b6c3aa8a5010021bdbcde056f116c013265f343a63948b0fd7f3a4"
+    "sha256": "dcc04d2ccd606749e12e11f997188c0a99bc281e436384ed3c2883915250ae93"
   },
   {
     "claim": "White Mesa source versions distinguish bulk feed, contained TREO, separated forms and in-process stocks; the 2024 run's oxalate/oxide descriptions require adjudication",
@@ -255,7 +255,7 @@
     "claim": "Finite-grid candidates do not certify a continuum MPE; negative beta fine grids failed",
     "classification": "numerical_scenario",
     "evidence": "outputs/scenario/game/independent_saved_candidate_audit.json",
-    "sha256": "632f1b0fa91f29a0bb94a831620453fb62c29d29e72c3dcec6cd7a61ef41a640"
+    "sha256": "bbbbb3bafca9495a5dacdfd58956e4e4b0e03c23f98d4ed15661fca08900b2b0"
   },
   {
     "claim": "White Mesa reported by July 29 that Phase 1 heavy-circuit construction was underway. August prose and table retain different Tb and Dy design figures, and the prior July combined NdPr differs from the August table.",
@@ -504,6 +504,114 @@
     "sha256": "4fa11202e2a1d92a905e1b38582bf3820d7da5b25d7260e9e0b3867d27c5e5a9"
   },
   {
+    "claim": "Unknown daily allocation at the issuer quarter boundary can undo an ordering of measured retention ratios.",
+    "classification": "conditional_aggregation_sensitivity",
+    "evidence": "outputs/scenario/relative_leverage/matched_margin_retention.csv",
+    "sha256": "4bcf7ab890a66472d8c5e097391e7bcdba9324544ae0b517f00859dabb3b39ea"
+  },
+  {
+    "claim": "Policy-specific value corrections bound regret at the registered start and over invariant boxes.",
+    "classification": "theoretical_unilateral_gain_brackets",
+    "evidence": "outputs/scenario/joint_feedback_correction/regret_brackets.csv",
+    "sha256": "0eecbc1eb75314428b11f64cc7d64a061e614b89e6ac270c59e429e850543579"
+  },
+  {
+    "claim": "A projected concentrate mix can bind at light inputs even with sufficient heavy-element conversion.",
+    "classification": "conditional_supply_gate",
+    "evidence": "outputs/conditional/rare_earths/service_envelopes/goschen_thresholds.csv",
+    "sha256": "c2743a457b9961942e560164649955946f5a43392a7430f4f3ecc3b06bb30b4b"
+  },
+  {
+    "claim": "Monthly origin totals for pieces, kilograms and customs value agree with all three periods of the earlier DataWeb extract.",
+    "classification": "retrospective_trade_reconciliation",
+    "evidence": "data/processed/monthly_magnet_trade/annual_reconciliation.csv",
+    "sha256": "ce20721476048aaaf04ae249afaf4bfd4ceb9af1fd2262a6d6b952bc0b34cc95"
+  },
+  {
+    "claim": "Second-quarter recorded mass concentration rose in 2025 and fell in 2026.",
+    "classification": "retrospective_trade_exposure",
+    "evidence": "data/processed/monthly_magnet_trade/quarterly_rollups.csv",
+    "sha256": "704cf75c9b4adc9cfa7787809d85d3ccf3b97d7ba9da262fe1fad7b2570c7840"
+  },
+  {
+    "claim": "The May through July 2025 same-month decline admits competing explanations.",
+    "classification": "noncausal_policy_window",
+    "evidence": "data/processed/monthly_magnet_trade/policy_windows.csv",
+    "sha256": "3cd61ade1f70fa3f63d62206ae23365efbc07e10f4830d269447c44f7c71e476"
+  },
+  {
+    "claim": "Two adjudicated phase links tighten rare-earth administrative advancement to 5\u201310 percent.",
+    "classification": "retrospective_endpoint_bounds",
+    "evidence": "data/processed/australian_endpoint_followup/endpoint_bounds.csv",
+    "sha256": "41416c8d882ddd43c87d172eefa9d1df13bd069d24e66b656a2c6a68c02e267a"
+  },
+  {
+    "claim": "Committed labels exceed announced labels in administrative completion even under worst-case missing assignments.",
+    "classification": "finite_roster_identification",
+    "evidence": "outputs/empirical/australian_progression/stratified_endpoint_contrasts.csv",
+    "sha256": "23fe79c6b7c4a0b5f47d559733357c6526aa691a8c83434876083382e3b817d2"
+  },
+  {
+    "claim": "Later reported target years predict lower odds of administrative completion and of postponement in distinct selected samples.",
+    "classification": "retrospective_penalized_association",
+    "evidence": "outputs/empirical/australian_progression/model_coefficients.csv",
+    "sha256": "5285bfee5ca583296e03e20c6a61f2c2bcad8e803f2eed2b095e28a2954df1e0"
+  },
+  {
+    "claim": "Sponsor-grouped validation compares pooled, stage and extended baseline models.",
+    "classification": "retrospective_validation",
+    "evidence": "outputs/empirical/australian_progression/model_validation.csv",
+    "sha256": "cfe67ad36a07623d84a724be8d705e79aab71b7da297383dbf19ea76be063020"
+  },
+  {
+    "claim": "The monthly import margin lowers conditional ceilings in 2026Q1 and 2026Q2.",
+    "classification": "conditional_qualified_import_sensitivity",
+    "evidence": "outputs/conditional/rare_earths/service_envelopes/retrospective_mass_impact.csv",
+    "sha256": "f89a57dfa7a47648fd9ba80005ac929eab48f7c15d90616e4a4b53f0f4e63451"
+  },
+  {
+    "claim": "Under specified physical constraints some replacement paths admit a four-quarter 90 percent service window.",
+    "classification": "conditional_replacement_trajectory",
+    "evidence": "outputs/conditional/rare_earths/service_envelopes/forward_windows.csv",
+    "sha256": "a18302b0aea0f5dc3c2a7c6d3386b592c3febed0190421210c5ea765710f6b24"
+  },
+  {
+    "claim": "ASML reports preparing for magnet supply risks and shifting some EUV revenue into installed-base revenue.",
+    "classification": "issuer_reported_input_and_recognition",
+    "evidence": "data/processed/semiconductor_longitudinal/annual_context.csv",
+    "sha256": "2b1e376a1e6882849934bb3675604e5fba9d8c0448e5ffa99dd0bfb2c2b93c7a"
+  },
+  {
+    "claim": "Overlapping ship-to and technology sales margins restrict changes in the issuer equipment accounting exposure.",
+    "classification": "bounded_semiconductor_accounting",
+    "evidence": "data/processed/semiconductor_longitudinal/quarterly_bounds.csv",
+    "sha256": "52a1e419aa7364019d816cc33b23c7028b64c4f33f2b475b97e196a06b7a1d1a"
+  },
+  {
+    "claim": "The coupled feedback correction has fourth-order regret ceilings locally on specified invariant interior domains.",
+    "classification": "theoretical_continuous_feedback_certificate",
+    "evidence": "outputs/scenario/joint_feedback_correction/certificate.csv",
+    "sha256": "d5323ebd6ab47d38532871bd78eb8354c30833f96dbae700606acc7e17df9323"
+  },
+  {
+    "claim": "Nested offsets evaluate unilateral incentives against a corrected state-dependent opponent.",
+    "classification": "numerical_feasible_deviation",
+    "evidence": "outputs/scenario/joint_feedback_correction/deviation_search.csv",
+    "sha256": "c79d94129d6849993fce0a4664e6aa83dfa762352a21ed49447407f68f356cf8"
+  },
+  {
+    "claim": "Relative retention can reverse once on settled eroding paths when initial and limiting rankings differ.",
+    "classification": "conditional_comparative_dynamics",
+    "evidence": "outputs/scenario/relative_leverage/settled_comparisons.csv",
+    "sha256": "04bc63235242714c639fae645416ab97e98fff23bf056e4a03805db20cdb0e18"
+  },
+  {
+    "claim": "The sign of induced response orders the state effects of hypothetical earlier activation.",
+    "classification": "conditional_calendar_sensitivity",
+    "evidence": "outputs/scenario/relative_leverage/advance_notice_sensitivity.csv",
+    "sha256": "4d89afdf49f61a71066b51c06d424902a44243f622c3a1d3dd6943131f94c9ef"
+  },
+  {
     "claim": "The harmonized Australian government rosters provide observed administrative stage endpoints and retain unmatched baseline outcomes.",
     "classification": "observed_administrative_roster_endpoints",
     "evidence": "data/processed/australian_cohort/stage_transitions.csv",
@@ -573,6 +681,6 @@
     "claim": "The empirical evidence operates at activity, physical and product scopes with a defined missing bridge to nationally calibrated game states.",
     "classification": "audited_empirical_strategic_scope",
     "evidence": "metadata/empirical_state_bridge.csv",
-    "sha256": "8eb7fdab50b16054754b9bf7eeb8e4e3450f32e1c4d9cad4d4d3e8c51ba68044"
+    "sha256": "b7eb1dd54041018ec84ac9522aaa588ebfcdcda04fa2c705ce288f79b4accab3"
   }
 ]

@@ -265,6 +265,17 @@ def main():
         "signed_uniform_feedback_regret_certificates", "feedback_regret_deviation_paths_checked",
     ))
     disallowed_claims = {
+        "australian_endpoint_followup": ("physical_hazard_intervals_admitted", "forecast_origins_admitted", "realized_flow_verified"),
+        "monthly_magnet_trade": ("historical_usitc_monthly_mass_admitted_rows", "causal_timing_effect_identified",
+                                 "eligible_grade_demand_rows", "qualified_supply_routes_identified", "empirical_service_cells_filled"),
+        "australian_progression": ("risk_intervals_admitted", "forecast_origin_rows_admitted", "causal_effect_estimated",
+                                  "physical_commissioning_hazard_estimated", "original_empirical_forecast_cells_estimated"),
+        "rare_earth_service_envelopes": ("actual_monthly_weight_replay_allowed", "actual_qualified_independent_imports_identified",
+                                         "measured_grade_demand_identified", "empirical_service_cells_filled"),
+        "joint_feedback_correction": ("global_over_the_unit_cube", "exact_nonzero_feedback_mpe", "empirical_calibration"),
+        "relative_leverage": ("empirical_calibration", "cross_country_welfare_order_claimed", "observed_structural_mapping"),
+        "semiconductor_longitudinal": ("policy_effect_identified", "usable_access_identified",
+                                       "national_substitution_identified", "original_at_vintage_bytes_certified"),
         "australian_cohort": ("eligible_forecast_origin_rows", "verified_physical_first_exit_spells",
                               "verified_project_failures_from_disappearance", "verified_physical_censorings"),
         "dataweb_magnet_trade": ("certified_pre_freeze_workbook_periods", "monthly_kg_rows", "quarterly_kg_rows",

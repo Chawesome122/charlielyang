@@ -1,0 +1,217 @@
+scenario_id,failed_named_owner,recorded_origin_basket,invented_direct_release_lag_quarters,finite_storage,assumed_quarterly_demand_t,assumed_net_independent_grade_matched_share,horizon_common_service_ceiling,arrival_multiplier_for_common_90pct,common_90pct_possible_at_full_basket,import_historical_origin_eligible,empirical_service_bound_admitted
+1,none,excluding_recorded_china,0,False,800,0,0.3038208184015,2.604584743477,False,False,False
+2,none,excluding_recorded_china,0,False,800,0.25,0.3883008184015,2.604584743477,False,False,False
+3,none,excluding_recorded_china,0,False,800,1,0.5561134207017,2.604584743477,False,False,False
+4,none,excluding_recorded_china,0,False,1000,0,0.2430566547212,3.654441263086,False,False,False
+5,none,excluding_recorded_china,0,False,1000,0.25,0.3106406547212,3.654441263086,False,False,False
+6,none,excluding_recorded_china,0,False,1000,1,0.4448907365614,3.654441263086,False,False,False
+7,none,excluding_recorded_china,0,False,1200,0,0.2025472122677,4.704297782695,False,False,False
+8,none,excluding_recorded_china,0,False,1200,0.25,0.2588672122677,4.704297782695,False,False,False
+9,none,excluding_recorded_china,0,False,1200,1,0.3707422804678,4.704297782695,False,False,False
+10,none,excluding_recorded_china,0,True,800,0,0.3417984207017,2.604584743477,False,False,False
+11,none,excluding_recorded_china,0,True,800,0.25,0.3953771707017,2.604584743477,False,False,False
+12,none,excluding_recorded_china,0,True,800,1,0.5561134207017,2.604584743477,False,False,False
+13,none,excluding_recorded_china,0,True,1000,0,0.2734387365614,3.654441263086,False,False,False
+14,none,excluding_recorded_china,0,True,1000,0.25,0.3163017365614,3.654441263086,False,False,False
+15,none,excluding_recorded_china,0,True,1000,1,0.4448907365614,3.654441263086,False,False,False
+16,none,excluding_recorded_china,0,True,1200,0,0.2278656138011,4.704297782695,False,False,False
+17,none,excluding_recorded_china,0,True,1200,0.25,0.2635847804678,4.704297782695,False,False,False
+18,none,excluding_recorded_china,0,True,1200,1,0.3707422804678,4.704297782695,False,False,False
+19,none,excluding_recorded_china,1,False,800,0,0.3038208184015,,False,False,False
+20,none,excluding_recorded_china,1,False,800,0.25,0.3417984207017,,False,False,False
+21,none,excluding_recorded_china,1,False,800,1,0.3417984207017,,False,False,False
+22,none,excluding_recorded_china,1,False,1000,0,0.2430566547212,,False,False,False
+23,none,excluding_recorded_china,1,False,1000,0.25,0.2734387365614,,False,False,False
+24,none,excluding_recorded_china,1,False,1000,1,0.2734387365614,,False,False,False
+25,none,excluding_recorded_china,1,False,1200,0,0.2025472122677,,False,False,False
+26,none,excluding_recorded_china,1,False,1200,0.25,0.2278656138011,,False,False,False
+27,none,excluding_recorded_china,1,False,1200,1,0.2278656138011,,False,False,False
+28,none,excluding_recorded_china,1,True,800,0,0.3417984207017,,False,False,False
+29,none,excluding_recorded_china,1,True,800,0.25,0.3417984207017,,False,False,False
+30,none,excluding_recorded_china,1,True,800,1,0.3417984207017,,False,False,False
+31,none,excluding_recorded_china,1,True,1000,0,0.2734387365614,,False,False,False
+32,none,excluding_recorded_china,1,True,1000,0.25,0.2734387365614,,False,False,False
+33,none,excluding_recorded_china,1,True,1000,1,0.2734387365614,,False,False,False
+34,none,excluding_recorded_china,1,True,1200,0,0.2278656138011,,False,False,False
+35,none,excluding_recorded_china,1,True,1200,0.25,0.2278656138011,,False,False,False
+36,none,excluding_recorded_china,1,True,1200,1,0.2278656138011,,False,False,False
+37,none,excluding_recorded_china_and_japan,0,False,800,0,0.3038208184015,6.184202512653,False,False,False
+38,none,excluding_recorded_china_and_japan,0,False,800,0.25,0.3418451934015,6.184202512653,False,False,False
+39,none,excluding_recorded_china_and_japan,0,False,800,1,0.4320609207017,6.184202512653,False,False,False
+40,none,excluding_recorded_china_and_japan,0,False,1000,0,0.2430566547212,8.676932051498,False,False,False
+41,none,excluding_recorded_china_and_japan,0,False,1000,0.25,0.2734761547212,8.676932051498,False,False,False
+42,none,excluding_recorded_china_and_japan,0,False,1000,1,0.3456487365614,8.676932051498,False,False,False
+43,none,excluding_recorded_china_and_japan,0,False,1200,0,0.2025472122677,11.16966159034,False,False,False
+44,none,excluding_recorded_china_and_japan,0,False,1200,0.25,0.227896795601,11.16966159034,False,False,False
+45,none,excluding_recorded_china_and_japan,0,False,1200,1,0.2880406138011,11.16966159034,False,False,False
+46,none,excluding_recorded_china_and_japan,0,True,800,0,0.3417984207017,6.184202512653,False,False,False
+47,none,excluding_recorded_china_and_japan,0,True,800,0.25,0.3643640457017,6.184202512653,False,False,False
+48,none,excluding_recorded_china_and_japan,0,True,800,1,0.4320609207017,6.184202512653,False,False,False
+49,none,excluding_recorded_china_and_japan,0,True,1000,0,0.2734387365614,8.676932051498,False,False,False
+50,none,excluding_recorded_china_and_japan,0,True,1000,0.25,0.2914912365614,8.676932051498,False,False,False
+51,none,excluding_recorded_china_and_japan,0,True,1000,1,0.3456487365614,8.676932051498,False,False,False
+52,none,excluding_recorded_china_and_japan,0,True,1200,0,0.2278656138011,11.16966159034,False,False,False
+53,none,excluding_recorded_china_and_japan,0,True,1200,0.25,0.2429093638011,11.16966159034,False,False,False
+54,none,excluding_recorded_china_and_japan,0,True,1200,1,0.2880406138011,11.16966159034,False,False,False
+55,none,excluding_recorded_china_and_japan,1,False,800,0,0.3038208184015,,False,False,False
+56,none,excluding_recorded_china_and_japan,1,False,800,0.25,0.3288442559015,,False,False,False
+57,none,excluding_recorded_china_and_japan,1,False,800,1,0.3417984207017,,False,False,False
+58,none,excluding_recorded_china_and_japan,1,False,1000,0,0.2430566547212,,False,False,False
+59,none,excluding_recorded_china_and_japan,1,False,1000,0.25,0.2630754047212,,False,False,False
+60,none,excluding_recorded_china_and_japan,1,False,1000,1,0.2734387365614,,False,False,False
+61,none,excluding_recorded_china_and_japan,1,False,1200,0,0.2025472122677,,False,False,False
+62,none,excluding_recorded_china_and_japan,1,False,1200,0.25,0.2192295039343,,False,False,False
+63,none,excluding_recorded_china_and_japan,1,False,1200,1,0.2278656138011,,False,False,False
+64,none,excluding_recorded_china_and_japan,1,True,800,0,0.3417984207017,,False,False,False
+65,none,excluding_recorded_china_and_japan,1,True,800,0.25,0.3417984207017,,False,False,False
+66,none,excluding_recorded_china_and_japan,1,True,800,1,0.3417984207017,,False,False,False
+67,none,excluding_recorded_china_and_japan,1,True,1000,0,0.2734387365614,,False,False,False
+68,none,excluding_recorded_china_and_japan,1,True,1000,0.25,0.2734387365614,,False,False,False
+69,none,excluding_recorded_china_and_japan,1,True,1000,1,0.2734387365614,,False,False,False
+70,none,excluding_recorded_china_and_japan,1,True,1200,0,0.2278656138011,,False,False,False
+71,none,excluding_recorded_china_and_japan,1,True,1200,0.25,0.2278656138011,,False,False,False
+72,none,excluding_recorded_china_and_japan,1,True,1200,1,0.2278656138011,,False,False,False
+73,MP Materials,excluding_recorded_china,0,False,800,0,0.3038208184015,2.604584743477,False,False,False
+74,MP Materials,excluding_recorded_china,0,False,800,0.25,0.3883008184015,2.604584743477,False,False,False
+75,MP Materials,excluding_recorded_china,0,False,800,1,0.5561134207017,2.604584743477,False,False,False
+76,MP Materials,excluding_recorded_china,0,False,1000,0,0.2430566547212,3.654441263086,False,False,False
+77,MP Materials,excluding_recorded_china,0,False,1000,0.25,0.3106406547212,3.654441263086,False,False,False
+78,MP Materials,excluding_recorded_china,0,False,1000,1,0.4448907365614,3.654441263086,False,False,False
+79,MP Materials,excluding_recorded_china,0,False,1200,0,0.2025472122677,4.704297782695,False,False,False
+80,MP Materials,excluding_recorded_china,0,False,1200,0.25,0.2588672122677,4.704297782695,False,False,False
+81,MP Materials,excluding_recorded_china,0,False,1200,1,0.3707422804678,4.704297782695,False,False,False
+82,MP Materials,excluding_recorded_china,0,True,800,0,0.3417984207017,2.604584743477,False,False,False
+83,MP Materials,excluding_recorded_china,0,True,800,0.25,0.3953771707017,2.604584743477,False,False,False
+84,MP Materials,excluding_recorded_china,0,True,800,1,0.5561134207017,2.604584743477,False,False,False
+85,MP Materials,excluding_recorded_china,0,True,1000,0,0.2734387365614,3.654441263086,False,False,False
+86,MP Materials,excluding_recorded_china,0,True,1000,0.25,0.3163017365614,3.654441263086,False,False,False
+87,MP Materials,excluding_recorded_china,0,True,1000,1,0.4448907365614,3.654441263086,False,False,False
+88,MP Materials,excluding_recorded_china,0,True,1200,0,0.2278656138011,4.704297782695,False,False,False
+89,MP Materials,excluding_recorded_china,0,True,1200,0.25,0.2635847804678,4.704297782695,False,False,False
+90,MP Materials,excluding_recorded_china,0,True,1200,1,0.3707422804678,4.704297782695,False,False,False
+91,MP Materials,excluding_recorded_china,1,False,800,0,0.3038208184015,,False,False,False
+92,MP Materials,excluding_recorded_china,1,False,800,0.25,0.3417984207017,,False,False,False
+93,MP Materials,excluding_recorded_china,1,False,800,1,0.3417984207017,,False,False,False
+94,MP Materials,excluding_recorded_china,1,False,1000,0,0.2430566547212,,False,False,False
+95,MP Materials,excluding_recorded_china,1,False,1000,0.25,0.2734387365614,,False,False,False
+96,MP Materials,excluding_recorded_china,1,False,1000,1,0.2734387365614,,False,False,False
+97,MP Materials,excluding_recorded_china,1,False,1200,0,0.2025472122677,,False,False,False
+98,MP Materials,excluding_recorded_china,1,False,1200,0.25,0.2278656138011,,False,False,False
+99,MP Materials,excluding_recorded_china,1,False,1200,1,0.2278656138011,,False,False,False
+100,MP Materials,excluding_recorded_china,1,True,800,0,0.3417984207017,,False,False,False
+101,MP Materials,excluding_recorded_china,1,True,800,0.25,0.3417984207017,,False,False,False
+102,MP Materials,excluding_recorded_china,1,True,800,1,0.3417984207017,,False,False,False
+103,MP Materials,excluding_recorded_china,1,True,1000,0,0.2734387365614,,False,False,False
+104,MP Materials,excluding_recorded_china,1,True,1000,0.25,0.2734387365614,,False,False,False
+105,MP Materials,excluding_recorded_china,1,True,1000,1,0.2734387365614,,False,False,False
+106,MP Materials,excluding_recorded_china,1,True,1200,0,0.2278656138011,,False,False,False
+107,MP Materials,excluding_recorded_china,1,True,1200,0.25,0.2278656138011,,False,False,False
+108,MP Materials,excluding_recorded_china,1,True,1200,1,0.2278656138011,,False,False,False
+109,MP Materials,excluding_recorded_china_and_japan,0,False,800,0,0.3038208184015,6.184202512653,False,False,False
+110,MP Materials,excluding_recorded_china_and_japan,0,False,800,0.25,0.3418451934015,6.184202512653,False,False,False
+111,MP Materials,excluding_recorded_china_and_japan,0,False,800,1,0.4320609207017,6.184202512653,False,False,False
+112,MP Materials,excluding_recorded_china_and_japan,0,False,1000,0,0.2430566547212,8.676932051498,False,False,False
+113,MP Materials,excluding_recorded_china_and_japan,0,False,1000,0.25,0.2734761547212,8.676932051498,False,False,False
+114,MP Materials,excluding_recorded_china_and_japan,0,False,1000,1,0.3456487365614,8.676932051498,False,False,False
+115,MP Materials,excluding_recorded_china_and_japan,0,False,1200,0,0.2025472122677,11.16966159034,False,False,False
+116,MP Materials,excluding_recorded_china_and_japan,0,False,1200,0.25,0.227896795601,11.16966159034,False,False,False
+117,MP Materials,excluding_recorded_china_and_japan,0,False,1200,1,0.2880406138011,11.16966159034,False,False,False
+118,MP Materials,excluding_recorded_china_and_japan,0,True,800,0,0.3417984207017,6.184202512653,False,False,False
+119,MP Materials,excluding_recorded_china_and_japan,0,True,800,0.25,0.3643640457017,6.184202512653,False,False,False
+120,MP Materials,excluding_recorded_china_and_japan,0,True,800,1,0.4320609207017,6.184202512653,False,False,False
+121,MP Materials,excluding_recorded_china_and_japan,0,True,1000,0,0.2734387365614,8.676932051498,False,False,False
+122,MP Materials,excluding_recorded_china_and_japan,0,True,1000,0.25,0.2914912365614,8.676932051498,False,False,False
+123,MP Materials,excluding_recorded_china_and_japan,0,True,1000,1,0.3456487365614,8.676932051498,False,False,False
+124,MP Materials,excluding_recorded_china_and_japan,0,True,1200,0,0.2278656138011,11.16966159034,False,False,False
+125,MP Materials,excluding_recorded_china_and_japan,0,True,1200,0.25,0.2429093638011,11.16966159034,False,False,False
+126,MP Materials,excluding_recorded_china_and_japan,0,True,1200,1,0.2880406138011,11.16966159034,False,False,False
+127,MP Materials,excluding_recorded_china_and_japan,1,False,800,0,0.3038208184015,,False,False,False
+128,MP Materials,excluding_recorded_china_and_japan,1,False,800,0.25,0.3288442559015,,False,False,False
+129,MP Materials,excluding_recorded_china_and_japan,1,False,800,1,0.3417984207017,,False,False,False
+130,MP Materials,excluding_recorded_china_and_japan,1,False,1000,0,0.2430566547212,,False,False,False
+131,MP Materials,excluding_recorded_china_and_japan,1,False,1000,0.25,0.2630754047212,,False,False,False
+132,MP Materials,excluding_recorded_china_and_japan,1,False,1000,1,0.2734387365614,,False,False,False
+133,MP Materials,excluding_recorded_china_and_japan,1,False,1200,0,0.2025472122677,,False,False,False
+134,MP Materials,excluding_recorded_china_and_japan,1,False,1200,0.25,0.2192295039343,,False,False,False
+135,MP Materials,excluding_recorded_china_and_japan,1,False,1200,1,0.2278656138011,,False,False,False
+136,MP Materials,excluding_recorded_china_and_japan,1,True,800,0,0.3417984207017,,False,False,False
+137,MP Materials,excluding_recorded_china_and_japan,1,True,800,0.25,0.3417984207017,,False,False,False
+138,MP Materials,excluding_recorded_china_and_japan,1,True,800,1,0.3417984207017,,False,False,False
+139,MP Materials,excluding_recorded_china_and_japan,1,True,1000,0,0.2734387365614,,False,False,False
+140,MP Materials,excluding_recorded_china_and_japan,1,True,1000,0.25,0.2734387365614,,False,False,False
+141,MP Materials,excluding_recorded_china_and_japan,1,True,1000,1,0.2734387365614,,False,False,False
+142,MP Materials,excluding_recorded_china_and_japan,1,True,1200,0,0.2278656138011,,False,False,False
+143,MP Materials,excluding_recorded_china_and_japan,1,True,1200,0.25,0.2278656138011,,False,False,False
+144,MP Materials,excluding_recorded_china_and_japan,1,True,1200,1,0.2278656138011,,False,False,False
+145,Lynas,excluding_recorded_china,0,False,800,0,0,4.199426078436,False,False,False
+146,Lynas,excluding_recorded_china,0,False,800,0.25,0.05357875,4.199426078436,False,False,False
+147,Lynas,excluding_recorded_china,0,False,800,1,0.214315,4.199426078436,False,False,False
+148,Lynas,excluding_recorded_china,0,False,1000,0,0,5.249282598045,False,False,False
+149,Lynas,excluding_recorded_china,0,False,1000,0.25,0.042863,5.249282598045,False,False,False
+150,Lynas,excluding_recorded_china,0,False,1000,1,0.171452,5.249282598045,False,False,False
+151,Lynas,excluding_recorded_china,0,False,1200,0,0,6.299139117654,False,False,False
+152,Lynas,excluding_recorded_china,0,False,1200,0.25,0.03571916666667,6.299139117654,False,False,False
+153,Lynas,excluding_recorded_china,0,False,1200,1,0.1428766666667,6.299139117654,False,False,False
+154,Lynas,excluding_recorded_china,0,True,800,0,0,4.199426078436,False,False,False
+155,Lynas,excluding_recorded_china,0,True,800,0.25,0.05357875,4.199426078436,False,False,False
+156,Lynas,excluding_recorded_china,0,True,800,1,0.214315,4.199426078436,False,False,False
+157,Lynas,excluding_recorded_china,0,True,1000,0,0,5.249282598045,False,False,False
+158,Lynas,excluding_recorded_china,0,True,1000,0.25,0.042863,5.249282598045,False,False,False
+159,Lynas,excluding_recorded_china,0,True,1000,1,0.171452,5.249282598045,False,False,False
+160,Lynas,excluding_recorded_china,0,True,1200,0,0,6.299139117654,False,False,False
+161,Lynas,excluding_recorded_china,0,True,1200,0.25,0.03571916666667,6.299139117654,False,False,False
+162,Lynas,excluding_recorded_china,0,True,1200,1,0.1428766666667,6.299139117654,False,False,False
+163,Lynas,excluding_recorded_china,1,False,800,0,0,,False,False,False
+164,Lynas,excluding_recorded_china,1,False,800,0.25,0,,False,False,False
+165,Lynas,excluding_recorded_china,1,False,800,1,0,,False,False,False
+166,Lynas,excluding_recorded_china,1,False,1000,0,0,,False,False,False
+167,Lynas,excluding_recorded_china,1,False,1000,0.25,0,,False,False,False
+168,Lynas,excluding_recorded_china,1,False,1000,1,0,,False,False,False
+169,Lynas,excluding_recorded_china,1,False,1200,0,0,,False,False,False
+170,Lynas,excluding_recorded_china,1,False,1200,0.25,0,,False,False,False
+171,Lynas,excluding_recorded_china,1,False,1200,1,0,,False,False,False
+172,Lynas,excluding_recorded_china,1,True,800,0,0,,False,False,False
+173,Lynas,excluding_recorded_china,1,True,800,0.25,0,,False,False,False
+174,Lynas,excluding_recorded_china,1,True,800,1,0,,False,False,False
+175,Lynas,excluding_recorded_china,1,True,1000,0,0,,False,False,False
+176,Lynas,excluding_recorded_china,1,True,1000,0.25,0,,False,False,False
+177,Lynas,excluding_recorded_china,1,True,1000,1,0,,False,False,False
+178,Lynas,excluding_recorded_china,1,True,1200,0,0,,False,False,False
+179,Lynas,excluding_recorded_china,1,True,1200,0.25,0,,False,False,False
+180,Lynas,excluding_recorded_china,1,True,1200,1,0,,False,False,False
+181,Lynas,excluding_recorded_china_and_japan,0,False,800,0,0,9.97091815538,False,False,False
+182,Lynas,excluding_recorded_china_and_japan,0,False,800,0.25,0.022565625,9.97091815538,False,False,False
+183,Lynas,excluding_recorded_china_and_japan,0,False,800,1,0.0902625,9.97091815538,False,False,False
+184,Lynas,excluding_recorded_china_and_japan,0,False,1000,0,0,12.46364769423,False,False,False
+185,Lynas,excluding_recorded_china_and_japan,0,False,1000,0.25,0.0180525,12.46364769423,False,False,False
+186,Lynas,excluding_recorded_china_and_japan,0,False,1000,1,0.07221,12.46364769423,False,False,False
+187,Lynas,excluding_recorded_china_and_japan,0,False,1200,0,0,14.95637723307,False,False,False
+188,Lynas,excluding_recorded_china_and_japan,0,False,1200,0.25,0.01504375,14.95637723307,False,False,False
+189,Lynas,excluding_recorded_china_and_japan,0,False,1200,1,0.060175,14.95637723307,False,False,False
+190,Lynas,excluding_recorded_china_and_japan,0,True,800,0,0,9.97091815538,False,False,False
+191,Lynas,excluding_recorded_china_and_japan,0,True,800,0.25,0.022565625,9.97091815538,False,False,False
+192,Lynas,excluding_recorded_china_and_japan,0,True,800,1,0.0902625,9.97091815538,False,False,False
+193,Lynas,excluding_recorded_china_and_japan,0,True,1000,0,0,12.46364769423,False,False,False
+194,Lynas,excluding_recorded_china_and_japan,0,True,1000,0.25,0.0180525,12.46364769423,False,False,False
+195,Lynas,excluding_recorded_china_and_japan,0,True,1000,1,0.07221,12.46364769423,False,False,False
+196,Lynas,excluding_recorded_china_and_japan,0,True,1200,0,0,14.95637723307,False,False,False
+197,Lynas,excluding_recorded_china_and_japan,0,True,1200,0.25,0.01504375,14.95637723307,False,False,False
+198,Lynas,excluding_recorded_china_and_japan,0,True,1200,1,0.060175,14.95637723307,False,False,False
+199,Lynas,excluding_recorded_china_and_japan,1,False,800,0,0,,False,False,False
+200,Lynas,excluding_recorded_china_and_japan,1,False,800,0.25,0,,False,False,False
+201,Lynas,excluding_recorded_china_and_japan,1,False,800,1,0,,False,False,False
+202,Lynas,excluding_recorded_china_and_japan,1,False,1000,0,0,,False,False,False
+203,Lynas,excluding_recorded_china_and_japan,1,False,1000,0.25,0,,False,False,False
+204,Lynas,excluding_recorded_china_and_japan,1,False,1000,1,0,,False,False,False
+205,Lynas,excluding_recorded_china_and_japan,1,False,1200,0,0,,False,False,False
+206,Lynas,excluding_recorded_china_and_japan,1,False,1200,0.25,0,,False,False,False
+207,Lynas,excluding_recorded_china_and_japan,1,False,1200,1,0,,False,False,False
+208,Lynas,excluding_recorded_china_and_japan,1,True,800,0,0,,False,False,False
+209,Lynas,excluding_recorded_china_and_japan,1,True,800,0.25,0,,False,False,False
+210,Lynas,excluding_recorded_china_and_japan,1,True,800,1,0,,False,False,False
+211,Lynas,excluding_recorded_china_and_japan,1,True,1000,0,0,,False,False,False
+212,Lynas,excluding_recorded_china_and_japan,1,True,1000,0.25,0,,False,False,False
+213,Lynas,excluding_recorded_china_and_japan,1,True,1000,1,0,,False,False,False
+214,Lynas,excluding_recorded_china_and_japan,1,True,1200,0,0,,False,False,False
+215,Lynas,excluding_recorded_china_and_japan,1,True,1200,0.25,0,,False,False,False
+216,Lynas,excluding_recorded_china_and_japan,1,True,1200,1,0,,False,False,False

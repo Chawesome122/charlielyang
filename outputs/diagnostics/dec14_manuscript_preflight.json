@@ -1,0 +1,22 @@
+{
+  "scope": "In-progress release before the new source citations were entered",
+  "passed": false,
+  "steps_completed": 95,
+  "last_step": [
+    "latexmk",
+    "main.tex",
+    "then_verified_convergent_pdflatex"
+  ],
+  "issues": [
+    "Package natbib Warning: Citation `USITCMonthly' on page 13 undefined on input l",
+    "Package natbib Warning: Citation `VHMMix' on page 16 undefined on input line 21",
+    "Package natbib Warning: Citation `IlukaVHM' on page 16 undefined on input line",
+    "Package natbib Warning: Citation `IlukaProgress' on page 20 undefined on input",
+    "Package natbib Warning: Citation `HastingsProgress' on page 20 undefined on inp",
+    "Package natbib Warning: Citation `ASMLStart' on page 22 undefined on input line",
+    "Package natbib Warning: Citation `ASMLBase' on page 22 undefined on input line",
+    "Package natbib Warning: Citation `ASMLEnd' on page 22 undefined on input line 3",
+    "Package natbib Warning: There were undefined citations."
+  ],
+  "remedy": "Complete the bibliography, verify layout and repeat both pipelines."
+}

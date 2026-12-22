@@ -1,0 +1,3 @@
+design,observations,pre_april_2025_months,post_april_2025_months,calendar_seasonality,design_columns,design_rank,algebraic_residual_df,untreated_comparison_series,concurrent_trade_event,concurrent_signing_date,design_disposition
+single_series_segmented_monthly,31,15,16,"intercept and 11 month effects plus time, level break, slope break",15,15,16,False,14257,2025-04-02,"no causal fit; one earlier seasonal cycle, unknown anticipation and shipping lags, contemporaneous U.S. tariff shift, subsequent licensing changes"
+year_over_year_china_and_other_origins,19,3,16,matched calendar months,,,,False,14257,2025-04-02,"descriptive only; alternative origins can respond to diversion and shared policy, three pre-event paired months, 2026 compares to post-event base"

@@ -1,0 +1,13 @@
+endpoint,stratum,first_group,second_group,sharp_difference_lower,sharp_difference_upper,direction_identified
+higher,baseline_stage,committed,announced,0.0191297824,0.204426107,True
+receded,baseline_stage,committed,announced,0.0322580645,0.112903226,True
+completed,baseline_stage,committed,announced,0.0656414104,0.250937734,True
+higher,baseline_stage,committed,feasibility,0.0268817204,0.213587488,True
+receded,baseline_stage,committed,feasibility,-0.149560117,0.03714565,False
+completed,baseline_stage,committed,feasibility,0.0723362659,0.259042033,True
+higher,mineral_group,rare_earth,other_critical_mineral,-0.111290323,0.146236559,False
+receded,mineral_group,rare_earth,other_critical_mineral,0.0177419355,0.2,True
+completed,mineral_group,rare_earth,other_critical_mineral,-0.129032258,0.128494624,False
+higher,mineral_group,other_critical_mineral,other,-0.144038757,0.05872622,False
+receded,mineral_group,other_critical_mineral,other,-0.043956044,0.0102800425,False
+completed,mineral_group,other_critical_mineral,other,-0.136003781,0.0667611958,False

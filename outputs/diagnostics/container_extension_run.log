@@ -71,6 +71,13 @@ RUN scripts/build_semiconductor_target_bounds.py
 RUN scripts/run_stage_feedback_stability.py
 RUN scripts/run_strategic_regimes.py
 RUN scripts/run_feedback_best_response.py
+RUN scripts/build_monthly_magnet_trade.py
+RUN scripts/build_australian_endpoint_followup.py
+RUN scripts/analyze_australian_progression.py
+RUN scripts/run_rare_earth_service_envelopes.py
+RUN scripts/build_semiconductor_longitudinal.py
+RUN scripts/run_joint_feedback_correction.py
+RUN scripts/run_relative_leverage.py
 RUN scripts/audit_game.py --out outputs/scenario/safeguarded_game
 RUN scripts/audit_game.py --out outputs/scenario/safeguarded_game_rms
 RUN scripts/audit_game.py --out outputs/scenario/safeguarded_game_coarse
@@ -97,7 +104,7 @@ RUN scripts/report.py
   "scope": "rebuild_plus_independent_saved_game_verification",
   "freeze": "2026-10-11",
   "network_required": false,
-  "total_seconds": 578.5888997169968,
+  "total_seconds": 673.796237093,
   "independent_machine": false,
   "note": "Expected negative-beta nonconvergence is a scientific result recorded by successful scripts, not a passing equilibrium."
 }
@@ -745,6 +752,130 @@ RUN scripts/report.py
       "passed": true
     },
     {
+      "path": "data/processed/australian_endpoint_followup/claims.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_endpoint_followup/adjudications.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_endpoint_followup/resolved_panel.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_endpoint_followup/endpoint_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/australian_endpoint_followup/contract_constraints.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/australian_endpoint_followup_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/query_parameters.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/native_rows.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/country_month.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/monthly_rollups.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/quarterly_rollups.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/annual_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/un_monthly_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/un_origin_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/yoy_comparisons.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/origin_exposure.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/origin_shares.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/origin_exclusion_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/national_reconciliation.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/historical_country_month.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/event_timing.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/policy_windows.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/design_screen.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/monthly_magnet_trade/vintage_admission.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/monthly_magnet_trade_validation.json",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_longitudinal/annual_context.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_longitudinal/chart_readings.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_longitudinal/quarterly_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_longitudinal/pairwise_changes.csv",
+      "passed": true
+    },
+    {
+      "path": "data/processed/semiconductor_longitudinal/vintage_replay.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/diagnostics/semiconductor_longitudinal_validation.json",
+      "passed": true
+    },
+    {
       "path": "data/processed/australian_cohort/sheet_inventory.csv",
       "passed": true
     },
@@ -1333,6 +1464,138 @@ RUN scripts/report.py
       "passed": true
     },
     {
+      "path": "outputs/empirical/australian_progression/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/baseline_panel.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/stratified_endpoint_bounds.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/stratified_endpoint_contrasts.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/schedule_selection.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/schedule_revisions.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/model_coefficients.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/model_validation.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/ridge_penalty_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/missing_outcome_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/nested_progression.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/empirical/australian_progression/reviewed_link_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/retrospective_inputs.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/retrospective_scenarios.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/retrospective_paths.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/retrospective_mass_impact.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/forward_scenarios.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/forward_paths.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/forward_windows.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/goschen_thresholds.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/conditional/rare_earths/service_envelopes/joint_mass_impact.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/joint_feedback_correction/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/joint_feedback_correction/certificate.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/joint_feedback_correction/profile_comparison.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/joint_feedback_correction/deviation_search.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/joint_feedback_correction/first_order_coefficients.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/joint_feedback_correction/regret_brackets.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/relative_leverage/analysis.json",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/relative_leverage/settled_comparisons.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/relative_leverage/advance_notice_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/relative_leverage/feedback_interaction.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/relative_leverage/matched_margin_retention.csv",
+      "passed": true
+    },
+    {
+      "path": "outputs/scenario/relative_leverage/retention.pdf",
+      "passed": true
+    },
+    {
       "path": "outputs/conditional/rare_earths/import_mass_allocation/analysis.json",
       "passed": true
     },
@@ -1481,6 +1744,10 @@ RUN scripts/report.py
       "passed": true
     },
     {
+      "path": "outputs/diagnostics/rare_earth_service_envelopes_validation.json",
+      "passed": true
+    },
+    {
       "path": "metadata/empirical_state_bridge.csv",
       "passed": true
     },
@@ -1494,6 +1761,18 @@ RUN scripts/report.py
     },
     {
       "path": "metadata/semiconductor_target_bounds_sources.json",
+      "passed": true
+    },
+    {
+      "path": "metadata/monthly_magnet_trade_sources.json",
+      "passed": true
+    },
+    {
+      "path": "metadata/semiconductor_longitudinal_sources.json",
+      "passed": true
+    },
+    {
+      "path": "metadata/australian_endpoint_followup_sources.json",
       "passed": true
     },
     {
@@ -1519,9 +1798,9 @@ RUN scripts/report.py
   ],
   "claim_manifest_comparison": {
     "passed": true,
-    "claims": 96,
-    "distinct_evidence_files": 96,
-    "per_environment_exact_SHA256_checks": 192,
+    "claims": 114,
+    "distinct_evidence_files": 114,
+    "per_environment_exact_SHA256_checks": 228,
     "raw_claim_manifests_identical": false,
     "scientific_claims_exactly_identical": true,
     "numerical_acceptance_tolerances_changed": false,
@@ -1535,8 +1814,8 @@ RUN scripts/report.py
           "grid_refinement[3].heldout_policy_evaluation.elapsed_seconds",
           "grid_refinement[4].heldout_policy_evaluation.elapsed_seconds"
         ],
-        "before_sha256": "aac5fe4d9a849e2706609057833bc3c53bd11f6e58188cecf8dbcac5981fc45f",
-        "after_sha256": "632f1b0fa91f29a0bb94a831620453fb62c29d29e72c3dcec6cd7a61ef41a640",
+        "before_sha256": "2fb68eabb11da562b7e773360e1ff89b2adcc8ec94624e291356051c781183f4",
+        "after_sha256": "bbbbb3bafca9495a5dacdfd58956e4e4b0e03c23f98d4ed15661fca08900b2b0",
         "scientific_fields_exactly_identical": true
       }
     ]
@@ -1545,7 +1824,7 @@ RUN scripts/report.py
   "full_prior_numerical_run": "outputs/diagnostics/container_validation.json",
   "current_numerical_core_comparison": "outputs/diagnostics/scientific_code_comparison.json",
   "test_results": {
-    "tests": 626,
+    "tests": 663,
     "test_failures": 0
   },
   "extension_scope": "Lynas heavy output/JARE terms, EM&T shipment versions, buyer milestones, bounded DOE selections and selected Chinese export rules; KMP operating disclosures and named route episodes; Donald final supplied source, four-element partial finite-feed process, missed target, routes and ownership; all eleven requested document identities; MP operating origin/ownership/routing and VEU facility/item permissions/removals; independently recomputed fixed-opponent dynamic deviations and request readiness; Nine reciprocal constant-commitment scenario solves with analytic bounds and exact/full-payoff checks; three additional saved 17^4 negative-beta failures independently re-audited; nine Entity List original schedules: printed party/address versions, exact review conditions, source notes/instructions, filing/effective/publication clocks and XML quality flags; prior SMIC, MP, White Mesa, engineering/legal, vintage and scenario modules",
@@ -1558,15 +1837,23 @@ RUN scripts/report.py
   ],
   "empirical_strategic_continuation_modules": [
     "australian_cohort",
+    "australian_endpoint_followup",
+    "australian_progression",
     "dataweb_magnet_trade",
     "feedback_best_response",
     "import_mass_allocation",
+    "joint_feedback_correction",
+    "monthly_magnet_trade",
     "portfolio_hierarchy",
+    "rare_earth_service_envelopes",
+    "relative_leverage",
+    "semiconductor_longitudinal",
     "semiconductor_target_bounds",
     "stage_feedback_stability",
     "strategic_regimes"
   ],
   "executed_script_sha256": {
+    "scripts/analyze_australian_progression.py": "e37bb74d8a8d24f936a755eb1da7c9bac085352a6201d5878433f0dd7b10aea6",
     "scripts/analyze_donald.py": "3a0a42ea7c9589036f81389c158cc6622734e09edc6fa8f7e94ccef80343616c",
     "scripts/analyze_entity_schedules.py": "219e9895c116429c261a5354072ca3277b896b2bcd386c5a3509e15c0337fc7b",
     "scripts/analyze_mp_measurement.py": "6e1da58b76cae7bb73c56fb7a53c43c1922cadd98eea91c651272e98b3810163",
@@ -1580,6 +1867,7 @@ RUN scripts/report.py
     "scripts/audit_original_quotes.py": "e6f124a599a2776d9ff0df803aac47ccd157a7e5b9e67ae1438b37ac22cb2377",
     "scripts/audit_project_observations.py": "34a842713f0ba51d2ef7785f16affdc615cfd7d68837171ad0e1d435fed58f2b",
     "scripts/build_australian_cohort.py": "5c701fa0dfcea17e272be2e669568b520a04462afee6de40bf709532a554bcea",
+    "scripts/build_australian_endpoint_followup.py": "349b6fabb8dc99ba89edfa253f11ad81fad5af87345e4a8af1370e9051ac4a8c",
     "scripts/build_china_ree_legal.py": "79acc72daa63f5ffd8d69a0e998d4757e0853f990fcaa2181f19357cf3665c31",
     "scripts/build_citation_audit.py": "2080bedc97dd23026936e281777f1b9df66afc72d5a4c8457ff6864a112bab04",
     "scripts/build_container.py": "5d1ea16834abb7d3303ee48a2c78450c9a4e28bfd88c278ef5860b79baabc7c3",
@@ -1601,6 +1889,7 @@ RUN scripts/report.py
     "scripts/build_magnet_demand.py": "ea720cdd0b33669f256d16f538235c4210fc140572d1623dc7c926145f1d0ff1",
     "scripts/build_magnet_tariff_trade.py": "a65c1274a557abdaba7692e5eb24a9a73d5239614df94b687103151ff8383a79",
     "scripts/build_manuscript.py": "d16861d25b786dfd49d684b1f81514275d0d493edcefc568503cfceea2d4e27f",
+    "scripts/build_monthly_magnet_trade.py": "49c28663885413fe39cf4faa5a46fdf17d34100f762ebf45eee3b677ac46bb25",
     "scripts/build_mountain_pass_flows.py": "13b2a6359be1161a7a3ab3e409480a0ac4d4a7cde7421b011070b27d8baf0853",
     "scripts/build_mp_investment.py": "26789c69e523bc79f6eeb1dbe59fb5982e30f731f32dc38267d216c2da4709fe",
     "scripts/build_mp_measurement.py": "4b8f9cd00a14a32fcb04918fa099058a0da6c0be0435b8295dd0edf1887c09cc",
@@ -1619,6 +1908,7 @@ RUN scripts/report.py
     "scripts/build_rare_earth_followup.py": "41ed43ece2bf5116d0250f02152fa91f94b75ad3481bbdc0be54b0d363d9cc82",
     "scripts/build_rare_earths.py": "206f6b95e264186fdcc9d65c6fa0744d8fd76ac9f8f550e8eed499232db86733",
     "scripts/build_semiconductor_access.py": "7e1fbe20411502ca2d5846f0f3a659bf760e81b7707ffd53ef3725968f1b63af",
+    "scripts/build_semiconductor_longitudinal.py": "7517c8d27c2db91b6b4e0982ce34a8b9e2a1f89bc361a56385e10b4ddd6f31a0",
     "scripts/build_semiconductor_revenue_bounds.py": "86b667a4bfe24df8b393d4d651f68909aa1d65f9b2cf30fd7fbdcd1518ce5f44",
     "scripts/build_semiconductor_target_bounds.py": "7d78e1763e33380074a220f6eb4d6b7e317166e9b5bc026b1c6c7cf47b197639",
     "scripts/build_smic_operations.py": "97ae77fcdf34066f3fd29cc36cde85b2860bc5eb6b56f11ac17443ac115c19f3",
@@ -1637,8 +1927,8 @@ RUN scripts/report.py
     "scripts/fetch_literature.py": "04d70e6fc16415a005c43420fbaccf5a9ecc3ff471ed17a0b54873bd840b9297",
     "scripts/plot_evidence_extensions.py": "88b1f21da16b042fdf7ceac174bc3bb62ab1c3a66a1b2e9a64e7a03e9b3d2fdd",
     "scripts/plot_white_mesa.py": "3e5e2de9be57d87cc2ea7a1974bfbc9e40defeabe14ceddeef0573ac34d20707",
-    "scripts/replicate.py": "4ffd900f3d8b6f3050f9d05321f064e15664b550f5596f42e176797f36565c57",
-    "scripts/report.py": "c0544893ef2411b6dbc6d966216595eda2fddfd3385255b21dde71390cfddc17",
+    "scripts/replicate.py": "768048ca19e94f0fe560de5d672326376cc73cc8ab97d6d63e36d99595b7ce47",
+    "scripts/report.py": "3245ae3713832569f1167f839a505405797b4ae8b3da1119a0fc6491a49618d7",
     "scripts/resolve_publication_clocks.py": "6799d90918f8c8a0664dace94e9c2182a3d1c3e71edd0ff05ca77c393b545de7",
     "scripts/restore_omitted_sources.py": "94f1249c60204f0832f974f2ef52bb2ee4447de87d304559c1253574d11fc000",
     "scripts/review_legal_discovery.py": "219b0fd83ee501267fc1f3aa111cd12c13967ee5bdeea7ac8006be0f36203acf",
@@ -1651,16 +1941,19 @@ RUN scripts/report.py
     "scripts/run_feedback_best_response.py": "db2c542c76c3d1601b07658d627b6f5d47803b32d30105c955aeb77c47d2d939",
     "scripts/run_forecast.py": "8cafafa11c20e904f9c29281716ab2a4d1608acf7dca082586cbe19ffbe14333",
     "scripts/run_game.py": "a43a54c44f16e91e1e128884fb47b564633b35ee1bc2f0301326c73c34ecafa9",
+    "scripts/run_joint_feedback_correction.py": "478e4fa843862530219bd2878b96f8d2dcdd775c417d077fa199ad310fdc61a1",
     "scripts/run_leverage_reversals.py": "026dd433fc97a5e1377d3a4111f9721394609fcdb959dd974982c78dbc1e913d",
     "scripts/run_lynas_baselines.py": "182a39c270e5917282cf4666547141391b5288360e379992c77f276ce1e05580",
     "scripts/run_opacity.py": "54c4b0d26aaf6af99b417eab9b8c723822e5873d6d277794079f785249eec4a1",
     "scripts/run_physical.py": "820201133a104fa6db645162bc6eab0fca9f4ca4f2994c93aeeca3baf3926ea9",
+    "scripts/run_rare_earth_service_envelopes.py": "1c1210d7df02134249407e8d9b35974f0ffb848d5f2eba26826b9a9fbaae615b",
+    "scripts/run_relative_leverage.py": "b7e518e9a7e94f24bb67283c9f1e4a62508a0ff246f14d262a90c33c42524adc",
     "scripts/run_safeguarded_game.py": "7d9f07c44d746ff615a0b5b2c6819eae29fdf52f274b30e97f6791c9cded5879",
     "scripts/run_semiconductors.py": "663467db0cecf400c472a289e92324aebfdfc23cbe61529558d58ce8787ff06b",
     "scripts/run_stage_feedback_stability.py": "0ec916503957ce0d30e491b71e975f620acf1a7a700955a29a1749d9a058933c",
     "scripts/run_strategic_regimes.py": "32665ef179c4a5bd17027e319a1266c2f41893eb9de97e92bb5626e729548656",
-    "scripts/update_status.py": "4b9d78a99776e7587b5f22ec4625abaec2285cad882e358a00adb05c03c0ed1d",
-    "scripts/validate.py": "e7bccdd957eda2562dbbc89470d8f0dc080eec385b1ec927ccee5abcf41f4cad",
+    "scripts/update_status.py": "b7c3bdacd2f001a05954b05e0af66f487e2cb17d680706d0649e4f412d8485c8",
+    "scripts/validate.py": "60d75e595930610237d98bd949dc89fec81bfcfc9114230e5d0a3c379778face",
     "scripts/verify_release.py": "29f31bf4593da4ba1189ad8d9f31f2687841bf2aa466a05c8e8460061aeec91f"
   }
 }

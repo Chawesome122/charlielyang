@@ -1,0 +1,100 @@
+stratum,group,endpoint,fixed_baseline_n,linked_n,unresolved_n,observed_positive_n,eligible_unresolved_n,positive_among_linked,sharp_lower,sharp_upper,interval_is_sampling_uncertainty
+all,all,higher,386,347,39,34,39,0.0979827089,0.0880829016,0.189119171,False
+all,all,receded,386,347,39,7,12,0.0201729107,0.018134715,0.0492227979,False
+all,all,completed,386,347,39,19,39,0.0547550432,0.0492227979,0.150259067,False
+baseline_stage,announced,higher,258,231,27,18,27,0.0779220779,0.0697674419,0.174418605,False
+baseline_stage,announced,receded,258,231,27,0,0,0,0,0,False
+baseline_stage,announced,completed,258,231,27,6,27,0.025974026,0.023255814,0.127906977,False
+baseline_stage,committed,higher,62,57,5,12,5,0.210526316,0.193548387,0.274193548,False
+baseline_stage,committed,receded,62,57,5,2,5,0.0350877193,0.0322580645,0.112903226,False
+baseline_stage,committed,completed,62,57,5,12,5,0.210526316,0.193548387,0.274193548,False
+baseline_stage,feasibility,higher,66,59,7,4,7,0.0677966102,0.0606060606,0.166666667,False
+baseline_stage,feasibility,receded,66,59,7,5,7,0.0847457627,0.0757575758,0.181818182,False
+baseline_stage,feasibility,completed,66,59,7,1,7,0.0169491525,0.0151515152,0.121212121,False
+commodity_group,"Aluminium, Alumina, Bauxite",higher,5,3,2,0,2,0,0,0.4,False
+commodity_group,"Aluminium, Alumina, Bauxite",receded,5,3,2,0,2,0,0,0.4,False
+commodity_group,"Aluminium, Alumina, Bauxite",completed,5,3,2,0,2,0,0,0.4,False
+commodity_group,Coal,higher,47,43,4,4,4,0.0930232558,0.085106383,0.170212766,False
+commodity_group,Coal,receded,47,43,4,1,1,0.023255814,0.0212765957,0.0425531915,False
+commodity_group,Coal,completed,47,43,4,4,4,0.0930232558,0.085106383,0.170212766,False
+commodity_group,Copper,higher,28,24,4,4,4,0.166666667,0.142857143,0.285714286,False
+commodity_group,Copper,receded,28,24,4,2,0,0.0833333333,0.0714285714,0.0714285714,False
+commodity_group,Copper,completed,28,24,4,1,4,0.0416666667,0.0357142857,0.178571429,False
+commodity_group,Gold,higher,38,35,3,5,3,0.142857143,0.131578947,0.210526316,False
+commodity_group,Gold,receded,38,35,3,2,2,0.0571428571,0.0526315789,0.105263158,False
+commodity_group,Gold,completed,38,35,3,3,3,0.0857142857,0.0789473684,0.157894737,False
+commodity_group,Infrastructure,higher,44,32,12,4,12,0.125,0.0909090909,0.363636364,False
+commodity_group,Infrastructure,receded,44,32,12,0,2,0,0,0.0454545455,False
+commodity_group,Infrastructure,completed,44,32,12,3,12,0.09375,0.0681818182,0.340909091,False
+commodity_group,Iron Ore,higher,41,38,3,3,3,0.0789473684,0.0731707317,0.146341463,False
+commodity_group,Iron Ore,receded,41,38,3,0,0,0,0,0,False
+commodity_group,Iron Ore,completed,41,38,3,2,3,0.0526315789,0.0487804878,0.12195122,False
+commodity_group,"Lead, Zinc, Silver",higher,8,8,0,2,0,0.25,0.25,0.25,False
+commodity_group,"Lead, Zinc, Silver",receded,8,8,0,0,0,0,0,0,False
+commodity_group,"Lead, Zinc, Silver",completed,8,8,0,0,0,0,0,0,False
+commodity_group,Lithium,higher,12,12,0,3,0,0.25,0.25,0.25,False
+commodity_group,Lithium,receded,12,12,0,0,0,0,0,0,False
+commodity_group,Lithium,completed,12,12,0,2,0,0.166666667,0.166666667,0.166666667,False
+commodity_group,"Nickel, cobalt",higher,16,15,1,1,1,0.0666666667,0.0625,0.125,False
+commodity_group,"Nickel, cobalt",receded,16,15,1,0,1,0,0,0.0625,False
+commodity_group,"Nickel, cobalt",completed,16,15,1,0,1,0,0,0.0625,False
+commodity_group,Oil & gas,higher,44,44,0,5,0,0.113636364,0.113636364,0.113636364,False
+commodity_group,Oil & gas,receded,44,44,0,1,0,0.0227272727,0.0227272727,0.0227272727,False
+commodity_group,Oil & gas,completed,44,44,0,3,0,0.0681818182,0.0681818182,0.0681818182,False
+commodity_group,Other Commodities,higher,95,85,10,3,10,0.0352941176,0.0315789474,0.136842105,False
+commodity_group,Other Commodities,receded,95,85,10,1,4,0.0117647059,0.0105263158,0.0526315789,False
+commodity_group,Other Commodities,completed,95,85,10,1,10,0.0117647059,0.0105263158,0.115789474,False
+commodity_group,Uranium,higher,8,8,0,0,0,0,0,0,False
+commodity_group,Uranium,receded,8,8,0,0,0,0,0,0,False
+commodity_group,Uranium,completed,8,8,0,0,0,0,0,0,False
+mineral_group,other,higher,273,247,26,28,26,0.113360324,0.102564103,0.197802198,False
+mineral_group,other,receded,273,247,26,6,6,0.024291498,0.021978022,0.043956044,False
+mineral_group,other,completed,273,247,26,17,26,0.0688259109,0.0622710623,0.157509158,False
+mineral_group,other_critical_mineral,higher,93,83,10,5,10,0.0602409639,0.0537634409,0.161290323,False
+mineral_group,other_critical_mineral,receded,93,83,10,0,3,0,0,0.0322580645,False
+mineral_group,other_critical_mineral,completed,93,83,10,2,10,0.0240963855,0.0215053763,0.129032258,False
+mineral_group,rare_earth,higher,20,17,3,1,3,0.0588235294,0.05,0.2,False
+mineral_group,rare_earth,receded,20,17,3,1,3,0.0588235294,0.05,0.2,False
+mineral_group,rare_earth,completed,20,17,3,0,3,0,0,0.15,False
+state,NSW,higher,37,33,4,5,4,0.151515152,0.135135135,0.243243243,False
+state,NSW,receded,37,33,4,1,0,0.0303030303,0.027027027,0.027027027,False
+state,NSW,completed,37,33,4,2,4,0.0606060606,0.0540540541,0.162162162,False
+state,NT,higher,29,25,4,3,4,0.12,0.103448276,0.24137931,False
+state,NT,receded,29,25,4,0,1,0,0,0.0344827586,False
+state,NT,completed,29,25,4,2,4,0.08,0.0689655172,0.206896552,False
+state,QLD,higher,86,78,8,7,8,0.0897435897,0.0813953488,0.174418605,False
+state,QLD,receded,86,78,8,2,2,0.0256410256,0.023255814,0.0465116279,False
+state,QLD,completed,86,78,8,6,8,0.0769230769,0.0697674419,0.162790698,False
+state,SA,higher,34,29,5,1,5,0.0344827586,0.0294117647,0.176470588,False
+state,SA,receded,34,29,5,1,1,0.0344827586,0.0294117647,0.0588235294,False
+state,SA,completed,34,29,5,0,5,0,0,0.147058824,False
+state,TAS,higher,7,6,1,0,1,0,0,0.142857143,False
+state,TAS,receded,7,6,1,0,0,0,0,0,False
+state,TAS,completed,7,6,1,0,1,0,0,0.142857143,False
+state,VIC,higher,21,19,2,1,2,0.0526315789,0.0476190476,0.142857143,False
+state,VIC,receded,21,19,2,0,1,0,0,0.0476190476,False
+state,VIC,completed,21,19,2,0,2,0,0,0.0952380952,False
+state,WA,higher,172,157,15,17,15,0.108280255,0.0988372093,0.186046512,False
+state,WA,receded,172,157,15,3,7,0.0191082803,0.0174418605,0.0581395349,False
+state,WA,completed,172,157,15,9,15,0.0573248408,0.0523255814,0.139534884,False
+project_type,Expansion,higher,88,84,4,11,4,0.130952381,0.125,0.170454545,False
+project_type,Expansion,receded,88,84,4,0,0,0,0,0,False
+project_type,Expansion,completed,88,84,4,6,4,0.0714285714,0.0681818182,0.113636364,False
+project_type,New project,higher,277,244,33,19,33,0.0778688525,0.0685920578,0.187725632,False
+project_type,New project,receded,277,244,33,6,10,0.0245901639,0.0216606498,0.0577617329,False
+project_type,New project,completed,277,244,33,10,33,0.0409836066,0.036101083,0.155234657,False
+project_type,Reactivation,higher,21,19,2,4,2,0.210526316,0.19047619,0.285714286,False
+project_type,Reactivation,receded,21,19,2,1,2,0.0526315789,0.0476190476,0.142857143,False
+project_type,Reactivation,completed,21,19,2,3,2,0.157894737,0.142857143,0.238095238,False
+unknown_capex,0,higher,311,285,26,27,26,0.0947368421,0.0868167203,0.170418006,False
+unknown_capex,0,receded,311,285,26,7,11,0.0245614035,0.0225080386,0.0578778135,False
+unknown_capex,0,completed,311,285,26,15,26,0.0526315789,0.0482315113,0.131832797,False
+unknown_capex,1,higher,75,62,13,7,13,0.112903226,0.0933333333,0.266666667,False
+unknown_capex,1,receded,75,62,13,0,1,0,0,0.0133333333,False
+unknown_capex,1,completed,75,62,13,4,13,0.064516129,0.0533333333,0.226666667,False
+unknown_baseline_target,0,higher,178,162,16,28,16,0.172839506,0.157303371,0.247191011,False
+unknown_baseline_target,0,receded,178,162,16,4,9,0.024691358,0.0224719101,0.0730337079,False
+unknown_baseline_target,0,completed,178,162,16,15,16,0.0925925926,0.0842696629,0.174157303,False
+unknown_baseline_target,1,higher,208,185,23,6,23,0.0324324324,0.0288461538,0.139423077,False
+unknown_baseline_target,1,receded,208,185,23,3,3,0.0162162162,0.0144230769,0.0288461538,False
+unknown_baseline_target,1,completed,208,185,23,4,23,0.0216216216,0.0192307692,0.129807692,False
