@@ -97,7 +97,7 @@ ADDITIONAL_ANALYSIS_PATHS = {
     ),
     "outputs/scenario/feedback_certificates": (
         "analysis.json", "certificates.csv", "equilibrium_points.csv", "numerical_paths.csv", "response_slopes.csv",
-        "search_log_points.csv", "search_log_square.csv", "search_log_regions.csv",
+        "search_log_points.csv", "search_log_square.csv", "search_log_regions.csv", "retention_ties.csv", "retention_ranking.pdf",
     ),
     "outputs/scenario/adaptation_signal": (
         "analysis.json", "equilibrium_signal.csv", "measured_retention.csv", "observational_twins.csv", "adaptation_signal.pdf",

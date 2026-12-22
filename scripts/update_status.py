@@ -279,6 +279,23 @@ def main():
          "Computer-assisted exact interior feedback equilibria on printed invariant boxes at 15 of 16 registered common responses, "
          "including .7. This supersedes earlier entries that call every nonzero case open. Response -.7, asymmetric responses, "
          "uniqueness, clipping, fine-grid action failures and calibration remain open."),
+        (["14-16", "14-17", "14-O4", "T13", "C29", "C33", "C34"],
+         "docs/feedback_certificates_review.md", "outputs/scenario/feedback_certificates",
+         "Standalone exact certificates give interior feedback equilibria for every response pair in [-.7, .7] squared, with a corrected "
+         "inverse argument, a general sufficient condition and certified comparative statics. This settles -.7 and unequal responses. "
+         "Global uniqueness, binding actions, calibration and outside review remain open."),
+        (["14-04", "14-06", "14-21", "C02", "C03"],
+         "docs/japan_mechanism_review.md", "outputs/empirical/japan_mechanism",
+         "Japan's added mass is piece weight. Archived feed terms bound the grades that non-Chinese heavy output could have supplied. "
+         "Japanese export records, grades, input lots and buyer qualification were not obtained."),
+        (["14-07", "14-08", "14-21", "C04", "C05", "C06"],
+         "docs/australian_locked_forecast_review.md", "outputs/empirical/australian_locked_forecast",
+         "Cross-state scoring repeats the target-date result. Predictions for the next roster are fixed and hashed before it is opened. "
+         "These are administrative labels and fill no registered national forecast cell."),
+        (["14-16", "14-21", "C31", "C34"],
+         "docs/adaptation_signal_review.md", "outputs/scenario/adaptation_signal",
+         "One constant intensity cannot identify the response. The modelled two-year adaptation effect lies inside documented "
+         "measurement ambiguity. No structural parameter is estimated."),
     ]
     for ids, document, result_path, description in new_results:
         for key in ids:
@@ -303,7 +320,10 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - [Matched January to July imports](docs/magnet_diversification_review.md): China's mass share fell from 87.43% to 81.97% between 2024 and 2026 with all origins retained. The fall depends on Japan. Qualified independent supply remains unidentified.
 - [Total ASML China system sales](docs/china_system_sales_review.md) fell EUR 1,345m to 1,473m from 2024Q2 to 2026Q2 after a 2025Q4 level near the 2024 peak. The ordering against magnet retention holds in most same-quarter tests and reverses in one.
 - [Australian model challenge](docs/australian_stage_challenge_review.md): target dates explain most held-out completion skill. Stage adds an unresolved gain.
-- [Exact feedback at moderate response](docs/response_continuation_review.md): certified at 15 of 16 registered common responses, including .7, on printed boxes. Existence at -.7 is unresolved.
+- [Exact feedback for every response pair](docs/feedback_certificates_review.md) between -.7 and .7, on printed boxes, with a [standalone verifier](certificates/README.md). This corrects a gap in the [first-iteration proof](docs/response_continuation_review.md) and settles -.7. The complementarity scenario stays open because an action limit binds.
+- [Japan's added magnets](docs/japan_mechanism_review.md) are weight per piece, priced near Chinese product. Offered Lynas heavy output could cover them up to grade UH and not at EH or AH.
+- [Locked Australian predictions](docs/australian_locked_forecast_review.md) for 411 projects precede any look at the next roster. Resolving stage against date would need about 9,200 project-years.
+- [Observed erosion cannot reveal adaptation](docs/adaptation_signal_review.md) from one intensity level. The modelled two-year effect is smaller than the ambiguity in the magnet records.
 - [Joint policy correction](docs/joint_feedback_correction_review.md) gives fourth-order local regret on checked invariant domains and a strict counterexample to uniform improvement. [Reciprocal leverage](docs/relative_leverage_review.md) connects exposure timing, an analytical crossing rule and the sensitivity of relative observed margins to date alignment. [Measurement bridge](docs/empirical_strategic_bridge.md)
 
 - The strategic reassessment proves and checks an exact stable pure feedback MPE at zero induced adaptation. It bounds any unilateral improvement in discounted payoff from the same stage-feedback policy quadratically in small signed targeted adaptation, then executes signed strategic and gross-leverage reversal comparisons. See `docs/leverage_reversals_review.md`. Exact equilibria at listed nonzero responses are now proved separately in `docs/response_continuation_review.md`.
@@ -418,11 +438,14 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - Independent review repaired inventory reuse/NaN in a stateless bridge, unauditable forecast-input vintages and false stability at nonsmooth interpolation knots.
 - A real BiCGSTAB stagnation was repaired by recorded GMRES recovery without disabling verification or relaxing residual tolerances.
 - Four positive fine-grid starts originally hit an80-iteration budget; original attempts preserved and budget extended to120with unchanged thresholds. Negative-beta fine-grid nonlinear failures remain unresolved.
+- The first iteration's existence proof inferred surjectivity from a lower norm bound. That step was incomplete. A Neumann-series argument from the same checked quantities closes it, and all 15 earlier polynomials pass the new verifier.
+- Wider atlas cells, three six-parameter regions near the corners and the complementarity scenario were refused. Subdivision replaced every refused atlas cell. All refusals stay in `outputs/scenario/feedback_certificates/search_log_*.csv`.
+- The 2023 Australian workbook, peer equipment releases, Japanese trade data and the NBER PDF were refused by the network policy. Page-reader access to the workbook was denied. No value was taken from search summaries.
 - Initial Docker setup failed because its default config path was read-only and proxy DNS was unavailable inside Docker. Supported writable configuration, the same proxy route and the platform-provided public CA were used; TLS verification was never disabled.
 
 ## Unresolved scientific requirements
 
-**No empirical China-free magnet-service series or2028/2031/2035probabilities; no population completion hazards; no causal semiconductor substitution effect; no coverage-valid historical SPOI; no identified national utility coefficients; general nonzero-response continuous feedback existence and unrestricted feedback uniqueness remain open.**
+**No empirical China-free magnet-service series or2028/2031/2035probabilities; no population completion hazards; no causal semiconductor substitution effect; no coverage-valid historical SPOI; no identified national utility coefficients; feedback existence beyond responses of .7 or with binding actions, and global feedback uniqueness, remain open.**
 
 Full requirements:`audit/remaining_requirements.md`. The85-row acceptance ledger currently records:{counts}. A VERIFIED mathematical item is not empirical validation. The manuscript is **not publication-ready**.
 
@@ -432,7 +455,7 @@ No action is required simply to prompt another continuation. All eleven requeste
 
 ## Exact next milestone
 
-1. Obtain specialist review of the computer-assisted existence proof. Then cover response intervals and unequal responses, and study policies that reach an action bound.
+1. Obtain specialist review of the corrected existence proof and its verifier. Then study policies that reach an action bound, starting with the complementarity scenario.
 2. Match one grade-specific lot, origin ledger, operating yield and buyer acceptance with demand. Preserve zero empirical service cells until the forecast scope is identified. Seek archived weight vintages only for genuine historical evaluation.
 3. Extend administrative comparisons into a second post-redesign interval where a compatible 2023 roster is available. Seek physical surveillance with independently dated adverse outcomes. No physical commissioning probability follows from a roster alone.
 4. Reconcile product-level equipment clearance, installation and operating evidence with ASML sales bounds. Obtain independent engineering review and blinded disclosure coding before national or causal claims.

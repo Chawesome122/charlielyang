@@ -1,0 +1,159 @@
+{
+  "binding_actions_covered": false,
+  "certificates": {
+    "first_iteration.json.gz": {
+      "total": 15,
+      "verified": 15
+    },
+    "parameter_regions.json.gz": {
+      "total": 4,
+      "verified": 4
+    },
+    "points.json": {
+      "total": 30,
+      "verified": 30
+    },
+    "response_square.json.gz": {
+      "total": 139,
+      "verified": 139
+    }
+  },
+  "classification": "hypothetical_scenario_exact_equilibrium_certificates",
+  "empirical_calibration": false,
+  "external_specialist_review": false,
+  "global_uniqueness_claimed": false,
+  "passed": true,
+  "response_square": {
+    "all_verified": true,
+    "cells": 139,
+    "high": 0.7,
+    "largest_contraction": 0.692865179667327,
+    "low": -0.7,
+    "smallest_action_margin": 0.211860065019
+  },
+  "slope_coverage": {
+    "action_china|beta_target_china": 1.0,
+    "action_china|beta_target_us": 1.0,
+    "action_china|both": 1.0,
+    "action_us|beta_target_china": 1.0,
+    "action_us|beta_target_us": 1.0,
+    "action_us|both": 1.0,
+    "value_china|beta_target_china": 1.0,
+    "value_china|beta_target_us": 1.0,
+    "value_china|both": 1.0,
+    "value_us|beta_target_china": 1.0,
+    "value_us|beta_target_us": 1.0,
+    "value_us|both": 1.0
+  },
+  "slope_signs": [
+    {
+      "direction": "beta_target_china",
+      "quantity": "action_china",
+      "share_of_square": 0.59375,
+      "sign": "negative"
+    },
+    {
+      "direction": "beta_target_china",
+      "quantity": "action_china",
+      "share_of_square": 0.40625,
+      "sign": "open"
+    },
+    {
+      "direction": "beta_target_us",
+      "quantity": "action_china",
+      "share_of_square": 1.0,
+      "sign": "negative"
+    },
+    {
+      "direction": "both",
+      "quantity": "action_china",
+      "share_of_square": 1.0,
+      "sign": "negative"
+    },
+    {
+      "direction": "beta_target_china",
+      "quantity": "action_us",
+      "share_of_square": 1.0,
+      "sign": "negative"
+    },
+    {
+      "direction": "beta_target_us",
+      "quantity": "action_us",
+      "share_of_square": 0.592529,
+      "sign": "negative"
+    },
+    {
+      "direction": "beta_target_us",
+      "quantity": "action_us",
+      "share_of_square": 0.407471,
+      "sign": "open"
+    },
+    {
+      "direction": "both",
+      "quantity": "action_us",
+      "share_of_square": 1.0,
+      "sign": "negative"
+    },
+    {
+      "direction": "beta_target_china",
+      "quantity": "value_china",
+      "share_of_square": 1.0,
+      "sign": "positive"
+    },
+    {
+      "direction": "beta_target_us",
+      "quantity": "value_china",
+      "share_of_square": 0.9375,
+      "sign": "negative"
+    },
+    {
+      "direction": "beta_target_us",
+      "quantity": "value_china",
+      "share_of_square": 0.0625,
+      "sign": "open"
+    },
+    {
+      "direction": "both",
+      "quantity": "value_china",
+      "share_of_square": 0.329834,
+      "sign": "open"
+    },
+    {
+      "direction": "both",
+      "quantity": "value_china",
+      "share_of_square": 0.670166,
+      "sign": "positive"
+    },
+    {
+      "direction": "beta_target_china",
+      "quantity": "value_us",
+      "share_of_square": 0.9375,
+      "sign": "negative"
+    },
+    {
+      "direction": "beta_target_china",
+      "quantity": "value_us",
+      "share_of_square": 0.0625,
+      "sign": "open"
+    },
+    {
+      "direction": "beta_target_us",
+      "quantity": "value_us",
+      "share_of_square": 1.0,
+      "sign": "positive"
+    },
+    {
+      "direction": "both",
+      "quantity": "value_us",
+      "share_of_square": 0.302002,
+      "sign": "open"
+    },
+    {
+      "direction": "both",
+      "quantity": "value_us",
+      "share_of_square": 0.697998,
+      "sign": "positive"
+    }
+  ],
+  "uniqueness": "local only, inside each certificate's ball of analytic value functions"
+}

@@ -18,9 +18,9 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-A restriction can undermine its own leverage when it accelerates substitution. We study this mechanism in reciprocal semiconductor and rare-earth controls. In U.S. customs data, China's share of direct sintered magnet imports fell from 87.4\% to 82.0\% by mass between January--July 2024 and 2026. Japan's recorded gain exceeds the whole net increase outside China, and without Japan the share rises. Recorded origin therefore gives weak evidence of independent supply. Measured arrival times tighten conditional material-service ceilings. In two Australian reporting rosters, printed target dates account for most of the predictable variation in administrative completion. Project stage adds little that the sample can resolve. ASML's reported margins imply that its system sales shipped to China fell by at least EUR 1.34 billion between the second quarters of 2024 and 2026, after a late-2025 level near the 2024 peak.
+A restriction can undermine its own leverage when it accelerates substitution. We study this mechanism in reciprocal semiconductor and rare-earth controls. In U.S. customs data, China's share of direct sintered magnet imports fell from 87.4\% to 82.0\% by mass between January--July 2024 and 2026. Japan's recorded gain exceeds the whole net increase outside China. It consists of heavier pieces priced near Chinese magnets, and offered non-Chinese feed could have covered it only below the highest dysprosium grades. Measured arrival times tighten conditional material-service ceilings. In two Australian reporting rosters, printed target dates account for most of the predictable variation in administrative completion. Project stage adds little that the sample can resolve. ASML's reported margins imply that its system sales shipped to China fell by at least EUR 1.34 billion between the second quarters of 2024 and 2026, after a late-2025 level near the 2024 peak.
 
-We derive the condition for a reversal in relative leverage persistence under fixed restrictions. In a four-state game, the exact zero-response feedback equilibrium has quadratic regret under small signed adaptation at the registered starting state. A coupled correction reduces regret to fourth order locally. A computer-assisted proof then establishes exact interior feedback equilibria on explicit invariant boxes at fifteen of sixteen registered common responses, including the baseline. These results concern hypothetical preferences. The data leave qualified national service, installed chip access and causal adaptation unidentified.
+We derive the condition for a reversal in relative leverage persistence under fixed restrictions. In a four-state game, the exact zero-response feedback equilibrium has quadratic regret under small signed adaptation at the registered starting state. A coupled correction reduces regret to fourth order locally. A computer-assisted proof with a standalone verifier then establishes exact interior feedback equilibria at every pair of signed responses up to .7 in size. In these equilibria the same response can erode leverage or build it, depending on where the target's capability starts, and one level of restriction cannot reveal the response at all. These results concern hypothetical preferences. The data leave qualified national service, installed chip access and causal adaptation unidentified.
 
 \end{abstract}
 \textbf{Keywords:} economic coercion; rare earths; semiconductor controls; material-flow optimization; dynamic games; historical information sets.
@@ -200,6 +200,16 @@ Japan gained 284,045 kg, 173\% of the net increase outside China. Excluding Japa
 \label{fig:magnet-origins}
 \end{figure}
 
+\textbf{What could have supplied Japan's gain?} The 2024 to 2026 log change in Japan's mass is 1.512, of which pieces contribute $-.004$ and average weight 1.516. Monthly mass has been at or above 34.6 tonnes since August 2025 and exceeded that level only once before. If none of the 2024 flow is counted in the new flow, the new magnets cost USD 42.6 per kilogram; if all of it is, USD 28.6. China's 2026 average is USD 38.1, against USD 92.1 for Japan in 2024. Japan's added product is thus priced near ordinary Chinese magnets.
+
+Archived supply terms bound a non-Chinese route. Lynas agreed to make 75\% of its heavy rare-earth oxide output available to Japanese industry. That is 20.25 tonnes of combined dysprosium and terbium oxide in the first half of 2026. At published reference recipes and with no losses, the added January--June flow would need 3.9 to 11.8 tonnes of dysprosium oxide at grades M to SH, 18.2 tonnes at UH, and 23.8 to 30.8 tonnes at EH and AH. The two highest grades therefore exceed the whole offer. The neodymium and praseodymium requirement is below 3\% of Lynas output at every grade. The calculation gives the offer entirely to U.S.-bound magnets, so it shows feasibility and not use. Japanese export records, grades and input lots were not available.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{../outputs/empirical/japan_mechanism/japan_mechanism.pdf}
+\caption{Japan-origin sintered magnets. Panel A gives recorded monthly mass, with darker bars from August 2025. Panel B gives the dysprosium oxide contained in the added January--June flow under each published reference recipe, against the firm and offered shares of Lynas heavy output in the first half of 2026. Grades are assumptions.}
+\label{fig:japan}
+\end{figure}
+
 \subsection{Conditional grade mix and whole-owner outage bounds}
 A narrower estimand is available even without a complete trading and processing network. We align four quarters, 2025Q3--2026Q2, of Mountain Pass and Lynas separated product and Lynas combined Dy/Tb production \citep{MPSeparationQ42025,MPQ22026,LynasHeavy2025Sep,LynasHeavy2025Dec,LynasHeavy2026Mar,LynasHeavy2026Jun}. Let $L$ and $H$ be optimistic product-mass ceilings for Nd plus Pr and for Dy. Granting perfect conversion and pooled use of the represented products gives a necessary upper bound, with each owner removed across its whole included portfolio. In particular the entire reported combined heavy product is allowed to count as Dy and its chemical conversion loss is set to zero. These assumptions enlarge the attainable set. Given high-grade mass share $p$, low- and high-grade NdPr fractions $\alpha_0,\alpha_H$, and high-grade Dy fraction $\beta_H$, the two-cut envelope is
 \begin{equation}
@@ -293,6 +303,8 @@ Among projects due by 2025, 10 of 29 committed and 3 of 12 announced projects co
 \caption{Panel A gives reported completion by printed target date and stage. Labels are completed over linked projects, and bars span every assignment of unlinked outcomes. Panel B gives held-out log-loss gains using three target-date groups, with 95\% sponsor-bootstrap ranges.}
 \label{fig:stage-target}
 \end{figure}
+
+\textbf{Transport across states and a locked prediction.} The 2023 workbook could not be obtained, so no test on an earlier interval was possible. Forecasting each state from the other states repeats the result: the date lowers log loss by .0463 (.0169 to .0789) and stage adds .0014 ($-.0034$ to .0060). We also fixed predictions for the 411 projects below Completed in the 2025 roster before opening any later one. The date-only model expects 25.3 completions (90\% range 15 to 36) and the stage-only model 22.1 (12 to 33). They differ sharply for the 63 projects due by 2026, with 15.9 against 5.6. If the fitted date-and-stage model were true, about 9,200 project-years would be needed to show the advantage of stage with 80\% power, or more than twenty rosters. These forecasts concern an administrative label and fill none of the registered national forecast cells.
 
 \section{Semiconductor-control results}
 The original-rule chronology yields \LegalRows{} reviewed legal-event phases with publication, effect, jurisdiction, classification and licensing fields. The corpus includes adjustments and authorizations as well as additional restrictions. It is deliberately not transformed into a physical percentage loss or treated as a complete current-law consolidation.
@@ -481,9 +493,33 @@ Write $c_i=\partial_{u_j}\pi_i+\kappa_j\partial_{s_j}V_i$ for the effect of the 
 \]
 The discriminant is an indefinite quadratic form whenever $c_1c_2\neq0$, so an open set of directions has complex speeds. The frozen linearized terminal-value problem is then ill-posed in Sobolev and smooth classes, in line with the generic result of \citet{BressanShen2004}. This defeats one method of proof. It does not exclude equilibria: the exact zero-response equilibrium has the same complex directions. Infinite-horizon feedback games can have one or several equilibria \citep{BressanPriuli2006}.
 
-\textbf{Existence result.} Fix the printed baseline and a common response $\beta\in\{0,.05,.1,.2,\ldots,.7\}\cup\{-.1,\ldots,-.6\}$. There is a box containing $z_*$, forward invariant under all admissible controls, and a pair of analytic values on it whose strictly interior feedback policies form an exact stationary Markov equilibrium from every state in the box. Appendix~\ref{app:existence} gives the argument. Every inequality is verified in exact fractions. The same test fails at $-.7$, where existence stays unresolved.
+\textbf{Existence result.} Fix the printed baseline. For \emph{every} pair of responses $(\beta_1,\beta_2)\in[-.7,.7]^2$ there is a box containing $z_*$, forward invariant under all admissible controls, and a pair of analytic values on it whose strictly interior feedback policies form an exact stationary Markov equilibrium from every state in the box. Appendix~\ref{app:existence} gives the argument. It is computer assisted: 139 overlapping cells cover the square, and a standalone program verifies each in integer arithmetic. Separate certificates let growth and depreciation rates vary as well, by 10\% each for responses within .2 of zero. A general condition shows that the property is not special to this baseline. It requires interior zero-response actions and a small enough pipeline-damage coefficient.
 
-At the baseline $.7$ the box is $[.23,.76]\times[.23,.75]\times[0,1]^2$. Equilibrium actions at $z_*$ are .65999 and .66165, with certified errors below .0009 and .0011, compared with .70588 at zero response. Discounted payoffs lie in $[.37726,.37745]$ and $[.47518,.47536]$. Players who expect restriction to speed the target's adaptation restrict less at the start, and the exact equilibrium confirms the direction found with approximate policies. The proof does not establish global uniqueness, cover asymmetric responses or the gaps between listed values, or lend the parameters empirical support.
+The result is an existence statement. It gives uniqueness only among analytic values near each certificate. The registered complementarity scenario is refused because its action limit binds at $z_*$, and binding actions need a different proof. The parameters remain hypothetical.
+
+\begin{table}[htbp]\centering
+\caption{Exact equilibria at the hypothetical baseline. Actions and discounted payoffs are at $z_*$. The last columns give long-run leverage as a share of its own starting value. Payoffs are in each actor's own units.}
+\label{tab:responses}
+\begin{tabular}{rrrrrrrr}\toprule
+\multicolumn{2}{c}{Response of} & \multicolumn{2}{c}{Restriction by} & \multicolumn{2}{c}{Payoff of} & \multicolumn{2}{c}{Leverage kept by}\\
+China & U.S. & U.S. & China & U.S. & China & U.S. & China\\\midrule
+$-.7$ & $-.7$ & .7565 & .7535 & .1977 & .2906 & .408 & .428\\
+0 & 0 & .7059 & .7059 & .2946 & .3951 & .286 & .300\\
+.7 & .7 & .6600 & .6616 & .3774 & .4753 & .220 & .231\\
+.7 & $-.7$ & .6722 & .7410 & .0475 & .6248 & .227 & .408\\
+$-.7$ & .7 & .7449 & .6747 & .5279 & .1415 & .388 & .238\\\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Comparative statics.} Rigorous slope bounds hold on every cell. A stronger response by a target lowers its restrictor's starting action and raises the target's own payoff everywhere in the square. It lowers the restrictor's payoff on a certified 94\% of the square. It also lowers the target's own starting restriction, a sign certified on 59\% and negative at every grid point checked. When both responses rise together, both actions fall everywhere, and both payoffs rise wherever the sign is certified (67--70\%).
+
+Relative leverage depends on which side adapts. With equal responses China keeps 1.1 to 2.1 points more of its starting leverage, which reflects the assumed baseline rates only. The ranking reverses once the U.S. response exceeds China's by .10 to .16. At opposite responses the gap reaches 18 points one way and 15 the other (Figure~\ref{fig:ranking}).
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.62\textwidth]{../outputs/scenario/feedback_certificates/retention_ranking.pdf}
+\caption{Difference in long-run retained leverage across the certified response square. The solid line marks equal retention and the dashed line equal responses. Values are numerical steady states of certified policies under hypothetical parameters.}
+\label{fig:ranking}
+\end{figure}
 
 \subsection{Sign of induced adaptation and strategic leverage}
 The constant-path benchmark supplies a separate comparison when the response is nonzero. Against a fixed opponent constant, positive targeted response relative to zero reduces the initiating player's marginal return to restriction. Negative response raises it. With the two scenario endpoint objectives strictly concave and the composed responses contractive, the initiating equilibrium action under positive response falls weakly relative to zero, including under strategic substitutes. Changing its action moves the rival in the same or opposing direction according to the rival's cross-payoff slope, allowing corners. In the selected baseline comparison, changing the response from zero to $0.7$ lowers U.S. commitment by 0.06615 and China's by 0.00992 at positive cross-payoff slope. A negative rival slope instead yields changes of $-0.04791$ and $+0.00719$. The scenario checks do not infer which response is observed.
@@ -526,6 +562,19 @@ From 2024Q2 to 2026Q2 the ASML overlap retained at most 71.07\% of its initial n
 \label{fig:retention}
 \end{figure}
 
+\subsection{Can observed erosion reveal adaptation?}\label{sec:signal}
+Hold an action at $v$ with a settled pipeline. Capability then depends on baseline growth and the response only through $ge^{\beta v}$, so growth $ge^{(\beta-\beta')v}$ reproduces the whole path under any other response $\beta'$. One intensity level cannot identify adaptation at any sample length. Two known levels with unchanged primitives can: $\beta=\ln[(\lambda_1-\delta)/(\lambda_2-\delta)]/(v_1-v_2)$, where $\lambda$ is the total adjustment rate. That requires capability in levels, not only a retained share.
+
+The exact equilibria show how much this matters. From the registered start, where the target's capability is below its rest point, the U.S. side retains 66.7\% of its initial leverage after two years at a response of .7, 71.9\% at zero and 76.3\% at $-.7$. Adaptation explains 16\% of the two-year loss at .7. Leverage erodes even when restriction slows the target. From the rest point without restrictions, leverage is constant at zero response, falls to 78.8\% after ten years at .7 and rises to 127.8\% at $-.7$. The claim that restrictions erode their own leverage is therefore conditional on where capability starts and on the sign of the response.
+
+The two-year effect of a response of .7 is 5.2 points. The treatment of two German customs records alone moves China's retained magnet share by 5.9 points, and the six registered origin treatments span 14.0. Even a perfect mapping from trade to vulnerability would leave the assumed effect inside the measurement ambiguity.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{../outputs/scenario/adaptation_signal/adaptation_signal.pdf}
+\caption{U.S. leverage relative to its own initial value under certified equilibrium policies. Parameters and starts are hypothetical. Paths are numerical integrations.}
+\label{fig:signal}
+\end{figure}
+
 \section{Counterfactuals and robustness}
 The one-sided constant-control benchmark supplies a limited analytical result. For $\dot x=bu(1-x)$ and vulnerability $v_0=1-x_0$, constant $u$ gives
 \begin{equation}
@@ -553,14 +602,14 @@ The decisive limitation is measurement coverage, not a missing optimizer. Native
 
 Semiconductor technical targets are provisional. Public investment inputs do not identify qualified manufacturing capability, and selected legal instruments do not reveal actual licenses, servicing, diversion, usable installed capital or foreign alternatives. Without credible comparison groups, anticipation/spillover checks and product-specific exposure, causal effects remain unidentified. The patent and innovation literature cannot substitute for direct engineering evidence.
 
-Opacity obligations, expected release denominators and independent coding are missing. Treating inaccessible web pages as intentional opacity would invalidate the proposed index. Numerical game results are conditional on unestimated primitives and discretization. Exact equilibrium is proved at zero response and at the listed common responses on their printed boxes. The proof has had no outside review. Uniqueness, asymmetric and stronger negative responses, and policies that reach an action bound remain open. Some fine-grid scenarios fail and off-grid residuals remain nonzero. A successful synthetic recovery test is not empirical calibration.
+Opacity obligations, expected release denominators and independent coding are missing. Treating inaccessible web pages as intentional opacity would invalidate the proposed index. Numerical game results are conditional on unestimated primitives and discretization. Exact equilibrium is proved for responses up to .7 in size on printed boxes. The proof has had no outside review. Global uniqueness, larger responses and policies that reach an action bound remain open. Some fine-grid scenarios fail and off-grid residuals remain nonzero. A successful synthetic recovery test is not empirical calibration.
 
 The bibliography audit verifies varying levels of evidence; publisher-deposited abstracts do not equal full-paper replication. Some original legal documents and reports remain inaccessible. The manuscript requires independent mineral-processing, semiconductor-control and dynamic-game specialist review and independent-machine reproduction before submission. The draft has not been submitted to a journal and is not represented as publication-ready.
 
 \section{Conclusion}
-The two chokepoints reveal different limits on strategic leverage. In rare earths a small share of a Dy-intensive grade can make the heavier input binding, and qualified routing can limit the effect of a higher material ceiling. The timing of direct shipments tightens even optimistic two-quarter service ceilings. Recorded imports from outside China grew by a third in two years, but the gain rests on Japan, whose upstream inputs are unobserved. Stated start dates predict administrative completion better than project stage does. Grade demand and physical commissioning remain unresolved. ASML reports managing magnet risks itself. Its system sales to China stayed near their peak through late 2025 before contracting, and the disposition and productivity of installed tools are unknown. That combination sharpens the definition of substitution and leaves an independently measured national capability or installed access path open.
+The two chokepoints reveal different limits on strategic leverage. In rare earths a small share of a Dy-intensive grade can make the heavier input binding, and qualified routing can limit the effect of a higher material ceiling. The timing of direct shipments tightens even optimistic two-quarter service ceilings. Recorded imports from outside China grew by a third in two years, but the gain rests on heavier Japanese pieces priced near Chinese magnets. Archived non-Chinese feed could have covered it at moderate dysprosium grades and not at the highest. Which inputs were used is unobserved. Stated start dates predict administrative completion better than project stage does. Grade demand and physical commissioning remain unresolved. ASML reports managing magnet risks itself. Its system sales to China stayed near their peak through late 2025 before contracting, and the disposition and productivity of installed tools are unknown. That combination sharpens the definition of substitution and leaves an independently measured national capability or installed access path open.
 
-The strategic model identifies where the response matters. At zero induced adaptation the stage selector is an exact stable feedback equilibrium under reaction contraction. Near that case, optimal unilateral deviation gains have sharp quadratic order at the specified baseline. Accounting jointly for the rival's response reduces this order to four locally along the equal-response path. An asymmetric correction can instead introduce a small deviation incentive. Exact interior equilibria exist at the baseline response and at most registered alternatives. Faster implementation and stronger adaptation can bring forward a temporary gross-leverage reversal, even when the eventual comparison favors the higher restriction. The remedies that differ across the chokepoints are empirically measurable: qualified throughput and grade-specific demand on the mineral side, and matched workload, access and production layers on the chip side. The analyzed margins alone leave nationally calibrated strategic rankings and service forecasts open.
+The strategic model identifies where the response matters. At zero induced adaptation the stage selector is an exact stable feedback equilibrium under reaction contraction. Near that case, optimal unilateral deviation gains have sharp quadratic order at the specified baseline. Accounting jointly for the rival's response reduces this order to four locally along the equal-response path. An asymmetric correction can instead introduce a small deviation incentive. Exact interior equilibria exist at every pair of responses up to .7 in size. They show that a stronger response lowers restriction on both sides, that response asymmetry can reverse who keeps more leverage, and that erosion alone is not evidence of adaptation. Faster implementation and stronger adaptation can bring forward a temporary gross-leverage reversal, even when the eventual comparison favors the higher restriction. The remedies that differ across the chokepoints are empirically measurable: qualified throughput and grade-specific demand on the mineral side, and matched workload, access and production layers on the chip side. The analyzed margins alone leave nationally calibrated strategic rankings and service forecasts open.
 
 \clearpage
 \bibliographystyle{plainnat}
@@ -599,13 +648,25 @@ Center states at a rational $\bar z$ and fix radii $R\in\R_{>0}^4$. For pairs of
 \]
 where $K\delta u=(\kappa_k\partial_{s_k}w_k)_k$ and $(\mathcal Lw)_i=\rho_iw_i-F\cdot\nabla w_i-c_i\delta u_j$, with $F$ and $c$ evaluated at $u_P$.
 
-Let $\mu_l$ be minus the coefficient of $y_l$ in $F_l$ and $\tilde F_l=F_l+\mu_ly_l$. Define
+Let $\mu_l>0$ be minus the coefficient of $y_l$ in $F_l$ and $\tilde F_l=F_l+\mu_ly_l$. Split $\mathcal L=A-B$ with
 \[
- \sigma_{kl}=\mu_l-\frac{\|\tilde F_l\|}{R_l}-\mathbf 1_{l=s_k}\frac{\kappa_k}{R_l}\sum_i\|c_i\|\,|K^{-1}_{jk}|,\qquad j\neq i .
+ (Aw)_{k,e}=(\rho_k+\mu\cdot e)w_{k,e},\qquad D(A)=\{w:\|Aw\|<\infty\},
 \]
-Summing over monomials gives $\|\mathcal Lw\|\ge\sum_{k,e}|w_{k,e}|R^e(\rho_k+\sum_le_l\sigma_{kl})$. If all $\sigma_{kl}>0$, then $\mathcal L$ is invertible and $\|\partial_lw_k\|\le\|\mathcal Lw\|/(R_l\sigma_{kl})$. These derivative bounds give a constant $q$ with $\|Q(\mathcal L^{-1}f)-Q(\mathcal L^{-1}g)\|\le q(\|f\|+\|g\|)\|f-g\|$. When $4q\|E\|<1$ the map $f\mapsto-E+Q(\mathcal L^{-1}f)$ contracts the ball of radius $2\|E\|$, which yields an exact solution and explicit value and action errors.
+so that $A$ is a diagonal bijection from $D(A)$ onto the coefficient space, $\|\partial_{y_l}w_k\|\le\|Aw\|/(R_l\mu_l)$, and $T=BA^{-1}$ is bounded. If $\|T^n\|<1$ for some $n$, then $I-T$ is a factor of the Neumann-invertible $I-T^n$, hence $\mathcal L=(I-T)A$ is a bijection with
+\[
+ \|A\mathcal L^{-1}\|\le G=\frac{1+\|T\|+\dots+\|T\|^{n-1}}{1-\|T^n\|}.
+\]
+A lower bound on $\|\mathcal Lw\|$ alone would give injectivity only, and an earlier version of this argument stopped there.
 
-Take a box inside the open polydisc $|y_l|<R_l$ on which capability drift points inward for every pipeline level and the exact actions stay in $(0,1)$. The policies are Lipschitz there. Own-action concavity makes the first-order condition a global maximum over $[0,1]$. Under any measurable unilateral control the state stays in the box and discounted terminal values vanish, so integrating the Hamilton--Jacobi inequality excludes a profitable deviation from any state in the box. The largest contraction product $4q\|E\|$ is .116, at $\beta=.7$. The replication tables report every constant.
+Because $T$ acts on monomials, its norm is a largest column sum:
+\[
+ \|T\|\le\max_{k,l}\frac{1}{\mu_lR_l}\Bigl(\|\tilde F_l\|+\mathbf 1_{l=s_k}\kappa_k\sum_i\|c_i\|\,|K^{-1}_{jk}|\Bigr),\qquad j\neq i .
+\]
+The strategic part sends component $k$ to the other component, where it can act only along the other pipeline. A bound for $\|T^2\|$ therefore counts it once per pair of steps. The verifier enumerates low-order monomials for $T^2$ and bounds the rest by a quadratic form on the simplex. An explicit $q$ satisfies $\|Q(w)-Q(w')\|\le q(\|Aw\|+\|Aw'\|)\|A(w-w')\|$. When $4qG^2\|E\|<1$ the map $S\mapsto-E+Q(\mathcal L^{-1}S)$ contracts the ball of radius $2\|E\|$. This yields an exact solution with $|w_i|\le2G\|E\|/\rho_i$ and explicit action errors. Parameters can be added as extra polynomial variables without transport or loss, so one computation covers a whole cell of parameters and the solution is analytic in them.
+
+Take a box inside the open polydisc $|y_l|<R_l$ on which capability drift points inward for every pipeline level and the exact actions stay in $(0,1)$. The policies are Lipschitz there. Own-action concavity makes the first-order condition a global maximum over $[0,1]$. Under any measurable unilateral control the state stays in the box and discounted terminal values vanish, so integrating the Hamilton--Jacobi inequality excludes a profitable deviation from any state in the box. A standalone program checks every pinned certificate in integer arithmetic with outward rounding.
+
+\emph{General condition.} Let $\eta_i=\kappa_jh_i/(\rho_i+2\kappa_j)$. Suppose the zero-response actions are strictly interior on a box that is strictly invariant at zero response, and $\max_k\sum_i\eta_i|K^{-1}_{jk}|<1$. Then exact interior equilibria exist on that box for all parameters in a neighborhood that includes small responses of either sign. At zero response a quadratic $P$ gives $E=0$, and its only quadratic pipeline term is $-h_is_j^2/[2(\rho_i+2\kappa_j)]$. Center capabilities at rest and let both pipeline radii grow. The capability drift is affine, so its rows of $B$ vanish, and the pipeline rows of $\|T\|$ tend to the left side of the condition. The strict inequality then survives small parameter changes, for which $\|E\|$ is small. The left side is .0245 at the baseline.
 
 \subsection{Nine continuous-action regimes}
 The regimes $(0,0),(1,0),(0,1),(1,1)$ require respectively

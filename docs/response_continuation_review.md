@@ -1,12 +1,14 @@
 # Exact feedback equilibria at moderate response, and what ill-posedness does not show
 
+> **Corrected later.** The inverse step below proved injectivity only. A lower norm bound does not give surjectivity. The [certificate review](feedback_certificates_review.md) supplies the missing Neumann-series argument from the same checked quantities, so all 15 results stand. It also settles −.7 and extends existence to every response pair in [−.7, .7]². The sentences marked † are superseded there.
+
 This is a separate mathematical result. All parameters are hypothetical, and nothing here calibrates either government's preferences.
 
 **Results.**
 
 1. The coupled value equations are not hyperbolic at zero-response equilibrium states in the registered box. Their linearized terminal-value problem is ill-posed in Sobolev and smooth function classes. This blocks one standard route to existence. It does not show that equilibria fail to exist.
 2. An exact stationary Markov equilibrium in interior feedback policies **does** exist, on an explicit invariant box containing the registered start, at 15 of the 16 registered common responses. These are 0, .05, .1 to .7 in steps of .1, and −.1 to −.6. They include the project's default of .7. The proof is computer assisted, with every inequality checked in exact fractions.
-3. The certificate is refused at −.7. That case stays unresolved.
+3. The certificate is refused at −.7. That case stays unresolved.†
 4. The jointly corrected policy has strictly lower regret than the stage policy at the registered start, for both actors, at common responses from −.35 to .3 on the .05 grid.
 
 [Linearization](../src/weaponized/game/feedback_linearization.py) · [Series](../src/weaponized/game/feedback_series.py) · [Existence](../src/weaponized/game/feedback_existence.py) · [Run](../scripts/run_response_continuation.py) · [Outputs](../outputs/scenario/response_continuation) · [Tests](../tests/test_feedback_existence.py)
@@ -49,7 +51,7 @@ There is no remainder, since payoffs are quadratic in actions and drift is affin
 
 $$|w_{k,e}|R^e\Big(\rho+\sum_le_l\sigma_{kl}\Big),\qquad \sigma_{kl}=\mu_l-\frac{\|\tilde F_l\|}{R_l}-\mathbf 1_{l=s_k}\frac{\kappa_k}{R_l}\sum_i\|c_i\|\,|K^{-1}_{jk}|\quad(j\neq i)$$
 
-to $\|\mathcal Lw\|$. If every $\sigma_{kl}>0$, then $\mathcal L$ is invertible and $\|\partial_lw_k\|\le(R_l\sigma_{kl})^{-1}\|(\mathcal Lw)\|$. The inverse gains one derivative because every coordinate contracts and the radii are fixed. The argument works in this analytic norm only. No Sobolev or smooth-class estimate is claimed.
+to $\|\mathcal Lw\|$. If every $\sigma_{kl}>0$, then $\mathcal L$ is invertible† and $\|\partial_lw_k\|\le(R_l\sigma_{kl})^{-1}\|(\mathcal Lw)\|$. The inverse gains one derivative because every coordinate contracts and the radii are fixed. The argument works in this analytic norm only. No Sobolev or smooth-class estimate is claimed.
 
 **Fixed point.** These bounds give $\|Q(\mathcal L^{-1}f)-Q(\mathcal L^{-1}g)\|\le q(\|f\|+\|g\|)\|f-g\|$ for an explicit $q$. If $4q\|E\|<1$, then $f\mapsto-E+Q(\mathcal L^{-1}f)$ contracts the ball of radius $2\|E\|$, and an exact solution $V=P+w$ exists with $\|\mathcal Lw\|\le2\|E\|$.
 
