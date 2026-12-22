@@ -16,6 +16,14 @@ import time
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def only_absent_original(command):
+    """True when validation failed solely because the nonredistributed NBER original is not on this machine."""
+    if command != ["scripts/validate.py"]:
+        return False
+    failures = json.loads((ROOT/"outputs/diagnostics/data_validation.json").read_text())["failures"]
+    return failures == ["Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"]
+
+
 def main():
     parser = argparse.ArgumentParser(__doc__)
     parser.add_argument("--full", action="store_true")
@@ -134,27 +142,33 @@ def main():
             result = subprocess.run([sys.executable, *command], stdout=log, stderr=subprocess.STDOUT)
         steps.append(dict(command=command, exit_code=result.returncode,
                           seconds=time.monotonic()-stamp, log=str(logpath.relative_to(ROOT))))
+        if result.returncode and only_absent_original(command):
+            print("Validation incomplete: the omitted NBER original is absent. Continuing without a pass.", flush=True)
+            continue
         if result.returncode:
             print(logpath.read_text()[-6000:], file=sys.stderr)
             break
     passed = all(step["exit_code"] == 0 for step in steps) and len(steps) == len(commands)
-    if passed and not args.no_pdf:
+    absent = any(step["exit_code"] and only_absent_original(step["command"]) for step in steps)
+    complete = len(steps) == len(commands) and all(step["exit_code"] == 0 or only_absent_original(step["command"]) for step in steps)
+    if complete and not args.no_pdf:
         from weaponized.reporting.latex import build_manuscript
         build = build_manuscript(ROOT)
         logpath = logdir/"manuscript.log"
         steps.append(dict(command=["latexmk", "main.tex", "then_verified_convergent_pdflatex"], exit_code=int(not build["passed"]),
                           log=str(logpath.relative_to(ROOT))))
         passed &= build["passed"]
+        complete &= build["passed"]
         if not build["passed"]:
             print(logpath.read_text()[-6000:], file=sys.stderr)
-    summary = dict(passed=passed, scope="full_recomputation" if args.full else "rebuild_plus_independent_saved_game_verification",
+    summary = dict(passed=passed, complete_except_absent_original=complete, absent_original=absent, scope="full_recomputation" if args.full else "rebuild_plus_independent_saved_game_verification",
                    freeze="2026-10-11", network_required=False, steps=steps,
                    total_seconds=time.monotonic()-start,
                    independent_machine=False,
                    note="Expected negative-beta nonconvergence is a scientific result recorded by successful scripts, not a passing equilibrium.")
     (ROOT/"outputs/diagnostics/end_to_end_replication.json").write_text(json.dumps(summary, indent=2))
     # Capture final output state after PDF and execution evidence exist.
-    if passed:
+    if complete:
         subprocess.run([sys.executable, "scripts/update_status.py"], check=True)
         subprocess.run([sys.executable, "scripts/report.py", "--manifest-only"], check=True)
     print(json.dumps({k:v for k,v in summary.items() if k != "steps"}, indent=2))

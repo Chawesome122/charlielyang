@@ -29,6 +29,7 @@ def main():
         for row in data.to_dict("records"):
             if not isinstance(row.get(pathcol),str) or not isinstance(row.get("sha256"),str):continue
             checks+=1
+            if not (ROOT/row[pathcol]).exists():failures.append(f"Registered original absent, not verified:{row[pathcol]}");continue
             if sha256_file(ROOT/row[pathcol])!=row["sha256"]:failures.append(f"Artifact hash mismatch:{row[pathcol]}")
     for file in ["data/processed/rare_earths_additional/lynas_annual_production.csv","data/processed/semiconductors/reported_financial_inputs.csv","data/processed/semiconductors/legal_events.csv"]:
         data=pd.read_csv(ROOT/file)
