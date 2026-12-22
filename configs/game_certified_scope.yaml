@@ -1,0 +1,12 @@
+# Read with configs/game.yaml, which is pinned byte for byte because saved grid runs depend on it.
+# Its last nonidentification line describes those grid runs. This file states what later proofs cover.
+supersedes_line: Continuous-state pure MPE existence, uniqueness and convergence are not certified.
+certified: >-
+  Exact interior feedback equilibria exist on printed boxes for every response pair
+  within .7 of zero, and for the variants listed in certificates/points.json.
+not_certified:
+  - Global uniqueness.
+  - Equilibria in which an action limit binds, including the complementarity scenario.
+  - Convergence of the grid solver.
+  - Any empirical calibration.
+evidence: docs/feedback_certificates_review.md

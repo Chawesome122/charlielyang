@@ -255,7 +255,7 @@
     "claim": "Finite-grid candidates do not certify a continuum MPE; negative beta fine grids failed",
     "classification": "numerical_scenario",
     "evidence": "outputs/scenario/game/independent_saved_candidate_audit.json",
-    "sha256": "d6ffb4724dc05a2f5a5c6c8fe9f837e242647d364e1b9111a77a34fa0d932b3c"
+    "sha256": "0d250bf8a05a6518f89f6cc08592bc6ca1d42bbfdd7093371c5d47b35df6211a"
   },
   {
     "claim": "White Mesa reported by July 29 that Phase 1 heavy-circuit construction was underway. August prose and table retain different Tb and Dy design figures, and the prior July combined NdPr differs from the August table.",
@@ -681,7 +681,7 @@
     "claim": "The empirical evidence operates at activity, physical and product scopes with a defined missing bridge to nationally calibrated game states.",
     "classification": "audited_empirical_strategic_scope",
     "evidence": "metadata/empirical_state_bridge.csv",
-    "sha256": "b7eb1dd54041018ec84ac9522aaa588ebfcdcda04fa2c705ce288f79b4accab3"
+    "sha256": "d3d30c15c37b01e8604be69106219400aa572ca52443a5a85105f45c5e90e6ee"
   },
   {
     "claim": "With every origin retained, China's January to July share of direct magnet imports fell from 2024 to 2026 by mass and value.",
@@ -730,6 +730,72 @@
     "classification": "theoretical_computer_assisted_existence",
     "evidence": "outputs/scenario/response_continuation/existence_certificates.csv",
     "sha256": "7e6ce8fb2d1fcddbf012593cb6b8964de1841f73117fb19cdcf3f72f2b2ebe24"
+  },
+  {
+    "claim": "Exact interior feedback equilibria exist for every pair of responses between -.7 and .7 on printed invariant boxes.",
+    "classification": "theoretical_computer_assisted_existence",
+    "evidence": "outputs/scenario/feedback_certificates/certificates.csv",
+    "sha256": "a5c26abe6cfdcd53bdbd4583678e033f357b5db5130fd59f27576ee0001032bd"
+  },
+  {
+    "claim": "Certified response slopes give the signs of start actions and discounted payoffs across the response square.",
+    "classification": "theoretical_computer_assisted_comparative_statics",
+    "evidence": "outputs/scenario/feedback_certificates/response_slopes.csv",
+    "sha256": "37c09a4928dfeb88065c7a91300f20ca535903261b40459142cf3d74f2d27881"
+  },
+  {
+    "claim": "Leverage erodes or grows under the same response depending on where the target's capability starts.",
+    "classification": "hypothetical_equilibrium_paths",
+    "evidence": "outputs/scenario/adaptation_signal/equilibrium_signal.csv",
+    "sha256": "185affb73236a5ffdef8630a1182b180d5384e4a7c348e92beec31273a0d5ca2"
+  },
+  {
+    "claim": "One constant intensity level cannot identify the adaptation response at any sample length.",
+    "classification": "theoretical_nonidentification",
+    "evidence": "outputs/scenario/adaptation_signal/observational_twins.csv",
+    "sha256": "1a74b863ffc20a175ce2186c72e7844cdafada0c958c12c27c5f5d62890b37d2"
+  },
+  {
+    "claim": "Japan's added recorded magnet mass is average piece weight, not pieces.",
+    "classification": "retrospective_observed_import_mass",
+    "evidence": "outputs/empirical/japan_mechanism/log_splits.csv",
+    "sha256": "66ac7d3d4b0118c2fbb6f9e1bbcd2e29b78ea05b86fb72d1668f9aabcba3172f"
+  },
+  {
+    "claim": "Offered Lynas heavy output could cover Japan's added flow at grades up to UH and not at EH or AH.",
+    "classification": "conditional_material_bound",
+    "evidence": "outputs/empirical/japan_mechanism/grade_requirements.csv",
+    "sha256": "78424771487aeabc891f4c7f13a497fcb38728ab109be9ea54568d812c34a558"
+  },
+  {
+    "claim": "U.S. records of Japanese-origin sintered magnets doubled between the last five months of 2024 and 2025 while Japan's reported direct exports to the U.S. fell 22 percent by mass.",
+    "classification": "retrospective_observed_trade_records",
+    "evidence": "outputs/empirical/japan_exports/window_levels.csv",
+    "sha256": "22082c9515bf0b23541bbf60e7e576d0e39ad163d682b6691d0c00f8b220b104"
+  },
+  {
+    "claim": "Tokyo Electron's China sales fell about 5 percent in the first half of 2026 from a year earlier, against 27 to 35 percent for ASML.",
+    "classification": "retrospective_observed_issuer_sales",
+    "evidence": "outputs/empirical/equipment_peers/contrasts.csv",
+    "sha256": "ddc27de6e6b8b5a52c6291c4b196cddbed41c4ec0497d45992fe9d7826dbaac8"
+  },
+  {
+    "claim": "The ranking of equipment and magnet retention changes with the equipment supplier in three of eight same-quarter comparisons.",
+    "classification": "retrospective_descriptive_ranking",
+    "evidence": "outputs/empirical/equipment_peers/supplier_ranking.csv",
+    "sha256": "3b83e6554d50ad3502d74950746be5ce4bb141ca5f2e9e607ec673615c72f4d2"
+  },
+  {
+    "claim": "Target dates predict reported completion when each state is forecast from the others, and stage adds an unresolved gain.",
+    "classification": "retrospective_administrative_prediction",
+    "evidence": "outputs/empirical/australian_locked_forecast/state_gains.csv",
+    "sha256": "e3c0b8519ea75dea8bfb2fa8a983095cf0976d5b185bba0ed7cdf5fb1a7c466c"
+  },
+  {
+    "claim": "Predictions for the next Australian roster were fixed before it was opened.",
+    "classification": "prospective_administrative_prediction",
+    "evidence": "outputs/empirical/australian_locked_forecast/predictions.csv",
+    "sha256": "2e5c80545ce488dcba83020ebd58f3635fa47e3948b066277459ddee96ec6b5a"
   },
   {
     "claim": "Complex characteristic directions make the frozen linearized terminal-value problem ill-posed without excluding stationary equilibria.",

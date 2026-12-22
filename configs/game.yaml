@@ -52,4 +52,4 @@ nonidentification:
   - No empirical state, legal-intensity or strategic-payoff calibration is available.
   - Growth subsidy and licensing scenarios are theoretical parameter mappings only.
   - Observable opacity cannot enter the four-state game structurally without independent estimation.
-  - Exact interior equilibria are certified only on printed boxes for responses within .7 of zero and the listed variants. Global uniqueness, binding actions and convergence of the grid solver are not certified.
+  - Continuous-state pure MPE existence, uniqueness and convergence are not certified.

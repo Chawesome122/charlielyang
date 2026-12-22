@@ -6,7 +6,7 @@
 
 ## Why this design
 
-The out-of-time test needs the 2023 workbook. One direct request was refused by the network policy, and access through the page reader was denied. It was not tried again. Two substitutes use only archived rosters: transport across states, and predictions fixed before the next roster is opened.
+The out-of-time test needs the 2023 workbook. The first request was refused by the network policy, and access through the page reader was denied. After the user allowed the host, the site itself closed the connection on two requests. It was not tried again. Two substitutes use only archived rosters: transport across states, and predictions fixed before the next roster is opened.
 
 ## Predicting each state from the others
 

@@ -11,7 +11,12 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-22 (UTC). M
 - [Matched January to July imports](docs/magnet_diversification_review.md): China's mass share fell from 87.43% to 81.97% between 2024 and 2026 with all origins retained. The fall depends on Japan. Qualified independent supply remains unidentified.
 - [Total ASML China system sales](docs/china_system_sales_review.md) fell EUR 1,345m to 1,473m from 2024Q2 to 2026Q2 after a 2025Q4 level near the 2024 peak. The ordering against magnet retention holds in most same-quarter tests and reverses in one.
 - [Australian model challenge](docs/australian_stage_challenge_review.md): target dates explain most held-out completion skill. Stage adds an unresolved gain.
-- [Exact feedback at moderate response](docs/response_continuation_review.md): certified at 15 of 16 registered common responses, including .7, on printed boxes. Existence at -.7 is unresolved.
+- [Exact feedback for every response pair](docs/feedback_certificates_review.md) between -.7 and .7, on printed boxes, with a [standalone verifier](certificates/README.md). This corrects a gap in the [first-iteration proof](docs/response_continuation_review.md) and settles -.7. The complementarity scenario stays open because an action limit binds.
+- [Japan's added magnets](docs/japan_mechanism_review.md) are weight per piece, priced near Chinese product. Offered Lynas heavy output could cover them up to grade UH and not at EH or AH.
+- [Japan's export records do not show the gain](docs/japan_exports_review.md). From August to December 2024 to the same months of 2025, U.S. records of Japanese-origin sintered magnets rose 100% by mass. Japan's exports to the U.S. under the wider heading fell 22%.
+- [Tokyo Electron's China sales](docs/equipment_peers_review.md) fell about 5% in the first half of 2026 from a year earlier, against 27% to 35% for ASML. Swapping the supplier changes three of eight equipment and magnet rankings.
+- [Locked Australian predictions](docs/australian_locked_forecast_review.md) for 411 projects precede any look at the next roster. Resolving stage against date would need about 9,200 project-years.
+- [Observed erosion cannot reveal adaptation](docs/adaptation_signal_review.md) from one intensity level. The modelled two-year effect is smaller than the ambiguity in the magnet records.
 - [Joint policy correction](docs/joint_feedback_correction_review.md) gives fourth-order local regret on checked invariant domains and a strict counterexample to uniform improvement. [Reciprocal leverage](docs/relative_leverage_review.md) connects exposure timing, an analytical crossing rule and the sensitivity of relative observed margins to date alignment. [Measurement bridge](docs/empirical_strategic_bridge.md)
 
 - The strategic reassessment proves and checks an exact stable pure feedback MPE at zero induced adaptation. It bounds any unilateral improvement in discounted payoff from the same stage-feedback policy quadratically in small signed targeted adaptation, then executes signed strategic and gross-leverage reversal comparisons. See `docs/leverage_reversals_review.md`. Exact equilibria at listed nonzero responses are now proved separately in `docs/response_continuation_review.md`.
@@ -70,12 +75,12 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-22 (UTC). M
 - Reciprocal constant-commitment benchmark: **9 hypothetical scenarios / 27 starts** satisfy sufficient concavity/contraction bounds within the constant-path strategy class. Full original four-state payoff crosschecks: 54; maximum refined gradient KKT residual 5.74e-12. Not feedback or unrestricted open-loop equilibrium; ordinary numerical ODE integration is not interval certified.
 - Fixed-opponent dynamic audit: **8 unilateral discounted-control solves / 4 original archives**, all converged. Ordinary floating-point comparison bounds leave positive17/21 regret below 5.35e-10 and show explicit gains for failed negative17 policies, maximizing over model grid states, not empirical probabilities.
 - Safeguarded negative-response iteration: **12 registered attempts**, 3 accepted coarse candidates, 0 accepted fine candidates and 9 fine failures. Original gain/action/linear conditions preserved; source-hashed archives separately audited.
-- Strongest supported academic draft written and compiled: **manuscript/main.pdf (83 pages)**; bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
-- Latest suite: **682 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
+- Strongest supported academic draft written and compiled: **manuscript/main.pdf (93 pages)**; bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
+- Latest suite: **708 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
 
 ## Replication outcome
 
-- Current-instance end-to-end passed:True. Scope:rebuild_plus_independent_saved_game_verification. Exact command exits/logs:`outputs/diagnostics/end_to_end_replication.json`.
+- Current-instance end-to-end passed:False. Scope:rebuild_plus_independent_saved_game_verification. Exact command exits/logs:`outputs/diagnostics/end_to_end_replication.json`.
 - Earlier full clean-container passed:True. Scope:clean_container_full_recomputation. The continuation's additional empirical extraction is separately covered by current-instance replication and `outputs/diagnostics/container_extension_validation.json` when present. A current-host container is not an independent second machine.
 - Earlier/current extension clean-container passed:True. Scope:clean_container_continuation_rebuild_and_saved_game_audit. 420 registered data/document/table artifacts compared byte for byte; consult its code/input hashes to distinguish the current extension from an earlier run. Large games are audited, not re-solved in this check.
 - Environment setup is recorded separately from research publication. Git push is authorized; remote branch history records the actual released commit.
@@ -126,11 +131,14 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-22 (UTC). M
 - Independent review repaired inventory reuse/NaN in a stateless bridge, unauditable forecast-input vintages and false stability at nonsmooth interpolation knots.
 - A real BiCGSTAB stagnation was repaired by recorded GMRES recovery without disabling verification or relaxing residual tolerances.
 - Four positive fine-grid starts originally hit an 80-iteration budget; original attempts preserved and budget extended to 120 with unchanged thresholds. Negative-beta fine-grid nonlinear failures remain unresolved.
+- The first iteration's existence proof inferred surjectivity from a lower norm bound. That step was incomplete. A Neumann-series argument from the same checked quantities closes it, and all 15 earlier polynomials pass the new verifier.
+- Wider atlas cells, three six-parameter regions near the corners and the complementarity scenario were refused. Subdivision replaced every refused atlas cell. All refusals stay in `outputs/scenario/feedback_certificates/search_log_*.csv`.
+- After the user allowed the hosts, Japan's trade records and Tokyo Electron's reports were obtained. The Australian site closed the connection twice and was not tried again. NBER, SEC and the Applied Materials site refused the automated request (HTTP 403). No value was taken from search summaries.
 - Initial Docker setup failed because its default config path was read-only and proxy DNS was unavailable inside Docker. Supported writable configuration, the same proxy route and the platform-provided public CA were used; TLS verification was never disabled.
 
 ## Unresolved scientific requirements
 
-**No empirical China-free magnet-service series or 2028/2031/2035 probabilities; no population completion hazards; no causal semiconductor substitution effect; no coverage-valid historical SPOI; no identified national utility coefficients; general nonzero-response continuous feedback existence and unrestricted feedback uniqueness remain open.**
+**No empirical China-free magnet-service series or 2028/2031/2035 probabilities; no population completion hazards; no causal semiconductor substitution effect; no coverage-valid historical SPOI; no identified national utility coefficients; feedback existence beyond responses of .7 or with binding actions, and global feedback uniqueness, remain open.**
 
 Full requirements:`audit/remaining_requirements.md`. The 85-row acceptance ledger currently records:{'PARTIAL': 58, 'VERIFIED': 22, 'BLOCKED': 4, 'NOT ATTEMPTED': 1}. A VERIFIED mathematical item is not empirical validation. The manuscript is **not publication-ready**.
 
@@ -140,7 +148,7 @@ No action is required simply to prompt another continuation. All eleven requeste
 
 ## Exact next milestone
 
-1. Obtain specialist review of the computer-assisted existence proof. Then cover response intervals and unequal responses, and study policies that reach an action bound.
+1. Obtain specialist review of the corrected existence proof and its verifier. Then study policies that reach an action bound, starting with the complementarity scenario.
 2. Match one grade-specific lot, origin ledger, operating yield and buyer acceptance with demand. Preserve zero empirical service cells until the forecast scope is identified. Seek archived weight vintages only for genuine historical evaluation.
 3. Extend administrative comparisons into a second post-redesign interval where a compatible 2023 roster is available. Seek physical surveillance with independently dated adverse outcomes. No physical commissioning probability follows from a roster alone.
 4. Reconcile product-level equipment clearance, installation and operating evidence with ASML sales bounds. Obtain independent engineering review and blinded disclosure coding before national or causal claims.

@@ -1,6 +1,6 @@
 {
   "freeze": "2026-10-11",
-  "tests": 682,
+  "tests": 708,
   "test_failures": 0,
   "rare_earth_versioned_observations": 87,
   "rare_earth_latest_observations": 53,
@@ -1133,6 +1133,171 @@
       ],
       "workbook_2023_available": false
     },
+    "japan_mechanism": {
+      "passed": true,
+      "source_months": [
+        "2024-01",
+        "2026-07"
+      ],
+      "japan_2024_kg": 80365.0,
+      "japan_2026_kg": 364410.0,
+      "added_flow_usd_per_kg": [
+        28.580186238096076,
+        42.59336187261601
+      ],
+      "lynas_dy_tb_first_half_2026_t": 27.0,
+      "lynas_dy_tb_four_quarters_t": 62.0,
+      "lynas_ndpr_first_half_2026_t": 3853.0,
+      "largest_average_dy_content_offered_share_supports": 0.0722412237292305,
+      "input_origin_identified": false,
+      "grade_identified": false,
+      "qualified_use_identified": false,
+      "japanese_export_records_acquired": false,
+      "entire_offered_share_available_to_us_bound_magnets": false
+    },
+    "australian_locked_forecast": {
+      "passed": true,
+      "information_cutoff": "2026-10-11",
+      "training": "2024 roster to 2025 roster",
+      "target": "reported Completed in the next annual roster",
+      "linkage_rule": "same normalized title and state rule as the 2024 to 2025 match",
+      "penalty": 4.0,
+      "projects": 411,
+      "predictions_sha256": "2e5c80545ce488dcba83020ebd58f3635fa47e3948b066277459ddee96ec6b5a",
+      "next_roster_opened": false,
+      "counts_as_registered_national_forecast": false,
+      "physical_commissioning_verified": false,
+      "model_choice_blind_to_training_outcomes": false
+    },
+    "japan_exports": {
+      "classification": "empirical_descriptive",
+      "passed": true,
+      "information_cutoff": "2026-10-11",
+      "main_window": "August to December 2025 against 2024. All national files for these months were last released before the cutoff.",
+      "main_window_fixed_before_data": false,
+      "predefined_windows": "January to July of 2024, 2025 and 2026. The 2026 files were last released after the cutoff.",
+      "us_line_change": 0.9998349222070899,
+      "us_heading_value_change": 0.6668775393405637,
+      "japan_export_mass_change": -0.21939081513792158,
+      "japan_export_value_change": -0.1319642204919168,
+      "smallest_line_excess_t": 11.996,
+      "cause_of_gap_identified": false,
+      "china_content_identified": false,
+      "misdeclaration_shown": false,
+      "original_at_vintage_bytes_certified": false
+    },
+    "equipment_peers": {
+      "classification": "empirical_descriptive",
+      "passed": true,
+      "peers_available": [
+        "Tokyo Electron"
+      ],
+      "peers_missing": {
+        "Applied Materials": "ir.appliedmaterials.com refused the automated request (HTTP 403)",
+        "Lam Research": "www.sec.gov refused the undeclared automated request (HTTP 403)",
+        "KLA": "investor site not reachable and www.sec.gov refused the automated request (HTTP 403)"
+      },
+      "predefined_rule": "configs/claude_iteration2.yaml, equipment_peers",
+      "rule_outcome": "undetermined_missing_peers",
+      "quarters": [
+        "2023Q2",
+        "2026Q2"
+      ],
+      "later_reports_revised_a_value": false,
+      "reports_with_table": 7,
+      "information_cutoff": "2026-10-11",
+      "contrasts": [
+        {
+          "contrast": "2026H1 against 2025H1",
+          "issuer": "ASML",
+          "china_change_lower": -0.3455058657493164,
+          "china_change_upper": -0.2667559987016337,
+          "elsewhere_change_lower": 0.27587773223428913,
+          "elsewhere_change_upper": 0.32972331655081155,
+          "share_before": 0.27,
+          "share_after": 0.1644186046511628
+        },
+        {
+          "contrast": "2026H1 against 2025H1",
+          "issuer": "Tokyo Electron",
+          "china_change_lower": -0.05355916685740436,
+          "china_change_upper": -0.052221713238662426,
+          "elsewhere_change_lower": 0.3390998959417275,
+          "elsewhere_change_upper": 0.34458930899608853,
+          "share_before": 0.36255310654166567,
+          "share_after": 0.2864514940285776
+        },
+        {
+          "contrast": "2026H1 against 2025H2",
+          "issuer": "ASML",
+          "china_change_lower": -0.6021645523839418,
+          "china_change_upper": -0.5592218689993385,
+          "elsewhere_change_lower": 0.30585889255943544,
+          "elsewhere_change_upper": 0.3644391752306999,
+          "share_before": 0.3853645912619881,
+          "share_after": 0.1644186046511628
+        },
+        {
+          "contrast": "2026H1 against 2025H2",
+          "issuer": "Tokyo Electron",
+          "china_change_lower": -0.03792461610051179,
+          "china_change_upper": -0.03655413271245633,
+          "elsewhere_change_lower": 0.36719787516600255,
+          "elsewhere_change_upper": 0.37287007454739074,
+          "share_before": 0.36357203593208176,
+          "share_after": 0.2864514940285776
+        },
+        {
+          "contrast": "2026Q2 against 2024Q2",
+          "issuer": "ASML",
+          "china_change_lower": -0.6248317470621367,
+          "china_change_upper": -0.5823664888358562,
+          "elsewhere_change_lower": 1.2837912096314592,
+          "elsewhere_change_upper": 1.3927306080046091,
+          "share_before": 0.49,
+          "share_after": 0.14
+        },
+        {
+          "contrast": "2026Q2 against 2024Q2",
+          "issuer": "Tokyo Electron",
+          "china_change_lower": -0.1957776975821004,
+          "china_change_upper": -0.19480050550640904,
+          "elsewhere_change_lower": 0.8279454022988506,
+          "elsewhere_change_upper": 0.8371171171171172,
+          "share_before": 0.49916694835221015,
+          "share_after": 0.30442811357703514
+        },
+        {
+          "contrast": "2025Q4 against 2024Q3",
+          "issuer": "ASML",
+          "china_change_lower": -0.04367359806755566,
+          "china_change_upper": 0.0047126371078889395,
+          "elsewhere_change_lower": 0.5187676766243179,
+          "elsewhere_change_upper": 0.5725424014851066,
+          "share_before": 0.47,
+          "share_after": 0.36
+        },
+        {
+          "contrast": "2025Q4 against 2024Q3",
+          "issuer": "Tokyo Electron",
+          "china_change_lower": -0.2502136752136752,
+          "china_change_upper": -0.249091297840496,
+          "elsewhere_change_lower": 0.12916791829378194,
+          "elsewhere_change_upper": 0.13493975903614452,
+          "share_before": 0.41302167681639,
+          "share_after": 0.3180523343266871
+        }
+      ],
+      "same_quarter_rankings": 8,
+      "rankings_that_depend_on_supplier": 3,
+      "controlled_tools_identified": false,
+      "installed_access_identified": false,
+      "domestic_capability_identified": false,
+      "causal_effect_identified": false,
+      "other_peers_acquired": false,
+      "category_difference": "ASML's split covers net system sales. Tokyo Electron's split covers all net sales, including parts and services.",
+      "nonidentification": "Sales by destination do not measure controlled tools, installed access, yield or domestic capability."
+    },
     "import_mass_allocation": {
       "passed": true,
       "positive_origins": 41,
@@ -1293,6 +1458,182 @@
         0.25,
         0.3
       ]
+    },
+    "feedback_certificates": {
+      "binding_actions_covered": false,
+      "certificates": {
+        "first_iteration.json.gz": {
+          "total": 15,
+          "verified": 15
+        },
+        "parameter_regions.json.gz": {
+          "total": 4,
+          "verified": 4
+        },
+        "points.json": {
+          "total": 30,
+          "verified": 30
+        },
+        "response_square.json.gz": {
+          "total": 139,
+          "verified": 139
+        }
+      },
+      "classification": "hypothetical_scenario_exact_equilibrium_certificates",
+      "empirical_calibration": false,
+      "external_specialist_review": false,
+      "global_uniqueness_claimed": false,
+      "passed": true,
+      "response_square": {
+        "all_verified": true,
+        "cells": 139,
+        "high": 0.7,
+        "largest_contraction": 0.692865179667327,
+        "low": -0.7,
+        "smallest_action_margin": 0.211860065019
+      },
+      "slope_coverage": {
+        "action_china|beta_target_china": 1.0,
+        "action_china|beta_target_us": 1.0,
+        "action_china|both": 1.0,
+        "action_us|beta_target_china": 1.0,
+        "action_us|beta_target_us": 1.0,
+        "action_us|both": 1.0,
+        "value_china|beta_target_china": 1.0,
+        "value_china|beta_target_us": 1.0,
+        "value_china|both": 1.0,
+        "value_us|beta_target_china": 1.0,
+        "value_us|beta_target_us": 1.0,
+        "value_us|both": 1.0
+      },
+      "slope_signs": [
+        {
+          "direction": "beta_target_china",
+          "quantity": "action_china",
+          "share_of_square": 0.59375,
+          "sign": "negative"
+        },
+        {
+          "direction": "beta_target_china",
+          "quantity": "action_china",
+          "share_of_square": 0.40625,
+          "sign": "open"
+        },
+        {
+          "direction": "beta_target_us",
+          "quantity": "action_china",
+          "share_of_square": 1.0,
+          "sign": "negative"
+        },
+        {
+          "direction": "both",
+          "quantity": "action_china",
+          "share_of_square": 1.0,
+          "sign": "negative"
+        },
+        {
+          "direction": "beta_target_china",
+          "quantity": "action_us",
+          "share_of_square": 1.0,
+          "sign": "negative"
+        },
+        {
+          "direction": "beta_target_us",
+          "quantity": "action_us",
+          "share_of_square": 0.592529,
+          "sign": "negative"
+        },
+        {
+          "direction": "beta_target_us",
+          "quantity": "action_us",
+          "share_of_square": 0.407471,
+          "sign": "open"
+        },
+        {
+          "direction": "both",
+          "quantity": "action_us",
+          "share_of_square": 1.0,
+          "sign": "negative"
+        },
+        {
+          "direction": "beta_target_china",
+          "quantity": "value_china",
+          "share_of_square": 1.0,
+          "sign": "positive"
+        },
+        {
+          "direction": "beta_target_us",
+          "quantity": "value_china",
+          "share_of_square": 0.9375,
+          "sign": "negative"
+        },
+        {
+          "direction": "beta_target_us",
+          "quantity": "value_china",
+          "share_of_square": 0.0625,
+          "sign": "open"
+        },
+        {
+          "direction": "both",
+          "quantity": "value_china",
+          "share_of_square": 0.329834,
+          "sign": "open"
+        },
+        {
+          "direction": "both",
+          "quantity": "value_china",
+          "share_of_square": 0.670166,
+          "sign": "positive"
+        },
+        {
+          "direction": "beta_target_china",
+          "quantity": "value_us",
+          "share_of_square": 0.9375,
+          "sign": "negative"
+        },
+        {
+          "direction": "beta_target_china",
+          "quantity": "value_us",
+          "share_of_square": 0.0625,
+          "sign": "open"
+        },
+        {
+          "direction": "beta_target_us",
+          "quantity": "value_us",
+          "share_of_square": 1.0,
+          "sign": "positive"
+        },
+        {
+          "direction": "both",
+          "quantity": "value_us",
+          "share_of_square": 0.302002,
+          "sign": "open"
+        },
+        {
+          "direction": "both",
+          "quantity": "value_us",
+          "share_of_square": 0.697998,
+          "sign": "positive"
+        }
+      ],
+      "uniqueness": "local only, inside each certificate's ball of analytic value functions"
+    },
+    "adaptation_signal": {
+      "passed": true,
+      "classification": "hypothetical_equilibrium_signal_against_measured_ambiguity",
+      "two_year_signal_us": {
+        "-0.7": 0.04441280997542407,
+        "0.7": -0.051683083190888546
+      },
+      "two_year_adaptation_share_of_erosion_us": 0.15516695837364747,
+      "largest_signal_any_horizon": {
+        "-0.7": 0.15878402399573432,
+        "0.7": 0.11111651345843193
+      },
+      "magnet_retention_spread_across_treatments": 0.14043105110673537,
+      "asml_retention_width": 0.042465258226280556,
+      "response_estimated_from_data": false,
+      "common_unit_claimed": false
     }
   }
 }

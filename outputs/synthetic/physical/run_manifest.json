@@ -10,13 +10,13 @@
     "outputs/synthetic/physical/logistic_bifurcation.csv": "cb42b29369b28427d52887f88a8a1ea2d54d998a65718856f38418333a0fcba6",
     "outputs/synthetic/physical/networks.json": "b4e5909aa6148344b6efc68e1b62090ee2e69e06fbaef7b79c3d98f3c1f646ac",
     "outputs/synthetic/physical/ode_diagnostics.json": "1f805580a6ec6b7601157c12cbc4d8c902451730e494404ae7e93654588304c9",
-    "outputs/synthetic/physical/physical_scenarios.pdf": "4b2808d5ac3efd474e44367c65b3409c09f2b60ab65edcafde5d42a318bffbb1",
-    "outputs/synthetic/physical/physical_scenarios.png": "26439333c9bd68860f1a45c3ed3bbc2c100148a2696b26303ad2194b5367f6b3",
-    "outputs/synthetic/physical/resilience_bifurcation.pdf": "161c5cb5d6d031839af5626260d3325b54189b3bf985847737b5355b73ab3f48",
-    "outputs/synthetic/physical/resilience_bifurcation.png": "5989bbc3a9df3a0a6d5054b2417376ec4a4ddd0b0709bfbe675fd8e286b0de9f"
+    "outputs/synthetic/physical/physical_scenarios.pdf": "50a1dcd8bc996efc7adbaa2241a4114aa87cf07a174de62f8aab6c0e0f59cb1e",
+    "outputs/synthetic/physical/physical_scenarios.png": "2baa4f457a6e1b10edfcaf0e4df0e786886461441aff236c580fc252cd139657",
+    "outputs/synthetic/physical/resilience_bifurcation.pdf": "49e63773c097818648300d00ee4c3833f9219c8cc5249e5c7ff3e7bd9baaac60",
+    "outputs/synthetic/physical/resilience_bifurcation.png": "e26364c70209ad892cb957fdb07eb315d7160ff67d99290cbd09486355755a91"
   },
-  "python": "3.12.14",
+  "python": "3.12.3",
   "research_freeze": "2026-10-11",
   "scipy": "1.18.1",
-  "timestamp_utc": "2026-12-22T01:19:44.984887+00:00"
+  "timestamp_utc": "2026-12-22T17:24:36.666748+00:00"
 }
