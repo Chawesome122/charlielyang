@@ -2,7 +2,7 @@
 
 - Start: `78773f82166dc0014a7d6a04828b15a09fddcb2f`. Main is unchanged at `4abbae741353a96d5055bae2136a0baa5d8e6367`.
 - Results commit: `cba99e52892ae13cb2f34994eef6474daee775d0` on `claude/blissful-cray-x6rdin`. This handoff is a later commit. Links are pinned to the results commit.
-- **State: complete.** Every stage was worked through. Cases that stay open are listed.** Nothing was merged, force-pushed, submitted or sent to anyone.
+- **State: complete.** Every stage was worked through. Cases that stay open are listed. Nothing was merged, force-pushed, submitted or sent to anyone.
 - Codex's review of `78773f8` has not been received.
 
 | Iteration | Results commit | State | Handoff |
