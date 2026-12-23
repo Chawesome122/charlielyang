@@ -8,7 +8,7 @@ Dated December 23, 2026. The report covers commit `78773f8`. **It does not cover
 | Major | 2. Step 6 of that proof used a wrong bound | Fixed before this pass, and again in the new proof |
 | Minor | 3. Symbol of the interior system stated for zero complementarity only | Corrected |
 | Major | 4. The 32-equation rest-state system leaves out policy curvature | **Withdrawn** |
-| Suggestion | 5. A contraction proof for the rest state | An independent proof was already in place. Both now reported |
+| Suggestion | 5. A contraction proof for the rest state | A separate proof was already in place. Both now reported |
 | Major | 6. "Only when" and one-intensity statements too broad | Narrowed |
 | Minor | 7. Inward rounding in two tables | Corrected and tested |
 | Major | 8. Equipment: sales or share | Both reported. Rule not refitted |
@@ -156,9 +156,20 @@ This was the supervisor's request and not a referee finding.
 - **Changed.** That policy can shape foreign technology is credited to Bai, Jin and Lu, as is the comparison of Ramsey and Markov policy. Our game at zero response is linear-quadratic, so Bressan and Nguyen's one-state stability question is the closest precedent. One-state games can have infinitely many equilibria, which is why we claim no count. The heading "What appears to be new" is gone.
 - [Comparison](docs/literature_comparison.md) · [Source record](metadata/theory_literature_sources.json) · Section 3 of the [paper](manuscript/revised_paper.pdf)
 
-## Checklist for the next AI review
+## Tests and replay of this release
 
-1. [Binding proof](docs/binding_action_theorem.md#proof): Step 2 (entry times), Step 3 (a) and (c) (Lipschitz constants), Step 8 (one step size for all levels).
-2. [Selected-policy verifier](certificates/verify_rest.py): invariant squeeze, contraction, sign system, and step 5 of its argument on neighbouring cells.
-3. [Attribution bounds](src/weaponized/rare_earths/japan_attribution.py) and the [infeasibility certificates](src/weaponized/rare_earths/lag_allocation.py).
-4. Corrected tables: [revenue shares](outputs/empirical/equipment_peer_panel/revenue_shares.csv), [quarterly feed balance](outputs/empirical/japan_mechanism/quarterly_balance.csv), [relative retention](outputs/empirical/identification_map/supplier_factor_bounds.csv).
+| | Host | Container without network |
+|---|---:|---:|
+| Pipeline steps | 125 | 125 |
+| Tests passed / failed | 862 / 0 | 862 / 0 |
+| Validation checks / failed | 15,972 / 1 | 15,972 / 1 |
+
+All 586 compared outputs and all 164 claims match between the two. The one failure is the absent R02 original, so neither run is a full pass. Tests check code, numbers and the listed assumptions. They do not check the written proof.
+
+## Still needs independent review
+
+1. Steps 0 to 9 of the binding proof.
+2. The rederived argument for rest states and the signs on all 139 cells.
+3. The lag certificates and the quarterly feed balance.
+
+[Checklist for the next AI review](docs/codex_verification_checklist.md)

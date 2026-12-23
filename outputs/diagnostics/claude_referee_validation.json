@@ -1,0 +1,69 @@
+{
+ "scope": "Corrected release after the independent AI review of 78773f8, 23 December 2026. Separate from the records of earlier releases.",
+ "started_from": "ff8ed27cf7733b246ac4cc5f591ae36253464144",
+ "code_commit": "a8442c449e4913ab5e70f5763372902a28db9353",
+ "host_outputs_commit": "0b5f38eb660abd02990ed7d420835b220a73a1c9",
+ "complete_validation_passed": false,
+ "host": {
+  "command": "python scripts/replicate.py",
+  "seconds": 4502,
+  "note": "Slower than the last release because the container ran at the same time on the same four cores.",
+  "resumed": false,
+  "steps": 125,
+  "failed_steps": [
+   "scripts/validate.py"
+  ],
+  "tests": 862,
+  "test_failures": 0,
+  "validation_checks": 15972,
+  "validation_failures": [
+   "Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"
+  ]
+ },
+ "container": {
+  "command": "python scripts/container_extension_check.py",
+  "network": "none",
+  "image_built_from": "git archive of a8442c4, project Dockerfile, pinned base image",
+  "image": "sha256:9ce388f06b4d75f872002bea3250d710502cb67509b51c597572c2d3e9d1370d",
+  "exit_code": 1,
+  "started_utc": "2026-12-23T20:24:30Z",
+  "finished_utc": "2026-12-23T21:46:22Z",
+  "steps": 125,
+  "failed_steps": [
+   "scripts/validate.py"
+  ],
+  "tests": 862,
+  "test_failures": 0,
+  "validation_checks": 15972,
+  "validation_failures": [
+   "Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"
+  ],
+  "artifacts_compared": 586,
+  "artifacts_identical": 586,
+  "scripts_equal_to_host": 137,
+  "claims_compared_with_host": 164,
+  "claims_scientifically_identical": true,
+  "claims_note": "The container's own comparison with the committed claims file did not pass. Commit a8442c4 held an outdated digest for metadata/empirical_state_bridge.csv, which had been edited after the claims file was written. Both runs regenerated the file. The regenerated claims of host and container match in all 164 entries.",
+  "manuscripts": "main 98 pages and integrated paper 21 pages, identical text",
+  "report": "outputs/diagnostics/claude_referee_container_replay.json"
+ },
+ "wider_comparison": {
+  "folders": [
+   "outputs/empirical",
+   "outputs/scenario",
+   "outputs/conditional"
+  ],
+  "files": 695,
+  "identical": 685,
+  "differ_only_in_run_time_or_python_version": 10
+ },
+ "only_integrity_failure": {
+  "path": "data/raw/literature/R02_pdf.pdf",
+  "sha256": "94c7f7f943ef253244ac54e69ef683f4a55169741d75c0571fa5f7c7802d46f6"
+ },
+ "large_games_recomputed": false,
+ "same_machine": true,
+ "second_machine_reproduction": false,
+ "external_specialist_review": false,
+ "meaning_of_tests": "Tests check code, printed numbers and the assumptions listed in the binding theorem. They do not check the written proof."
+}
