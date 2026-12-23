@@ -1,0 +1,28 @@
+lag_months,direct_shipments,direct_share,third_country_assumption,direct_from_japan_most,not_in_direct_records_least,third_country_dispatch_most,unexplained_least,cancels_with_residual_alone,fraction_of_residual_needed
+0,all direct shipments were sintered magnets,1,rises in other countries' exports only,157.484,36.348,36.348,0,False,1.69756
+0,all direct shipments were sintered magnets,1,"same, with late files",157.484,36.348,36.348,0,False,1.69756
+0,all direct shipments were sintered magnets,1,displacement or unread countries allowed,157.484,36.348,36.348,0,False,1.69756
+0,critical share,0.839,rises in other countries' exports only,132.129,61.7029,61.7029,0,True,1
+0,critical share,0.839,"same, with late files",132.129,61.7029,61.7029,0,True,1
+0,critical share,0.839,displacement or unread countries allowed,132.129,61.7029,61.7029,0,True,1
+0,"same mix as a year earlier, at most",0.480428,rises in other countries' exports only,75.6598,118.172,101.491,16.6808,True,0.522144
+0,"same mix as a year earlier, at most",0.480428,"same, with late files",75.6598,118.172,118.172,0,True,0.522144
+0,"same mix as a year earlier, at most",0.480428,displacement or unread countries allowed,75.6598,118.172,118.172,0,True,0.522144
+1,all direct shipments were sintered magnets,1,rises in other countries' exports only,176.126,17.706,17.706,0,False,3.48486
+1,all direct shipments were sintered magnets,1,"same, with late files",176.126,17.706,17.706,0,False,3.48486
+1,all direct shipments were sintered magnets,1,displacement or unread countries allowed,176.126,17.706,17.706,0,False,3.48486
+1,critical share,0.750196,rises in other countries' exports only,132.129,61.7029,61.7029,0,True,1
+1,critical share,0.750196,"same, with late files",132.129,61.7029,61.7029,0,True,1
+1,critical share,0.750196,displacement or unread countries allowed,132.129,61.7029,61.7029,0,True,1
+1,"same mix as a year earlier, at most",0.475766,rises in other countries' exports only,83.7948,110.037,110.037,0,True,0.560746
+1,"same mix as a year earlier, at most",0.475766,"same, with late files",83.7948,110.037,110.037,0,True,0.560746
+1,"same mix as a year earlier, at most",0.475766,displacement or unread countries allowed,83.7948,110.037,110.037,0,True,0.560746
+2,all direct shipments were sintered magnets,1,rises in other countries' exports only,181.836,11.996,11.996,0,False,5.14362
+2,all direct shipments were sintered magnets,1,"same, with late files",181.836,11.996,11.996,0,False,5.14362
+2,all direct shipments were sintered magnets,1,displacement or unread countries allowed,181.836,11.996,11.996,0,False,5.14362
+2,critical share,0.726639,rises in other countries' exports only,132.129,61.7029,61.7029,0,True,1
+2,critical share,0.726639,"same, with late files",132.129,61.7029,61.7029,0,True,1
+2,critical share,0.726639,displacement or unread countries allowed,132.129,61.7029,61.7029,0,True,1
+2,"same mix as a year earlier, at most",0.47221,rises in other countries' exports only,85.8648,107.967,96.4672,11.5,True,0.571497
+2,"same mix as a year earlier, at most",0.47221,"same, with late files",85.8648,107.967,107.967,0,True,0.571497
+2,"same mix as a year earlier, at most",0.47221,displacement or unread countries allowed,85.8648,107.967,107.967,0,True,0.571497

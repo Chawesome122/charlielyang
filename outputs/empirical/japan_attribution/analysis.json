@@ -1,0 +1,21 @@
+{
+ "classification": "empirical_partial_identification",
+ "passed": true,
+ "information_cutoff": "2026-10-11",
+ "window_chosen_after_seeing_the_step": true,
+ "decline_survives_when_direct_shipments_are_taken_as_japanese_made": true,
+ "critical_direct_share": [
+  0.8390001208598954,
+  0.750196422069994,
+  0.7266388120806647
+ ],
+ "earlier_sintered_mix_most": [
+  0.4804282634018191,
+  0.4757659948361001,
+  0.47221031297501653
+ ],
+ "manufacture_identified": false,
+ "upstream_origin_identified": false,
+ "dispatch_country_identified": false,
+ "misdeclaration_identified": false
+}

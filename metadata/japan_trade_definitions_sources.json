@@ -1,0 +1,26 @@
+[
+ {
+  "source_id": "JP-CUSTOMS-ABOUT-TRADE-STATISTICS",
+  "source_url": "https://www.customs.go.jp/toukei/sankou/howto/gaiyou_e.htm",
+  "archive_path": "data/raw/japan_trade_definitions/fdd10d5354639b561a66b743af9cbc900703a9aad0e01995b6b35af709598a23.html",
+  "sha256": "fdd10d5354639b561a66b743af9cbc900703a9aad0e01995b6b35af709598a23",
+  "size": 8561,
+  "retrieved_utc": "2026-12-23T02:38:06+00:00",
+  "first_public_date": null,
+  "published_by_cutoff_verified": false,
+  "original_at_vintage_bytes_certified": false,
+  "quotation": "Export: Final destination"
+ },
+ {
+  "source_id": "JP-CUSTOMS-GLOSSARY",
+  "source_url": "https://www.customs.go.jp/toukei/sankou/howto/yougo_e.htm",
+  "archive_path": "data/raw/japan_trade_definitions/324f11aba3c6796432ec46abbab31c919ba2942bf9d3eb3ba81c0e55297f51bf.html",
+  "sha256": "324f11aba3c6796432ec46abbab31c919ba2942bf9d3eb3ba81c0e55297f51bf",
+  "size": 11679,
+  "retrieved_utc": "2026-12-23T02:37:51+00:00",
+  "first_public_date": null,
+  "published_by_cutoff_verified": false,
+  "original_at_vintage_bytes_certified": false,
+  "quotation": "issue \"Fixed\" version"
+ }
+]

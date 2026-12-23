@@ -1,0 +1,61 @@
+design,response,years,readings,unknown_index_scale,sd_of_response_per_unit_noise,largest_noise_for_sign
+"constant, settled pipeline",-0.7,10,11,False,inf,0
+"constant, settled pipeline",-0.7,10,11,True,inf,0
+"constant, settled pipeline",-0.7,20,21,False,inf,0
+"constant, settled pipeline",-0.7,20,21,True,inf,0
+"constant, settled pipeline",0,10,11,False,inf,0
+"constant, settled pipeline",0,10,11,True,inf,0
+"constant, settled pipeline",0,20,21,False,inf,0
+"constant, settled pipeline",0,20,21,True,inf,0
+"constant, settled pipeline",0.7,10,11,False,inf,0
+"constant, settled pipeline",0.7,10,11,True,inf,0
+"constant, settled pipeline",0.7,20,21,False,inf,0
+"constant, settled pipeline",0.7,20,21,True,inf,0
+constant from a standing start,-0.7,10,11,False,116.298,0.00307094
+constant from a standing start,-0.7,10,11,True,155.292,0.00229981
+constant from a standing start,-0.7,20,21,False,50.9819,0.00700528
+constant from a standing start,-0.7,20,21,True,133.763,0.00266996
+constant from a standing start,0,10,11,False,65.3856,0
+constant from a standing start,0,10,11,True,65.3856,0
+constant from a standing start,0,20,21,False,33.3472,0
+constant from a standing start,0,20,21,True,33.3472,0
+constant from a standing start,0.7,10,11,False,45.1812,0.00790469
+constant from a standing start,0.7,10,11,True,276.821,0.00129016
+constant from a standing start,0.7,20,21,False,27.3019,0.0130812
+constant from a standing start,0.7,20,21,True,120.602,0.00296134
+equilibrium path,-0.7,10,11,False,89.7191,0.00398068
+equilibrium path,-0.7,10,11,True,284.347,0.00125601
+equilibrium path,-0.7,20,21,False,36.5235,0.00977844
+equilibrium path,-0.7,20,21,True,162.076,0.00220355
+equilibrium path,0,10,11,False,57.388,0
+equilibrium path,0,10,11,True,57.388,0
+equilibrium path,0,20,21,False,30.8171,0
+equilibrium path,0,20,21,True,30.8171,0
+equilibrium path,0.7,10,11,False,50.2715,0.00710428
+equilibrium path,0.7,10,11,True,199.221,0.0017927
+equilibrium path,0.7,20,21,False,32.1541,0.0111072
+equilibrium path,0.7,20,21,True,100.833,0.00354191
+half way down to half,-0.7,10,11,False,68.6654,0.0052012
+half way down to half,-0.7,10,11,True,775.752,0.000460383
+half way down to half,-0.7,20,21,False,21.6169,0.0165215
+half way down to half,-0.7,20,21,True,230.377,0.00155025
+half way down to half,0,10,11,False,70.7383,0
+half way down to half,0,10,11,True,70.7383,0
+half way down to half,0,20,21,False,21.2829,0
+half way down to half,0,20,21,True,21.2829,0
+half way down to half,0.7,10,11,False,65.1007,0.005486
+half way down to half,0.7,10,11,True,740.364,0.000482388
+half way down to half,0.7,20,21,False,19.4723,0.0183411
+half way down to half,0.7,20,21,True,1042.98,0.000342424
+half way down to zero,-0.7,10,11,False,23.2982,0.0153292
+half way down to zero,-0.7,10,11,True,259.196,0.00137789
+half way down to zero,-0.7,20,21,False,8.17897,0.043666
+half way down to zero,-0.7,20,21,True,63.1215,0.00565802
+half way down to zero,0,10,11,False,35.3692,0
+half way down to zero,0,10,11,True,35.3692,0
+half way down to zero,0,20,21,False,10.6415,0
+half way down to zero,0,20,21,True,10.6415,0
+half way down to zero,0.7,10,11,False,38.4874,0.00927947
+half way down to zero,0.7,10,11,True,495.348,0.000720993
+half way down to zero,0.7,20,21,False,11.1189,0.0321204
+half way down to zero,0.7,20,21,True,186.55,0.00191447

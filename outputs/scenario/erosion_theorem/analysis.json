@@ -1,0 +1,26 @@
+{
+ "classification": "hypothetical_scenario",
+ "passed": true,
+ "parameters_empirical": false,
+ "response_identified_from_data": false,
+ "decomposition_exact": true,
+ "backfire_threshold_beta_times_u": {
+  "us": 1.2006630479362332,
+  "china": 1.2089561091585592
+ },
+ "retention_tie_constant_intensity": {
+  "log_odds_gap": 0.04879016416943204,
+  "at_zero_response_steady_action": 0.12772062908572934
+ },
+ "lower_share_with_higher_value": {
+  "us": {
+   "value_rises": true,
+   "share_falls": true
+  },
+  "china": {
+   "value_rises": true,
+   "share_falls": true
+  }
+ },
+ "certified_points": 25
+}
