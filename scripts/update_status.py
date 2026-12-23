@@ -484,6 +484,7 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - Four binding-limit cases were refused: (-.3, -.3), (.3, -.3), (-.3, .3) and (.4, .4). The bounds were too wide. Nonexistence is not shown. See `outputs/scenario/binding_actions/search_log.csv`.
 - All refusals stay in `outputs/scenario/feedback_certificates/search_log_*.csv`.
 - After the user allowed the hosts, Japan's trade records and Tokyo Electron's reports were obtained. The Australian site closed the connection twice and was not tried again. NBER, SEC and the Applied Materials site refused the automated request (HTTP 403). No value was taken from search summaries.
+- In the third iteration the user allowed eight more hosts. KLA's filings and the UN annual files were obtained. Applied Materials and Lam refused the request (HTTP 403). China's customs site has a certificate that cannot be verified. Vietnam's and Taiwan's sites closed the connection. data.gov.au links only to the 2025 Australian edition. KLA's server cut four downloads short without an error, so the fetcher now accepts complete pages only.
 - Initial Docker setup failed because its default config path was read-only and proxy DNS was unavailable inside Docker. Supported writable configuration, the same proxy route and the platform-provided public CA were used; TLS verification was never disabled.
 
 ## Unresolved scientific requirements

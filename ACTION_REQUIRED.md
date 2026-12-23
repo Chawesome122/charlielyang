@@ -16,13 +16,13 @@ Both annual and monthly requests are fulfilled. The monthly DataWeb export suppl
 
 ### AR-08 · Australian 2023 roster
 
-The department lists the [2023 data workbook](https://www.industry.gov.au/sites/default/files/2023-12/resources-and-energy-major-projects-2023-data.xlsx) but this environment could not retrieve the binary. The site closed the connection even after the host was allowed on December 22. If accessible, open the [official report](https://www.industry.gov.au/publications/resources-and-energy-major-projects-2023), go to **Download the data** and save **Resources and energy major projects 2023 data** (1.98 MB) unchanged. Include any displayed publication and revision dates and the download date. Keep all worksheets, especially the consolidated roster, completion entries, definitions and notes. An official edition with all sheets exported as CSV and the corresponding definitions and edition metadata would also work. We need project and site identifiers, owner, state, commodity, project type, stage, capacity, units, expenditure and planned start.
+The department lists the [2023 data workbook](https://www.industry.gov.au/sites/default/files/2023-12/resources-and-energy-major-projects-2023-data.xlsx) but this environment could not retrieve the binary. The site closed the connection even after the host was allowed on December 22. The open-data portal data.gov.au holds no copy and links only to the 2025 edition. If accessible, open the [official report](https://www.industry.gov.au/publications/resources-and-energy-major-projects-2023), go to **Download the data** and save **Resources and energy major projects 2023 data** (1.98 MB) unchanged. Include any displayed publication and revision dates and the download date. Keep all worksheets, especially the consolidated roster, completion entries, definitions and notes. An official edition with all sheets exported as CSV and the corresponding definitions and edition metadata would also work. We need project and site identifiers, owner, state, commodity, project type, stage, capacity, units, expenditure and planned start.
 
 This would add a second interval for testing whether a model fit on 2023–24 transfers to 2024–25. We must first reconcile the 2023 stage and early-cost methodology, inclusion windows, completed annex and hydrogen exclusions. Earlier pre-change editions cannot automatically substitute. No physical completion hazard follows from three rosters. [Scope and access](docs/australian_endpoint_followup_review.md)
 
-### AR-09 · Peer equipment releases
+### AR-09 · Originals for two equipment peers
 
-The Applied Materials site and SEC refused automated requests here, so the comparison has one peer of four. In a browser, save unchanged the quarterly earnings releases of Applied Materials, Lam Research and KLA for fiscal quarters ending October 2022 to July 2026. Each must show sales by region. KLA's shares are in its shareholder letters. Priority: the quarters covering 2025Q1, 2025Q2, 2026Q1 and 2026Q2. This would let the rule fixed in advance say whether the 2026 decline spans several firms. [Rules](configs/claude_iteration2.yaml) · [Current result](docs/equipment_peers_review.md)
+The registered comparison is complete and needs nothing from you. KLA's ten filings are archived and match the supplied figures. Two gaps remain. The Applied Materials and Lam values have no archived originals, because both sites and the SEC refuse automated requests. Their quarters from April 2024 to January 2026 are also missing, which leaves two secondary contrasts without a classification. If convenient, save unchanged in a browser the earnings releases or filings for those quarters, plus the six documents already cited in the [source list](metadata/equipment_peer_sources.json). [Current result](docs/equipment_peer_panel_review.md)
 
 ### AR-10 · The omitted NBER paper
 
@@ -30,9 +30,11 @@ Save [Working Paper 33309](https://www.nber.org/system/files/working_papers/w333
 
 ## Conditional institutional or industrial evidence
 
-### AR-11 · Dispatch and origin of the added Japanese magnets
+### AR-11 · Entry records for the added Japanese-origin magnets
 
-The most useful record is U.S. imports of HTS 8505.11.00.70 with Japanese origin, by month and by country of dispatch, from August 2024. An importer, broker or trade-data provider may hold it. Other reporting countries' exports rose too little to explain the flow, so records for mainland China, Vietnam and Taiwan matter most. The producing plant and melt origin for a share of the added pieces would also help. If 71% of the added flow proved Chinese-made, the measured diversification would vanish. No one was contacted. [Export match](docs/japan_exports_review.md)
+**Smallest useful extract:** U.S. entries under HTS 8505.11.00.70 with Japanese origin, August to December of 2024 and 2025, by month, country of export, declared manufacturer, kilograms and pieces. An importer, broker or trade-data provider may hold it. It would show where the goods came from and which plant is declared. Public totals cannot, because they carry one origin label and no manufacturer. Mill certificates for a share of the lots would be needed for the alloy's origin.
+
+If 62 of the 194 tonnes recorded in late 2025 were Chinese-made, the fall in China's share would vanish. Monthly exports to the United States for 2025 from mainland China, Vietnam and Taiwan would narrow the route. Their official sites could not be used from here. No one was contacted. [Bounds](docs/japan_attribution_review.md) · [China's annual exports](docs/china_exports_review.md)
 
 ### AR-03 · Matched qualified magnet supply and end use
 

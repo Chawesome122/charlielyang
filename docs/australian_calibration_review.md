@@ -14,6 +14,6 @@ A slope of one is perfect. Above one means the forecasts are too cautious, as ex
 
 **What this adds.** The target-date model needs no correction that these data can establish. With 19 events, a true excess or shortfall of a third could not be ruled out.
 
-**What it is not.** It is not an out-of-time test. The states share one transition year and the model forms were chosen after seeing these outcomes. The 2023 workbook remains unavailable and no new official route to it was found.
+**What it is not.** It is not an out-of-time test. The states share one transition year and the model forms were chosen after seeing these outcomes. The 2023 workbook remains unavailable. The government's open-data portal, data.gov.au, was checked on 23 December 2026. It holds no copy of its own and links only to the 2025 edition on the department's site, which had closed the connection before. That link was not opened.
 
 The locked file for 411 projects is unchanged, SHA256 `2e5c80545ce488dcba83020ebd58f3635fa47e3948b066277459ddee96ec6b5a`. The next roster has not been opened.
