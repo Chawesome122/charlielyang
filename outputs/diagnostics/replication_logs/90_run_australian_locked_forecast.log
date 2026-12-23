@@ -1,0 +1,14 @@
+{
+ "passed": true,
+ "information_cutoff": "2026-10-11",
+ "training": "2024 roster to 2025 roster",
+ "target": "reported Completed in the next annual roster",
+ "linkage_rule": "same normalized title and state rule as the 2024 to 2025 match",
+ "penalty": 4.0,
+ "projects": 411,
+ "predictions_sha256": "2e5c80545ce488dcba83020ebd58f3635fa47e3948b066277459ddee96ec6b5a",
+ "next_roster_opened": false,
+ "counts_as_registered_national_forecast": false,
+ "physical_commissioning_verified": false,
+ "model_choice_blind_to_training_outcomes": false
+}

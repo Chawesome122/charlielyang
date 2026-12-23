@@ -1,0 +1,22 @@
+{
+ "passed": true,
+ "source_months": [
+  "2024-01",
+  "2026-07"
+ ],
+ "japan_2024_kg": 80365.0,
+ "japan_2026_kg": 364410.0,
+ "added_flow_usd_per_kg": [
+  28.580186238096076,
+  42.59336187261601
+ ],
+ "lynas_dy_tb_first_half_2026_t": 27.0,
+ "lynas_dy_tb_four_quarters_t": 62.0,
+ "lynas_ndpr_first_half_2026_t": 3853.0,
+ "largest_average_dy_content_offered_share_supports": 0.0722412237292305,
+ "input_origin_identified": false,
+ "grade_identified": false,
+ "qualified_use_identified": false,
+ "japanese_export_records_acquired": false,
+ "entire_offered_share_available_to_us_bound_magnets": false
+}
