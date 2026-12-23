@@ -117,12 +117,21 @@ def main():
         ["scripts/run_australian_stage_challenge.py"],
         ["scripts/run_response_continuation.py"],
         ["scripts/run_feedback_certificates.py"],
+        ["certificates/verify_connection.py", "certificates/response_square.json.gz", "--bounds", "outputs/scenario/feedback_certificates/cell_bounds.json",
+         "--json", "outputs/scenario/feedback_certificates/connection.json", "--workers", "4"],
         ["scripts/run_response_ties.py"],
+        ["scripts/run_equilibrium_branch.py"],
+        ["scripts/run_binding_actions.py"],
+        ["scripts/run_erosion_theorem.py"],
         ["scripts/run_adaptation_signal.py"],
         ["scripts/run_japan_mechanism.py"],
         ["scripts/run_japan_exports.py"],
+        ["scripts/run_japan_attribution.py"],
         ["scripts/run_equipment_peers.py"],
+        ["scripts/run_equipment_peer_panel.py"],
         ["scripts/run_australian_locked_forecast.py"],
+        ["scripts/run_australian_calibration.py"],
+        ["scripts/run_identification_map.py"],
     ]
     if args.full:
         commands += [

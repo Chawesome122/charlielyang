@@ -1,0 +1,3 @@
+# Read by matplotlib when a script starts in the repository root, before any user or machine setting.
+# DejaVu Sans ships inside matplotlib, so host and container draw the same glyphs.
+font.family: DejaVu Sans

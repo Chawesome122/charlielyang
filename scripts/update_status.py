@@ -283,7 +283,28 @@ def main():
          "docs/feedback_certificates_review.md", "outputs/scenario/feedback_certificates",
          "Standalone exact certificates give interior feedback equilibria for every response pair in [-.7, .7] squared, with a corrected "
          "inverse argument, a general sufficient condition and certified comparative statics. This settles -.7 and unequal responses. "
-         "Global uniqueness, binding actions, calibration and outside review remain open."),
+         "Global uniqueness, calibration and outside review remain open."),
+        (["14-16", "14-17", "14-O4", "T13", "C29", "C33", "C34"],
+         "docs/equilibrium_branch_review.md", "outputs/scenario/feedback_certificates/branch.json",
+         "The 139 cells carry one connected analytic branch. Thirteen retention ties are bracketed with certified signs. A numerical search finds one "
+         "stable rest candidate per case. Global uniqueness is not proved."),
+        (["14-16", "14-17", "14-O4", "T13", "C29", "C33", "C34"],
+         "docs/binding_action_theorem.md", "outputs/scenario/binding_actions",
+         "Exact equilibria with an action at its upper limit are certified at complementarity .4 for all response pairs in [-.2, .2] squared. "
+         "The registered complementarity scenario is certified as interior. Lower limits, larger responses with binding limits and outside review remain open."),
+        (["14-16", "14-21", "C31", "C34"],
+         "docs/leverage_erosion_theorem.md", "outputs/scenario/erosion_theorem",
+         "Leverage loss splits exactly into catch-up, adaptation and withdrawal. The observation design states when the response sign is identified. No parameter is estimated."),
+        (["14-10", "14-21", "C14", "C15"],
+         "docs/equipment_peer_panel_review.md", "outputs/empirical/equipment_peer_panel",
+         "All four chosen peers are read for the registered contrast, three from a supervisor transcription without original bytes. The rule gives an ASML-specific "
+         "decline. Other periods give a multi-firm decline. No series measures controlled tools or capability."),
+        (["14-04", "14-06", "14-21", "C02", "C03"],
+         "docs/japan_attribution_review.md", "outputs/empirical/japan_attribution",
+         "The share decline is cancelled if 62 t of the recorded Japanese flow is Chinese-made. Route, manufacture and melt origin stay unidentified."),
+        (["14-07", "14-08", "14-21", "C04", "C05", "C06"],
+         "docs/australian_calibration_review.md", "outputs/empirical/australian_calibration",
+         "Held-out-state forecasts are consistent with calibration, with wide ranges. Between 26 and 33 percent of projects due by 2025 were reported completed."),
         (["14-04", "14-06", "14-21", "C02", "C03"],
          "docs/japan_mechanism_review.md", "outputs/empirical/japan_mechanism",
          "Japan's added mass is piece weight. Archived feed terms bound the grades that non-Chinese heavy output could have supplied. "
@@ -328,9 +349,14 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - [Matched January to July imports](docs/magnet_diversification_review.md): China's mass share fell from 87.43% to 81.97% between 2024 and 2026 with all origins retained. The fall depends on Japan. Qualified independent supply remains unidentified.
 - [Total ASML China system sales](docs/china_system_sales_review.md) fell EUR 1,345m to 1,473m from 2024Q2 to 2026Q2 after a 2025Q4 level near the 2024 peak. The ordering against magnet retention holds in most same-quarter tests and reverses in one.
 - [Australian model challenge](docs/australian_stage_challenge_review.md): target dates explain most held-out completion skill. Stage adds an unresolved gain.
-- [Exact feedback for every response pair](docs/feedback_certificates_review.md) between -.7 and .7, on printed boxes, with a [standalone verifier](certificates/README.md). This corrects a gap in the [first-iteration proof](docs/response_continuation_review.md) and settles -.7. The complementarity scenario stays open because an action limit binds.
+- [Exact feedback for every response pair](docs/feedback_certificates_review.md) between -.7 and .7, on printed boxes, with a [standalone verifier](certificates/README.md). This corrects a gap in the [first-iteration proof](docs/response_continuation_review.md) and settles -.7. The 139 cells form [one connected branch](docs/equilibrium_branch_review.md), and 13 retention ties are bracketed.
+- [Equilibria with a binding limit](docs/binding_action_theorem.md) are certified at complementarity .4 for every response pair between -.2 and .2. The registered complementarity scenario is certified too. Its limits do not bind, which corrects the second iteration.
+- [Leverage loss has three parts](docs/leverage_erosion_theorem.md): catch-up, adaptation and withdrawal. Adaptation is the smallest at every certified point from low capability.
 - [Japan's added magnets](docs/japan_mechanism_review.md) are weight per piece, priced near Chinese product. Offered Lynas heavy output could cover them up to grade UH and not at EH or AH.
 - [Japan's export records do not show the gain](docs/japan_exports_review.md). From August to December 2024 to the same months of 2025, U.S. records of Japanese-origin sintered magnets rose 100% by mass. Japan's exports to the U.S. under the wider heading fell 22%. Rises in other reporting countries' exports are too small to fill the gap. China, Vietnam and Taiwan have no matched monthly record.
+- [All four equipment peers](docs/equipment_peer_panel_review.md) are read for the registered contrast. Three of four grew while ASML fell 27% to 35%. Two other periods give the opposite wording. Relative to each peer, ASML's own factor is below one in every 2026 comparison.
+- [Attribution bounds for Japan](docs/japan_attribution_review.md): 62 t of misattributed flow would cancel the fall in China's share. The fall in Chinese tonnage from early 2024 to early 2026 survives any treatment of Japan.
+- [Identification map](docs/identification_map_review.md): no measured margin identifies the sign of the response.
 - [Tokyo Electron's China sales](docs/equipment_peers_review.md) fell about 5% in the first half of 2026 from a year earlier, against 27% to 35% for ASML. Swapping the supplier changes three of eight equipment and magnet rankings.
 - [Locked Australian predictions](docs/australian_locked_forecast_review.md) for 411 projects precede any look at the next roster. Resolving stage against date would need about 9,200 project-years.
 - [Observed erosion cannot reveal adaptation](docs/adaptation_signal_review.md) from one intensity level. The modelled two-year effect is smaller than the ambiguity in the magnet records.
@@ -449,7 +475,9 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - A real BiCGSTAB stagnation was repaired by recorded GMRES recovery without disabling verification or relaxing residual tolerances.
 - Four positive fine-grid starts originally hit an80-iteration budget; original attempts preserved and budget extended to120with unchanged thresholds. Negative-beta fine-grid nonlinear failures remain unresolved.
 - The first iteration's existence proof inferred surjectivity from a lower norm bound. That step was incomplete. A Neumann-series argument from the same checked quantities closes it, and all 15 earlier polynomials pass the new verifier.
-- Wider atlas cells, three six-parameter regions near the corners and the complementarity scenario were refused. Subdivision replaced every refused atlas cell. All refusals stay in `outputs/scenario/feedback_certificates/search_log_*.csv`.
+- Wider atlas cells, three six-parameter regions near the corners and the complementarity scenario were refused. Subdivision replaced every refused atlas cell. A weighted norm later certified the complementarity scenario.
+- Four binding-limit cases were refused: (-.3, -.3), (.3, -.3), (-.3, .3) and (.4, .4). The bounds were too wide. Nonexistence is not shown. See `outputs/scenario/binding_actions/search_log.csv`.
+- All refusals stay in `outputs/scenario/feedback_certificates/search_log_*.csv`.
 - After the user allowed the hosts, Japan's trade records and Tokyo Electron's reports were obtained. The Australian site closed the connection twice and was not tried again. NBER, SEC and the Applied Materials site refused the automated request (HTTP 403). No value was taken from search summaries.
 - Initial Docker setup failed because its default config path was read-only and proxy DNS was unavailable inside Docker. Supported writable configuration, the same proxy route and the platform-provided public CA were used; TLS verification was never disabled.
 
