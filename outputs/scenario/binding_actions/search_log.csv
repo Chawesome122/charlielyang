@@ -1,0 +1,24 @@
+name,degree,accepted,reason
+complementarity,14,True,
+"binding[0,0]",9,True,
+"binding[3/10,3/10]",12,True,
+"binding[-3/10,-3/10]",12,False,the multiplier of limit 0 is not shown to fall: -0.0012
+"binding[3/10,-3/10]",12,False,the free action is not shown to fall where it meets its limit
+"binding[-3/10,3/10]",12,False,multiplier 0 is not shown to fall where both limits bind: -0.0066
+"binding[2/5,2/5]",12,False,"transport does not dominate: one-step 1.1002, two-step 1.0389"
+"binding_square[-3/20,-3/20]+-1/20",8,True,
+"binding_square[-3/20,-1/20]+-1/20",8,True,
+"binding_square[-3/20,1/20]+-1/20",8,True,
+"binding_square[-3/20,3/20]+-1/20",8,True,
+"binding_square[-1/20,-3/20]+-1/20",8,True,
+"binding_square[-1/20,-1/20]+-1/20",8,True,
+"binding_square[-1/20,1/20]+-1/20",8,True,
+"binding_square[-1/20,3/20]+-1/20",8,True,
+"binding_square[1/20,-3/20]+-1/20",8,True,
+"binding_square[1/20,-1/20]+-1/20",8,True,
+"binding_square[1/20,1/20]+-1/20",8,True,
+"binding_square[1/20,3/20]+-1/20",8,True,
+"binding_square[3/20,-3/20]+-1/20",8,True,
+"binding_square[3/20,-1/20]+-1/20",8,True,
+"binding_square[3/20,1/20]+-1/20",8,True,
+"binding_square[3/20,3/20]+-1/20",8,True,

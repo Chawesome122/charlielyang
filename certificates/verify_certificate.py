@@ -490,8 +490,8 @@ def evaluate(coefficients, exponents, point):
     return total
 
 
-def verify(cert, fast=True, extra=3):
-    """Check every inequality; return certified bounds or raise Refused."""
+def operator(cert, extra=3, fast=True, contain=True):
+    """Exact enclosures of the linearized problem around the pinned polynomials."""
     need(cert["format"] == "feedback-equilibrium-certificate/1" and cert["denominator_bits"] == BITS, "unknown format")
     c = {name: rational_pair(cert["parameters"][name]) for name in NAMES}
     moves = [{name: rational_pair(x) for name, x in m.items()} for m in cert["moves"]]
@@ -501,7 +501,7 @@ def verify(cert, fast=True, extra=3):
     need(len(center) == len(radii) == len(box) == 4 and min(radii) > 0, "malformed coordinates")
     speeds = check_box(c, moves, box)
     # Strict containment makes w analytic, hence the policies Lipschitz, on the closed box.
-    need(all(center[l] - radii[l] < box[l][0] and box[l][1] < center[l] + radii[l] for l in range(4)), "the box is not inside the open polydisc")
+    need(not contain or all(center[l] - radii[l] < box[l][0] and box[l][1] < center[l] + radii[l] for l in range(4)), "the box is not inside the open polydisc")
     exponents = [tuple(e) for e in cert["exponents"]]
     d = max(sum(e[:4]) for e in exponents)
     t = max(sum(e[4:]) for e in exponents)
@@ -517,35 +517,51 @@ def verify(cert, fast=True, extra=3):
     mu = [Q(-drift[l].at(unit[l]) - drift[l].err, UNIT) / radii[l] for l in range(4)]
     need(min(mu) > 0, "a diagonal transport speed is not positive")
     transport = [fold(drift[l], 1 / radii[l], unit[l]) for l in range(4)]
-    kappa, rho, cost = c["kappa"], c["discount"], c["cost"]
+    kappa = c["kappa"]
     strategic = [[fold(cross[i], kappa[k] * abs(K[1 - i][k]) / radii[2 + k]) for k in range(2)] for i in range(2)]
+    return dict(c=c, moves=moves, center=center, radii=radii, box=box, exponents=exponents, speeds=speeds, s=s, K=K, u=u, mu=mu,
+                residual=residual, transport=transport, strategic=strategic)
+
+
+def verify(cert, fast=True, extra=3):
+    """Check every inequality; return certified bounds or raise Refused."""
+    need(cert["format"] == "feedback-equilibrium-certificate/1" and cert["denominator_bits"] == BITS, "unknown format")
+    o = operator(cert, extra, fast)
     for reach in (Q(4), Q(8), Q(12)):
-        one, two, rest, feed = column_bounds(rho, mu, transport, strategic, s.np, reach)
+        one, two, rest, feed = column_bounds(o["c"]["discount"], o["mu"], o["transport"], o["strategic"], o["s"].np, reach)
         if two < Q(3, 4) or one < Q(9, 10):
             break
     gains = ([1 / (1 - one)] if one < 1 else []) + ([(1 + one) / (1 - two)] if two < 1 else [])
     need(gains, f"transport does not dominate: one-step {float(one):.4f}, two-step {float(two):.4f}")
-    gain = min(gains)
+    result = conclude(cert, o, min(gains))
+    result.update(one_step=one, two_step=two, transport_loss=rest, strategic_loss=[feed[0][k] + feed[1][k] for k in range(2)])
+    return result
+
+
+def conclude(cert, o, gain, stretch=(1, 1), interior=True):
+    """Fixed-point argument and action margins, given ||A L^-1|| <= gain in a norm with
+    least * plain <= norm <= top * plain, stretch = (least, top)."""
+    c, box, center, radii, mu, K, u, residual = (o[x] for x in ("c", "box", "center", "radii", "mu", "K", "u", "residual"))
+    kappa, rho, cost = c["kappa"], c["discount"], c["cost"]
+    least, top = stretch
     pipe = [1 / (radii[2 + k] * mu[2 + k]) for k in range(2)]
     move = [max(abs(K[j][k]) * kappa[k] * pipe[k] for k in range(2)) for j in range(2)]
     quadratic = sum(cost[i] * move[i]**2 / 2 for i in range(2)) + max(kappa[1 - i] * move[1 - i] * pipe[1 - i] for i in range(2))
     error = Q(sum(x.size() for x in residual), UNIT)
-    contraction = 4 * quadratic * gain**2 * error
+    contraction = 4 * quadratic * top**2 / least**2 * gain**2 * error
     need(contraction < 1, f"the residual is too large: 4 q G^2 E = {float(contraction):.3g}")
-    ball = 2 * error
-    slope = gain * ball
+    slope = gain * 2 * error * top / least
     action_error = [m * slope for m in move]
     value_error = [slope / rho[i] for i in range(2)]
     margin = []
     for i in range(2):
         lo, hi = range_on_box(u[i], *zip(*[((box[l][0] - center[l]) / radii[l], (box[l][1] - center[l]) / radii[l]) for l in range(4)]))
         margin.append(min(lo, 1 - hi) - action_error[i])
-    need(min(margin) > 0, f"interior policies are not established: margin {float(min(margin)):.4f}")
-    result = dict(name=cert["name"], verified=True, arithmetic="exact integers and rationals", one_step=one, two_step=two, inverse_bound=gain,
+    need(not interior or min(margin) > 0, f"interior policies are not established: margin {float(min(margin)):.4f}")
+    result = dict(name=cert["name"], verified=True, arithmetic="exact integers and rationals", inverse_bound=gain,
                   residual_norm=error, quadratic_constant=quadratic, contraction=contraction, action_margin=min(margin),
-                  action_error=action_error, value_error=value_error, transport=mu, transport_loss=rest,
-                  strategic_loss=[feed[0][k] + feed[1][k] for k in range(2)], edge_speed=min(min(p) for p in speeds), monomials=s.size)
-    result["evaluate"] = Evaluator(cert, c, moves, center, radii, box, exponents, K, action_error, value_error)
+                  action_error=action_error, value_error=value_error, transport=mu, edge_speed=min(min(p) for p in o["speeds"]), monomials=o["s"].size)
+    result["evaluate"] = Evaluator(cert, c, o["moves"], center, radii, box, o["exponents"], K, action_error, value_error)
     return result
 
 
