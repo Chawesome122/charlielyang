@@ -1,0 +1,53 @@
+{
+ "classification": "scenario_compatibility_of_a_record_with_every_response",
+ "passed": true,
+ "parameters_calibrated": false,
+ "response_identified": false,
+ "demand_gap_between_responses_percent": {
+  "magnets, restriction 0.66": [
+   2.081,
+   2.039
+  ],
+  "magnets, restriction 1.0": [
+   3.184,
+   3.12
+  ],
+  "machines, restriction 0.66": [
+   12.917,
+   12.221
+  ],
+  "machines, restriction 1.0": [
+   20.54,
+   19.401
+  ]
+ }
+}
+
+['magnets', -2.107, 1.202, 0.637, False, 'Japan', 96.908, 2501.56, 2927.846, 'tonnes']
+['machines', -3.528, 1.752, 0.668, False, 'Malaysia', 1830.259, 33509.592, 34665.779, 'USD million']
+['magnets', '0.25', 0.66, -0.7, np.float64(-11.805), np.float64(-1.508)]
+['magnets', '0.25', 0.66, 0.0, np.float64(-12.649), np.float64(-0.557)]
+['magnets', '0.25', 0.66, 0.7, np.float64(-13.603), np.float64(0.542)]
+['magnets', '0.25', 1.0, -0.7, np.float64(-11.41), np.float64(-1.948)]
+['magnets', '0.25', 1.0, 0.0, np.float64(-12.649), np.float64(-0.557)]
+['magnets', '0.25', 1.0, 0.7, np.float64(-14.143), np.float64(1.174)]
+['magnets', 'rest', 0.66, -0.7, np.float64(0.946), np.float64(-13.949)]
+['magnets', 'rest', 0.66, 0.0, np.float64(-0.0), np.float64(-13.135)]
+['magnets', 'rest', 0.66, 0.7, np.float64(-1.072), np.float64(-12.194)]
+['magnets', 'rest', 1.0, -0.7, np.float64(1.389), np.float64(-14.325)]
+['magnets', 'rest', 1.0, 0.0, np.float64(-0.0), np.float64(-13.135)]
+['magnets', 'rest', 1.0, 0.7, np.float64(-1.678), np.float64(-11.652)]
+['machines', '0.25', 0.66, -0.7, np.float64(-20.24), np.float64(-29.616)]
+['machines', '0.25', 0.66, 0.0, np.float64(-24.356), np.float64(-25.786)]
+['machines', '0.25', 0.66, 0.7, np.float64(-29.364), np.float64(-20.524)]
+['machines', '0.25', 1.0, -0.7, np.float64(-18.426), np.float64(-31.18)]
+['machines', '0.25', 1.0, 0.0, np.float64(-24.356), np.float64(-25.786)]
+['machines', '0.25', 1.0, 0.7, np.float64(-32.326), np.float64(-17.045)]
+['machines', 'rest', 0.66, -0.7, np.float64(5.153), np.float64(-46.612)]
+['machines', 'rest', 0.66, 0.0, np.float64(0.0), np.float64(-43.861)]
+['machines', 'rest', 0.66, 0.7, np.float64(-6.298), np.float64(-40.088)]
+['machines', 'rest', 1.0, -0.7, np.float64(7.416), np.float64(-47.737)]
+['machines', 'rest', 1.0, 0.0, np.float64(0.0), np.float64(-43.861)]
+['machines', 'rest', 1.0, 0.7, np.float64(-10.038), np.float64(-37.597)]
+['magnets', '3476.467', '3019.826', '-13.135203', '-7.35448', '-19.185647']
+['machines', '3690.5714', '2071.8476', '-43.861062', '63.746307', '46.620856']

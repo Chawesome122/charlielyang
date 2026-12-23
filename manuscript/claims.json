@@ -255,7 +255,7 @@
     "claim": "Finite-grid candidates do not certify a continuum MPE; negative beta fine grids failed",
     "classification": "numerical_scenario",
     "evidence": "outputs/scenario/game/independent_saved_candidate_audit.json",
-    "sha256": "a42816e9b423a84d63a2b705803158a56574a4933286bd36ef1bc658fd5270ef"
+    "sha256": "679632142ab770bb405faf31c870b6a4d9a9c196e1da65f62462e475d0ebf0e5"
   },
   {
     "claim": "White Mesa reported by July 29 that Phase 1 heavy-circuit construction was underway. August prose and table retain different Tb and Dy design figures, and the prior July combined NdPr differs from the August table.",
@@ -681,7 +681,7 @@
     "claim": "The empirical evidence operates at activity, physical and product scopes with a defined missing bridge to nationally calibrated game states.",
     "classification": "audited_empirical_strategic_scope",
     "evidence": "metadata/empirical_state_bridge.csv",
-    "sha256": "f43981d2269e5692276cf15499728cb00617b8046292abb2c47ab5c4b6d65b40"
+    "sha256": "3b3226c29409ccd9f3203e8a3d86f81100d12291764366e2fbe120d342bee0a6"
   },
   {
     "claim": "With every origin retained, China's January to July share of direct magnet imports fell from 2024 to 2026 by mass and value.",

@@ -1,0 +1,76 @@
+2026H1 against 2025H1    ASML                -34.551  -26.676
+2026H1 against 2025H1    Applied Materials     6.223    6.318
+2026H1 against 2025H1    Lam Research         12.556   12.556
+2026H1 against 2025H1    KLA                   1.973    1.974
+2026H1 against 2025H1    Tokyo Electron       -5.356   -5.222
+2026H1 against 2025H2    ASML                -60.216  -55.922
+2026H1 against 2025H2    Lam Research        -10.201  -10.201
+2026H1 against 2025H2    KLA                 -21.031  -21.031
+2026H1 against 2025H2    Tokyo Electron       -3.792   -3.655
+2026Q2 against 2024Q2    ASML                -62.483  -58.237
+2026Q2 against 2024Q2    KLA                 -16.525  -16.524
+2026Q2 against 2024Q2    Tokyo Electron      -19.578  -19.480
+2025Q4 against 2024Q3    ASML                 -4.367    0.471
+2025Q4 against 2024Q3    KLA                 -16.975  -16.975
+2025Q4 against 2024Q3    Tokyo Electron      -25.021  -24.909
+2026Q1 against 2025Q1    ASML                -26.756  -18.588
+2026Q1 against 2025Q1    Applied Materials    17.582   17.705
+2026Q1 against 2025Q1    Lam Research         36.095   36.095
+2026Q1 against 2025Q1    KLA                   4.628    4.629
+2026Q1 against 2025Q1    Tokyo Electron      -15.154  -15.030
+2026Q2 against 2025Q2    ASML                -42.545  -34.971
+2026Q2 against 2025Q2    Applied Materials    -1.687   -1.609
+2026Q2 against 2025Q2    Lam Research         -6.251   -6.250
+2026Q2 against 2025Q2    KLA                  -0.222   -0.222
+2026Q2 against 2025Q2    Tokyo Electron        5.019    5.164
+2025H2 against 2024H2    ASML                  4.709   10.516
+2025H2 against 2024H2    Lam Research         42.738   42.738
+2025H2 against 2024H2    KLA                  -1.257   -1.256
+2025H2 against 2024H2    Tokyo Electron      -16.358  -16.251
+['2026H1 against 2025H1', 'registered primary', 4, 'asml_specific_decline', 'asml_specific_decline']
+['2026H1 against 2025H2', 'registered secondary', 3, 'multi_firm_decline', 'multi_firm_decline']
+['2026Q2 against 2024Q2', 'registered secondary', 2, 'undetermined_missing_peers', 'undetermined_missing_peers']
+['2025Q4 against 2024Q3', 'registered secondary', 2, 'undetermined_missing_peers', 'undetermined_missing_peers']
+['2026Q1 against 2025Q1', 'exploratory', 4, 'asml_specific_decline', 'asml_specific_decline']
+['2026Q2 against 2025Q2', 'exploratory', 4, 'multi_firm_decline', 'multi_firm_decline']
+['2025H2 against 2024H2', 'exploratory', 3, 'undetermined_missing_peers', 'undetermined_missing_peers']
+['2026Q1 against 2025Q1', 'ASML', 'calendar', 0.8927149166813203, 0.7324354071153131, 0.8141199598282015, 'equipment_kept_less']
+['2026Q1 against 2025Q1', 'Applied Materials', 'calendar', 0.8927149166813203, 1.1758241758241759, 1.1770510290386242, 'equipment_kept_more']
+['2026Q1 against 2025Q1', 'Applied Materials', 'issuer fiscal months', 0.885391221253275, 1.1758241758241759, 1.1770510290386242, 'equipment_kept_more']
+['2026Q1 against 2025Q1', 'Lam Research', 'calendar', 0.8927149166813203, 1.360952893393612, 1.3609545024410508, 'equipment_kept_more']
+['2026Q1 against 2025Q1', 'KLA', 'calendar', 0.8927149166813203, 1.0462841687534565, 1.0462867495666135, 'equipment_kept_more']
+['2026Q1 against 2025Q1', 'Tokyo Electron', 'calendar', 0.8927149166813203, 0.8484646194926568, 0.8496993987975952, 'equipment_kept_less']
+['2026Q2 against 2025Q2', 'ASML', 'calendar', 1.2430912703361328, 0.5745474038156965, 0.6502867027581125, 'equipment_kept_less']
+['2026Q2 against 2025Q2', 'Applied Materials', 'calendar', 1.2430912703361328, 0.9831273298018443, 0.9839057899901864, 'equipment_kept_less']
+['2026Q2 against 2025Q2', 'Applied Materials', 'issuer fiscal months', 1.2324418129848917, 0.9831273298018443, 0.9839057899901864, 'equipment_kept_less']
+['2026Q2 against 2025Q2', 'Lam Research', 'calendar', 1.2430912703361328, 0.9374929896186461, 0.9374950995339112, 'equipment_kept_less']
+['2026Q2 against 2025Q2', 'KLA', 'calendar', 1.2430912703361328, 0.9977806863394361, 0.9977848533612556, 'equipment_kept_less']
+['2026Q2 against 2025Q2', 'Tokyo Electron', 'calendar', 1.2430912703361328, 1.0501885014137606, 1.0516387644423486, 'equipment_kept_less']
+['2026H1 against 2025H1', 'ASML', 'calendar', 1.0411973291669778, 0.6544941342506836, 0.7332440012983662, 'equipment_kept_less']
+['2026H1 against 2025H1', 'Applied Materials', 'calendar', 1.0411973291669778, 1.0622253065001157, 1.06317981948623, 'equipment_kept_more']
+['2026H1 against 2025H1', 'Applied Materials', 'issuer fiscal months', 1.046644723914325, 1.0622253065001157, 1.06317981948623, 'equipment_kept_more']
+['2026H1 against 2025H1', 'Lam Research', 'calendar', 1.0411973291669778, 1.125558532038949, 1.1255604621081683, 'equipment_kept_more']
+['2026H1 against 2025H1', 'KLA', 'calendar', 1.0411973291669778, 1.0197346694528495, 1.0197381284228535, 'equipment_kept_less']
+['2026H1 against 2025H1', 'Tokyo Electron', 'calendar', 1.0411973291669778, 0.9464408331425955, 0.9477782867613376, 'equipment_kept_less']
+['2025H2 against 2024H2', 'ASML', 'calendar', 1.0897581149411566, 1.0470901328024727, 1.1051591640962601, 'unresolved']
+['2025H2 against 2024H2', 'Lam Research', 'calendar', 1.0897581149411566, 1.427379952385269, 1.427381625747406, 'equipment_kept_more']
+['2025H2 against 2024H2', 'KLA', 'calendar', 1.0897581149411566, 0.9874346907301325, 0.9874364258528244, 'equipment_kept_less']
+['2025H2 against 2024H2', 'Tokyo Electron', 'calendar', 1.0897581149411566, 0.8364167478091529, 0.8374902572096649, 'equipment_kept_less']
+['ASML', 'EUR million', '2025H1', 3003.775, 3117.675, 11335.0, 11337.0, 0.265, 0.275, 'same source as the China figure']
+['ASML', 'EUR million', '2026H1', 2040.5, 2202.5, 12800.0, 13000.0, 0.15922480620155038, 0.1696124031007752, 'same source as the China figure']
+['Applied Materials', 'USD million', '2025H1', 4321.0, 4323.0, 14401.0, 14403.0, 0.3000069429979865, 0.3001874869800708, 'referee_transcription']
+['Applied Materials', 'USD million', '2026H1', 4592.0, 4594.0, 17024.0, 17026.0, 0.2697051568189827, 0.2698543233082707, 'referee_transcription']
+['Lam Research', 'USD thousand', '2025H1', 3303858.5, 3303861.5, 9891566.5, 9891569.5, 0.3340075101327449, 0.3340079147221019, 'referee_transcription']
+['Lam Research', 'USD thousand', '2026H1', 3718689.5, 3718692.5, 12563724.5, 12563727.5, 0.2959861633420496, 0.2959864728011188, 'referee_transcription']
+['KLA', 'USD thousand', '2025H1', 1751736.5, 1751739.5, 6237768.5, 6237771.5, 0.2808272954531919, 0.2808279114558355, 'same source as the China figure']
+['KLA', 'USD thousand', '2026H1', 1786309.5, 1786312.5, 7072632.5, 7072635.5, 0.25256631703980786, 0.25256684834112336, 'same source as the China figure']
+['Tokyo Electron', 'JPY billion', '2025H1', 436.6, 436.9, 1203.6, 1205.7, 0.36220341795254685, 0.36290389567239806, 'same source as the China figure']
+['Tokyo Electron', 'JPY billion', '2026H1', 413.5, 413.8, 1443.0, 1445.1, 0.2861987818383167, 0.28670408092565647, 'same source as the China figure']
+['2026H1 against 2025H2', 'Applied Materials', 0.1310344827586207, 0.13208477082306555, True]
+['2026Q2 against 2024Q2', 'Applied Materials', 0.1634548409565823, 0.16445993031358885, True]
+['2026Q2 against 2024Q2', 'Lam Research', 0.14282035215904504, 0.14282319675558713, True]
+['2025Q4 against 2024Q3', 'Applied Materials', -0.019658319681722443, -0.018730976352142357, True]
+['2025Q4 against 2024Q3', 'Lam Research', 0.19259569643183141, 0.19259710338176217, True]
+['2025H2 against 2024H2', 'Applied Materials', -0.07351598173515982, -0.07263590680676107, True]
+['asml_specific_decline', 'multi_firm_decline', 'mixed', 'multi_firm_decline', 'asml_specific_decline', 'multi_firm_decline', 'multi_firm_decline']
+asml_specific_decline

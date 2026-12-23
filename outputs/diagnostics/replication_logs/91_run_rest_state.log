@@ -155,11 +155,11 @@ square[441/640,-427/640]+-7/640 1 parts, contraction on 1 , undecided: {}
  "global_equilibrium_uniqueness": false,
  "parameters_empirical": false
 }
-dL_0_0 U.S. long-run leverage falls when China adapts more 139 139 1.0 -0.75883085 -0.27650124
-dL_1_1 Chinese long-run leverage falls when the U.S. adapts more 139 139 1.0 -0.75423331 -0.28922531
-dL_0_1 U.S. long-run leverage falls when the U.S. adapts more 121 139 0.596436 -0.14525336 0.04969809
-dL_1_0 Chinese long-run leverage falls when China adapts more 119 139 0.598877 -0.14276354 0.05083942
-dKept_0_0 The share of U.S. leverage kept falls when China adapts more 139 139 1.0 -0.70443818 -0.15917237
-dKept_1_1 The share of Chinese leverage kept falls when the U.S. adapts more 139 139 1.0 -0.70525079 -0.17486787
-dGap_0 The U.S. relative advantage in retention falls when China adapts more 139 139 1.0 -0.77734201 -0.02190999
-dGap_1 The U.S. relative advantage in retention rises when the U.S. adapts more 139 139 1.0 0.02357278 0.77219445
+dL_0_0 U.S. long-run leverage falls when China adapts more 139 139 1.0 -0.7589 -0.2765
+dL_1_1 Chinese long-run leverage falls when the U.S. adapts more 139 139 1.0 -0.7543 -0.2892
+dL_0_1 U.S. long-run leverage falls when the U.S. adapts more 121 139 0.596436 -0.1453 0.0497
+dL_1_0 Chinese long-run leverage falls when China adapts more 119 139 0.598877 -0.1428 0.0509
+dKept_0_0 The share of U.S. leverage kept falls when China adapts more 139 139 1.0 -0.7045 -0.1591
+dKept_1_1 The share of Chinese leverage kept falls when the U.S. adapts more 139 139 1.0 -0.7053 -0.1748
+dGap_0 The U.S. relative advantage in retention falls when China adapts more 139 139 1.0 -0.7774 -0.0219
+dGap_1 The U.S. relative advantage in retention rises when the U.S. adapts more 139 139 1.0 0.0235 0.7722

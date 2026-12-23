@@ -11,7 +11,7 @@
         "scripts/build_rare_earths.py"
       ],
       "exit_code": 0,
-      "seconds": 6.687626529999989,
+      "seconds": 5.7609421990000556,
       "log": "outputs/diagnostics/replication_logs/00_build_rare_earths.log"
     },
     {
@@ -19,7 +19,7 @@
         "scripts/resolve_publication_clocks.py"
       ],
       "exit_code": 0,
-      "seconds": 0.7059691610000982,
+      "seconds": 0.5947373860000198,
       "log": "outputs/diagnostics/replication_logs/01_resolve_publication_clocks.log"
     },
     {
@@ -27,7 +27,7 @@
         "scripts/build_finance_material.py"
       ],
       "exit_code": 0,
-      "seconds": 1.9156218609999769,
+      "seconds": 1.442216411000004,
       "log": "outputs/diagnostics/replication_logs/02_build_finance_material.log"
     },
     {
@@ -35,7 +35,7 @@
         "scripts/build_white_mesa.py"
       ],
       "exit_code": 0,
-      "seconds": 3.669792022000024,
+      "seconds": 2.8745384449999847,
       "log": "outputs/diagnostics/replication_logs/03_build_white_mesa.log"
     },
     {
@@ -43,7 +43,7 @@
         "scripts/build_mp_measurement.py"
       ],
       "exit_code": 0,
-      "seconds": 4.401506568000059,
+      "seconds": 3.468009731000052,
       "log": "outputs/diagnostics/replication_logs/04_build_mp_measurement.log"
     },
     {
@@ -51,7 +51,7 @@
         "scripts/build_operating_origin_extension.py"
       ],
       "exit_code": 0,
-      "seconds": 2.5961910940000053,
+      "seconds": 2.2208721429999514,
       "log": "outputs/diagnostics/replication_logs/05_build_operating_origin_extension.log"
     },
     {
@@ -59,7 +59,7 @@
         "scripts/analyze_operating_origin_extension.py"
       ],
       "exit_code": 0,
-      "seconds": 1.190540499000008,
+      "seconds": 1.0477449799999476,
       "log": "outputs/diagnostics/replication_logs/06_analyze_operating_origin_extension.log"
     },
     {
@@ -67,7 +67,7 @@
         "scripts/review_operating_origin_independent.py"
       ],
       "exit_code": 0,
-      "seconds": 1.6246368869999515,
+      "seconds": 1.4611613050000187,
       "log": "outputs/diagnostics/replication_logs/07_review_operating_origin_independent.log"
     },
     {
@@ -75,7 +75,7 @@
         "scripts/build_publication_extension.py"
       ],
       "exit_code": 0,
-      "seconds": 0.992433983000069,
+      "seconds": 1.354723315000001,
       "log": "outputs/diagnostics/replication_logs/08_build_publication_extension.log"
     },
     {
@@ -83,7 +83,7 @@
         "scripts/build_engineering_inputs.py"
       ],
       "exit_code": 0,
-      "seconds": 2.183774418999974,
+      "seconds": 2.0040748479999593,
       "log": "outputs/diagnostics/replication_logs/09_build_engineering_inputs.log"
     },
     {
@@ -91,7 +91,7 @@
         "scripts/fetch_additional_rare_earths.py"
       ],
       "exit_code": 0,
-      "seconds": 6.2740198970000165,
+      "seconds": 5.214832140999988,
       "log": "outputs/diagnostics/replication_logs/10_fetch_additional_rare_earths.log"
     },
     {
@@ -99,7 +99,7 @@
         "scripts/build_lynas_history.py"
       ],
       "exit_code": 0,
-      "seconds": 3.636062336000009,
+      "seconds": 3.271011073000068,
       "log": "outputs/diagnostics/replication_logs/11_build_lynas_history.log"
     },
     {
@@ -107,7 +107,7 @@
         "scripts/build_lynas_revisions.py"
       ],
       "exit_code": 0,
-      "seconds": 0.7606892719999223,
+      "seconds": 0.6870532730000605,
       "log": "outputs/diagnostics/replication_logs/12_build_lynas_revisions.log"
     },
     {
@@ -115,7 +115,7 @@
         "scripts/build_industrial_evidence.py"
       ],
       "exit_code": 0,
-      "seconds": 4.019065561999923,
+      "seconds": 3.3308101119999947,
       "log": "outputs/diagnostics/replication_logs/13_build_industrial_evidence.log"
     },
     {
@@ -123,7 +123,7 @@
         "scripts/build_project_histories.py"
       ],
       "exit_code": 0,
-      "seconds": 2.65254719699999,
+      "seconds": 2.1500495630000387,
       "log": "outputs/diagnostics/replication_logs/14_build_project_histories.log"
     },
     {
@@ -131,7 +131,7 @@
         "scripts/build_mp_investment.py"
       ],
       "exit_code": 0,
-      "seconds": 1.2030539429999862,
+      "seconds": 1.0021134790000588,
       "log": "outputs/diagnostics/replication_logs/15_build_mp_investment.log"
     },
     {
@@ -139,7 +139,7 @@
         "scripts/build_supplied_evidence.py"
       ],
       "exit_code": 0,
-      "seconds": 9.436750615999927,
+      "seconds": 7.550116189999926,
       "log": "outputs/diagnostics/replication_logs/16_build_supplied_evidence.log"
     },
     {
@@ -147,7 +147,7 @@
         "scripts/analyze_donald.py"
       ],
       "exit_code": 0,
-      "seconds": 1.8111445749999575,
+      "seconds": 1.3601684759998989,
       "log": "outputs/diagnostics/replication_logs/17_analyze_donald.log"
     },
     {
@@ -155,7 +155,7 @@
         "scripts/build_rare_earth_followup.py"
       ],
       "exit_code": 0,
-      "seconds": 2.227354943000023,
+      "seconds": 1.7782153119999293,
       "log": "outputs/diagnostics/replication_logs/18_build_rare_earth_followup.log"
     },
     {
@@ -163,7 +163,7 @@
         "scripts/build_kmp_shipments.py"
       ],
       "exit_code": 0,
-      "seconds": 0.991496417999997,
+      "seconds": 0.6518275880000601,
       "log": "outputs/diagnostics/replication_logs/19_build_kmp_shipments.log"
     },
     {
@@ -171,7 +171,7 @@
         "scripts/build_lynas_heavy_supply.py"
       ],
       "exit_code": 0,
-      "seconds": 0.5526699089999738,
+      "seconds": 0.45274463800001286,
       "log": "outputs/diagnostics/replication_logs/20_build_lynas_heavy_supply.log"
     },
     {
@@ -179,7 +179,7 @@
         "scripts/build_emt_material.py"
       ],
       "exit_code": 0,
-      "seconds": 1.4526453529999799,
+      "seconds": 1.183555124999998,
       "log": "outputs/diagnostics/replication_logs/21_build_emt_material.log"
     },
     {
@@ -187,7 +187,7 @@
         "scripts/build_kmp_receivers.py"
       ],
       "exit_code": 0,
-      "seconds": 0.8831981300000962,
+      "seconds": 0.6850673290000486,
       "log": "outputs/diagnostics/replication_logs/22_build_kmp_receivers.log"
     },
     {
@@ -195,7 +195,7 @@
         "scripts/build_project_population_evidence.py"
       ],
       "exit_code": 0,
-      "seconds": 0.5502210680000417,
+      "seconds": 0.19481856799995967,
       "log": "outputs/diagnostics/replication_logs/23_build_project_population_evidence.log"
     },
     {
@@ -203,7 +203,7 @@
         "scripts/build_china_ree_legal.py"
       ],
       "exit_code": 0,
-      "seconds": 0.9319298959999287,
+      "seconds": 0.8308438580000939,
       "log": "outputs/diagnostics/replication_logs/24_build_china_ree_legal.log"
     },
     {
@@ -211,7 +211,7 @@
         "scripts/build_vital_project_history.py"
       ],
       "exit_code": 0,
-      "seconds": 1.9119322739999234,
+      "seconds": 1.8552075930000456,
       "log": "outputs/diagnostics/replication_logs/25_build_vital_project_history.log"
     },
     {
@@ -219,7 +219,7 @@
         "scripts/build_project_registry.py"
       ],
       "exit_code": 0,
-      "seconds": 6.640678924000099,
+      "seconds": 5.710063883999965,
       "log": "outputs/diagnostics/replication_logs/26_build_project_registry.log"
     },
     {
@@ -227,7 +227,7 @@
         "scripts/audit_project_observations.py"
       ],
       "exit_code": 0,
-      "seconds": 0.444962523000072,
+      "seconds": 0.3945612989999745,
       "log": "outputs/diagnostics/replication_logs/27_audit_project_observations.log"
     },
     {
@@ -235,7 +235,7 @@
         "scripts/build_evidence_coverage.py"
       ],
       "exit_code": 0,
-      "seconds": 1.2479747150000549,
+      "seconds": 1.1099806319999743,
       "log": "outputs/diagnostics/replication_logs/28_build_evidence_coverage.log"
     },
     {
@@ -243,7 +243,7 @@
         "scripts/build_citation_audit.py"
       ],
       "exit_code": 0,
-      "seconds": 0.04264521599998261,
+      "seconds": 0.03867758700005197,
       "log": "outputs/diagnostics/replication_logs/29_build_citation_audit.log"
     },
     {
@@ -251,7 +251,7 @@
         "scripts/run_semiconductors.py"
       ],
       "exit_code": 0,
-      "seconds": 2.6677184029999808,
+      "seconds": 2.461285631999999,
       "log": "outputs/diagnostics/replication_logs/30_run_semiconductors.log"
     },
     {
@@ -259,7 +259,7 @@
         "scripts/build_smic_operations.py"
       ],
       "exit_code": 0,
-      "seconds": 0.7030177719999529,
+      "seconds": 1.049082105000025,
       "log": "outputs/diagnostics/replication_logs/31_build_smic_operations.log"
     },
     {
@@ -267,7 +267,7 @@
         "scripts/analyze_smic_operations.py"
       ],
       "exit_code": 0,
-      "seconds": 1.7298310390000324,
+      "seconds": 1.5827573749999146,
       "log": "outputs/diagnostics/replication_logs/32_analyze_smic_operations.log"
     },
     {
@@ -275,7 +275,7 @@
         "scripts/analyze_supplied_evidence.py"
       ],
       "exit_code": 0,
-      "seconds": 1.3494255420000627,
+      "seconds": 1.1849754689999372,
       "log": "outputs/diagnostics/replication_logs/33_analyze_supplied_evidence.log"
     },
     {
@@ -283,7 +283,7 @@
         "scripts/build_mountain_pass_flows.py"
       ],
       "exit_code": 0,
-      "seconds": 9.70068014100002,
+      "seconds": 8.043097828999976,
       "log": "outputs/diagnostics/replication_logs/34_build_mountain_pass_flows.log"
     },
     {
@@ -291,7 +291,7 @@
         "scripts/build_magnet_demand.py"
       ],
       "exit_code": 0,
-      "seconds": 0.9169639350000125,
+      "seconds": 0.7423201510000581,
       "log": "outputs/diagnostics/replication_logs/35_build_magnet_demand.log"
     },
     {
@@ -299,7 +299,7 @@
         "scripts/build_magnet_tariff_trade.py"
       ],
       "exit_code": 0,
-      "seconds": 0.4369049660000428,
+      "seconds": 0.3191789729999073,
       "log": "outputs/diagnostics/replication_logs/36_build_magnet_tariff_trade.log"
     },
     {
@@ -307,7 +307,7 @@
         "scripts/build_permit_surveillance.py"
       ],
       "exit_code": 0,
-      "seconds": 1.124288528999955,
+      "seconds": 0.7807431979999819,
       "log": "outputs/diagnostics/replication_logs/37_build_permit_surveillance.log"
     },
     {
@@ -315,7 +315,7 @@
         "scripts/build_semiconductor_access.py"
       ],
       "exit_code": 0,
-      "seconds": 5.185311247999948,
+      "seconds": 4.142235127000049,
       "log": "outputs/diagnostics/replication_logs/38_build_semiconductor_access.log"
     },
     {
@@ -323,7 +323,7 @@
         "scripts/build_semiconductor_revenue_bounds.py"
       ],
       "exit_code": 0,
-      "seconds": 1.7961814409999306,
+      "seconds": 1.5522096060000194,
       "log": "outputs/diagnostics/replication_logs/39_build_semiconductor_revenue_bounds.log"
     },
     {
@@ -331,7 +331,7 @@
         "scripts/build_opacity_disclosure.py"
       ],
       "exit_code": 0,
-      "seconds": 0.5433198230000471,
+      "seconds": 0.47008050299996285,
       "log": "outputs/diagnostics/replication_logs/40_build_opacity_disclosure.log"
     },
     {
@@ -339,7 +339,7 @@
         "scripts/build_opacity_warning.py"
       ],
       "exit_code": 0,
-      "seconds": 0.316762357000016,
+      "seconds": 0.28730642499999703,
       "log": "outputs/diagnostics/replication_logs/41_build_opacity_warning.log"
     },
     {
@@ -347,7 +347,7 @@
         "scripts/build_white_mesa_bridge.py"
       ],
       "exit_code": 0,
-      "seconds": 13.782598834000055,
+      "seconds": 9.771093297999982,
       "log": "outputs/diagnostics/replication_logs/42_build_white_mesa_bridge.log"
     },
     {
@@ -355,7 +355,7 @@
         "scripts/build_independence_route.py"
       ],
       "exit_code": 0,
-      "seconds": 4.172395362999964,
+      "seconds": 3.6488704659999485,
       "log": "outputs/diagnostics/replication_logs/43_build_independence_route.log"
     },
     {
@@ -363,7 +363,7 @@
         "scripts/build_mp_separation_ramp.py"
       ],
       "exit_code": 0,
-      "seconds": 2.412085501999968,
+      "seconds": 2.035899099000062,
       "log": "outputs/diagnostics/replication_logs/44_build_mp_separation_ramp.log"
     },
     {
@@ -371,7 +371,7 @@
         "scripts/build_portfolio_material_bounds.py"
       ],
       "exit_code": 0,
-      "seconds": 3.636132378999946,
+      "seconds": 3.148751101000016,
       "log": "outputs/diagnostics/replication_logs/45_build_portfolio_material_bounds.log"
     },
     {
@@ -379,7 +379,7 @@
         "scripts/build_ndpr_output_replay.py"
       ],
       "exit_code": 0,
-      "seconds": 1.173304872000017,
+      "seconds": 1.0546808359999886,
       "log": "outputs/diagnostics/replication_logs/46_build_ndpr_output_replay.log"
     },
     {
@@ -387,7 +387,7 @@
         "scripts/evaluate_supplied_guidance.py"
       ],
       "exit_code": 0,
-      "seconds": 0.30264962500007186,
+      "seconds": 0.28130174900002203,
       "log": "outputs/diagnostics/replication_logs/47_evaluate_supplied_guidance.log"
     },
     {
@@ -395,7 +395,7 @@
         "scripts/discover_legal.py"
       ],
       "exit_code": 0,
-      "seconds": 0.3694556980000243,
+      "seconds": 0.34625361299993074,
       "log": "outputs/diagnostics/replication_logs/48_discover_legal.log"
     },
     {
@@ -403,7 +403,7 @@
         "scripts/review_legal_discovery.py"
       ],
       "exit_code": 0,
-      "seconds": 0.4628687480000053,
+      "seconds": 0.43879985900002794,
       "log": "outputs/diagnostics/replication_logs/49_review_legal_discovery.log"
     },
     {
@@ -411,7 +411,7 @@
         "scripts/build_legal_provisions.py"
       ],
       "exit_code": 0,
-      "seconds": 1.4344202030000588,
+      "seconds": 1.293111060000001,
       "log": "outputs/diagnostics/replication_logs/50_build_legal_provisions.log"
     },
     {
@@ -419,7 +419,7 @@
         "scripts/build_entity_schedules.py"
       ],
       "exit_code": 0,
-      "seconds": 7.768902959000002,
+      "seconds": 6.647842174000061,
       "log": "outputs/diagnostics/replication_logs/51_build_entity_schedules.log"
     },
     {
@@ -427,7 +427,7 @@
         "scripts/analyze_entity_schedules.py"
       ],
       "exit_code": 0,
-      "seconds": 1.6643313390000003,
+      "seconds": 1.4144293769999194,
       "log": "outputs/diagnostics/replication_logs/52_analyze_entity_schedules.log"
     },
     {
@@ -435,7 +435,7 @@
         "scripts/build_veu_extension.py"
       ],
       "exit_code": 0,
-      "seconds": 0.3467686149999736,
+      "seconds": 0.2851266799999621,
       "log": "outputs/diagnostics/replication_logs/53_build_veu_extension.log"
     },
     {
@@ -443,7 +443,7 @@
         "scripts/analyze_veu_extension.py"
       ],
       "exit_code": 0,
-      "seconds": 1.1438812789999702,
+      "seconds": 0.9355965290000086,
       "log": "outputs/diagnostics/replication_logs/54_analyze_veu_extension.log"
     },
     {
@@ -451,7 +451,7 @@
         "scripts/review_veu_independent.py"
       ],
       "exit_code": 0,
-      "seconds": 0.35123397899997144,
+      "seconds": 0.31908068799998546,
       "log": "outputs/diagnostics/replication_logs/55_review_veu_independent.log"
     },
     {
@@ -459,7 +459,7 @@
         "scripts/build_source_requests.py"
       ],
       "exit_code": 0,
-      "seconds": 0.10501260099999854,
+      "seconds": 0.09460009399992941,
       "log": "outputs/diagnostics/replication_logs/56_build_source_requests.log"
     },
     {
@@ -467,7 +467,7 @@
         "scripts/run_opacity.py"
       ],
       "exit_code": 0,
-      "seconds": 1.540550633999942,
+      "seconds": 1.194246104000058,
       "log": "outputs/diagnostics/replication_logs/57_run_opacity.log"
     },
     {
@@ -475,7 +475,7 @@
         "scripts/run_physical.py"
       ],
       "exit_code": 0,
-      "seconds": 3.129997333999995,
+      "seconds": 2.558246566999969,
       "log": "outputs/diagnostics/replication_logs/58_run_physical.log"
     },
     {
@@ -485,7 +485,7 @@
         "10000"
       ],
       "exit_code": 0,
-      "seconds": 55.030757420999976,
+      "seconds": 42.61612797299995,
       "log": "outputs/diagnostics/replication_logs/59_run_forecast.log"
     },
     {
@@ -493,7 +493,7 @@
         "scripts/run_empirical_baselines.py"
       ],
       "exit_code": 0,
-      "seconds": 0.3526595170000064,
+      "seconds": 0.3264576170000737,
       "log": "outputs/diagnostics/replication_logs/60_run_empirical_baselines.log"
     },
     {
@@ -501,7 +501,7 @@
         "scripts/run_lynas_baselines.py"
       ],
       "exit_code": 0,
-      "seconds": 1.5119944340000302,
+      "seconds": 1.2825020479999694,
       "log": "outputs/diagnostics/replication_logs/61_run_lynas_baselines.log"
     },
     {
@@ -509,7 +509,7 @@
         "scripts/analyze_mp_measurement.py"
       ],
       "exit_code": 0,
-      "seconds": 1.998411940999972,
+      "seconds": 1.7089617849999286,
       "log": "outputs/diagnostics/replication_logs/62_analyze_mp_measurement.log"
     },
     {
@@ -517,7 +517,7 @@
         "scripts/run_constant_controls.py"
       ],
       "exit_code": 0,
-      "seconds": 48.51988263099997,
+      "seconds": 41.14970482199999,
       "log": "outputs/diagnostics/replication_logs/63_run_constant_controls.log"
     },
     {
@@ -525,7 +525,7 @@
         "scripts/run_leverage_reversals.py"
       ],
       "exit_code": 0,
-      "seconds": 50.97775649000005,
+      "seconds": 49.306145817000015,
       "log": "outputs/diagnostics/replication_logs/64_run_leverage_reversals.log"
     },
     {
@@ -533,7 +533,7 @@
         "scripts/build_australian_cohort.py"
       ],
       "exit_code": 0,
-      "seconds": 4.221563893000166,
+      "seconds": 3.9073376460000873,
       "log": "outputs/diagnostics/replication_logs/65_build_australian_cohort.log"
     },
     {
@@ -541,7 +541,7 @@
         "scripts/build_dataweb_magnet_trade.py"
       ],
       "exit_code": 0,
-      "seconds": 0.08987587299998268,
+      "seconds": 0.07613288599998214,
       "log": "outputs/diagnostics/replication_logs/66_build_dataweb_magnet_trade.log"
     },
     {
@@ -549,7 +549,7 @@
         "scripts/build_import_mass_allocation.py"
       ],
       "exit_code": 0,
-      "seconds": 0.45521228000006886,
+      "seconds": 0.40590299400003005,
       "log": "outputs/diagnostics/replication_logs/67_build_import_mass_allocation.log"
     },
     {
@@ -557,7 +557,7 @@
         "scripts/build_portfolio_hierarchy.py"
       ],
       "exit_code": 0,
-      "seconds": 1.6114648249999846,
+      "seconds": 1.306351417999963,
       "log": "outputs/diagnostics/replication_logs/68_build_portfolio_hierarchy.log"
     },
     {
@@ -565,7 +565,7 @@
         "scripts/build_semiconductor_target_bounds.py"
       ],
       "exit_code": 0,
-      "seconds": 1.3693197899999632,
+      "seconds": 1.255316295000057,
       "log": "outputs/diagnostics/replication_logs/69_build_semiconductor_target_bounds.log"
     },
     {
@@ -573,7 +573,7 @@
         "scripts/run_stage_feedback_stability.py"
       ],
       "exit_code": 0,
-      "seconds": 6.343483830999958,
+      "seconds": 5.78507205599999,
       "log": "outputs/diagnostics/replication_logs/70_run_stage_feedback_stability.log"
     },
     {
@@ -581,7 +581,7 @@
         "scripts/run_strategic_regimes.py"
       ],
       "exit_code": 0,
-      "seconds": 1.9500353299999915,
+      "seconds": 1.7914186610000797,
       "log": "outputs/diagnostics/replication_logs/71_run_strategic_regimes.log"
     },
     {
@@ -589,7 +589,7 @@
         "scripts/run_feedback_best_response.py"
       ],
       "exit_code": 0,
-      "seconds": 94.2343449450002,
+      "seconds": 87.84135066900001,
       "log": "outputs/diagnostics/replication_logs/72_run_feedback_best_response.log"
     },
     {
@@ -597,7 +597,7 @@
         "scripts/build_monthly_magnet_trade.py"
       ],
       "exit_code": 0,
-      "seconds": 0.5088721299998724,
+      "seconds": 0.6263833389999718,
       "log": "outputs/diagnostics/replication_logs/73_build_monthly_magnet_trade.log"
     },
     {
@@ -605,7 +605,7 @@
         "scripts/build_australian_endpoint_followup.py"
       ],
       "exit_code": 0,
-      "seconds": 0.5063519089999318,
+      "seconds": 0.5630676200000835,
       "log": "outputs/diagnostics/replication_logs/74_build_australian_endpoint_followup.log"
     },
     {
@@ -613,7 +613,7 @@
         "scripts/analyze_australian_progression.py"
       ],
       "exit_code": 0,
-      "seconds": 4.176246302999971,
+      "seconds": 5.86275931900002,
       "log": "outputs/diagnostics/replication_logs/75_analyze_australian_progression.log"
     },
     {
@@ -621,7 +621,7 @@
         "scripts/run_rare_earth_service_envelopes.py"
       ],
       "exit_code": 0,
-      "seconds": 4.923719916999971,
+      "seconds": 4.481277127999988,
       "log": "outputs/diagnostics/replication_logs/76_run_rare_earth_service_envelopes.log"
     },
     {
@@ -629,7 +629,7 @@
         "scripts/build_semiconductor_longitudinal.py"
       ],
       "exit_code": 0,
-      "seconds": 5.782501901999922,
+      "seconds": 5.91251922899994,
       "log": "outputs/diagnostics/replication_logs/77_build_semiconductor_longitudinal.log"
     },
     {
@@ -637,7 +637,7 @@
         "scripts/run_joint_feedback_correction.py"
       ],
       "exit_code": 0,
-      "seconds": 164.72023249999984,
+      "seconds": 141.75665813399996,
       "log": "outputs/diagnostics/replication_logs/78_run_joint_feedback_correction.log"
     },
     {
@@ -645,7 +645,7 @@
         "scripts/run_relative_leverage.py"
       ],
       "exit_code": 0,
-      "seconds": 1.534526587000073,
+      "seconds": 1.3821321430000353,
       "log": "outputs/diagnostics/replication_logs/79_run_relative_leverage.log"
     },
     {
@@ -653,7 +653,7 @@
         "scripts/run_magnet_diversification.py"
       ],
       "exit_code": 0,
-      "seconds": 1.2150452830001086,
+      "seconds": 1.1116630480000822,
       "log": "outputs/diagnostics/replication_logs/80_run_magnet_diversification.log"
     },
     {
@@ -661,7 +661,7 @@
         "scripts/run_china_system_sales.py"
       ],
       "exit_code": 0,
-      "seconds": 1.3388576330000888,
+      "seconds": 1.173427169999968,
       "log": "outputs/diagnostics/replication_logs/81_run_china_system_sales.log"
     },
     {
@@ -669,7 +669,7 @@
         "scripts/run_australian_stage_challenge.py"
       ],
       "exit_code": 0,
-      "seconds": 9.026016912999921,
+      "seconds": 7.993972284000165,
       "log": "outputs/diagnostics/replication_logs/82_run_australian_stage_challenge.log"
     },
     {
@@ -677,7 +677,7 @@
         "scripts/run_response_continuation.py"
       ],
       "exit_code": 0,
-      "seconds": 80.0291566190001,
+      "seconds": 86.52992561700012,
       "log": "outputs/diagnostics/replication_logs/83_run_response_continuation.log"
     },
     {
@@ -685,7 +685,7 @@
         "scripts/run_feedback_certificates.py"
       ],
       "exit_code": 0,
-      "seconds": 614.6199976980001,
+      "seconds": 1117.763068328,
       "log": "outputs/diagnostics/replication_logs/84_run_feedback_certificates.log"
     },
     {
@@ -700,7 +700,7 @@
         "4"
       ],
       "exit_code": 0,
-      "seconds": 141.45219000899988,
+      "seconds": 214.9438906659998,
       "log": "outputs/diagnostics/replication_logs/85_verify_connection.log"
     },
     {
@@ -708,7 +708,7 @@
         "scripts/run_response_ties.py"
       ],
       "exit_code": 0,
-      "seconds": 8.635541646999627,
+      "seconds": 8.806124333999833,
       "log": "outputs/diagnostics/replication_logs/86_run_response_ties.log"
     },
     {
@@ -716,7 +716,7 @@
         "scripts/run_equilibrium_branch.py"
       ],
       "exit_code": 0,
-      "seconds": 124.68139580399975,
+      "seconds": 135.7970809440003,
       "log": "outputs/diagnostics/replication_logs/87_run_equilibrium_branch.log"
     },
     {
@@ -724,7 +724,7 @@
         "scripts/run_binding_actions.py"
       ],
       "exit_code": 0,
-      "seconds": 373.2000429939999,
+      "seconds": 785.6318019360001,
       "log": "outputs/diagnostics/replication_logs/88_run_binding_actions.log"
     },
     {
@@ -732,7 +732,7 @@
         "scripts/run_erosion_theorem.py"
       ],
       "exit_code": 0,
-      "seconds": 1.9941307270000834,
+      "seconds": 3.5431831380001313,
       "log": "outputs/diagnostics/replication_logs/89_run_erosion_theorem.log"
     },
     {
@@ -740,7 +740,7 @@
         "scripts/run_weak_response.py"
       ],
       "exit_code": 0,
-      "seconds": 0.520739704999869,
+      "seconds": 0.5958719350001047,
       "log": "outputs/diagnostics/replication_logs/90_run_weak_response.log"
     },
     {
@@ -748,7 +748,7 @@
         "scripts/run_rest_state.py"
       ],
       "exit_code": 0,
-      "seconds": 487.93709121599977,
+      "seconds": 1020.085750578,
       "log": "outputs/diagnostics/replication_logs/91_run_rest_state.log"
     },
     {
@@ -756,7 +756,7 @@
         "scripts/run_parameter_directions.py"
       ],
       "exit_code": 0,
-      "seconds": 148.03028492899966,
+      "seconds": 268.9103443549993,
       "log": "outputs/diagnostics/replication_logs/92_run_parameter_directions.log"
     },
     {
@@ -764,7 +764,7 @@
         "scripts/run_response_design.py"
       ],
       "exit_code": 0,
-      "seconds": 4.894467661999897,
+      "seconds": 9.131962092000322,
       "log": "outputs/diagnostics/replication_logs/93_run_response_design.log"
     },
     {
@@ -772,7 +772,7 @@
         "scripts/run_adaptation_signal.py"
       ],
       "exit_code": 0,
-      "seconds": 10.327089024000088,
+      "seconds": 10.275631618999796,
       "log": "outputs/diagnostics/replication_logs/94_run_adaptation_signal.log"
     },
     {
@@ -780,7 +780,7 @@
         "scripts/run_japan_mechanism.py"
       ],
       "exit_code": 0,
-      "seconds": 1.0044304269999884,
+      "seconds": 0.8466913870006465,
       "log": "outputs/diagnostics/replication_logs/95_run_japan_mechanism.log"
     },
     {
@@ -788,88 +788,96 @@
         "scripts/run_japan_exports.py"
       ],
       "exit_code": 0,
-      "seconds": 1.0260892209998929,
+      "seconds": 0.983088320999741,
       "log": "outputs/diagnostics/replication_logs/96_run_japan_exports.log"
+    },
+    {
+      "command": [
+        "scripts/run_lag_allocation.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.4943708200007677,
+      "log": "outputs/diagnostics/replication_logs/97_run_lag_allocation.log"
     },
     {
       "command": [
         "scripts/run_japan_attribution.py"
       ],
       "exit_code": 0,
-      "seconds": 0.8172385379998559,
-      "log": "outputs/diagnostics/replication_logs/97_run_japan_attribution.log"
+      "seconds": 0.776383080999949,
+      "log": "outputs/diagnostics/replication_logs/98_run_japan_attribution.log"
     },
     {
       "command": [
         "scripts/run_china_exports.py"
       ],
       "exit_code": 0,
-      "seconds": 0.05535320300032254,
-      "log": "outputs/diagnostics/replication_logs/98_run_china_exports.log"
+      "seconds": 0.06252271300036227,
+      "log": "outputs/diagnostics/replication_logs/99_run_china_exports.log"
     },
     {
       "command": [
         "scripts/run_equipment_peers.py"
       ],
       "exit_code": 0,
-      "seconds": 2.128769725999973,
-      "log": "outputs/diagnostics/replication_logs/99_run_equipment_peers.log"
+      "seconds": 1.9570237550005913,
+      "log": "outputs/diagnostics/replication_logs/100_run_equipment_peers.log"
     },
     {
       "command": [
         "scripts/run_equipment_peer_panel.py"
       ],
       "exit_code": 0,
-      "seconds": 2.5798123300000952,
-      "log": "outputs/diagnostics/replication_logs/100_run_equipment_peer_panel.log"
+      "seconds": 2.7401684079995903,
+      "log": "outputs/diagnostics/replication_logs/101_run_equipment_peer_panel.log"
     },
     {
       "command": [
         "scripts/run_australian_locked_forecast.py"
       ],
       "exit_code": 0,
-      "seconds": 4.998696620999908,
-      "log": "outputs/diagnostics/replication_logs/101_run_australian_locked_forecast.log"
+      "seconds": 4.685132608999993,
+      "log": "outputs/diagnostics/replication_logs/102_run_australian_locked_forecast.log"
     },
     {
       "command": [
         "scripts/run_australian_calibration.py"
       ],
       "exit_code": 0,
-      "seconds": 5.867213038000045,
-      "log": "outputs/diagnostics/replication_logs/102_run_australian_calibration.log"
+      "seconds": 8.550789617999726,
+      "log": "outputs/diagnostics/replication_logs/103_run_australian_calibration.log"
     },
     {
       "command": [
         "scripts/run_schedule_risk.py"
       ],
       "exit_code": 0,
-      "seconds": 0.7911838210002315,
-      "log": "outputs/diagnostics/replication_logs/103_run_schedule_risk.log"
+      "seconds": 0.729411569000149,
+      "log": "outputs/diagnostics/replication_logs/104_run_schedule_risk.log"
     },
     {
       "command": [
         "scripts/run_equipment_trade.py"
       ],
       "exit_code": 0,
-      "seconds": 1.0154497240000637,
-      "log": "outputs/diagnostics/replication_logs/104_run_equipment_trade.log"
+      "seconds": 0.8001874460005638,
+      "log": "outputs/diagnostics/replication_logs/105_run_equipment_trade.log"
     },
     {
       "command": [
         "scripts/run_identification_map.py"
       ],
       "exit_code": 0,
-      "seconds": 0.03424796199988123,
-      "log": "outputs/diagnostics/replication_logs/105_run_identification_map.log"
+      "seconds": 0.034816467000382545,
+      "log": "outputs/diagnostics/replication_logs/106_run_identification_map.log"
     },
     {
       "command": [
         "scripts/run_two_channels.py"
       ],
       "exit_code": 0,
-      "seconds": 1.175879901999906,
-      "log": "outputs/diagnostics/replication_logs/106_run_two_channels.log"
+      "seconds": 1.2578579440005342,
+      "log": "outputs/diagnostics/replication_logs/107_run_two_channels.log"
     },
     {
       "command": [
@@ -878,8 +886,8 @@
         "outputs/scenario/safeguarded_game"
       ],
       "exit_code": 0,
-      "seconds": 1.0322430920000443,
-      "log": "outputs/diagnostics/replication_logs/107_audit_game.log"
+      "seconds": 0.9972244079999655,
+      "log": "outputs/diagnostics/replication_logs/108_audit_game.log"
     },
     {
       "command": [
@@ -888,8 +896,8 @@
         "outputs/scenario/safeguarded_game_rms"
       ],
       "exit_code": 0,
-      "seconds": 1.0241041989997939,
-      "log": "outputs/diagnostics/replication_logs/108_audit_game.log"
+      "seconds": 0.9759157500002402,
+      "log": "outputs/diagnostics/replication_logs/109_audit_game.log"
     },
     {
       "command": [
@@ -898,24 +906,24 @@
         "outputs/scenario/safeguarded_game_coarse"
       ],
       "exit_code": 0,
-      "seconds": 1.0507665679997444,
-      "log": "outputs/diagnostics/replication_logs/109_audit_game.log"
+      "seconds": 0.9852192079997621,
+      "log": "outputs/diagnostics/replication_logs/110_audit_game.log"
     },
     {
       "command": [
         "scripts/analyze_safeguarded_game.py"
       ],
       "exit_code": 0,
-      "seconds": 2.936102370000299,
-      "log": "outputs/diagnostics/replication_logs/110_analyze_safeguarded_game.log"
+      "seconds": 2.908828727000582,
+      "log": "outputs/diagnostics/replication_logs/111_analyze_safeguarded_game.log"
     },
     {
       "command": [
         "scripts/review_safeguarded_independent.py"
       ],
       "exit_code": 0,
-      "seconds": 3.777138645999912,
-      "log": "outputs/diagnostics/replication_logs/111_review_safeguarded_independent.log"
+      "seconds": 3.4582273260002694,
+      "log": "outputs/diagnostics/replication_logs/112_review_safeguarded_independent.log"
     },
     {
       "command": [
@@ -924,64 +932,64 @@
         "outputs/scenario/negative_beta_extension"
       ],
       "exit_code": 0,
-      "seconds": 1.037944101999983,
-      "log": "outputs/diagnostics/replication_logs/112_audit_game.log"
+      "seconds": 1.038276878999568,
+      "log": "outputs/diagnostics/replication_logs/113_audit_game.log"
     },
     {
       "command": [
         "scripts/analyze_negative_extension.py"
       ],
       "exit_code": 0,
-      "seconds": 3.063863739000226,
-      "log": "outputs/diagnostics/replication_logs/113_analyze_negative_extension.log"
+      "seconds": 2.4398469970001315,
+      "log": "outputs/diagnostics/replication_logs/114_analyze_negative_extension.log"
     },
     {
       "command": [
         "scripts/audit_original_quotes.py"
       ],
       "exit_code": 0,
-      "seconds": 62.236198565999985,
-      "log": "outputs/diagnostics/replication_logs/114_audit_original_quotes.log"
+      "seconds": 62.94557181100026,
+      "log": "outputs/diagnostics/replication_logs/115_audit_original_quotes.log"
     },
     {
       "command": [
         "scripts/plot_evidence_extensions.py"
       ],
       "exit_code": 0,
-      "seconds": 1.4839245749999463,
-      "log": "outputs/diagnostics/replication_logs/115_plot_evidence_extensions.log"
+      "seconds": 1.5696399819998987,
+      "log": "outputs/diagnostics/replication_logs/116_plot_evidence_extensions.log"
     },
     {
       "command": [
         "scripts/plot_white_mesa.py"
       ],
       "exit_code": 0,
-      "seconds": 1.6150549150002007,
-      "log": "outputs/diagnostics/replication_logs/116_plot_white_mesa.log"
+      "seconds": 1.4875101969992102,
+      "log": "outputs/diagnostics/replication_logs/117_plot_white_mesa.log"
     },
     {
       "command": [
         "scripts/audit_game.py"
       ],
       "exit_code": 0,
-      "seconds": 5.35978699899988,
-      "log": "outputs/diagnostics/replication_logs/117_audit_game.log"
+      "seconds": 5.375539206000212,
+      "log": "outputs/diagnostics/replication_logs/118_audit_game.log"
     },
     {
       "command": [
         "scripts/run_dynamic_deviation_audit.py"
       ],
       "exit_code": 0,
-      "seconds": 5.783948995999708,
-      "log": "outputs/diagnostics/replication_logs/118_run_dynamic_deviation_audit.log"
+      "seconds": 5.442744625999694,
+      "log": "outputs/diagnostics/replication_logs/119_run_dynamic_deviation_audit.log"
     },
     {
       "command": [
         "scripts/validate.py"
       ],
       "exit_code": 1,
-      "seconds": 6.389235259000088,
-      "log": "outputs/diagnostics/replication_logs/119_validate.log"
+      "seconds": 5.968125268999756,
+      "log": "outputs/diagnostics/replication_logs/120_validate.log"
     },
     {
       "command": [
@@ -991,16 +999,16 @@
         "--junitxml=outputs/diagnostics/pytest.xml"
       ],
       "exit_code": 0,
-      "seconds": 155.63550810800007,
-      "log": "outputs/diagnostics/replication_logs/120_-m.log"
+      "seconds": 167.65768140700038,
+      "log": "outputs/diagnostics/replication_logs/121_-m.log"
     },
     {
       "command": [
         "scripts/report.py"
       ],
       "exit_code": 0,
-      "seconds": 2.9753316470000755,
-      "log": "outputs/diagnostics/replication_logs/121_report.log"
+      "seconds": 3.289404955000464,
+      "log": "outputs/diagnostics/replication_logs/122_report.log"
     },
     {
       "command": [
@@ -1023,7 +1031,7 @@
   ],
   "steps_reused_from_interrupted_run": 0,
   "inputs_unchanged_during_run": true,
-  "total_seconds": 2882.767415708,
+  "total_seconds": 4501.971849473,
   "independent_machine": false,
   "note": "Expected negative-beta nonconvergence is a scientific result recorded by successful scripts, not a passing equilibrium."
 }

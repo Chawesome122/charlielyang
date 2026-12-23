@@ -1,0 +1,10 @@
+{'contrast': '2026H1 against 2025H1', 'issuer': 'ASML', 'china_change_lower': -0.3455, 'china_change_upper': -0.2668, 'elsewhere_change_lower': 0.2759, 'elsewhere_change_upper': 0.3297, 'share_before': 0.27, 'share_after': 0.1644}
+{'contrast': '2026H1 against 2025H1', 'issuer': 'Tokyo Electron', 'china_change_lower': -0.0536, 'china_change_upper': -0.0522, 'elsewhere_change_lower': 0.3391, 'elsewhere_change_upper': 0.3446, 'share_before': 0.3626, 'share_after': 0.2865}
+{'contrast': '2026H1 against 2025H2', 'issuer': 'ASML', 'china_change_lower': -0.6022, 'china_change_upper': -0.5592, 'elsewhere_change_lower': 0.3059, 'elsewhere_change_upper': 0.3644, 'share_before': 0.3854, 'share_after': 0.1644}
+{'contrast': '2026H1 against 2025H2', 'issuer': 'Tokyo Electron', 'china_change_lower': -0.0379, 'china_change_upper': -0.0366, 'elsewhere_change_lower': 0.3672, 'elsewhere_change_upper': 0.3729, 'share_before': 0.3636, 'share_after': 0.2865}
+{'contrast': '2026Q2 against 2024Q2', 'issuer': 'ASML', 'china_change_lower': -0.6248, 'china_change_upper': -0.5824, 'elsewhere_change_lower': 1.2838, 'elsewhere_change_upper': 1.3927, 'share_before': 0.49, 'share_after': 0.14}
+{'contrast': '2026Q2 against 2024Q2', 'issuer': 'Tokyo Electron', 'china_change_lower': -0.1958, 'china_change_upper': -0.1948, 'elsewhere_change_lower': 0.8279, 'elsewhere_change_upper': 0.8371, 'share_before': 0.4992, 'share_after': 0.3044}
+{'contrast': '2025Q4 against 2024Q3', 'issuer': 'ASML', 'china_change_lower': -0.0437, 'china_change_upper': 0.0047, 'elsewhere_change_lower': 0.5188, 'elsewhere_change_upper': 0.5725, 'share_before': 0.47, 'share_after': 0.36}
+{'contrast': '2025Q4 against 2024Q3', 'issuer': 'Tokyo Electron', 'china_change_lower': -0.2502, 'china_change_upper': -0.2491, 'elsewhere_change_lower': 0.1292, 'elsewhere_change_upper': 0.1349, 'share_before': 0.413, 'share_after': 0.3181}
+rankings that change with supplier: 3 of 8
+undetermined_missing_peers original reports reread: True
