@@ -6,7 +6,7 @@ Empirical forecasts: BLOCKED (no numerical probabilities reported)
     "2026Q4",
     "2036Q3"
   ],
-  "simulation_seconds": 47.64949877300023,
+  "simulation_seconds": 44.978190640998946,
   "unique_physical_capacity_patterns": 8,
   "nminus1_solver_calls": 24,
   "max_physical_balance_residual": 0.0,

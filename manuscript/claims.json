@@ -255,7 +255,7 @@
     "claim": "Finite-grid candidates do not certify a continuum MPE; negative beta fine grids failed",
     "classification": "numerical_scenario",
     "evidence": "outputs/scenario/game/independent_saved_candidate_audit.json",
-    "sha256": "719b036d4d780d06f78f4d82947c43661abe51aa37c27a37a68942cfa3a2b897"
+    "sha256": "958b787e428330965cd28eb6e5189c2c610695b170ca17362bf08a1a7c490897"
   },
   {
     "claim": "White Mesa reported by July 29 that Phase 1 heavy-circuit construction was underway. August prose and table retain different Tb and Dy design figures, and the prior July combined NdPr differs from the August table.",
