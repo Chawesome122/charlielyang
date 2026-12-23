@@ -1,0 +1,75 @@
+{
+ "scope": "Fourth and fifth iterations of 23 December 2026. Separate from the records of earlier releases.",
+ "code_commit": "f7e19d1220d6f7733d2438972990c27047eb2c7a",
+ "host_outputs_commit": "8b4b6c1",
+ "complete_validation_passed": false,
+ "host": {
+  "command": "python scripts/replicate.py",
+  "seconds": 2717,
+  "resumed": false,
+  "steps": 123,
+  "failed_steps": [
+   "scripts/validate.py"
+  ],
+  "tests": 797,
+  "test_failures": 0,
+  "validation_checks": 15958,
+  "validation_failures": [
+   "Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"
+  ]
+ },
+ "container": {
+  "command": "python scripts/container_extension_check.py",
+  "network": "none",
+  "image_built_from": "git archive of f7e19d1, project Dockerfile, pinned base image",
+  "image": "sha256:dfa4463683eb2bfad245c58cf40daea7d1c495782b8f399b9dabbe9d79558738",
+  "exit_code": 1,
+  "seconds": 3073,
+  "steps": 123,
+  "failed_steps": [
+   "scripts/validate.py"
+  ],
+  "tests": 797,
+  "test_failures": 0,
+  "validation_checks": 15958,
+  "validation_failures": [
+   "Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"
+  ],
+  "artifacts_compared": 571,
+  "artifacts_identical": 571,
+  "scripts_equal_to_host": 135,
+  "claims_compared": 159,
+  "claims_scientifically_identical": true,
+  "manuscripts": "main 98 pages and revised paper 14 pages, identical text, different PDF bytes",
+  "report": "outputs/diagnostics/claude_iteration5_container_replay.json"
+ },
+ "wider_comparison": {
+  "folders": [
+   "outputs/empirical",
+   "outputs/scenario",
+   "outputs/conditional"
+  ],
+  "files": 677,
+  "identical": 667,
+  "differ_only_in_run_time": 9,
+  "differ_only_in_python_version_string": 1
+ },
+ "failures_kept": [
+  "The revised binding verifier first refused cells (.15,-.15) and (.15,-.05), half-width .05. An optional ratio bound had a rate that can be zero. The bound is now dropped there. All 24 certificates pass.",
+  "The revised paper first failed to build because two symbols needed a bitmap font."
+ ],
+ "only_integrity_failure": {
+  "path": "data/raw/literature/R02_pdf.pdf",
+  "sha256": "94c7f7f943ef253244ac54e69ef683f4a55169741d75c0571fa5f7c7802d46f6",
+  "reason": "Not redistributed. Not retried in this iteration."
+ },
+ "tracked_files_missing_since": {
+  "78773f8": 0,
+  "e18b50c": 0,
+  "4abbae7": 0
+ },
+ "large_games_recomputed": false,
+ "same_machine": true,
+ "second_machine_reproduction": false,
+ "external_specialist_review": false
+}

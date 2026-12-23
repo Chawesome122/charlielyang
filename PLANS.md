@@ -248,6 +248,7 @@ Next in order: outside review of the proofs, entry-level records for the added m
 ## Fifth iteration, December 23
 
 - **Done.** China's imports of chip-making machines under a rule written first. Schedule bounds for plans that need several projects. A [ranked closure table](docs/evidence_closure_table.md). The [two paths to completion](docs/publication_path_assessment.md), with a recommendation. A 14-page [revised paper](manuscript/revised_paper.pdf), [claim records](docs/evidence_to_claims.md) and a [review packet](docs/independent_review_packet.md).
+- **Checked.** 123 pipeline steps and 797 tests on host and in a disconnected container on the same machine. All 571 compared outputs matched byte for byte. The absent NBER original is the one failure. [Record](outputs/diagnostics/claude_iteration5_validation.json)
 - **Decision for the supervisor.** One paper or two. The recommendation is two, theory first.
 - **Unchanged.** All 12 original empirical forecast cells are unestimated. The original audit statuses did not move.
 

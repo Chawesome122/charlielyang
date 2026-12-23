@@ -49,7 +49,7 @@ python3 certificates/verify_binding.py certificates/binding_wide.json.gz
 python3 certificates/verify_rest.py certificates/response_square.json.gz
 ```
 
-The full run rebuilds every output and takes about 35 minutes on four cores. [Setup and container](../README.md)
+The full run rebuilds every output and takes about 45 minutes on four cores. [Setup and container](../README.md)
 
 ```bash
 python scripts/replicate.py
