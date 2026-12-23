@@ -1,0 +1,15 @@
+{
+  "passed": false,
+  "checked_claims_and_artifacts": 15965,
+  "failures": [
+    "Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"
+  ],
+  "freeze": "2026-10-11",
+  "scientific_gaps_are_not_validation_passes": [
+    "empirical physical network",
+    "population project hazards",
+    "causal semiconductor response",
+    "historical headline SPOI",
+    "continuous MPE"
+  ]
+}
