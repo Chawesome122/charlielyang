@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "src"), str(ROOT / "certificates")]
 
 import verify_certificate as exact  # noqa: E402
+import verify_connection as connection  # noqa: E402
 
 from weaponized.game import feedback_comparatives as fc  # noqa: E402
 
@@ -69,6 +70,7 @@ def check(job):
                             pipeline_us=z[k, 2], pipeline_china=z[k, 3], action_us=u[k, 0], action_china=u[k, 1],
                             leverage_share_us=kept[k, 0], leverage_share_china=kept[k, 1]) for k, t in enumerate((0, 1, 2, 5, 10, 20, 40, 100))]
     if "tile" in cert:
+        out["cell"] = dict(name=cert["name"], **connection.bounds(cert, result))
         x, y, half = map(Q, cert["tile"])
         widths = [Q(cert["moves"][0]["beta"][0]), Q(cert["moves"][1]["beta"][1])]
         tile = dict(tile_target_china=float(x), tile_target_us=float(y), half_width=float(half))
@@ -105,6 +107,7 @@ def main():
                               for r in found if r["row"]["file"] == "points.json" for p in r.get("path", [])])
     slopes = [s for r in found for s in r.get("slopes", [])]
     write("response_slopes", slopes)
+    (OUT / "cell_bounds.json").write_text(json.dumps([r["cell"] for r in found if r.get("cell")], indent=1) + "\n")
     area, total = {}, {}
     for s in slopes:
         key, size = (s["quantity"], s["direction"], s["sign"]), Q(rational(2 * s["half_width"]))**2

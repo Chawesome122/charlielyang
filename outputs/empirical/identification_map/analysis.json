@@ -1,0 +1,14 @@
+{
+ "classification": "empirical_partial_identification",
+ "passed": true,
+ "structural_parameters_estimated": 0,
+ "national_forecast_cells_identified": 0,
+ "sign_of_response_identified": false,
+ "own_factor_primary": [
+  0.5814821066846725,
+  0.7747373105639571
+ ],
+ "contrasts": 7,
+ "common_factor_alone_excluded_in": 20,
+ "pairs": 20
+}

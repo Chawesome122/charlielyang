@@ -1,0 +1,8 @@
+beta_target_china,beta_target_us,complementarity,starts,roots,inside_limits,stable_inside,stable_found_by_each_seed,stable_root_matches_certificate
+0,0,3/20,1200,15,15,1,True,True
+7/10,7/10,3/20,1200,11,11,1,True,True
+-7/10,-7/10,3/20,1200,10,5,1,True,True
+7/10,-7/10,3/20,1200,12,9,1,True,True
+-7/10,7/10,3/20,1200,11,9,1,True,True
+7/10,7/10,2/5,1200,4,4,1,True,
+0,0,2/5,1200,14,14,1,True,

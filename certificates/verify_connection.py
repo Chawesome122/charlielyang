@@ -1,17 +1,22 @@
 #!/usr/bin/env python3
 """Exact check that neighbouring certified cells carry the same equilibrium.
 
-    python3 verify_connection.py CELLS.json.gz [--json OUT] [--workers N]
+    python3 verify_connection.py CELLS.json.gz [--json OUT] [--workers N] [--bounds SAVED]
 
 Cells a and b have solutions V_a, V_b, analytic on their own polydiscs. Choose a
 response pair in both cells and a polydisc c inside both polydiscs. Let P be the
 polynomial of a there. With 𝓛 and G for P on c, the equation has at most one
 solution V with ||𝓛(V - P)|| < 1/(2 q G^2), because S -> -E + Q(𝓛^-1 S) is a strict
 contraction between any two such points. The program bounds ||𝓛(V_a - P)|| and
-||𝓛(V_b - P)|| on c. If both are below the threshold, V_a = V_b on c, hence on the
-whole common domain, hence (analyticity in the responses) on the whole overlap of
-the two cells. When all touching tiles of a cover pass, the cells carry one
+||𝓛(V_b - P)|| on c. If both are below the threshold, V_a = V_b on c at that response.
+Both sides of the strict inequality are continuous in the responses, so the two agree
+on a neighbourhood, hence by analyticity on the whole common domain of states and
+responses. When all touching tiles of a cover pass, the cells carry one
 real-analytic branch. This says nothing about solutions outside the balls.
+
+A touching pair can also pass through a third cell. If a = b and b = c on their common
+domains and one response lies inside all three parameter polydiscs, then a = c on an
+open set there, hence on all of their common domain. These pairs are marked `via`.
 """
 
 import argparse
@@ -19,6 +24,7 @@ import json
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from fractions import Fraction as Q
+from hashlib import sha256
 
 import numpy as np
 
@@ -79,7 +85,8 @@ def refine(cell, beta, tau):
     when the cell's bound 2 ||E|| for ||𝓛 w|| is below the uniqueness threshold at that response, which is checked."""
     center, radii = [Q(x) for x in cell["center"]], [Q(x) for x in cell["radii"]]
     P = expand(cell, center, radii, tau)
-    exponents = [e for e in np.ndindex(*P[0][0].shape) if sum(e) <= max(sum(x[:4]) for x in cell["exponents"])]
+    degree = max(sum(x[:4]) for x in cell["exponents"])
+    exponents = [e for e in np.ndindex(*P[0][0].shape) if sum(e) <= degree]
     cert = dict(cell, moves=[], exponents=[list(e) for e in exponents], value=[[int(c[e]) >> 10 for e in exponents] for c, _ in P],
                 parameters=cell["parameters"] | dict(beta=[str(x) for x in beta]))
     o = base.operator(cert)
@@ -114,7 +121,8 @@ def link(job):
         center, radii = [(x + y) / 2 for x, y in zip(lo, hi)], [(y - x) / 2 for x, y in zip(lo, hi)]
         need(min(radii) > 0, "the polydiscs do not overlap")
         PA, PB = expand(a, center, radii, taus[0]), expand(b, center, radii, taus[1])
-        exponents = [e for e in np.ndindex(*PA[0][0].shape) if sum(e) <= max(sum(x[:4]) for x in a["exponents"])]
+        degree = max(sum(x[:4]) for x in a["exponents"])
+        exponents = [e for e in np.ndindex(*PA[0][0].shape) if sum(e) <= degree]
         pinned = [[int(P[e]) >> 10 for e in exponents] for P, _ in PA]
         cert = dict(format=a["format"], name="link", parameters=same | dict(beta=[str(x) for x in beta]), moves=[], box=a["box"], denominator_bits=BITS,
                     center=[str(x) for x in center], radii=[str(x) for x in radii], exponents=[list(e) for e in exponents], value=pinned)
@@ -148,18 +156,56 @@ def link(job):
         return dict(cells=name, linked=False, reason=str(why))
 
 
-def bounds(cert):
+def fingerprint(cert):
+    return sha256(json.dumps({k: v for k, v in cert.items() if not k.startswith("_")}, sort_keys=True).encode()).hexdigest()
+
+
+def bounds(cert, r=None):
     """The quantities of the cell's own certificate that the link needs."""
-    r = base.verify(cert)
+    r = r or base.verify(cert)
     # The verifier reports 2 G ||E||. With k = 4 q G^2 ||E|| < 1 the fixed point satisfies ||S|| <= ||E|| (1 + k).
     slope = max(x * p for x, p in zip(r["value_error"], [Q(z) for z in cert["parameters"]["discount"]])) * (1 + r["contraction"]) / 2
     up = lambda x: str(Q(base.up(x, 80), 1 << 80))
-    return dict(slope=up(slope), ball=up(2 * r["residual_norm"]), mu=[str(Q((x.numerator << 40) // x.denominator, 1 << 40)) for x in r["transport"]])
+    return dict(certificate_sha256=fingerprint(cert), slope=up(slope), ball=up(2 * r["residual_norm"]), mu=[str(Q((x.numerator << 40) // x.denominator, 1 << 40)) for x in r["transport"]])
 
 
 def touching(cells):
     T = [[Q(x) for x in c["tile"]] for c in cells]
     return [(i, j) for i in range(len(T)) for j in range(i + 1, len(T)) if all(abs(T[i][k] - T[j][k]) <= T[i][2] + T[j][2] for k in range(2))]
+
+
+def inside(cell, beta):
+    """A response lies strictly inside the open parameter polydisc on which the cell's solution is analytic."""
+    return all(abs(x - Q(m)) < Q(cell["moves"][j]["beta"][j]) for j, (x, m) in enumerate(zip(beta, cell["parameters"]["beta"])))
+
+
+def bridge(cells, pairs, results):
+    """Close the direct links under the three-cell argument. Marks repaired pairs and keeps the reason they needed it."""
+    equal = {p for p, r in zip(pairs, results) if r["linked"]}
+    near = {}
+    for i, j in pairs:
+        near.setdefault(i, set()).add(j)
+        near.setdefault(j, set()).add(i)
+    changed = True
+    while changed:
+        changed = False
+        for (i, j), r in zip(pairs, results):
+            if r["linked"]:
+                continue
+            for k in sorted(near[i] & near[j]):
+                if {tuple(sorted((i, k))), tuple(sorted((k, j)))} <= equal:
+                    T = [[Q(x) for x in cells[m]["tile"]] for m in (i, j, k)]
+                    lo, hi = ([f(t[a] + s * t[2] for t in T) for a in range(2)] for f, s in ((max, -1), (min, 1)))
+                    if any(a > b for a, b in zip(lo, hi)):
+                        continue
+                    beta = [(a + b) / 2 for a, b in zip(lo, hi)]
+                    states = all(max(Q(cells[m]["center"][l]) - Q(cells[m]["radii"][l]) for m in (i, j, k)) < min(Q(cells[m]["center"][l]) + Q(cells[m]["radii"][l]) for m in (i, j, k)) for l in range(4))
+                    if states and all(inside(cells[m], beta) for m in (i, j, k)):
+                        r.update(linked=True, via=cells[k]["name"], responses=[str(x) for x in beta])
+                        equal.add((i, j))
+                        changed = True
+                        break
+    return results
 
 
 def components(n, links):
@@ -178,6 +224,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("file")
     parser.add_argument("--json")
+    parser.add_argument("--bounds", help="cell bounds saved by an earlier run; without it every cell is verified again")
     parser.add_argument("--workers", type=int, default=1)
     parser.add_argument("--first", type=int, help="check only this many pairs")
     args = parser.parse_args(argv)
@@ -185,15 +232,25 @@ def main(argv=None):
     pairs = touching(cells)[:args.first]
     used = sorted({i for p in pairs for i in p})
     with ProcessPoolExecutor(args.workers) as pool:
-        for i, b in zip(used, pool.map(bounds, [cells[i] for i in used])):
+        if args.bounds:
+            with open(args.bounds) as f:
+                saved = {b["certificate_sha256"]: b for b in json.load(f)}
+            found = [saved[fingerprint(cells[i])] for i in used]
+        else:
+            found = list(pool.map(bounds, [cells[i] for i in used]))
+        for i, b in zip(used, found):
             cells[i]["_bounds"] = b
         results = []
         for r in pool.map(link, [(cells[i], cells[j]) for i, j in pairs], chunksize=4):
             results.append(r)
-            if not r["linked"]:
-                print("OPEN", r["cells"], r["reason"], flush=True)
+            if len(results) % 48 == 0:
+                print(f"{len(results)} of {len(pairs)} pairs, {sum(x['linked'] for x in results)} linked", file=sys.stderr, flush=True)
+    direct = sum(r["linked"] for r in results)
+    for r in bridge(cells, pairs, results):
+        if not r["linked"]:
+            print("OPEN", r["cells"], r["reason"], flush=True)
     done = [p for p, r in zip(pairs, results) if r["linked"]]
-    summary = dict(cells=len(used), touching_pairs=len(pairs), linked_pairs=len(done), connected_components=components(len(cells), done) - (len(cells) - len(used)))
+    summary = dict(cells=len(used), touching_pairs=len(pairs), directly_linked=direct, linked_pairs=len(done), connected_components=components(len(cells), done) - (len(cells) - len(used)))
     print(summary)
     if args.json:
         with open(args.json, "w") as f:

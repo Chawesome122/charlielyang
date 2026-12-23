@@ -112,7 +112,7 @@ Every number is an upper bound rounded up, except the margin, which is rounded d
 
 These ratios except the last are floating-point search results. The polynomial was never the problem, since its residual was already tiny. A smaller state box did not help either. The strategic term needs a pipeline radius of about .7 whatever the box, and over that radius $e^{\beta s}$ varies too much for a one-application bound. Counting two applications removes the double charge. The earlier refusal therefore described the estimate and carried no information about existence.
 
-**Still open.** The registered complementarity scenario ($q=.4$, $\beta=.7$) is refused. At the start its zero-response stage action is $1.4\times.8\times.75/.84=1$ exactly, so the action limit binds there. Such equilibria are active-set problems with policies that are not analytic, and this proof does not reach them. Nothing is claimed about responses beyond ±.7.
+**Resolved later.** The registered complementarity scenario ($q=.4$, $\beta=.7$) was refused here because of the norm. A weighted norm certifies it, with both actions at least .078 inside their limits. An earlier version of this paragraph said that a limit binds in that scenario. That holds only for the zero-response stage game. Equilibria where a limit does bind are treated in the [binding-action note](binding_action_theorem.md). Nothing is claimed about responses beyond ±.7.
 
 ## What ill-posedness does and does not say
 
@@ -158,6 +158,6 @@ So a target that adapts faster makes *both* sides restrict less. It harms the si
 ## Limits
 
 - All parameters are hypothetical. Discounted payoffs are in each actor's own units and are never compared across actors.
-- Uniqueness is local. Other equilibria, including nonsmooth ones, are not excluded.
+- Uniqueness is local. The cells were later shown to form [one connected branch](equilibrium_branch_review.md). Other equilibria, including nonsmooth ones, are not excluded.
 - Steady states and long-run shares are certified. Convergence to them along the equilibrium path is an ordinary numerical observation.
 - This review was done by the same agent that wrote the first proof. It is adversarial, and it is not an outside specialist review.

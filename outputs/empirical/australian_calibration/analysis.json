@@ -1,0 +1,10 @@
+{
+ "passed": true,
+ "information_cutoff": "2026-10-11",
+ "retrospective": true,
+ "out_of_time": false,
+ "locked_predictions_sha256": "2e5c80545ce488dcba83020ebd58f3635fa47e3948b066277459ddee96ec6b5a",
+ "next_roster_opened": false,
+ "physical_commissioning_verified": false,
+ "model_choice_blind_to_outcomes": false
+}

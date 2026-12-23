@@ -30,6 +30,14 @@ The normalized comparison derives an exact single-crossing criterion for initial
 
 No structural parameter is calibrated, and all 12 national forecast cells stay empty.
 
+### What the third iteration adds
+
+The [identification map](identification_map_review.md) replaces the comparisons above where they differ.
+
+- **Substitution.** China's share decline is not established, because 62 t of misattributed Japanese flow would cancel it. The fall in Chinese tonnage from early 2024 to early 2026 is established under any treatment of Japan. [Attribution](japan_attribution_review.md)
+- **Relative vulnerability.** With all four peers read, ASML's own factor is .58 to .77 in the registered comparison. "Equipment" has no single retention value. [Peer panel](equipment_peer_panel_review.md)
+- **Mechanism.** Leverage loss splits exactly into catch-up, adaptation and withdrawal. Adaptation is the smallest part in the certified equilibria from low capability. [Theorem](leverage_erosion_theorem.md)
+
 ### Where the industries actually meet
 
 ASML's FY2025 filing describes preparations for restrictions on magnets used in its own systems starting in early 2024. By the report date it described no material customer impact observed. This is a named input dependence and evidence of earlier preparation. It leaves open whether any grades match the U.S. import basket and how many tools would have been affected without mitigation. No observation supports setting that exposure to a positive point value or to zero. Field upgrades moving revenue to installed-base accounting also give a specific reason sales and installed function can diverge. [Annual evidence](../data/processed/semiconductor_longitudinal/annual_context.csv)

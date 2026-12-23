@@ -68,6 +68,10 @@ Complementarity is .4 and all other parameters are registered. "Fall" is the sma
 
 At zero responses the result is explicit. Then $\partial_{s_i}V_i=0$ and the equilibrium is the clipped stage game, a case the [stage-feedback note](stage_feedback_stability_review.md) already allows. The new content is the region of nonzero responses, where the pipeline derivative matters and the switching surface moves with it.
 
+### A path that leaves the limit
+
+From capability .05 at responses of .3, both restrictions stay at their upper limit for about 1.6 years and then fall. While they are at the limit, leverage already falls because the target catches up and adapts. The withdrawal part of the [erosion split](leverage_erosion_theorem.md) is exactly zero in that phase. An observer would also see one constant intensity there, which cannot reveal the response. This path is an ordinary numerical integration. In 32 numerical trials of holding another action for one or five years, no player gained. [Path](../outputs/scenario/binding_actions/binding_path.pdf) · [Trials](../outputs/scenario/binding_actions/numerical_deviations.csv)
+
 ### The weighted norm
 
 In the interior proof the strategic term sends component $k$ to its rival only along the pipeline $s_k$. Give component $i$ at exponent $e$ the weight $N/(N+Cx_{s_j})$, with $x_l=\mu_le_l$ and $N=\rho+\mu\cdot e$, raised at finitely many exponents. If every weighted column sum of $T=BA^{-1}$ is at most $\theta<1$, the Neumann series converges in an equivalent norm and the rest of the interior proof is unchanged, up to the ratio of the largest to the smallest weight. The verifier enumerates about 175,000 columns in integers. It covers all longer exponents with a grid on their direction.
