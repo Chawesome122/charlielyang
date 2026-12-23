@@ -1,0 +1,7 @@
+name,backward_paths,paths_through_both_regions,order_violations,largest_action_slope_between_neighbours,states_compared,agrees_with_forward_shooting_to_1e_8
+"binding[0,0]",509,189,0,0.8,60,True
+"binding[3/10,3/10]",520,207,0,0.75,60,True
+"wide[-3/10,-3/10]",280,113,0,0.84,60,True
+"wide[3/10,-3/10]",356,163,0,0.83,60,True
+"wide[-3/10,3/10]",363,148,0,0.82,60,True
+"wide[2/5,-2/5]",368,157,0,0.85,60,True

@@ -19,7 +19,7 @@ import verify_binding  # noqa: E402
 import verify_certificate as base  # noqa: E402
 import verify_weighted  # noqa: E402
 
-from weaponized.game.binding_paths import Binding  # noqa: E402
+from weaponized.game.binding_paths import Binding, crosscheck  # noqa: E402
 
 OUT = ROOT / "outputs/scenario/binding_actions"
 
@@ -59,7 +59,7 @@ def main():
             table.append(dict(name=r["name"], beta_target_china=float(Fraction(cert["parameters"]["beta"][0])), beta_target_us=float(Fraction(cert["parameters"]["beta"][1])),
                               half_width=float(half), least_capability=float(Fraction(cert["box"][0][0])), verified=r["verified"], least_multiplier_fall=min(map(float, r["multiplier_fall_one_limit"] + r["multiplier_fall_both_limits"])),
                               least_free_action_fall_at_limit=min(map(float, r["free_action_fall_at_limit"])), least_switching_speed=float(r["least_switching_speed"]),
-                              least_action=min(float(r["least_unlimited_action"]), *map(float, r["free_action_least"])), longest_years_outside_core=float(r["longest_time_outside_core"]), subboxes=r["cells"],
+                              least_action=min(float(r["least_unlimited_action"]), *map(float, r["free_action_least"])), least_capability_climb=float(r["least_capability_climb_outside_core"]), longest_years_outside_core=float(r["longest_time_outside_core"]), horizon_years=r["horizon_years"], subboxes=r["cells"],
                               subboxes_with_a_limit_binding_throughout=r["cells_entirely_binding"], value_error=max(map(float, r["value_error"]))))
         write("binding_certificates", table)
         square = [c for c in cells if c["name"].startswith("binding_square")]
@@ -73,6 +73,8 @@ def main():
         write("path_from_low_capability", [dict(zip(("years", "target_capability_us_policy", "target_capability_china_policy", "pipeline_us", "pipeline_china", "action_us", "action_china"), map(float, r))) for r in rows])
         jobs = [pool.submit(deviations, game, s, i) for s in (start, (.05, .5, .2, .2)) for i in range(2)]
         lost = [row for j in jobs for row in j.result()]
+        swept = list(pool.map(crosscheck, [c for c in cells if not c["moves"]][:6]))
+    write("field_crosscheck", swept)
     write("numerical_deviations", lost)
     limit_until = float(rows[np.argmax((rows[:, 5:] < 1).any(1)), 0])
 
@@ -99,9 +101,12 @@ def main():
     plt.close(fig)
 
     result = dict(
-        classification="hypothetical_scenario", passed=all(r["verified"] for r in reports) and covered and max(r["payoff_change"] for r in lost) < 1e-6,
+        classification="hypothetical_scenario", passed=all(r["verified"] for r in reports) and covered and max(r["payoff_change"] for r in lost) < 1e-6 and all(
+            r["agrees_with_forward_shooting_to_1e_8"] and not r["order_violations"] for r in swept),
         complementarity=reports[0], complementarity_limits_bind=False, binding_certificates=len(cells), binding_square_covered=covered, binding_square_half_side=.2,
         state_box="capabilities from the listed least value up to an invariant bound, pipelines [0, 1]", existence_certified=True, global_uniqueness_established=False, lower_limit_binding_certified=False,
+        largest_horizon_years=max(r["horizon_years"] for r in table), smallest_horizon_years=min(r["horizon_years"] for r in table),
+        global_construction="one closed Lipschitz system; regions are read off its solution", referee_saw_this_construction=False,
         parameters_empirical=False, specialist_review=False, numerical_path=dict(responses=[.3, .3], start=list(start), first_action_leaves_limit_by_year=limit_until),
         largest_numerical_deviation_gain=max(r["payoff_change"] for r in lost))
     (OUT / "analysis.json").write_text(json.dumps(result, indent=1) + "\n")

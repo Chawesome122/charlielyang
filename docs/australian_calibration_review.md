@@ -10,7 +10,7 @@
 | Target date only | 1.02 | .63 to 1.42 | 1.22 | .78 to 1.96 |
 | Date and stage | 1.03 | .63 to 1.43 | 1.18 | .77 to 1.86 |
 
-A slope of one is perfect. Above one means the forecasts are too cautious, as expected from penalized fits. Stage alone is the most compressed, and its range only just includes one. Ranges resample 279 sponsor labels and hold the fitted coefficients fixed.
+A zero intercept *and* a unit slope together would mean weak calibration. A unit slope alone is not enough. The intercepts are 2.62, .53 and .44. A slope above one means the forecasts are too cautious, as expected from penalized fits. Stage alone is the most compressed, and its range only just includes one. Ranges resample 279 sponsor labels and hold the fitted coefficients fixed, so they leave out refitting and model choice.
 
 **What this adds.** The target-date model needs no correction that these data can establish. With 19 events, a true excess or shortfall of a third could not be ruled out.
 

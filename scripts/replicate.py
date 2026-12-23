@@ -35,11 +35,22 @@ def inputs_digest():
     return digest.hexdigest()
 
 
+def evidence_state():
+    """Every data, metadata and output file by path, size and change time. Resuming needs it exactly as the last finished step left it."""
+    digest = hashlib.sha256()
+    for folder in ("data", "metadata", "outputs"):
+        for path in sorted((ROOT/folder).rglob("*")):
+            if path.is_file() and "replication_logs" not in path.parts:
+                stat = path.stat()
+                digest.update(f"{path.relative_to(ROOT)}|{stat.st_size}|{stat.st_mtime_ns}\n".encode())
+    return digest.hexdigest()
+
+
 def main():
     parser = argparse.ArgumentParser(__doc__)
     parser.add_argument("--full", action="store_true")
     parser.add_argument("--no-pdf", action="store_true")
-    parser.add_argument("--resume", action="store_true", help="skip steps that finished in an interrupted run of identical code")
+    parser.add_argument("--resume", action="store_true", help="skip steps that finished in an interrupted run, if code, data and outputs are untouched since")
     args = parser.parse_args()
     os.chdir(ROOT)
     for key in ["OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"]:
@@ -130,6 +141,7 @@ def main():
         ["scripts/run_adaptation_signal.py"],
         ["scripts/run_japan_mechanism.py"],
         ["scripts/run_japan_exports.py"],
+        ["scripts/run_lag_allocation.py"],
         ["scripts/run_japan_attribution.py"],
         ["scripts/run_china_exports.py"],
         ["scripts/run_equipment_peers.py"],
@@ -168,10 +180,10 @@ def main():
     finished = []
     if args.resume and progress.exists():
         saved = json.loads(progress.read_text())
-        if saved["inputs_sha256"] == digest and saved["full"] == args.full:
+        if saved["inputs_sha256"] == digest and saved["full"] == args.full and saved.get("evidence_state") == evidence_state():
             finished = saved["steps"]
         else:
-            print("Code or configuration changed since the interrupted run. Starting again.", flush=True)
+            print("Code, configuration, data or outputs changed since the last finished step. Starting again.", flush=True)
     logdir = ROOT/"outputs/diagnostics/replication_logs"
     logdir.mkdir(parents=True, exist_ok=True)
     for i, command in enumerate(commands):
@@ -186,7 +198,7 @@ def main():
         steps.append(dict(command=command, exit_code=result.returncode,
                           seconds=time.monotonic()-stamp, log=str(logpath.relative_to(ROOT))))
         if not result.returncode:
-            progress.write_text(json.dumps(dict(inputs_sha256=digest, full=args.full, steps=steps)))
+            progress.write_text(json.dumps(dict(inputs_sha256=digest, full=args.full, evidence_state=evidence_state(), steps=steps)))
         if result.returncode and only_absent_original(command):
             print("Validation incomplete: the omitted NBER original is absent. Continuing without a pass.", flush=True)
             continue

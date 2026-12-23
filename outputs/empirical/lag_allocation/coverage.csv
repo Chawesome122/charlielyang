@@ -1,0 +1,7 @@
+lag_min_months,lag_max_months,same_lag_for_all_lots,sintered_line_kg,covered_kg,uncovered_kg,covers_the_line
+0,0,True,193832,147302,46530,False
+1,1,True,193832,163454,30378,False
+2,2,True,193832,161049,32783,False
+0,1,False,193832,193832,0,True
+1,2,False,193832,193832,0,True
+0,2,False,193832,193832,0,True

@@ -1,17 +1,17 @@
 contrast,issuer,magnet_months,magnet_mass_retained,equipment_retained_lower,equipment_retained_upper,ranking
-2026Q1 against 2025Q1,ASML,calendar,0.892715,0.732434,0.814119,equipment_kept_less
+2026Q1 against 2025Q1,ASML,calendar,0.892715,0.732435,0.81412,equipment_kept_less
 2026Q1 against 2025Q1,Applied Materials,calendar,0.892715,1.17582,1.17705,equipment_kept_more
 2026Q1 against 2025Q1,Applied Materials,issuer fiscal months,0.885391,1.17582,1.17705,equipment_kept_more
 2026Q1 against 2025Q1,Lam Research,calendar,0.892715,1.36095,1.36095,equipment_kept_more
 2026Q1 against 2025Q1,KLA,calendar,0.892715,1.04628,1.04629,equipment_kept_more
 2026Q1 against 2025Q1,Tokyo Electron,calendar,0.892715,0.848465,0.849699,equipment_kept_less
-2026Q2 against 2025Q2,ASML,calendar,1.24309,0.574546,0.650286,equipment_kept_less
+2026Q2 against 2025Q2,ASML,calendar,1.24309,0.574547,0.650287,equipment_kept_less
 2026Q2 against 2025Q2,Applied Materials,calendar,1.24309,0.983127,0.983906,equipment_kept_less
 2026Q2 against 2025Q2,Applied Materials,issuer fiscal months,1.23244,0.983127,0.983906,equipment_kept_less
 2026Q2 against 2025Q2,Lam Research,calendar,1.24309,0.937493,0.937495,equipment_kept_less
 2026Q2 against 2025Q2,KLA,calendar,1.24309,0.997781,0.997785,equipment_kept_less
 2026Q2 against 2025Q2,Tokyo Electron,calendar,1.24309,1.05019,1.05164,equipment_kept_less
-2026H1 against 2025H1,ASML,calendar,1.0412,0.654493,0.733243,equipment_kept_less
+2026H1 against 2025H1,ASML,calendar,1.0412,0.654494,0.733244,equipment_kept_less
 2026H1 against 2025H1,Applied Materials,calendar,1.0412,1.06223,1.06318,equipment_kept_more
 2026H1 against 2025H1,Applied Materials,issuer fiscal months,1.04664,1.06223,1.06318,equipment_kept_more
 2026H1 against 2025H1,Lam Research,calendar,1.0412,1.12556,1.12556,equipment_kept_more

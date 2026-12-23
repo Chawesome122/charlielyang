@@ -750,7 +750,7 @@
     "sha256": "185affb73236a5ffdef8630a1182b180d5384e4a7c348e92beec31273a0d5ca2"
   },
   {
-    "claim": "One constant intensity level cannot identify the adaptation response at any sample length.",
+    "claim": "One constant intensity set from outside cannot identify the adaptation response at any sample length once the pipeline has settled and growth is unknown.",
     "classification": "theoretical_nonidentification",
     "evidence": "outputs/scenario/adaptation_signal/observational_twins.csv",
     "sha256": "1a74b863ffc20a175ce2186c72e7844cdafada0c958c12c27c5f5d62890b37d2"
@@ -762,10 +762,22 @@
     "sha256": "66ac7d3d4b0118c2fbb6f9e1bbcd2e29b78ea05b86fb72d1668f9aabcba3172f"
   },
   {
-    "claim": "Offered Lynas heavy output could cover Japan's added flow at grades up to UH and not at EH or AH.",
+    "claim": "In the first quarter of 2026 Japan's added flow, if all of grade UH, would need 8.1 tonnes of dysprosium oxide against 8 tonnes of combined Dy and Tb from Lynas in that quarter, so feasibility depends on unreported opening stock.",
     "classification": "conditional_material_bound",
-    "evidence": "outputs/empirical/japan_mechanism/grade_requirements.csv",
-    "sha256": "78424771487aeabc891f4c7f13a497fcb38728ab109be9ea54568d812c34a558"
+    "evidence": "outputs/empirical/japan_mechanism/quarterly_balance.csv",
+    "sha256": "06ac6725e549d1b2b60ff77a040991c06167e87ba9226b07dbe3f8d09714d6a7"
+  },
+  {
+    "claim": "With shipping times of one and two months mixed and no export used twice, Japan's direct exports could cover the whole late-2025 U.S. sintered line, which no single common lag allows.",
+    "classification": "feasible_allocation_not_a_route",
+    "evidence": "outputs/empirical/lag_allocation/coverage.csv",
+    "sha256": "36fc36816196a5193523941fa1900f233d5798957db4628d24eafb00802b74e5"
+  },
+  {
+    "claim": "If monthly mass and value must both match, lags of one and two months are infeasible by exact certificate at stated unit-value ranges, and adding same-month direct shipments is feasible.",
+    "classification": "conditional_feasibility_on_estimated_weights",
+    "evidence": "outputs/empirical/lag_allocation/mass_and_value.csv",
+    "sha256": "1d935238e63aac18f48c8ebaed2225d8fc6591ad0bfcf7bdeeffe11aff8e5eb5"
   },
   {
     "claim": "U.S. records of Japanese-origin sintered magnets doubled between the last five months of 2024 and 2025 while Japan's reported direct exports to the U.S. fell 22 percent by mass.",
@@ -774,7 +786,7 @@
     "sha256": "22082c9515bf0b23541bbf60e7e576d0e39ad163d682b6691d0c00f8b220b104"
   },
   {
-    "claim": "Rises in other reporting countries' exports to the U.S. are too small to carry the Japanese-origin gain missing from Japan's direct exports.",
+    "claim": "At one common shipping lag, with no displacement and no earlier Japanese content, rises in other reporting countries' exports to the U.S. are smaller than the Japanese-origin gain missing from Japan's direct exports.",
     "classification": "retrospective_trade_screen_assuming_no_displacement",
     "evidence": "outputs/empirical/japan_exports/third_country_screen.csv",
     "sha256": "e30864c61e06439b793f561c15a73bc480ba63bf6e94d1c34b51fa63b9791253"
@@ -816,16 +828,16 @@
     "sha256": "0508e2222bead9d242fe5f62a9a58018ed08a46313ab467de92c2f42f1b31839"
   },
   {
-    "claim": "Of the rest-state candidates found numerically in seven cases, one per case is stable.",
-    "classification": "numerical_candidate_search_not_uniqueness",
-    "evidence": "outputs/scenario/feedback_certificates/rest_candidate_counts.csv",
-    "sha256": "43be0d970eea838ba9801f86d548b63790bf366b858ddd81861f88ae3d953ef2"
+    "claim": "Second-order equations at a rest state do not close: at responses of .7 the rival's policy curvature changes 15 of 20 of them by a certified nonzero amount.",
+    "classification": "theoretical_correction_of_a_withdrawn_result",
+    "evidence": "outputs/scenario/feedback_certificates/omitted_curvature.csv",
+    "sha256": "9f710bbbb1b3a65ea4977c976554b90dc0bc68c2ceabc797ae068c36fff4e01a"
   },
   {
     "claim": "Feedback equilibria exist in which a restriction sits at its upper limit, at complementarity .4 and every response pair between -.2 and .2.",
     "classification": "theoretical_computer_assisted_existence",
     "evidence": "outputs/scenario/binding_actions/binding_certificates.csv",
-    "sha256": "cee67a1c3a29501ce0a5627bb23f31d84cf280835a6dc5e147957ea09a768f34"
+    "sha256": "365658474e9826dde4771a510e4c2feb00a1e0f44cc63e30062087aec5aed3cf"
   },
   {
     "claim": "With a binding upper limit at complementarity .4, equilibria are certified from capability zero at equal responses of .4 and at unequal responses of .4 and -.4, and from capability .1 at .5.",
@@ -843,7 +855,7 @@
     "claim": "On the whole response square a stronger response by the target lowers long-run leverage against it and the share kept, and the retention tie is one increasing curve.",
     "classification": "theoretical_computer_assisted_comparative_statics",
     "evidence": "outputs/scenario/rest_state/signs.csv",
-    "sha256": "49bcf8a64f001371495bcf7783fe5cdf1f3e553619588cc004638151279013fd"
+    "sha256": "a483278f3b1fab745c2882dda5774338fd03296b478708bd199ca2417a33c013"
   },
   {
     "claim": "To first order in the responses, the equilibrium leverage loss from adaptation is a closed form in the primitives with direct, reaction and restraint parts.",
@@ -873,13 +885,13 @@
     "claim": "The registered complementarity scenario has an exact interior equilibrium at responses of .7.",
     "classification": "theoretical_computer_assisted_existence",
     "evidence": "outputs/scenario/binding_actions/analysis.json",
-    "sha256": "5fdc0e7514d0caf910cc8afc5a85899e6a7d6f13fd9ac19635276d9b1b6482ec"
+    "sha256": "1449ce07ea4cc32df57a1407e764754b48a44ea8032771e04e01d91a434ce91c"
   },
   {
     "claim": "Long-run leverage loss splits exactly into catch-up, adaptation and withdrawal, and adaptation is the smallest part at every certified point from low capability.",
     "classification": "theoretical_decomposition_at_hypothetical_parameters",
     "evidence": "outputs/scenario/erosion_theorem/decomposition.csv",
-    "sha256": "85053a5407c2999fe2632204244ea9db11e75932742a1768c3c629e6a5297236"
+    "sha256": "9fd465e29007a8453ada5e7aede5f3095df0ae78d5cc159821a6a17dd49bc594"
   },
   {
     "claim": "The sign of the response can be read from capability at two settled intensities only if the log-odds gap exceeds other drift and reading error.",
@@ -891,19 +903,25 @@
     "claim": "In the first half of 2026 ASML's China sales fell 27 to 35 percent from a year earlier while three of four peers grew and Tokyo Electron fell about 5 percent.",
     "classification": "retrospective_issuer_sales_partly_transcribed",
     "evidence": "outputs/empirical/equipment_peer_panel/contrasts.csv",
-    "sha256": "fde3066e5168e2e8848bb049e66f9e7a80aa0c62b6b42e8a3a35c14741bf12ac"
+    "sha256": "90c56dbb8e6f4eb433b7250a1453f0d0ebde2a1e3fae99a048c060139bb4abf8"
   },
   {
-    "claim": "Relative to each peer read, ASML's own factor in China sales is below one in every 2026 comparison.",
-    "classification": "retrospective_bound_under_common_factor",
+    "claim": "China's share of revenue fell from the first half of 2025 to the first half of 2026 at all five equipment firms read.",
+    "classification": "retrospective_issuer_sales_partly_transcribed",
+    "evidence": "outputs/empirical/equipment_peer_panel/revenue_shares.csv",
+    "sha256": "a446e6404d4ed4968785e20bbf9b23d27f98642d7fd8342b7807b966d938ca9a"
+  },
+  {
+    "claim": "ASML kept a smaller part of its China sales than each peer read in every 2026 comparison. The common factor and any licensing effect are not identified.",
+    "classification": "retrospective_relative_retention",
     "evidence": "outputs/empirical/identification_map/supplier_factor_bounds.csv",
-    "sha256": "7e3c6aab63904a3455e6665b212d98a478eac44295aa671d5ad58e58a6d14504"
+    "sha256": "4df3bba20e8b55914f088ba6046ece4bfcf049990771673644cce3817924b26b"
   },
   {
-    "claim": "Sixty-two tonnes recorded as Japanese would have to be Chinese-made to cancel the late-2025 fall in China's share of U.S. sintered magnet imports.",
+    "claim": "Sixty-two tonnes recorded as Japanese would have to be Chinese-made to cancel the late-2025 fall in China's share of U.S. sintered magnet imports. The fall is secure only if more than 132 tonnes match direct shipments that were not Chinese-made.",
     "classification": "retrospective_partial_identification",
     "evidence": "outputs/empirical/japan_attribution/thresholds.csv",
-    "sha256": "312ec4c6236fd8b00016463226e4ac9ca232daec08e4d45c633f3ccc3249cc27"
+    "sha256": "24a8059ba4c361e216b807544c7e65432fac5563df5846c8eec1c4c9ba45bfc8"
   },
   {
     "claim": "China's reported magnet exports to the U.S. exceeded U.S.-recorded Chinese origin by USD 47 million in 2024 and 16 million in 2025.",
@@ -957,7 +975,7 @@
     "claim": "No measured margin in the study identifies the sign of the adaptation response.",
     "classification": "identification_audit",
     "evidence": "outputs/empirical/identification_map/identification_map.csv",
-    "sha256": "834a1dc15ea6a79dc434e986fbaec97a5811447840bb70cf22ccc0913d2b38f4"
+    "sha256": "93de0fcea9132e20c1836b29dc046e64a2f4d93ad10c30e52dd0d478217b5a37"
   },
   {
     "claim": "Complex characteristic directions make the frozen linearized terminal-value problem ill-posed without excluding stationary equilibria.",

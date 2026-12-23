@@ -4,7 +4,7 @@
 
 ## Path 1: the original full-scope paper
 
-The original audit has 22 of 85 criteria verified, 58 partial, 4 blocked and 1 not attempted. Five iterations have not moved these counts, because the missing items are measurements and not analysis.
+The original audit has 22 of 85 criteria verified, 58 partial, 4 blocked and 1 not attempted. These were the counts until December 23, 2026. After an independent AI review two verified grades were lowered to partial: honest labelling of existence and multiplicity (14-17), until someone else has read the corrected proofs, and full container regeneration (T15), which holds for an earlier release only. The counts are now 20, 60, 4 and 1. The missing items are mostly measurements and not analysis.
 
 | Central claim of the original | Evidence that would make it identifiable | Truly needed? | Feasibility |
 |---|---|---|---|
@@ -14,7 +14,7 @@ The original audit has 22 of 85 criteria verified, 58 partial, 4 blocked and 1 n
 | Causal effect of restrictions on adaptation | Capability before and after an outside change in restriction, with a comparison target | **Yes** for any claim about the response | Low. No such setting has been found |
 | Opacity index | Event universe and two blinded coders (AR-05) | No. The leverage question does not need it | Medium. It is labour, not access |
 | Calibrated payoffs | None known | No. Results can stay conditional | Not identifiable from public records |
-| Exact equilibrium of the registered game | Outside review. Existence is proved in stated regions | Yes, and mostly done | High |
+| Exact equilibrium of the registered game | Outside review. Existence is proved in stated regions | Yes. The interior part was checked by an AI referee. The binding part was rebuilt and was not | High |
 
 **Dependencies.** The first row blocks the second. The third blocks the fourth. Together they block the comparison of two chokepoints in common terms. More desk research would not change that. **Do not continue on this path until an industry or agency partner is found.**
 
@@ -26,7 +26,7 @@ The original audit has 22 of 85 criteria verified, 58 partial, 4 blocked and 1 n
 
 | Part | Strongest result | Status |
 |---|---|---|
-| Theory | Exact equilibria, signs on the whole square, and a [closed form](weak_response_theorem.md) | Proved, awaiting outside review |
+| Theory | Exact equilibria, signs on the whole square, and a [closed form](weak_response_theorem.md) | Proved by the author with computer assistance. The binding-limit proof is new and needs an outside reader |
 | Identification | [Reacting policy traces the restrictor's own rule](response_design_theorem.md). Exact sets under drift | Proved |
 | Evidence | In both channels [about two thirds of the rise under one origin label](two_channels_review.md) would undo the fall in the restrictor's share | Bounded, with control unobserved |
 | Link | The theory says which quantity is needed. Both records fit every response studied | Proved for the flow equation. Not a test |

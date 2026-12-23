@@ -4,11 +4,14 @@
  "structural_parameters_estimated": 0,
  "national_forecast_cells_identified": 0,
  "sign_of_response_identified": false,
- "own_factor_primary": [
-  0.5814821066846725,
-  0.7747373105639571
+ "relative_retention_primary": [
+  0.5814829951313124,
+  0.7747383671540787
  ],
+ "common_factor_identified": false,
+ "licensing_effect_identified": false,
  "contrasts": 7,
- "common_factor_alone_excluded_in": 22,
+ "equal_proportional_change_rejected_in": 22,
+ "at_full_unit_rounding": 21,
  "pairs": 22
 }

@@ -22,16 +22,6 @@ def test_cancelling_mass_restores_the_earlier_share():
     assert (c0 + x * m0) / t0 == pytest.approx((c1 + x * m1) / t1)
 
 
-def test_split_conserves_mass_and_turns_at_the_critical_share():
-    line, shipped, cancel = 194., 157., 62.
-    s = ja.critical_direct_share(line, shipped, cancel)
-    for share, answer in ((s - .001, True), (s + .001, False)):
-        r = ja.split(line, shipped, share, 20., cancel)
-        assert r["direct_from_japan_most"] + r["third_country_dispatch_most"] + r["unexplained_least"] == pytest.approx(line)
-        assert r["cancels_with_residual_alone"] is answer
-    assert ja.residual(10., 50.) == 0
-
-
 def test_thresholds_follow_from_the_monthly_tables():
     cells = rows("data/processed/monthly_magnet_trade/country_month.csv")
     tot = lambda y, months, code=None: sum(float(r["mass_kg"]) for r in cells if r["month"][:4] == y and int(r["month"][5:]) in months and code in (None, r["partner_code"])) / 1000

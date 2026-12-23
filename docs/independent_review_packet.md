@@ -1,12 +1,12 @@
 # Packet for an independent reviewer
 
-Prepared for whoever the author chooses. No reviewer has been contacted. The paper has not been cleared for publication.
+Prepared for whoever the author chooses. No human reviewer has been contacted. An independent AI referee read commit `78773f8`, not this version. Its findings and our answers are in the [response](../RESPONSE_TO_REFEREE.md). The paper has not been cleared for publication.
 
 ## Brief
 
 **Question.** When does a restriction on a chokepoint erode its own leverage, and what data could show it?
 
-**Paper.** [Revised draft](../manuscript/revised_paper.pdf), 20 pages with proofs and an evidence appendix. Everything else in the repository is background.
+**Paper.** [Revised draft](../manuscript/revised_paper.pdf), 21 pages with proofs and an evidence appendix. Everything else in the repository is background.
 
 **Claims.** [One record per conclusion](evidence_to_claims.md), with its status and what speaks against it.
 
@@ -16,8 +16,8 @@ Prepared for whoever the author chooses. No reviewer has been contacted. The pap
 
 ### Differential games or PDE (first priority)
 
-1. **Theorem 3, Step 4.** The policy field is built level by level backward in time. Is "open and closed" argued correctly where the two switching surfaces meet, and at the edge of the box?
-2. **Theorem 3, Step 6.** The value has a gradient that equals a continuous field almost everywhere. Is that enough for the verification step in Step 7?
+1. **Theorem 3, Steps 1 to 3 and 8.** The policy field is one Lipschitz solution of a closed system, extended level by level. Is the contraction sound where both limits bind at once and at the faces of the box, and is the step size really independent of the level?
+2. **Theorem 3, Steps 5 and 6.** Is the projection of characteristics shown to be invertible, and is the flow map $C^1$ through at most two switches?
 3. **Theorem 1.** The linear operator is shown to be onto by a Neumann series for a power of $T$. Are the domain and the loss of one derivative handled correctly?
 4. **One family.** Is the overlap argument for the 431 pairs, and the indirect link for the last pair, sound?
 5. Is any of this already known? The closest works found are in the [comparison](literature_comparison.md).

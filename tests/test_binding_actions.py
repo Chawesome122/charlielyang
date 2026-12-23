@@ -17,7 +17,7 @@ import verify_binding as vb  # noqa: E402
 import verify_certificate as base  # noqa: E402
 import verify_weighted as vw  # noqa: E402
 
-from weaponized.game.binding_paths import Binding  # noqa: E402
+from weaponized.game.binding_paths import Binding, crosscheck  # noqa: E402
 
 OUT = ROOT / "outputs/scenario/binding_actions"
 WEIGHTED = base.load(ROOT / "certificates/complementarity.json")
@@ -100,3 +100,64 @@ def test_wide_certificates_reach_the_limit_and_refuse_a_smaller_restriction_cost
     cert["parameters"]["cost"] = ["9/10", "9/10"]      # the polynomial no longer solves the game
     with pytest.raises(base.Refused):
         vb.verify(cert)
+
+
+def test_index_of_the_limited_player_must_be_covered(monkeypatch):
+    """The global construction needs the last check to hold from the limited player's exit value on."""
+    kept = vb.both_limits
+
+    def narrower(m, start):
+        out = kept(m, start)
+        y = dict(out[0][0], p_ri=vb.I(out[0][0]["p_ri"].hi - Q(1, 10**6), out[0][0]["p_ri"].hi))
+        return [(y, out[0][1]), out[1]]
+    monkeypatch.setattr(vb, "both_limits", narrower)
+    with pytest.raises(base.Refused, match="index of the limited player"):
+        vb.verify(CERTS["binding[3/10,3/10]"])
+
+
+def test_horizon_is_recomputed_for_each_box():
+    rows = {r["name"]: r for r in csv.DictReader((OUT / "binding_certificates.csv").open())}
+    for name, cert in {**CERTS, **WIDE}.items():
+        room, r = sum(Q(b[1]) - Q(b[0]) for b in cert["box"][:2]), rows[name]
+        assert float(room) / float(r["least_capability_climb"]) == pytest.approx(float(r["longest_years_outside_core"]), rel=1e-6)
+        assert int(r["horizon_years"]) - 1 <= float(r["longest_years_outside_core"]) < int(r["horizon_years"])
+    # the referee's bound for its version of the certificates
+    assert max(int(r["horizon_years"]) for r in rows.values()) == 149
+
+
+def test_backward_field_agrees_with_forward_shooting():
+    r = crosscheck(CERTS["binding[3/10,3/10]"], draws=60, compare=15)
+    assert r["agrees_with_forward_shooting_to_1e_8"] and not r["order_violations"] and r["paths_through_both_regions"] > 0
+
+
+@pytest.mark.parametrize("name", ["binding[3/10,3/10]", "wide[-3/10,-3/10]", "wide[2/5,2/5]"])
+def test_simultaneous_switch_is_preceded_by_both_limits(name):
+    """Start exactly where both unlimited actions equal one."""
+    from scipy.optimize import least_squares
+    cert = {**CERTS, **WIDE}[name]
+    game = Binding(cert)
+    low, high = (np.array([float(Q(b[k])) for b in cert["box"]]) for k in (0, 1))
+    found = 0
+    for s in ([.2, .2], [.5, .5], [.8, .3], [.3, .9]):
+        fit = least_squares(lambda r: game.core(np.r_[r, s])[2] - 1, [.1, .1], bounds=(low[:2], high[:2]))
+        if np.abs(fit.fun).max() > 1e-10:
+            continue
+        found += 1
+        z, _, tentative = game.backward(np.r_[fit.x, s], low, high)
+        assert tentative[0] == pytest.approx([1, 1], abs=1e-8) and (np.diff(tentative, axis=0) > 0).all()
+        assert game.policy(z[len(z) // 2])[1] == "both"
+    assert found
+
+
+def test_symbol_of_the_interior_system():
+    rng = np.random.default_rng(0)
+    for _ in range(300):
+        q, c, k, x = rng.uniform(0, .9, 2), rng.normal(size=2), rng.uniform(.1, 1, 2), rng.normal(size=2)
+        d = 1 - q[0] * q[1]
+        inverse = np.array([[1, q[0]], [q[1], 1]]) / d
+        speeds = np.linalg.eigvals(np.array([[c[i] * inverse[1 - i, m] * k[m] * x[m] for m in range(2)] for i in range(2)])).astype(complex)
+        slope = (c[0] * q[1] * k[0] * x[0] + c[1] * q[0] * k[1] * x[1]) / d
+        assert max(abs(speeds**2 - slope * speeds - c[0] * c[1] * k[0] * k[1] * x[0] * x[1] / d)) < 1e-10
+        # complex speeds exist in some direction exactly because the discriminant is indefinite
+        cross = q[0] * q[1] + 2 * d
+        assert cross > q[0] * q[1]

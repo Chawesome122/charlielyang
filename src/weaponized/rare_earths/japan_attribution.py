@@ -1,19 +1,23 @@
 """Mass accounting for U.S. entries recorded as Japanese-origin sintered magnets.
 
 All masses are for one window. The U.S. line (sintered neodymium) is nested in heading
-8505.11, the only heading Japan reports. `direct_share` is the sintered part of Japan's
-direct heading exports to the United States.
+8505.11, the only heading Japan reports.
+
+Direction of the bounds. Japan's exports give the MOST that could have come directly. So
+line - direct_most is the LEAST that came some other way, and never the most. Up to the whole
+line may have come some other way. Only a matched direct flow that is known not to be
+Chinese-made lowers the most that can be Chinese-made.
 """
 
 
-def direct_part(line, shipped, direct_share):
-    """Largest part of the U.S. line that Japan's direct shipments can supply."""
-    return min(line, direct_share * shipped)
+def direct_most(line, shipped, sintered_share=1.):
+    """Largest part of the U.S. line that Japan's direct shipments can supply, by mass."""
+    return min(line, sintered_share * shipped)
 
 
-def residual(line, shipped, direct_share=1.):
-    """Recorded as Japanese, yet not suppliable by the direct shipments of the window."""
-    return line - direct_part(line, shipped, direct_share)
+def not_direct_least(line, shipped, sintered_share=1.):
+    """Least mass of the line that direct shipments of the window did not supply. Not an upper bound."""
+    return line - direct_most(line, shipped, sintered_share)
 
 
 def reallocation_to_cancel(china_before, total_before, china_after, total_after):
@@ -30,15 +34,14 @@ def common_fraction_to_cancel(china_before, line_before, total_before, china_aft
     return (china_before / total_before - china_after / total_after) / (line_after / total_after - line_before / total_before)
 
 
-def split(line, shipped, direct_share, third_country_room, cancel):
-    """Bounds for each category of the recorded flow under one set of assumptions."""
-    direct = direct_part(line, shipped, direct_share)
-    left = line - direct
-    via = min(left, third_country_room)
-    return dict(direct_from_japan_most=direct, not_in_direct_records_least=left, third_country_dispatch_most=via, unexplained_least=left - via,
-                cancels_with_residual_alone=left >= cancel, fraction_of_residual_needed=cancel / left if left > 0 else None)
+def direct_match_that_secures(line, cancel):
+    """The share fell for certain only if MORE than this mass is matched to direct entries that are not Chinese-made."""
+    return line - cancel
 
 
-def critical_direct_share(line, shipped, cancel):
-    """The share decline can vanish without touching direct shipments only if `direct_share` is at most this."""
-    return (line - cancel) / shipped
+def chinese_part(line, cancel, matched_not_chinese):
+    """Interval for the Chinese-made part of the line, and what it implies for the sign of the share change."""
+    if not 0 <= matched_not_chinese <= line:
+        raise ValueError("the matched mass must lie between zero and the line")
+    most = line - matched_not_chinese
+    return dict(chinese_made_least=0., chinese_made_most=most, share_fall_is_certain=most < cancel)

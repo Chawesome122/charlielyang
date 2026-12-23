@@ -22,14 +22,14 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 ### 2. Equilibria exist in which a restriction sits at its upper limit
 - **Status:** established, by computer-assisted proof.
 - **Statement:** Theorem 3, at complementarity .4 and responses up to .4 from capability zero, .5 from .1.
-- **Assumptions:** play leaves the limited region once, which the program checks.
+- **Assumptions:** the printed box, equilibrium policies kept in their certified ranges, and the inequalities that the program checks on every subbox.
 - **Support:** [theorem and proof](binding_action_theorem.md), [program](../certificates/verify_binding.py), [24 cases](../outputs/scenario/binding_actions/binding_certificates.csv).
-- **Against it:** four steps of the first proof were weak and were repaired by the same author. **This proof most needs an outside reader.**
+- **Against it:** an independent AI referee found that the earlier proof assumed the global field it was meant to build. The proof was rebuilt from a closed system of equations on December 23, 2026. The referee has not seen the new version. **This proof most needs an outside reader.**
 - **Open:** (.7, .7) from low capability, and lower limits.
 
 ### 3. A stronger response by the target lowers long-run leverage against it
 - **Status:** established on the response square at the registered baseline. Numerical in 52 other cases.
-- **Size:** .28 to .76 log points per unit of response for the U.S., .29 to .75 for China.
+- **Size:** .27 to .76 log points per unit of response for the U.S., .28 to .76 for China.
 - **Support:** [signs](../outputs/scenario/rest_state/signs.csv), [program](../certificates/verify_rest.py), [other primitives](../outputs/scenario/parameter_directions/cases.csv).
 - **Against it:** no general proof. An effect of the opposite sign at other primitives is not excluded.
 
@@ -67,24 +67,26 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 
 ### 9. Trade or sales alone do not identify the response
 - **Status:** established.
+- **Assumption:** demand, or another shifter, is unrestricted and not observed separately.
 - **Support:** any response fits with a suitable demand path. [Argument](response_design_theorem.md).
 
 ## Evidence
 
 ### 10. The late-2025 fall in China's magnet share is not established
 - **Status:** bounded.
-- **Size:** 62 of 194 tonnes recorded as Japanese, 64% of the rise, would cancel it if Chinese-made.
+- **Size:** 62 of 194 tonnes recorded as Japanese, 64% of the rise, would cancel it if Chinese-made. The fall is certain only if more than 132 t is matched to direct entries that were not Chinese-made.
 - **Source:** U.S. import records by month, Japanese export records. Released before the cutoff.
 - **Support:** [bounds](japan_attribution_review.md), [thresholds](../outputs/empirical/japan_attribution/thresholds.csv).
-- **Alternatives:** Japanese plants, a third country of dispatch, or coding. The records show no misdeclaration.
+- **Alternatives:** Japanese plants, a third country of dispatch, or coding. With shipping times of one and two months mixed, Japan's direct exports could cover the [whole flow](japan_exports_review.md#mixed-shipping-times). The records show no misdeclaration.
+- **Corrected:** an earlier version used the least that came another way as if it were the most.
 - **What does hold:** Chinese tonnage fell by 457 t between early 2024 and early 2026.
 
-### 11. China's access to foreign chip-making machines did not shrink in value through 2025
-- **Status:** established for recorded value. Capability is unidentified.
+### 11. The recorded value of China's imports of chip-making machines rose through 2025
+- **Status:** established for recorded value of the whole heading. Access to restricted tools, control and capability are unidentified.
 - **Size:** total +3%. U.S. origin −35% in China's records and −48% in U.S. records.
 - **Source:** UN Comtrade, HS 8486.20, editions released by the cutoff.
 - **Support:** [review](equipment_trade_review.md), [changes](../outputs/empirical/equipment_trade/changes.csv).
-- **Alternatives:** higher prices, stockpiling, older machines.
+- **Alternatives to a reading as intact access:** higher prices, stockpiling, older and used machines.
 
 ### 12. The fall in U.S. origin need not be a fall in U.S.-controlled supply
 - **Status:** bounded, exploratory.
@@ -106,11 +108,12 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 - **Support:** [demand paths](../outputs/scenario/flow_equivalence/demand_requirement.csv).
 - **Not claimed:** any value of the response.
 
-### 15. ASML's fall in 2026 was larger than its peers'
+### 15. ASML kept less of its China sales than its peers in 2026
 - **Status:** established for the periods read. Two peers rest on a transcription without originals.
-- **Size:** −27% to −35%, against +13% to −5% for the four peers.
+- **Size:** sales −27% to −35%, against +13% to −5% for the four peers. China's share of revenue fell at all five firms.
+- **Not identified:** how much of the fall is common to the industry, and any effect of licensing.
 - **Support:** [contrasts](../outputs/empirical/equipment_peer_panel/contrasts.csv).
-- **Against a stronger claim:** the wording "only ASML" fails in two other periods.
+- **Against a stronger claim:** the wording "only ASML" fails in two other periods. A common fall with offsetting gains at the peers fits equally well.
 
 ## Unidentified
 

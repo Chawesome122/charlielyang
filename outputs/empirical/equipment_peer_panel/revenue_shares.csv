@@ -1,0 +1,11 @@
+issuer,unit,period,china_lower,china_upper,total_lower,total_upper,china_share_lower,china_share_upper,total_source
+ASML,EUR million,2025H1,3003.78,3117.68,11335,11337,0.265,0.275,same source as the China figure
+ASML,EUR million,2026H1,2040.5,2202.5,12800,13000,0.159225,0.169612,same source as the China figure
+Applied Materials,USD million,2025H1,4321,4323,14401,14403,0.300007,0.300187,referee_transcription
+Applied Materials,USD million,2026H1,4592,4594,17024,17026,0.269705,0.269854,referee_transcription
+Lam Research,USD thousand,2025H1,3.30386e+06,3.30386e+06,9.89157e+06,9.89157e+06,0.334008,0.334008,referee_transcription
+Lam Research,USD thousand,2026H1,3.71869e+06,3.71869e+06,1.25637e+07,1.25637e+07,0.295986,0.295986,referee_transcription
+KLA,USD thousand,2025H1,1.75174e+06,1.75174e+06,6.23777e+06,6.23777e+06,0.280827,0.280828,same source as the China figure
+KLA,USD thousand,2026H1,1.78631e+06,1.78631e+06,7.07263e+06,7.07264e+06,0.252566,0.252567,same source as the China figure
+Tokyo Electron,JPY billion,2025H1,436.6,436.9,1203.6,1205.7,0.362203,0.362904,same source as the China figure
+Tokyo Electron,JPY billion,2026H1,413.5,413.8,1443,1445.1,0.286199,0.286704,same source as the China figure

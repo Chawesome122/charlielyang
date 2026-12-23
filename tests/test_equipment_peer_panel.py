@@ -49,7 +49,9 @@ def test_supplied_values_are_not_presented_as_archived_originals():
     meta = json.loads((ROOT / "metadata/equipment_peer_sources.json").read_text())
     assert all(s["sha256"] is None for s in meta["sources"]) and "without_original_bytes" in meta["provenance_label"]
     a = json.loads((ROOT / "outputs/empirical/equipment_peer_panel/analysis.json").read_text())
-    assert a["registered_outcome"] == "asml_specific_decline" and not a["original_bytes_verified_for_all_us_peers"] and a["us_peers_with_original_bytes"] == ["KLA"]
+    assert a["registered_outcome"] == "asml_specific_decline" and not a["original_bytes_verified_for_all_us_peers"]
+    assert {i for i, p in a["provenance"].items() if p["originals_in_git"]} == {"ASML"}
+    assert "transcribed_without_original_bytes" in a["provenance"]["Applied Materials"]["first_extraction"]
     assert {r["contrast"]: r["rule_wording"] for r in a["outcomes"]}["2026Q2 against 2025Q2"] == "multi_firm_decline"
 
 

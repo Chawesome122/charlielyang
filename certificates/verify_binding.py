@@ -9,24 +9,37 @@ box X = [0,h]^2 x [0,1]^2. Its policies u* may exceed one. Write
     D   = {x in X: u*_0 <= 1 and u*_1 <= 1},   n_i = grad u*_i,
     P_i = kappa_i dV_i/ds_i,  D_i = a_i(1-r_i) + P_i   (marginal gain at zero action),
     G_i = -damage_i (1-r_j) + q_i u_i + kappa_j dV_i/ds_j   (rival's action on i).
-Outside D the equilibrium is built backward in time:
-    S_i  (i at its limit, j free):  u_i = 1, u_j = D_j + q_j;
-    B    (both at the limit):       u = (1, 1).
-In S_i the free player's pair (pi, sigma) = (dV_j/ds_j, dV_j/dr_j) solves a closed
-first-order system along the flow. Every first and second derivative used obeys
-    y' = c y - f   with c > 0,
-so backward in time it stays in any interval that holds its exit value and f/c.
+Outside D the policy field is the solution of one closed system. Each player j has a
+pair (pi_j, sigma_j) and a tentative action, its best reply to a rival at the limit:
+    y_j = a_j(1-r_j) + kappa_j pi_j + q_j,   u_j = min(1, max(0, y_j)),
+    pi_j'    = (rho_j + kappa_j) pi_j - c_j sigma_j,       c_j = d r_j'/d s_j,
+    sigma_j' = (rho_j + lambda_j) sigma_j + a_j u_j,       lambda_j = -d r_j'/d r_j,
+along the flow, with (pi_j, sigma_j) = (dV*_j/ds_j, dV*_j/dr_j) where the path enters D.
+The right-hand sides are Lipschitz, so the field exists and is unique by a contraction
+on Lipschitz functions; docs/binding_action_theorem.md gives that proof. It needs no
+prior knowledge of the regions
+    S_i = {outside D, y_j < 1}  (i at its limit, j free)   and   B = {y_0, y_1 >= 1}.
+In S_i the pair of j is the true gradient. The pair of i is only an index of whether i
+is still at its limit; the true gradient of V_i is bounded separately, since the rival's
+action then moves with the state.
+Every first and second derivative used obeys y' = c y - f with c > 0, so backward in time
+it stays in any interval that holds its exit value and f/c.
 The pipeline values dV_i/ds_i are also bounded relative to e_i = (1-r_i) exp(beta_i s_i):
 w = (dV_i/ds_i)/e_i obeys w' = (c + r_i'/(1-r_i) - beta_i s_i') w - f/e_i.
 The program finds such intervals and then checks, with exact rational intervals,
   1. u* > 0 on X, and u*_i falls along the flow wherever u*_i = 1 and u*_j <= 1;
   2. r_0 + r_1 rises at a positive rate everywhere outside D, whatever the actions, so
-     a path spends at most a computable time outside D;
-  3. the limit's multiplier D_i + q_i u_j - 1 falls along the flow in S_i, u_j falls
-     where it equals one in S_i, and both multipliers fall in B.
+     a path spends at most a computable time outside D (``stay``; ``horizon`` is the next
+     whole number of years);
+  3. the true multiplier D_i + q_i u_j - 1 falls along the flow in S_i, and the free
+     action stays positive there;
+  4. every tentative action falls along the flow wherever it is at least one. The
+     intervals for this check hold the exit values of the limited player as well, so
+     it covers the index of i in S_i, the free action where it meets one, and both
+     true multipliers in B.
 In S_i, sigma_sj = pi_rj: both solve the same linear equation from equal exit values.
-docs/binding_action_theorem.md proves that 1-3 give a feedback Nash equilibrium on
-all of X, against every measurable unilateral deviation.
+The checks are inequalities. The written proof turns them into an equilibrium on all of X
+against every measurable unilateral deviation.
 """
 
 import argparse
@@ -485,7 +498,12 @@ def verify(cert, extra=3):
     sides = [one_limit(m, i, exits[i]) for i in range(2)]
     joint = both_limits(m, [{"p_si": sides[i][0]["p_si"].hull(sides[1 - i][0]["pi"]), "p_ri": sides[i][0]["p_ri"].hull(sides[1 - i][0]["sigma"]),
                              "w": sides[i][0]["w_p"].hull(sides[1 - i][0]["w_pi"])} for i in range(2)])
-    result.update(verified=True, core_action_least=lowest, switching_speed=min(falls), climb=climb, stay=stay, binding_cells=binding, cells=cells,
+    for i in range(2):                                    # check 4 must cover the index of the limited player from its exit on
+        held = joint[i][0]
+        need(all(held[k].holds(exits[i][k]) for k in ("p_si", "p_ri")) and held["p_si"].holds(sides[1 - i][0]["pi"]) and held["p_ri"].holds(sides[1 - i][0]["sigma"]),
+             "the index of the limited player is not covered")
+    horizon = stay.numerator // stay.denominator + 1      # every path is in D by then
+    result.update(verified=True, core_action_least=lowest, switching_speed=min(falls), climb=climb, stay=stay, horizon=horizon, binding_cells=binding, cells=cells,
                   sides=[x[1] for x in sides], bounds=[x[0] for x in sides], joint_fall=[x[1] for x in joint], joint=[x[0] for x in joint])
     return result
 
@@ -497,11 +515,12 @@ def report(result):
         "inverse_bound": outward(0, result["inverse_bound"])[1], "contraction": outward(0, result["contraction"], 15)[1],
         "value_error": [outward(0, x, 15)[1] for x in result["value_error"]],
         "least_unlimited_action": low(result["core_action_least"]), "least_switching_speed": low(result["switching_speed"]),
-        "least_capability_climb_outside_core": low(result["climb"]), "longest_time_outside_core": outward(0, result["stay"])[1], "cells": result["cells"], "cells_entirely_binding": result["binding_cells"],
+        "least_capability_climb_outside_core": low(result["climb"]), "longest_time_outside_core": outward(0, result["stay"])[1], "horizon_years": result["horizon"], "cells": result["cells"], "cells_entirely_binding": result["binding_cells"],
         "multiplier_fall_one_limit": [low(x["multiplier_fall"]) for x in result["sides"]],
         "free_action_fall_at_limit": [low(x["free_action_fall"]) for x in result["sides"]],
         "free_action_least": [low(x["free_action_least"]) for x in result["sides"]],
         "multiplier_fall_both_limits": [low(x) for x in result["joint_fall"]],
+        "tentative_action_fall": [low(x) for x in result["joint_fall"]],
         "derivative_bounds_one_limit": [{k: outward(v.lo, v.hi) for k, v in y.items()} for y in result["bounds"]]}
 
 

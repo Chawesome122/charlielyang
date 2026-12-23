@@ -18,19 +18,19 @@ Ranked by what closing the gap would unlock. "Private" means held by a firm, bro
 ## Semiconductor access: what is now settled
 
 - **The four-peer contrast was checked again and stands.** ASML's China system sales fell 27% to 35% from the first half of 2025 to that of 2026. Three of four peers grew. Tokyo Electron fell about 5%.
-- **It depends on the period.** Two of the four 2026 comparisons that the rule can classify give `multi_firm_decline`. ASML fell most in all four, so its larger fall is robust and "only ASML fell" is not.
-- **New: machine imports through 2025.** By value, access rose. The U.S.-origin part fell by about a third. [Details](equipment_trade_review.md)
+- **It depends on the period.** Two of the four 2026 comparisons that the rule can classify give `multi_firm_decline`. ASML fell most in all four, so its lower relative retention is robust and "only ASML fell" is not. China's share of revenue fell at all five firms, and how much of ASML's fall is common to the industry is not identified.
+- **New: machine imports through 2025.** The recorded value of the whole heading rose. That does not measure access to restricted tools. The U.S.-origin part fell by about a third. [Details](equipment_trade_review.md)
 - **Denominators differ and were not joined.** ASML reports system sales. Peers report total revenue. Customs reports machines by origin. No ratio between them is used.
 - **Formal limit.** With unknown demand $D$, sales $D\,u(1-r)$ fit any capability path. A sales series alone puts no bound on capability.
 
 ## Magnets: what survives the unresolved routes
 
-| Statement | Survives any treatment of the Japanese flow? |
+| Statement | Survives any reattribution of the Japanese label alone? |
 |---|---|
 | Chinese *tonnage* fell by 457 t from January–July 2024 to the same months of 2026 | **Yes** |
 | Chinese tonnage *rose* by 328 t from August–December 2024 to 2025 | **Yes** |
-| China's *share* fell in August–December 2025 | No. 62 t of misattributed flow cancels it |
-| Japanese plants supplied the added tonnage | Not shown. Japan's direct exports fell |
+| China's *share* fell in August–December 2025 | No. 62 t of Chinese-made flow under that label cancels it. It is secure only if more than 132 t match direct shipments that were not Chinese-made |
+| Japanese plants supplied the added tonnage | Not shown. Japan's direct exports fell, but with mixed shipping times they could still cover the U.S. line |
 
 Sources that were tried and closed to this environment are listed in [ACTION_REQUIRED](../ACTION_REQUIRED.md). They were not queried again. No public producer or buyer document found so far links a delivered lot to its input origin and to acceptance by a buyer.
 

@@ -11,7 +11,8 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 TEX = (ROOT / "manuscript/revised_paper.tex").read_text()
 DOCS = ["two_channels_review", "evidence_closure_table", "evidence_to_claims", "independent_review_packet", "literature_comparison", "publication_path_assessment", "schedule_risk_review",
-        "equipment_trade_review", "weak_response_theorem", "response_design_theorem", "binding_action_theorem", "equilibrium_branch_review"]
+        "equipment_trade_review", "weak_response_theorem", "response_design_theorem", "binding_action_theorem", "equilibrium_branch_review", "japan_exports_review", "japan_attribution_review", "japan_mechanism_review", "equipment_peer_panel_review",
+        "identification_map_review", "leverage_erosion_theorem", "adaptation_signal_review", "lynas_heavy_supply_review", "feedback_certificates_review"]
 
 
 def rows(path):
@@ -64,7 +65,7 @@ def test_formula_and_table():
 
 
 def test_claims_stay_inside_the_evidence():
-    for phrase in ("We estimate no response", "All game parameters are hypothetical", "have had no outside review", "Equilibrium uniqueness is open"):
+    for phrase in ("We estimate no response", "All game parameters are hypothetical", "have had no review by a specialist", "Equilibrium uniqueness is open"):
         assert phrase in TEX
     assert not re.search(r"\b(first to|we are the first|for the first time)\b", TEX, re.I)
 
@@ -103,7 +104,7 @@ def test_supplier_table():
     found = {(r["contrast"], r["issuer"]): r for r in rows("outputs/empirical/equipment_peer_panel/contrasts.csv")}
     for name in ("2026H1 against 2025H1", "2026H1 against 2025H2", "2026Q2 against 2024Q2"):
         line = next(x for x in TEX.splitlines() if x.startswith(name))
-        cells = [re.sub(r"[$\\]", "", c).strip() for c in line.replace("\\bottomrule", "").split("&")[1:]]
+        cells = [re.sub(r"[$\\]", "", c).strip() for c in line.replace("\\bottomrule", "").replace("\\midrule", "").split("&")[1:]]
         for issuer, cell in zip(("ASML", "Applied Materials", "Lam Research", "KLA", "Tokyo Electron"), cells):
             r = found[name, issuer]
             if r["disclosed"] == "False":

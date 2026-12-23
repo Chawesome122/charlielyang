@@ -44,7 +44,7 @@ def test_japan_totals_and_grade_verdicts_from_the_monthly_source():
     added = total("2026", 6) - total("2024", 6)
     grade = {r["grade"]: r for r in rows("outputs/empirical/japan_mechanism/grade_requirements.csv") if r["basis"] == "added_January_to_June"}
     assert float(grade["UH"]["dy_oxide_t_low"]) == pytest.approx(added * .065 * 372.998 / 325 / 1000, rel=1e-6)
-    assert [g for g, r in grade.items() if r["dy_need_exceeds_offered_share"] == "yes"] == ["EH", "AH"]
+    assert [g for g, r in grade.items() if r["pooled_need_exceeds_three_quarters"] == "yes"] == ["EH", "AH"]
 
 
 def test_one_intensity_leaves_the_response_unidentified_and_two_recover_it():

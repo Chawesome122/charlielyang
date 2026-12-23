@@ -1,0 +1,36 @@
+contrast,issuer,change_lower,change_upper,new_in_extension
+2026H1 against 2025H1,ASML,-0.345506,-0.266756,False
+2026H1 against 2025H1,Applied Materials,0.0622253,0.0631798,False
+2026H1 against 2025H1,Lam Research,0.125559,0.12556,False
+2026H1 against 2025H1,KLA,0.0197347,0.0197381,False
+2026H1 against 2025H1,Tokyo Electron,-0.0535592,-0.0522217,False
+2026H1 against 2025H2,ASML,-0.602165,-0.559222,False
+2026H1 against 2025H2,Applied Materials,0.131034,0.132085,True
+2026H1 against 2025H2,Lam Research,-0.102009,-0.102008,False
+2026H1 against 2025H2,KLA,-0.210313,-0.210311,False
+2026H1 against 2025H2,Tokyo Electron,-0.0379246,-0.0365541,False
+2026Q2 against 2024Q2,ASML,-0.624832,-0.582366,False
+2026Q2 against 2024Q2,Applied Materials,0.163455,0.16446,True
+2026Q2 against 2024Q2,Lam Research,0.14282,0.142823,True
+2026Q2 against 2024Q2,KLA,-0.165246,-0.165243,False
+2026Q2 against 2024Q2,Tokyo Electron,-0.195778,-0.194801,False
+2025Q4 against 2024Q3,ASML,-0.0436736,0.00471264,False
+2025Q4 against 2024Q3,Applied Materials,-0.0196583,-0.018731,True
+2025Q4 against 2024Q3,Lam Research,0.192596,0.192597,True
+2025Q4 against 2024Q3,KLA,-0.169752,-0.169751,False
+2025Q4 against 2024Q3,Tokyo Electron,-0.250214,-0.249091,False
+2026Q1 against 2025Q1,ASML,-0.267565,-0.18588,False
+2026Q1 against 2025Q1,Applied Materials,0.175824,0.177051,False
+2026Q1 against 2025Q1,Lam Research,0.360953,0.360955,False
+2026Q1 against 2025Q1,KLA,0.0462842,0.0462867,False
+2026Q1 against 2025Q1,Tokyo Electron,-0.151535,-0.150301,False
+2026Q2 against 2025Q2,ASML,-0.425453,-0.349713,False
+2026Q2 against 2025Q2,Applied Materials,-0.0168727,-0.0160942,False
+2026Q2 against 2025Q2,Lam Research,-0.062507,-0.0625049,False
+2026Q2 against 2025Q2,KLA,-0.00221931,-0.00221515,False
+2026Q2 against 2025Q2,Tokyo Electron,0.0501885,0.0516388,False
+2025H2 against 2024H2,ASML,0.0470901,0.105159,False
+2025H2 against 2024H2,Applied Materials,-0.073516,-0.0726359,True
+2025H2 against 2024H2,Lam Research,0.42738,0.427382,False
+2025H2 against 2024H2,KLA,-0.0125653,-0.0125636,False
+2025H2 against 2024H2,Tokyo Electron,-0.163583,-0.16251,False

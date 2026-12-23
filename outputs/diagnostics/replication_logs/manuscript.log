@@ -4,9 +4,9 @@ Latexmk: This is Latexmk, John Collins, 31 Jan. 2024. Version 4.83.
 Latexmk: applying rule 'pdflatex'...
 Rule 'pdflatex':  Reasons for rerun
 Changed files or newly in use/created:
-  results.tex
+  main.tex
 Category 'changed_user':
-  results.tex
+  main.tex
 
 ------------
 Run number 1 of rule 'pdflatex'
@@ -103,18 +103,18 @@ rical/japan_attribution/japan_attribution.pdf>] [19 <../outputs/conditional/rar
 e_earths/portfolio_material_bounds/2026q2_sh_frontier.pdf>] [20]
 (./mp_baselines.tex) [21 <../outputs/empirical/rare_earths/lynas_quarterly_base
 lines.pdf>] (./mp_separation_ramp_table.tex) [22] [23 <../outputs/empirical/rar
-e_earths/ndpr_output_replay.pdf>] [24 <../outputs/empirical/australian_stage_ch
-allenge/stage_and_target.pdf>] [25] [26] [27] [28 <../outputs/empirical/china_s
+e_earths/ndpr_output_replay.pdf>] [24] [25 <../outputs/empirical/australian_sta
+ge_challenge/stage_and_target.pdf>] [26] [27] [28 <../outputs/empirical/china_s
 ystem_sales/china_sales_and_retention.pdf>] [29] [30] [31]
 (./constant_controls_table.tex) [32] [33 <../outputs/scenario/constant_controls
-/scenario_controls.pdf> <../outputs/scenario/constant_controls/commitment_payof
-fs.pdf>] [34] [35] [36] [37] [38 <../outputs/scenario/feedback_certificates/ret
+/scenario_controls.pdf>] [34 <../outputs/scenario/constant_controls/commitment_
+payoffs.pdf>] [35] [36] [37] [38 <../outputs/scenario/feedback_certificates/ret
 ention_ranking.pdf>] [39 <../outputs/scenario/leverage_reversals/feedback_and_p
-ulse.pdf> <../outputs/scenario/strategic_regimes/regime_geometry.pdf>] [40]
+ulse.pdf>] [40 <../outputs/scenario/strategic_regimes/regime_geometry.pdf>]
 [41 <../outputs/scenario/relative_leverage/retention.pdf>] [42 <../outputs/scen
-ario/erosion_theorem/decomposition.pdf>] [43 <../outputs/scenario/adaptation_si
-gnal/adaptation_signal.pdf>] [44 <../outputs/scenario/game/constant_control_ben
-chmark.pdf>] [45 <../outputs/scenario/game/adaptation_positive_n21_trajectories
+ario/erosion_theorem/decomposition.pdf>] [43] [44 <../outputs/scenario/adaptati
+on_signal/adaptation_signal.pdf>] [45 <../outputs/scenario/game/constant_contro
+l_benchmark.pdf> <../outputs/scenario/game/adaptation_positive_n21_trajectories
 .pdf>] [46] [47] (./main.bbl [48] [49] [50] [51] [52] [53] [54] [55] [56]
 [57] [58] [59] [60] [61]) [62] [63] [64] [65] [66] [67] [68] [69]
 (./supplementary_cases.tex [70] (./lynas_heavy_supply_table.tex) [71] [72 <../o
@@ -168,11 +168,12 @@ share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/t
 exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive
 /texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf
 -dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on main.pdf (98 pages, 1512896 bytes).
+Output written on main.pdf (98 pages, 1516901 bytes).
 Transcript written on main.log.
 Latexmk: Getting log file 'main.log'
 Latexmk: Examining 'main.fls'
 Latexmk: Examining 'main.log'
+Latexmk: Found input bbl file 'main.bbl'
 Latexmk: Found input bbl file 'main.bbl'
 Latexmk: Found input bbl file 'main.bbl'
 Latexmk: Log file says output to 'main.pdf'
@@ -270,18 +271,18 @@ rical/japan_attribution/japan_attribution.pdf>] [19 <../outputs/conditional/rar
 e_earths/portfolio_material_bounds/2026q2_sh_frontier.pdf>] [20]
 (./mp_baselines.tex) [21 <../outputs/empirical/rare_earths/lynas_quarterly_base
 lines.pdf>] (./mp_separation_ramp_table.tex) [22] [23 <../outputs/empirical/rar
-e_earths/ndpr_output_replay.pdf>] [24 <../outputs/empirical/australian_stage_ch
-allenge/stage_and_target.pdf>] [25] [26] [27] [28 <../outputs/empirical/china_s
+e_earths/ndpr_output_replay.pdf>] [24] [25 <../outputs/empirical/australian_sta
+ge_challenge/stage_and_target.pdf>] [26] [27] [28 <../outputs/empirical/china_s
 ystem_sales/china_sales_and_retention.pdf>] [29] [30] [31]
 (./constant_controls_table.tex) [32] [33 <../outputs/scenario/constant_controls
-/scenario_controls.pdf> <../outputs/scenario/constant_controls/commitment_payof
-fs.pdf>] [34] [35] [36] [37] [38 <../outputs/scenario/feedback_certificates/ret
+/scenario_controls.pdf>] [34 <../outputs/scenario/constant_controls/commitment_
+payoffs.pdf>] [35] [36] [37] [38 <../outputs/scenario/feedback_certificates/ret
 ention_ranking.pdf>] [39 <../outputs/scenario/leverage_reversals/feedback_and_p
-ulse.pdf> <../outputs/scenario/strategic_regimes/regime_geometry.pdf>] [40]
+ulse.pdf>] [40 <../outputs/scenario/strategic_regimes/regime_geometry.pdf>]
 [41 <../outputs/scenario/relative_leverage/retention.pdf>] [42 <../outputs/scen
-ario/erosion_theorem/decomposition.pdf>] [43 <../outputs/scenario/adaptation_si
-gnal/adaptation_signal.pdf>] [44 <../outputs/scenario/game/constant_control_ben
-chmark.pdf>] [45 <../outputs/scenario/game/adaptation_positive_n21_trajectories
+ario/erosion_theorem/decomposition.pdf>] [43] [44 <../outputs/scenario/adaptati
+on_signal/adaptation_signal.pdf>] [45 <../outputs/scenario/game/constant_contro
+l_benchmark.pdf> <../outputs/scenario/game/adaptation_positive_n21_trajectories
 .pdf>] [46] [47] (./main.bbl [48] [49] [50] [51] [52] [53] [54] [55] [56]
 [57] [58] [59] [60] [61]) [62] [63] [64] [65] [66] [67] [68] [69]
 (./supplementary_cases.tex [70] (./lynas_heavy_supply_table.tex) [71] [72 <../o
@@ -335,5 +336,5 @@ share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/t
 exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive
 /texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf
 -dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on main.pdf (98 pages, 1512896 bytes).
+Output written on main.pdf (98 pages, 1516901 bytes).
 Transcript written on main.log.

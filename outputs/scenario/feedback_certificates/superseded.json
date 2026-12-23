@@ -1,0 +1,12 @@
+{
+ "files": [
+  "rest_candidates.csv",
+  "rest_candidate_counts.csv"
+ ],
+ "status": "withdrawn",
+ "evidence_for_any_current_claim": false,
+ "reason": "The 32 equations omit C_i d_ab u_j, the rival's policy curvature, which contains third derivatives of the values. Their roots solve a quadratic truncation and are not equilibrium candidates.",
+ "found_by": "independent AI referee, review of commit 78773f8",
+ "shown_by": "certificates/verify_curvature.py, omitted_curvature.csv",
+ "search_code": "src/weaponized/game/rest_jets.py"
+}

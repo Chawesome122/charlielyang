@@ -1,7 +1,9 @@
-"""One connected equilibrium branch: certified brackets for the retention tie, and a search for other equilibria.
+"""One connected equilibrium branch, certified brackets for the retention tie, and the rival-curvature term at rest.
 
-connection.json comes from certificates/verify_connection.py. The tie brackets use exact
-rationals. The search is numerical: it lists candidates and cannot prove that none is missing.
+connection.json comes from certificates/verify_connection.py. The tie brackets use exact rationals.
+An earlier version also searched for roots of 32 closed equations at a rest state. Those equations
+leave out the rival's policy curvature, so the search was withdrawn. certificates/verify_curvature.py
+bounds the omitted term. The old files stay in place, listed in superseded.json, and nothing reads them.
 """
 
 import csv
@@ -12,19 +14,16 @@ from copy import copy
 from fractions import Fraction as Q
 from pathlib import Path
 
-import numpy as np
-
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "src"), str(ROOT / "certificates")]
 
 import verify_certificate as exact  # noqa: E402
+import verify_curvature  # noqa: E402
 
 from weaponized.game import feedback_comparatives as fc  # noqa: E402
-from weaponized.game import rest_jets  # noqa: E402
 
 OUT = ROOT / "outputs/scenario/feedback_certificates"
-STARTS, SEEDS = 600, (1, 2)
-CASES = [("0", "0", "3/20"), ("7/10", "7/10", "3/20"), ("-7/10", "-7/10", "3/20"), ("7/10", "-7/10", "3/20"), ("-7/10", "7/10", "3/20"), ("7/10", "7/10", "2/5"), ("0", "0", "2/5")]
+BASELINE = ("common +0.70", "common -0.70", "common +0.00", "unequal +0.70,-0.70", "unequal -0.70,+0.70")
 
 
 def rows(name):
@@ -97,11 +96,13 @@ def bracket(job):
     return dict(response_of_china=str(china), us_response_low="", us_response_high="", half_width="", gap_at_low_most="", gap_at_high_least="")
 
 
-def candidates(job):
-    (b_china, b_us, q), seed = job
-    base = json.loads((ROOT / "certificates/points.json").read_text())["certificates"][0]["parameters"]
-    c = {k: np.array([float(Q(x)) for x in v]) for k, v in base.items()} | dict(growth=np.array([.12, .10]), beta=np.array([float(Q(b_china)), float(Q(b_us))]), q=np.array([float(Q(q))] * 2))
-    return [(b_china, b_us, q, seed, r) for r in rest_jets.search(c, STARTS, seed)]
+def omitted(cert):
+    """Certified size of the rival-curvature term in the 20 second-order equations at one rest state."""
+    name, _, terms = verify_curvature.study(cert)
+    states = ("target_capability_us", "target_capability_china", "pipeline_us", "pipeline_china")
+    return [dict(case=name, player=("us", "china")[r["player"]], state_a=states[r["a"]], state_b=states[r["b"]],
+                 omitted_low=exact.outward(r["omitted"].lo, 0, 9)[0], omitted_high=exact.outward(0, r["omitted"].hi, 9)[1],
+                 certified_nonzero=r["omitted"].lo > 0 or r["omitted"].hi < 0) for r in terms]
 
 
 def main():
@@ -113,35 +114,23 @@ def main():
         brackets = list(pool.map(bracket, [(x, y, cells, errors) for x, y in ties]))
         corner = locate(cells, (Q(7, 10), Q(7, 10)))
         ahead = gap(corner, (Q(7, 10), Q(7, 10)), errors[corner["name"]])
-        found = [x for part in pool.map(candidates, [(c, s) for c in CASES for s in SEEDS]) for x in part]
+        points = {c["name"]: c for c in exact.load(ROOT / "certificates/points.json")["certificates"]}
+        terms = [r for part in pool.map(omitted, [points[n] for n in BASELINE]) for r in part]
     write("tie_brackets", brackets)
-    known = {(Q(r["beta_target_china"]), Q(r["beta_target_us"])): r for r in rows("equilibrium_points.csv") if r["name"].startswith(("common", "unequal")) and r["steady_action_us_low"]}
-    table, counts = [], []
-    for case in CASES:
-        roots = []
-        for *key, seed, r in found:
-            if tuple(key) == case and not any(np.abs(r["y"] - o["y"]).max() < 1e-5 * (1 + np.abs(o["y"]).max()) for o in roots):
-                roots.append(r)
-        roots.sort(key=lambda r: r["eigenvalues"].real.max())
-        stable = [r for r in roots if r["stable"] and r["inside"]]
-        per_seed = [sum(tuple(k) == case and s == seed and r["stable"] and r["inside"] for *k, s, r in found) for seed in SEEDS]
-        match = ""
-        cert = known.get((Q(case[0]), Q(case[1]))) if case[2] == "3/20" else None
-        if cert and stable:
-            match = all(float(cert[f"steady_action_{a}_low"]) - 1e-8 <= stable[0]["actions"][i] <= float(cert[f"steady_action_{a}_high"]) + 1e-8 for i, a in enumerate(("us", "china")))
-        counts.append(dict(beta_target_china=case[0], beta_target_us=case[1], complementarity=case[2], starts=STARTS * len(SEEDS), roots=len(roots), inside_limits=sum(r["inside"] for r in roots),
-                           stable_inside=len(stable), stable_found_by_each_seed=min(per_seed) > 0, stable_root_matches_certificate=match))
-        for r in roots:
-            table.append(dict(beta_target_china=case[0], beta_target_us=case[1], complementarity=case[2], stable=r["stable"], inside=r["inside"], target_capability_us=f"{r['y'][0]:.6f}",
-                              target_capability_china=f"{r['y'][1]:.6f}", action_us=f"{r['actions'][0]:.6f}", action_china=f"{r['actions'][1]:.6f}", largest_growth_rate=f"{r['eigenvalues'].real.max():.6f}"))
-    write("rest_candidates", table)
-    write("rest_candidate_counts", counts)
-    result = dict(classification="hypothetical_scenario", passed=link["linked_pairs"] == link["touching_pairs"] and link["connected_components"] == 1 and all(b["half_width"] for b in brackets) and all(c["stable_inside"] == 1 for c in counts),
+    write("omitted_curvature", terms)
+    changed = {n: sum(r["certified_nonzero"] for r in terms if r["case"] == n) for n in BASELINE}
+    old = ["rest_candidates.csv", "rest_candidate_counts.csv"]
+    (OUT / "superseded.json").write_text(json.dumps(dict(
+        files=old, status="withdrawn", evidence_for_any_current_claim=False,
+        reason="The 32 equations omit C_i d_ab u_j, the rival's policy curvature, which contains third derivatives of the values. Their roots solve a quadratic truncation and are not equilibrium candidates.",
+        found_by="independent AI referee, review of commit 78773f8", shown_by="certificates/verify_curvature.py, omitted_curvature.csv", search_code="src/weaponized/game/rest_jets.py"), indent=1) + "\n")
+    result = dict(classification="hypothetical_scenario", passed=link["linked_pairs"] == link["touching_pairs"] and link["connected_components"] == 1 and all(b["half_width"] for b in brackets) and changed["common +0.70"] > 0,
                   connection=link, branch_covers=[-.7, .7], ties_bracketed=len(brackets), largest_half_width=max((float(Q(b["half_width"])) for b in brackets if b["half_width"]), default=None),
-                  china_ahead_at_upper_corner=ahead is not None and ahead[1] < 0, global_uniqueness_claimed=False, candidate_search_exhaustive=False)
+                  china_ahead_at_upper_corner=ahead is not None and ahead[1] < 0, global_uniqueness_claimed=False, closed_rest_state_system_valid=False,
+                  second_order_equations_changed_by_the_omitted_term=changed)
     (OUT / "branch.json").write_text(json.dumps(result, indent=1) + "\n")
     print(json.dumps(result))
-    for r in brackets + counts:
+    for r in brackets:
         print(list(r.values()))
 
 

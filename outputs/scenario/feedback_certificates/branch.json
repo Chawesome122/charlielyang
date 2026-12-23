@@ -16,5 +16,12 @@
  "largest_half_width": 0.1,
  "china_ahead_at_upper_corner": true,
  "global_uniqueness_claimed": false,
- "candidate_search_exhaustive": false
+ "closed_rest_state_system_valid": false,
+ "second_order_equations_changed_by_the_omitted_term": {
+  "common +0.70": 15,
+  "common -0.70": 16,
+  "common +0.00": 0,
+  "unequal +0.70,-0.70": 15,
+  "unequal -0.70,+0.70": 15
+ }
 }

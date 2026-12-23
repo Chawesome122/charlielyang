@@ -54,3 +54,20 @@ def content(mass_kg, ndpr, dy):
     return dict(ndpr_metal_t=(mass_kg * ndpr[0] / 1000, mass_kg * ndpr[1] / 1000),
                 ndpr_oxide_t=(mass_kg * ndpr[0] * OXIDE["NdPr_low"] / 1000, mass_kg * ndpr[1] * OXIDE["NdPr_high"] / 1000),
                 dy_oxide_t=(mass_kg * dy[0] * OXIDE["Dy"] / 1000, mass_kg * dy[1] * OXIDE["Dy"] / 1000))
+
+
+def opening_stock(needs, supplies, lead, recovery=1.):
+    """Oxide that must already be in stock before the first period for every period's need to be met.
+
+    `needs` and `supplies` are oxide tonnes by period, in the same order. Output of period t can be used
+    from period t + lead on. A fraction `recovery` of each tonne reaches the magnet. Stock left at the end
+    of a period carries over. The answer is the largest cumulative shortfall, or zero.
+    """
+    if len(needs) != len(supplies) or lead < 0 or not 0 < recovery <= 1:
+        raise ValueError("Use equal periods, a lead of zero or more and a recovery in (0, 1]")
+    need = have = worst = 0.
+    for t, n in enumerate(needs):
+        need += n / recovery
+        have += supplies[t - lead] if t >= lead else 0.
+        worst = max(worst, need - have)
+    return worst

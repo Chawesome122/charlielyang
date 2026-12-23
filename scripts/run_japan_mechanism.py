@@ -8,7 +8,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from weaponized.rare_earths.japan_mechanism import added_flow, content, percent_range, split_log_change, step
+from weaponized.rare_earths.japan_mechanism import added_flow, content, opening_stock, percent_range, split_log_change, step
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data/processed"
@@ -76,17 +76,40 @@ def main():
                 ndpr_oxide_t_low=c["ndpr_oxide_t"][0], ndpr_oxide_t_high=c["ndpr_oxide_t"][1],
                 share_of_lynas_ndpr_half_year_high=c["ndpr_oxide_t"][1] / light_half, share_of_firm_ndpr_half_year_high=c["ndpr_metal_t"][1] / (firm / 2),
                 dy_oxide_t_low=c["dy_oxide_t"][0], dy_oxide_t_high=c["dy_oxide_t"][1],
-                japan_firm_share_of_lynas_dy_tb_t=heavy_half * hre_firm / 100, japan_offered_share_of_lynas_dy_tb_t=heavy_half * hre_offer / 100,
-                dy_need_exceeds_offered_share="yes" if c["dy_oxide_t"][0] > heavy_half * hre_offer / 100 else "no" if c["dy_oxide_t"][1] <= heavy_half * hre_offer / 100 else "depends_on_recipe",
+                lynas_dy_tb_half_year_t=heavy_half, half_of_lynas_dy_tb_t=heavy_half * hre_firm / 100, three_quarters_of_lynas_dy_tb_t=heavy_half * hre_offer / 100,
+                pooled_need_exceeds_three_quarters="yes" if c["dy_oxide_t"][0] > heavy_half * hre_offer / 100 else "no" if c["dy_oxide_t"][1] <= heavy_half * hre_offer / 100 else "depends_on_recipe",
                 ndpr_cost_at_floor_usd_per_kg_magnet_low=ndpr[0] * floor, ndpr_cost_at_floor_usd_per_kg_magnet_high=ndpr[1] * floor,
                 floor_cost_share_of_price_if_flow_all_new=ndpr[0] * floor / flows[0]["usd_per_kg"], floor_cost_share_of_price_if_old_flow_kept=ndpr[1] * floor / flows[-1]["usd_per_kg"]))
     write("grade_requirements", grades)
+
+    # Quarter by quarter. Pooling the half year hides that output came mostly in the second quarter of 2026.
+    quarters = (("2025Q3", "2025-09-30", ("07", "08", "09")), ("2025Q4", "2025-12-31", ("10", "11", "12")), ("2026Q1", "2026-03-31", ("01", "02", "03")), ("2026Q2", "2026-06-30", ("04", "05", "06")))
+    extra = {q: sum(cell[f"{q[:4]}-{m}", JAPAN]["mass_kg"] - cell[f"2024-{m}", JAPAN]["mass_kg"] for m in ms) for q, _, ms in quarters}
+    output = {q: heavy[end] for q, end, _ in quarters}
+    balance, stocks = [], []
+    for g in read("magnet_demand/reference_grades.csv"):
+        dy = percent_range(g["native_dy_wt_percent"])
+        need = {q: content(extra[q], (0., 0.), dy)["dy_oxide_t"] for q in extra}
+        for q in extra:
+            balance.append(dict(grade=g["grade_suffix"], quarter=q, added_mass_kg=extra[q], dy_oxide_needed_t_low=need[q][0], dy_oxide_needed_t_high=need[q][1], lynas_dy_tb_output_t=output[q],
+                                three_quarters_if_proportional_t=output[q] * hre_offer / 100, need_exceeds_three_quarters=need[q][0] > output[q] * hre_offer / 100, need_exceeds_all_output=need[q][0] > output[q]))
+        for start, span in (("2025Q3", list(extra)), ("2026Q1", ["2026Q1", "2026Q2"])):
+            for part in (hre_offer / 100, 1.):
+                for lead in (0, 1):
+                    for recovery in (1., .8):
+                        low, high = (opening_stock([need[q][k] for q in span], [part * output[q] for q in span], lead, recovery) for k in (0, 1))
+                        stocks.append(dict(grade=g["grade_suffix"], first_quarter=start, part_of_dy_tb_output_available=part, quarters_from_oxide_to_import=lead, assumed_recovery=recovery,
+                                           opening_stock_needed_t_low=low, opening_stock_needed_t_high=high))
+    write("quarterly_balance", balance)
+    write("opening_stock", stocks)
     cap = heavy_half * hre_offer / 100 / (372.998 / 325.0) / (added / 1000)
     summary = dict(
         passed=True,
         source_months=[months[0], months[-1]], japan_2024_kg=first["mass_kg"], japan_2026_kg=last["mass_kg"],
         added_flow_usd_per_kg=[flows[-1]["usd_per_kg"], flows[0]["usd_per_kg"]], lynas_dy_tb_first_half_2026_t=heavy_half, lynas_dy_tb_four_quarters_t=year,
-        lynas_ndpr_first_half_2026_t=light_half, largest_average_dy_content_offered_share_supports=cap,
+        lynas_ndpr_first_half_2026_t=light_half, pooled_average_dy_content_that_three_quarters_supports=cap,
+        uh_need_first_quarter_2026_t=next(r["dy_oxide_needed_t_low"] for r in balance if (r["grade"], r["quarter"]) == ("UH", "2026Q1")), all_output_first_quarter_2026_t=output["2026Q1"],
+        element_split_of_offer_known=False, opening_stocks_observed=False, deliveries_observed=False, recovery_observed=False,
         input_origin_identified=False, grade_identified=False, qualified_use_identified=False, japanese_export_records_acquired=False,
         entire_offered_share_available_to_us_bound_magnets=False)
     (OUT / "analysis.json").write_text(json.dumps(summary, indent=2) + "\n")
@@ -99,16 +122,16 @@ def main():
     a.set_ylabel("Tonnes recorded per month")
     a.set_title("Japan-origin sintered magnets, U.S. imports", loc="left", fontsize=10)
     a.annotate("August 2024: 37 t\nat USD 17/kg", (7, mass[7]), (1.2, 52), arrowprops=dict(arrowstyle="-", color="#666666", lw=.8), color="#666666", fontsize=8)
-    pick = [g for g in grades if g["basis"] == "added_January_to_June"]
+    pick = [r for r in balance if r["quarter"] == "2026Q1"]
     for i, g in enumerate(pick):
-        b.plot([g["dy_oxide_t_low"], max(g["dy_oxide_t_high"], g["dy_oxide_t_low"] + .25)], [i, i], color="#f47230", lw=7, solid_capstyle="butt")
-    for x, label, ha in ((heavy_half * hre_firm / 100, "firm\n50%", "right"), (heavy_half * hre_offer / 100, "offered\n75%", "left")):
+        b.plot([g["dy_oxide_needed_t_low"], max(g["dy_oxide_needed_t_high"], g["dy_oxide_needed_t_low"] + .15)], [i, i], color="#f47230", lw=7, solid_capstyle="butt")
+    for x, label, ha in ((.75 * output["2026Q1"], "three\nquarters", "right"), (output["2026Q1"], "all\noutput", "left")):
         b.axvline(x, color="#191919", lw=1)
-        b.text(x + (.4 if ha == "left" else -.4), -.35, label, ha=ha, va="top", fontsize=8)
+        b.text(x + (.2 if ha == "left" else -.2), -.95, label, ha=ha, va="top", fontsize=8)
     b.set_yticks(range(len(pick)), [g["grade"] for g in pick])
-    b.set_ylim(6.6, -1.1)
+    b.set_ylim(6.6, -1.2)
     b.set_xlabel("Dysprosium oxide needed, tonnes")
-    b.set_title("Added flow, January to June, by assumed grade", loc="left", fontsize=10)
+    b.set_title("Added flow, first quarter of 2026, by grade", loc="left", fontsize=10)
     for ax in (a, b):
         ax.spines[["top", "right"]].set_visible(False)
         ax.grid(axis="y" if ax is a else "x", color="#e6e6e6", lw=.7)

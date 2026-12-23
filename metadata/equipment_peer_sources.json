@@ -1,7 +1,7 @@
 {
  "provenance_label": "supervisor_transcription, transcribed_without_original_bytes",
  "provenance_note": "The research supervisor read these tables on the issuer or SEC pages and supplied the values on 2026-12-22. This checkout holds no original bytes, so no SHA256 is recorded and no independent comparison with the pages is claimed. Table titles and form types were not supplied; the locators below repeat the supervisor's description.",
- "date_note": "A release date is given only where the document address prints it. Filing dates of the four SEC filings were not supplied and are left null.",
+ "date_note": "Release dates of the two Applied Materials documents are printed in their addresses. The four SEC filing dates are EDGAR filing dates read by the independent AI referee on 2026-12-23. This checkout did not read EDGAR itself.",
  "sources": [
   {
    "source_id": "amat_2026_q2_release",
@@ -30,7 +30,7 @@
    "locator": "China revenue, March quarter and nine months to date, with prior year",
    "geography_label": "China",
    "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000022/lrcx-20260329.htm",
-   "first_public_date": null,
+   "first_public_date": "2026-04-23",
    "sha256": null
   },
   {
@@ -40,7 +40,7 @@
    "locator": "China revenue, fiscal year and prior fiscal year",
    "geography_label": "China",
    "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
-   "first_public_date": null,
+   "first_public_date": "2026-08-07",
    "sha256": null
   },
   {
@@ -50,7 +50,7 @@
    "locator": "China ship-to revenue, March quarter and nine months to date, with prior year",
    "geography_label": "China, by ship-to location",
    "url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000016/klac-20260331.htm",
-   "first_public_date": null,
+   "first_public_date": "2026-04-30",
    "sha256": null
   },
   {
@@ -60,8 +60,11 @@
    "locator": "China ship-to revenue, fiscal year and prior fiscal year",
    "geography_label": "China, by ship-to location",
    "url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000027/klac-20260630.htm",
-   "first_public_date": null,
+   "first_public_date": "2026-08-06",
    "sha256": null
   }
- ]
+ ],
+ "independent_check_note": "The independent AI referee read public rendered pages on 2026-12-23 and reported that all ten Applied Materials and Lam entries, the six supplied KLA entries, 264 KLA regional amounts and 420 Tokyo Electron amounts agree with them. That is agreement with rendered pages. It is not a check of bytes, and direct binary requests returned HTTP 403.",
+ "referee_transcription_label": "referee_transcription, transcribed_without_original_bytes",
+ "referee_transcription_file": "data/processed/equipment_peers/referee_transcription.csv"
 }

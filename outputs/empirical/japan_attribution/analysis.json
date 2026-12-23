@@ -3,17 +3,21 @@
  "passed": true,
  "information_cutoff": "2026-10-11",
  "window_chosen_after_seeing_the_step": true,
- "decline_survives_when_direct_shipments_are_taken_as_japanese_made": true,
- "critical_direct_share": [
+ "fall_in_share_established": false,
+ "direct_match_not_chinese_that_secures_the_fall_t": 132.12909503349977,
+ "sintered_share_of_direct_exports_necessary_to_secure": [
   0.8390001208598954,
   0.750196422069994,
   0.7266388120806647
  ],
- "earlier_sintered_mix_most": [
+ "earlier_sintered_share_most": [
   0.4804282634018191,
   0.4757659948361001,
   0.47221031297501653
  ],
+ "direct_supply_at_earlier_share_could_secure": false,
+ "earlier_version_used_a_lower_bound_as_an_upper_bound": true,
+ "corrected_after": "independent AI referee, review of commit 78773f8",
  "manufacture_identified": false,
  "upstream_origin_identified": false,
  "dispatch_country_identified": false,

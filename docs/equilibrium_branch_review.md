@@ -4,13 +4,15 @@
 
 1. The 139 certified cells carry **one connected real-analytic equilibrium branch** over every response pair in [−.7, .7]².
 2. **Each certified policy has one rest state in its box, and every path from the box approaches it.** Proved exactly on all 139 cells.
-3. **A stronger response by the target lowers long-run leverage against it, and the share kept, at every pair in the square.** Between .28 and .76 log points per unit of response.
+3. **A stronger response by the target lowers long-run leverage against it, and the share kept, at every pair in the square.** Between .27 and .76 log points per unit of response.
 4. **There is at most one retention tie at each level of either response, and all ties lie on one increasing curve.** For 13 levels of China's response, the U.S. response at which both sides keep equal long-run shares is **bracketed with certified signs**. It exceeds China's response at every one.
-5. A numerical search finds other algebraic candidates at rest. In every case tried, exactly one of them is stable, and it is the certified branch. **This is evidence and not a uniqueness proof.**
+5. **Withdrawn:** an earlier search for other equilibria through 32 closed equations at a rest state. [The equations are wrong](#withdrawn-a-closed-system-at-the-rest-state). Results 1 to 4 never used them.
+
+An independent AI referee checked result 1 and the bracketed ties on the review commit. Results 2 to 4 are newer. The referee proposed a separate contraction bound that supports result 2 and has not seen the program behind results 2 to 4.
 
 All parameters are hypothetical.
 
-[Verifier](../certificates/verify_connection.py) · [Links](../outputs/scenario/feedback_certificates/connection.json) · [Run](../scripts/run_equilibrium_branch.py) · [Tie brackets](../outputs/scenario/feedback_certificates/tie_brackets.csv) · [Candidates](../outputs/scenario/feedback_certificates/rest_candidate_counts.csv) · [Interior theory](feedback_certificates_review.md)
+[Verifier](../certificates/verify_connection.py) · [Links](../outputs/scenario/feedback_certificates/connection.json) · [Run](../scripts/run_equilibrium_branch.py) · [Tie brackets](../outputs/scenario/feedback_certificates/tie_brackets.csv) · [Omitted curvature](../outputs/scenario/feedback_certificates/omitted_curvature.csv) · [Interior theory](feedback_certificates_review.md)
 
 ## Why the cells needed connecting
 
@@ -71,43 +73,60 @@ At each level of China's response, exact intervals show China keeping the larger
 
 Signs of policy derivatives do not settle these questions, because the rest state moves too. The program therefore works with the certified policy itself, $u=p+d$, where $p$ is a known polynomial and $d$ is analytic with coefficients summing to at most $e$.
 
-1. **Derivatives of the unknown part.** For $|x_l|\le t<1$, $|\partial_{x_l}d|\le e\max_n nt^{n-1}$. This holds in the states and in the two responses alike.
-2. **Squeeze.** If all states in a box $B$ give actions in $U$, then every path's pipeline ends up in $U$ (up to an arbitrarily small margin, which the program adds), and capability ends up between the rest points at the ends of $U$. Repeating this shrinks the invariant box to a small box that every path enters.
-3. **Contraction.** In that box the closed-loop Jacobian has a negative logarithmic norm in $\max(|r_i|,|s_i|/w)$. So two paths approach each other at a fixed rate, at least .10 a year in every cell. A rest state exists by Brouwer's theorem, it is unique, and all paths from the invariant box converge to it.
-4. **Signs.** Implicit differentiation at the rest state gives rational intervals for the derivatives of long-run leverage, the share kept and the gap between the two sides' shares.
+1. **Derivatives of the unknown part.** Write $d=\sum_e d_ex^e$ with $\sum_e|d_e|\le e_{\max}$. If $|x_l|\le t<1$ and the other coordinates are at most one in size, then $|\partial_{x_l}d|\le\sum_e|d_e|e_lt^{e_l-1}\le e_{\max}\max_nnt^{n-1}$. The bound covers states and responses alike, because the certified norm sums over both. The maximum is over integers: the sequence rises until $n=t/(1-t)$ and then falls.
+2. **Squeeze.** Suppose all paths are in a box $B$ after some common time, and that states in $B$ give actions in $[\underline u_i,\bar u_i]$. Since $\dot s_i=\kappa_i(u_i-s_i)$, every pipeline is within $[\underline u_i-\epsilon,\bar u_i+\epsilon]$ after a further common finite time. At those pipelines $\dot r_i$ is negative above the upper rest point and positive below the lower one, so after another common time $r_i$ is within $\epsilon$ of the interval between them. With $\epsilon=2^{-24}$ this gives a smaller box, and finitely many repetitions give a small box $B$ that every path enters by a common time and does not leave again.
+3. **Contraction.** For $x,y\in B$ the difference of the drifts is $\bar J(x-y)$ with $\bar J$ the average Jacobian on the segment, which lies in the convex box. Every entry of $\bar J$ is in the verified interval for that entry. In the norm $\max_i(|r_i|,|s_i|/w)$ the logarithmic norm of $\bar J$ is at most the largest of
+$$-(g_ie^{\beta_is_i}+\delta_i)+w\,|\beta_i(1-r_i)g_ie^{\beta_is_i}|,\qquad \kappa_i\Bigl(\partial_{s_i}u_i-1+|\partial_{s_j}u_i|+\tfrac1w\sum_k|\partial_{r_k}u_i|\Bigr),$$
+with the worst values on $B$. The verifier finds it at most $-.10$ on every cell. So two paths in $B$ approach each other at that rate. A rest state is a constant path, so it lies in $B$ and there is at most one. One exists by Brouwer's theorem on the invariant box. Every path from the invariant box converges to it exponentially. The rate holds inside $B$, that is, after the common entry time.
+4. **Signs.** At rest $s_i=u_i$ and $r_i/(1-r_i)=(g_i/\delta_i)e^{\beta_iu_i}$, so $dr_l=r_l(1-r_l)(\beta_l\,ds_l+s_l\,d\beta_l)$. Inserted in $u=u(r,s,\beta)$ this gives $M\,ds=(\partial_{\beta_j}u+\partial_{r_j}u\,r_j(1-r_j)s_j)\,d\beta_j$ with $M_{il}=\delta_{il}-\partial_{s_l}u_i-\partial_{r_l}u_i\,r_l(1-r_l)\beta_l$. The program encloses $M$ on $B$, refuses if its determinant may vanish, and solves by Cramer's rule in rational intervals rounded outward. Then $d\ln L_i=ds_i/u_i-r_i(\beta_ids_i+s_id\beta_i)$, and the share kept subtracts $d\ln u_i$ at the start.
+5. **One function over the square.** Neighbouring cells have different state boxes, and each statement above concerns the cell's own box. All boxes contain the start $z_*$. On a shared response pair the two policies agree near the path from $z_*$, which stays in both boxes. That path converges to both rest states, so they are the same. Long-run leverage and the shares kept are therefore single-valued functions on the whole square, and a sign that holds on every cell is a sign on the square.
 
-| Effect of a stronger response, log points per unit | Range over the square | Sign certified on |
+**A second route to the unique rest state.** The referee bounded the same policies on the larger set $r_i\ge.4$ with absolute coefficient sums and a different norm. We reran that calculation: the largest row sum is .5844, so the pipeline rate is at most $-.5(1-.5844)<-.2$ and the overall logarithmic norm at most $-.07$. It uses the saved error bounds. Two different estimates thus agree on result 2. Neither says anything about equilibria with other policies.
+
+| Effect of a stronger response, log points per unit | Range over the square, rounded outward | Sign certified on |
 |---|---:|---:|
-| China's response on long-run U.S. leverage | −.76 to −.28 | 100% |
-| U.S. response on long-run Chinese leverage | −.75 to −.29 | 100% |
-| China's response on the share the U.S. keeps | −.70 to −.16 | 100% |
+| China's response on long-run U.S. leverage | −.76 to −.27 | 100% |
+| U.S. response on long-run Chinese leverage | −.76 to −.28 | 100% |
+| China's response on the share the U.S. keeps | −.71 to −.15 | 100% |
 | U.S. response on the share China keeps | −.71 to −.17 | 100% |
 | China's response on the U.S. lead in shares | −.78 to −.02 | 100% |
-| U.S. response on the U.S. lead in shares | +.02 to +.77 | 100% |
-| Either response on the *same* side's own leverage | −.15 to +.05 | 60% |
+| U.S. response on the U.S. lead in shares | +.02 to +.78 | 100% |
+| Either response on the *same* side's own leverage | −.15 to +.06 | 60% |
 
-**The tie.** The gap falls strictly in China's response and rises strictly in the U.S. response. So each level has at most one tie, and the implicit function theorem makes the ties an increasing analytic curve. The 13 brackets lie on it. Its slope is [.997 at zero](weak_response_theorem.md). The interval bounds on the slope elsewhere are too wide to be useful.
+**The tie: what is shown where.**
+
+| Statement | Range | Reason |
+|---|---|---|
+| At most one tie per level of either response | Whole square | The gap falls strictly in China's response and rises strictly in the U.S. response |
+| A tie exists | Each of 13 levels of China's response from −.7 to .5 | Certified opposite signs |
+| A tie exists | *Every* level of China's response from −.7 to .5 | Between two levels with ties at $y'<y''$ the gap is negative at $y'$ and positive at $y''$ |
+| The ties form one increasing analytic curve | Where they exist | The two rows above and the implicit function theorem |
+| Existence above .5 | Not shown | At (.7, .7) China's lead is certified |
+
+ Its slope is [.997 at zero](weak_response_theorem.md). The interval bounds on the slope elsewhere are too wide to be useful.
 
 **What is still open.** The last row: whether one's own adaptation lowers one's own long-run leverage. It does at zero (−.04), and the bounds do not settle it for 40% of the square.
 
 **What this is not.** The rest state is unique *given the certified policy*. Another feedback equilibrium could have another policy.
 
-## Other equilibria
+## Withdrawn: a closed system at the rest state
 
-If policies are interior and the values are three times differentiable at a rest state, third derivatives drop out there. The rest state, four gradients and Hessians of both players then solve a closed system of 32 equations in 32 unknowns. Newton's method was started from 1,200 random points for each of seven cases.
+Earlier versions said that at a smooth interior rest state all third derivatives drop out, so that the rest state, gradients and Hessians solve 32 equations in 32 unknowns. **That is false.** An independent AI referee found the error.
 
-| Responses (China, U.S.), complementarity | Roots found | Within action limits | Stable |
-|---|---:|---:|---:|
-| (0, 0), .15 | 15 | 15 | 1 |
-| (.7, .7), .15 | 11 | 11 | 1 |
-| (−.7, −.7), .15 | 10 | 5 | 1 |
-| (.7, −.7), .15 | 12 | 9 | 1 |
-| (−.7, .7), .15 | 11 | 9 | 1 |
-| (.7, .7), .4 | 4 | 4 | 1 |
-| (0, 0), .4 | 14 | 14 | 1 |
+Differentiate $\rho_iV_i=\pi_i(z,u)+F\cdot\nabla V_i$ in $z_a$ and $z_b$ where $F=0$. The third derivatives that multiply $F$ vanish, and player $i$'s own policy curvature drops out because $\partial H_i/\partial u_i=0$. The rival's does not:
+$$C_i\,\partial_{ab}u_j=C_i\sum_k(K^{-1})_{jk}\,\kappa_k\,\partial_{ab}\partial_{s_k}V_k,\qquad C_i=q_iu_i-d_i(1-r_j)+\kappa_j\partial_{s_j}V_i .$$
 
-Both random seeds find the stable root in every case. In the five baseline cases it lies inside the certified steady-state interval.
+[A new exact program](../certificates/verify_curvature.py) encloses this term at the true rest state of the certified equilibria.
 
-**What the unstable roots mean.** At such a point the players' own policies drive the state away. No equilibrium has been constructed from any of them. They are not excluded either: a smooth equilibrium could have an unstable rest point together with another attractor.
+| Responses (China, U.S.) | Second-order equations | Changed by a certified nonzero amount |
+|---|---:|---:|
+| (0, 0) | 20 | 0 |
+| (.7, .7) | 20 | 15 |
+| (−.7, −.7) | 20 | 16 |
+| (.7, −.7) and (−.7, .7) | 20 each | 15 each |
 
-**What this search cannot see.** Rest states with an action at a limit, equilibria with kinks or jumps, history-dependent strategies, and roots that Newton's method missed.
+At (.7, .7) the largest term, in the U.S. equation with $a=b=r_2$, lies in [.0101908, .0102791]. The referee's separate calculation gave [.0101904, .0102796]. At zero response policies are linear and the term is zero for the certified equilibrium. It need not be zero for other candidates.
+
+So the certified equilibrium itself does not satisfy the 32 equations. The 4 to 15 roots per case solve a quadratic truncation. They are not equilibrium candidates, and their number and stability say nothing about multiplicity or uniqueness. We withdraw all statements based on them. The old files remain as history and are [marked](../outputs/scenario/feedback_certificates/superseded.json). No current result reads them.
+
+**What is known about other equilibria:** nothing beyond local uniqueness in each certificate's ball. Equilibria with other policies, with kinks, or with history-dependent strategies are not excluded.

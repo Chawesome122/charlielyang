@@ -1,6 +1,6 @@
 # When does leverage erode itself?
 
-**Answer.** In this model leverage falls for three separate reasons, and only one is adaptation. Adaptation alone is the smallest of the three in every certified equilibrium that starts from low capability. It determines the direction of change only when the target starts at its unrestricted rest point.
+**Answer.** In this model leverage falls for three separate reasons, and only one is adaptation. Adaptation alone is the smallest of the three at every certified point tested, each starting from capability .25. When the target starts at its unrestricted rest point the catch-up part is zero, and adaptation and the actor's withdrawal decide the direction.
 
 All parameters are hypothetical. The statements about constant restrictions are proved by hand. The equilibrium numbers come from [certified intervals](../outputs/scenario/feedback_certificates/equilibrium_points.csv).
 
@@ -43,7 +43,7 @@ Index 1 is China's capability, which the U.S. targets, and $\beta_{\rm China}$ i
 | **Total** | **−89.7** | **−125.3** | **−151.3** | **−84.8** | **−120.3** | **−146.3** |
 
 - **Most erosion would happen without adaptation.** At a response of .7 the direct part is 9% of the total. Moving the response from 0 to .7 adds 25.9 points for the U.S., of which 13.7 are direct and 12.2 are extra withdrawal.
-- **The largest part is the actor's own choice.** The gain from restricting is proportional to what the target still lacks, so the actor restricts less as the target catches up. An observer who sees less trade restriction later could misread this as a policy change unrelated to capability.
+- **Withdrawal is the largest part in 25 of the 50 cases, and catch-up in the other 25.** Withdrawal leads for stronger responses. The gain from restricting is proportional to what the target still lacks, so the actor restricts less as the target catches up. An observer who sees less trade restriction later could misread this as a policy change unrelated to capability.
 - **The ranking reversal is explained by (e).** The log gap in $g/\delta$ is .049. At the zero-response steady action of .38 the formula gives an offset of .128. The equilibrium offset is .104 at −.7, .137 at zero and .160 at .5. It moves because actions differ between sides and across responses.
 
 ## A counterexample: lower leverage, higher value
@@ -63,7 +63,7 @@ Both sides keep less leverage and both are better off in their own units. Each r
 $$\beta=\frac{\ln\frac{r_a}{1-r_a}-\ln\frac{r_b}{1-r_b}}{u_a-u_b}.$$
 Growth and depreciation both cancel. This is stronger than the earlier design, which needed $\delta$ and transition rates.
 
-If $\ln(g/\delta)$ may also differ by up to $\eta$ between the two episodes for other reasons, then every $\beta$ within $\eta/|u_a-u_b|$ of this value fits. **The sign is identified exactly when the measured log-odds gap exceeds $\eta$ plus the reading error.** No amount of extra data at the same two intensities relaxes that condition.
+If $\ln(g/\delta)$ may also differ by up to $\eta$ between the two episodes for other reasons, then every $\beta$ within $\eta/|u_a-u_b|$ of this value fits. **The sign is identified exactly when the measured log-odds gap exceeds $\eta$ plus the reading error.** More data at the same two intensities do not relax that condition, unless the drift between them is measured or restricted in some other way.
 
 | Largest capability error (on a 0–1 index) that still reveals the sign | No other change in $g/\delta$ | Up to 10% | Up to 20% |
 |---|---:|---:|---:|

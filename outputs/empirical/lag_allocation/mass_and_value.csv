@@ -1,0 +1,13 @@
+unit_value_low_usd_per_kg,unit_value_high_usd_per_kg,shipping,arrivals,status
+10,175,both routes one or two months,January to December,"infeasible, certified"
+10,175,both routes one or two months,August to December,"infeasible, certified"
+10,175,"direct one or two, onward two",January to December,"infeasible, certified"
+10,175,"direct one or two, onward two",August to December,"infeasible, certified"
+10,175,"direct zero to two, onward one or two",January to December,feasible
+10,175,"direct zero to two, onward one or two",August to December,feasible
+20,100,both routes one or two months,January to December,"infeasible, certified"
+20,100,both routes one or two months,August to December,"infeasible, certified"
+20,100,"direct one or two, onward two",January to December,"infeasible, certified"
+20,100,"direct one or two, onward two",August to December,"infeasible, certified"
+20,100,"direct zero to two, onward one or two",January to December,"infeasible, certified"
+20,100,"direct zero to two, onward one or two",August to December,"infeasible, certified"

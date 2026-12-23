@@ -98,10 +98,10 @@ ADDITIONAL_ANALYSIS_PATHS = {
     "outputs/scenario/feedback_certificates": (
         "analysis.json", "certificates.csv", "equilibrium_points.csv", "numerical_paths.csv", "response_slopes.csv",
         "search_log_points.csv", "search_log_square.csv", "search_log_regions.csv", "retention_ties.csv", "retention_ranking.pdf",
-        "cell_bounds.json", "connection.json", "branch.json", "tie_brackets.csv", "rest_candidates.csv", "rest_candidate_counts.csv",
+        "cell_bounds.json", "connection.json", "branch.json", "tie_brackets.csv", "omitted_curvature.csv", "superseded.json",
     ),
     "outputs/scenario/binding_actions": (
-        "analysis.json", "binding_certificates.csv", "search_log.csv", "search_log_wide.csv", "path_from_low_capability.csv", "numerical_deviations.csv", "binding_path.pdf",
+        "analysis.json", "binding_certificates.csv", "search_log.csv", "search_log_wide.csv", "path_from_low_capability.csv", "numerical_deviations.csv", "field_crosscheck.csv", "binding_path.pdf",
     ),
     "outputs/scenario/erosion_theorem": (
         "analysis.json", "decomposition.csv", "tie_formula.csv", "observation_design.csv", "odds_design.csv", "decomposition.pdf",
@@ -115,7 +115,7 @@ ADDITIONAL_ANALYSIS_PATHS = {
     "outputs/scenario/flow_equivalence": ("analysis.json", "demand_requirement.csv"),
     "outputs/empirical/schedule_risk": ("analysis.json", "completion_bounds.csv", "joint_plans.csv"),
     "outputs/empirical/equipment_peer_panel": (
-        "analysis.json", "china_revenue.csv", "contrasts.csv", "kla_regions.csv", "rule_sensitivity.csv", "supplier_ranking.csv", "equipment_peer_panel.pdf",
+        "analysis.json", "china_revenue.csv", "contrasts.csv", "kla_regions.csv", "rule_sensitivity.csv", "supplier_ranking.csv", "revenue_shares.csv", "extension_contrasts.csv", "equipment_peer_panel.pdf",
     ),
     "outputs/empirical/china_exports": ("analysis.json", "mirror.csv", "destination_changes.csv", "taiwan_vietnam.csv"),
     "outputs/empirical/japan_attribution": ("analysis.json", "thresholds.csv", "sensitivity.csv", "japan_attribution.pdf"),
@@ -126,8 +126,9 @@ ADDITIONAL_ANALYSIS_PATHS = {
     ),
     "outputs/empirical/japan_mechanism": (
         "analysis.json", "log_splits.csv", "monthly_step.csv", "added_flow.csv", "reference_unit_values.csv",
-        "grade_requirements.csv", "japan_mechanism.pdf",
+        "grade_requirements.csv", "quarterly_balance.csv", "opening_stock.csv", "japan_mechanism.pdf",
     ),
+    "outputs/empirical/lag_allocation": ("analysis.json", "coverage.csv", "allocations.csv", "mass_and_value.csv"),
     "outputs/empirical/japan_exports": (
         "analysis.json", "monthly.csv", "window_levels.csv", "unmatched.csv", "japan_import_origins.csv", "attribution_bounds.csv", "third_country_screen.csv", "third_country_exports_to_us.csv", "japan_exports.pdf",
     ),
@@ -189,7 +190,7 @@ CONTINUATION_DIAGNOSTICS = {
         "monthly_magnet_trade", "semiconductor_longitudinal", "australian_endpoint_followup", "rare_earth_service_envelopes")},
     "australian_progression": "outputs/empirical/australian_progression/analysis.json",
     **{module: f"outputs/empirical/{module}/analysis.json" for module in
-       ("magnet_diversification", "china_system_sales", "australian_stage_challenge", "japan_mechanism", "australian_locked_forecast",
+       ("magnet_diversification", "china_system_sales", "australian_stage_challenge", "japan_mechanism", "lag_allocation", "australian_locked_forecast",
         "japan_exports", "equipment_peers", "equipment_peer_panel", "japan_attribution", "china_exports", "australian_calibration", "schedule_risk", "equipment_trade", "identification_map", "two_channels")},
     "import_mass_allocation": "outputs/conditional/rare_earths/import_mass_allocation/analysis.json",
     **{module: f"outputs/scenario/{module}/analysis.json" for module in

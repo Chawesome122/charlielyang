@@ -16,7 +16,6 @@ sys.path.insert(0, str(ROOT / "certificates"))
 import verify_certificate as base  # noqa: E402
 
 from weaponized.game import response_design as rd  # noqa: E402
-from weaponized.game import rest_jets  # noqa: E402
 from weaponized.game.weak_response import Weak, baseline  # noqa: E402
 
 OUT = ROOT / "outputs/scenario"

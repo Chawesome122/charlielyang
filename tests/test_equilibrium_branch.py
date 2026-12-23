@@ -71,7 +71,7 @@ def test_tie_brackets_contain_the_numerical_tie_and_carry_opposite_signs():
         assert lo < ties[x] < hi and lo > x and float(r["gap_at_low_most"]) < 0 < float(r["gap_at_high_least"])
 
 
-def test_jet_arithmetic_and_the_zero_response_root():
+def test_archived_jet_arithmetic_and_the_zero_response_root():
     rng = np.random.default_rng(3)
     z = rng.uniform(.1, .9, 4)
     x = lambda p: [rest_jets.Jet(np.array([p[l]]), np.eye(4)[l][None]) for l in range(4)]
@@ -87,7 +87,39 @@ def test_jet_arithmetic_and_the_zero_response_root():
     assert good and good[0]["y"][:4] == pytest.approx(np.r_[r, stage], abs=1e-8) and good[0]["y"][[6, 11]] == pytest.approx([0, 0], abs=1e-8)
 
 
-def test_saved_search_reports_one_stable_candidate_and_claims_no_uniqueness():
-    assert all(r["stable_inside"] == "1" and r["stable_root_matches_certificate"] in ("True", "") for r in rows("rest_candidate_counts.csv"))
+def test_the_truncated_system_is_exact_only_where_policies_are_linear():
+    """At zero response the certified policies are linear, so the omitted term vanishes. At .7 it does not."""
+    terms = rows("omitted_curvature.csv")
+    by = lambda case: [r for r in terms if r["case"] == case]
+    assert len(by("common +0.70")) == 20 and not any(r["certified_nonzero"] == "True" for r in by("common +0.00"))
+    hit = next(r for r in by("common +0.70") if r["player"] == "us" and r["state_a"] == r["state_b"] == "target_capability_china")
+    # the referee's independent enclosure, computed with other code
+    assert .0101904 <= float(hit["omitted_low"]) < float(hit["omitted_high"]) <= .0102796
+    assert all(sum(r["certified_nonzero"] == "True" for r in by(c)) > 0 for c in ("common -0.70", "unequal +0.70,-0.70", "unequal -0.70,+0.70"))
+
+
+def test_omitted_term_agrees_with_finite_differences():
+    import verify_curvature as curvature
+    from weaponized.game.binding_paths import Binding
+    cert = next(c for c in base.load(ROOT / "certificates/points.json")["certificates"] if c["name"] == "common +0.70")
+    _, rest, terms = curvature.study(cert)
+    game, z, h = Binding(cert), np.array([float(sum(v) / 2) for v in rest["capabilities"] + rest["pipelines"]]), 1e-3
+    u = lambda x: game.core(x)[2]
+    for r in terms:
+        i, j, a, b = r["player"], 1 - r["player"], np.eye(4)[r["a"]] * h, np.eye(4)[r["b"]] * h
+        bend = ((u(z + a + b) - u(z + a - b) - u(z - a + b) + u(z - a - b)) / (4 * h * h))[j]
+        c = game.q[i] * u(z)[i] - game.damage[i] * (1 - z[j]) + game.kappa[j] * game.core(z)[1][i, 2 + j]
+        assert float(r["omitted"].lo) - 2e-6 <= c * bend <= float(r["omitted"].hi) + 2e-6
+
+
+def test_no_current_result_uses_the_withdrawn_search():
+    status = json.loads((OUT / "superseded.json").read_text())
+    assert status["status"] == "withdrawn" and not status["evidence_for_any_current_claim"]
+    for path in [*(ROOT / "scripts").glob("*.py"), *(ROOT / "src").rglob("*.py")]:
+        text = path.read_text()
+        assert "import rest_jets" not in text and "rest_jets." not in text.replace("rest_jets.py", ""), path
+    claims = json.loads((ROOT / "manuscript/claims.json").read_text())
+    assert not {c["evidence"].rsplit("/", 1)[-1] for c in claims} & set(status["files"])
+    assert all((OUT / f).exists() for f in status["files"])                # kept as history
     a = json.loads((OUT / "branch.json").read_text())
-    assert a["passed"] and not a["global_uniqueness_claimed"] and not a["candidate_search_exhaustive"]
+    assert a["passed"] and not a["global_uniqueness_claimed"] and not a["closed_rest_state_system_valid"]

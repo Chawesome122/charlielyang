@@ -1,9 +1,9 @@
 quantity,statement,decided_tiles,tiles,decided_area_share,lowest,highest
-dL_0_0,U.S. long-run leverage falls when China adapts more,139,139,1,-0.758831,-0.276501
-dL_1_1,Chinese long-run leverage falls when the U.S. adapts more,139,139,1,-0.754233,-0.289225
-dL_0_1,U.S. long-run leverage falls when the U.S. adapts more,121,139,0.596436,-0.145253,0.0496981
-dL_1_0,Chinese long-run leverage falls when China adapts more,119,139,0.598877,-0.142764,0.0508394
-dKept_0_0,The share of U.S. leverage kept falls when China adapts more,139,139,1,-0.704438,-0.159172
-dKept_1_1,The share of Chinese leverage kept falls when the U.S. adapts more,139,139,1,-0.705251,-0.174868
-dGap_0,The U.S. relative advantage in retention falls when China adapts more,139,139,1,-0.777342,-0.02191
-dGap_1,The U.S. relative advantage in retention rises when the U.S. adapts more,139,139,1,0.0235728,0.772194
+dL_0_0,U.S. long-run leverage falls when China adapts more,139,139,1,-0.7589,-0.2765
+dL_1_1,Chinese long-run leverage falls when the U.S. adapts more,139,139,1,-0.7543,-0.2892
+dL_0_1,U.S. long-run leverage falls when the U.S. adapts more,121,139,0.596436,-0.1453,0.0497
+dL_1_0,Chinese long-run leverage falls when China adapts more,119,139,0.598877,-0.1428,0.0509
+dKept_0_0,The share of U.S. leverage kept falls when China adapts more,139,139,1,-0.7045,-0.1591
+dKept_1_1,The share of Chinese leverage kept falls when the U.S. adapts more,139,139,1,-0.7053,-0.1748
+dGap_0,The U.S. relative advantage in retention falls when China adapts more,139,139,1,-0.7774,-0.0219
+dGap_1,The U.S. relative advantage in retention rises when the U.S. adapts more,139,139,1,0.0235,0.7722

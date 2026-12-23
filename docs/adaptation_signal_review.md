@@ -23,11 +23,11 @@ Leverage retained is an actor's restriction times the target's remaining vulnera
 
 From the low start leverage erodes even when restriction *slows* the target. At a response of .7, adaptation explains 16% of the two-year loss and 8% of the 40-year loss. From the rest point it explains all of it. The same response supports either conclusion, depending on where capability starts. A universal claim that restrictions erode their own leverage is therefore not a property of this model.
 
-## One intensity level cannot identify the response
+## One settled outside intensity cannot identify the response
 
-**Proposition.** Let the action be constant at $v$ with a settled pipeline. Capability then depends on $(g,\beta)$ only through $ge^{\beta v}$. For every alternative $\beta'$ the growth rate $g'=ge^{(\beta-\beta')v}$ gives exactly the same path.
+**Proposition.** Let the action be constant at $v$, set from outside, with a settled pipeline and unknown growth $g$. Capability then depends on $(g,\beta)$ only through $ge^{\beta v}$. For every alternative $\beta'$ the growth rate $g'=ge^{(\beta-\beta')v}$ gives exactly the same path.
 
-At $v=.66$, a response of .7 with growth .12 is indistinguishable from no response with growth .190, and from −.7 with growth .302. A longer series does not help.
+At $v=.66$, a response of .7 with growth .12 is indistinguishable from no response with growth .190, and from −.7 with growth .302. A longer series does not help. A constant action whose pipeline is still filling does help, because $s$ then varies.
 
 **What would identify it.** Capability observed at two known intensities, with growth and depreciation unchanged between them, gives total rates $\lambda_1,\lambda_2$ and
 
@@ -55,7 +55,7 @@ Even with a perfect mapping from these flows to vulnerability, the choice of how
 | ASML system sales shipped to China | **Partially identified** | Quarterly intervals from rounded shares |
 | Tokyo Electron net sales in China | **Measured** in yen, to one display unit | Includes parts and services |
 | Fraction of Japan's added flow made in China | **Unidentified** | A fraction of 71% would cancel the two-year decline in China's share |
-| Feasible non-Chinese heavy feed for Japan's added flow | **Partially identified** | Depends on grade: possible to UH, impossible at EH and AH from Lynas alone |
+| Feasible non-Chinese heavy feed for Japan's added flow | **Partially identified** | Depends on grade and stock. In 2026 Q1 grade UH needs slightly more than all of Lynas's combined Dy and Tb |
 | Speed of new supply | **Administrative only** | Australian reported completion. Physical commissioning is unobserved |
 | Capability levels $r_1,r_2$ | **Unidentified** | No qualified national denominator in either channel |
 | Restriction intensity $u_1,u_2$ | **Unidentified** | Rules and dates are coded. A scale is not |

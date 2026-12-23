@@ -1,15 +1,15 @@
 {
   "requirements": 85,
   "counts": {
-    "PARTIAL": 58,
-    "VERIFIED": 22,
+    "PARTIAL": 60,
+    "VERIFIED": 20,
     "BLOCKED": 4,
     "NOT ATTEMPTED": 1
   },
   "by_category": {
     "acceptance": {
-      "PARTIAL": 19,
-      "VERIFIED": 5,
+      "PARTIAL": 20,
+      "VERIFIED": 4,
       "BLOCKED": 1
     },
     "detailed_contract": {
@@ -19,14 +19,14 @@
       "NOT ATTEMPTED": 1
     },
     "mandatory_test": {
-      "VERIFIED": 13,
-      "PARTIAL": 1,
+      "VERIFIED": 12,
+      "PARTIAL": 2,
       "BLOCKED": 1
     },
     "outstanding": {
       "PARTIAL": 5
     }
   },
-  "requirements_not_fully_verified": 63,
+  "requirements_not_fully_verified": 65,
   "publication_ready": false
 }

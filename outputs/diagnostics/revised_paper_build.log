@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.22)  23 DEC 2026 16:31
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.22)  23 DEC 2026 19:41
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -528,15 +528,14 @@ pdf)
 Package pdftex.def Info: ../outputs/scenario/erosion_theorem/decomposition.pdf 
  used on input line 134.
 (pdftex.def)             Requested size: 403.9896pt x 162.72575pt.
- [5 <../outputs/scenario/erosion_theorem/decomposition.pdf>] [6]
-<../outputs/scenario/response_design/designs.pdf, id=281, 476.98201pt x 209.583
+ [5 <../outputs/scenario/erosion_theorem/decomposition.pdf>] [6] [7]
+<../outputs/scenario/response_design/designs.pdf, id=290, 476.98201pt x 209.583
 01pt>
 File: ../outputs/scenario/response_design/designs.pdf Graphic file (type pdf)
 <use ../outputs/scenario/response_design/designs.pdf>
 Package pdftex.def Info: ../outputs/scenario/response_design/designs.pdf  used 
 on input line 205.
 (pdftex.def)             Requested size: 394.59248pt x 173.3846pt.
- [7]
 <../outputs/empirical/two_channels/attribution.pdf, id=293, 476.98201pt x 195.1
 29pt>
 File: ../outputs/empirical/two_channels/attribution.pdf Graphic file (type pdf)
@@ -554,16 +553,16 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
  [12] [13] [14]) [15] [16
 
-] [17] [18]
-<../outputs/empirical/equipment_trade/equipment_trade.pdf, id=557, 462.52798pt 
+] [17] [18] [19]
+<../outputs/empirical/equipment_trade/equipment_trade.pdf, id=570, 462.52798pt 
 x 224.037pt>
 File: ../outputs/empirical/equipment_trade/equipment_trade.pdf Graphic file (ty
 pe pdf)
 <use ../outputs/empirical/equipment_trade/equipment_trade.pdf>
 Package pdftex.def Info: ../outputs/empirical/equipment_trade/equipment_trade.p
-df  used on input line 401.
+df  used on input line 420.
 (pdftex.def)             Requested size: 347.62129pt x 168.38626pt.
- [19 <../outputs/empirical/equipment_trade/equipment_trade.pdf>] [20] (./revise
+ [20 <../outputs/empirical/equipment_trade/equipment_trade.pdf>] [21] (./revise
 d_paper.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
@@ -573,13 +572,13 @@ Package rerunfilecheck Info: File `revised_paper.out' has not changed.
 (rerunfilecheck)             Checksum: 22290E45DF0994E9870CA254EBBD4BA6;4176.
  ) 
 Here is how much of TeX's memory you used:
- 13659 strings out of 476106
- 209189 string characters out of 5793932
+ 13668 strings out of 476106
+ 209265 string characters out of 5793932
  1955975 words of memory out of 5000000
- 35148 multiletter control sequences out of 15000+600000
- 578382 words of font info for 204 fonts, out of 8000000 for 9000
+ 35149 multiletter control sequences out of 15000+600000
+ 578640 words of font info for 207 fonts, out of 8000000 for 9000
  59 hyphenation exceptions out of 8191
- 75i,11n,79p,1557b,621s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,11n,79p,1559b,621s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texl
@@ -590,18 +589,19 @@ fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-dist/fonts/t
 ype1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
 blic/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/am
 sfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
-cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy1
-0.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb><
-/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/sh
-are/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/te
-xlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti8.pfb></usr/share/texlive/t
-exmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-d
-ist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-di
-st/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on revised_paper.pdf (20 pages, 404525 bytes).
+cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.
+pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></
+usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/sha
+re/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texl
+ive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/te
+xmf-dist/fonts/type1/public/amsfonts/cm/cmti8.pfb></usr/share/texlive/texmf-dis
+t/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-dist/font
+s/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts
+/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on revised_paper.pdf (21 pages, 422976 bytes).
 PDF statistics:
- 741 PDF objects out of 1000 (max. 8388607)
- 502 compressed objects within 6 object streams
- 105 named destinations out of 1000 (max. 500000)
+ 759 PDF objects out of 1000 (max. 8388607)
+ 517 compressed objects within 6 object streams
+ 107 named destinations out of 1000 (max. 500000)
  41685 words of extra memory for PDF output out of 42996 (max. 10000000)
 

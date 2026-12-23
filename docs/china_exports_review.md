@@ -42,7 +42,7 @@ Mass is not used here. China's 2024 mass to the United States is flagged as esti
 ## Vietnam and Taiwan
 
 - **Vietnam:** the latest annual file is 2023. It exported $343 million of these magnets, $162 million of it to Japan and $49 thousand to the United States. In 2023 it supplied Japan and not the U.S. directly. Its masses are estimated. Nothing is available for 2024 or 2025.
-- **Taiwan:** the latest is 2024: 249 t and $4.9 million to the United States. That is large against the 62 t that would cancel the fall in China's share, so its missing 2025 file matters.
+- **Taiwan:** the UN lists it as "Other Asia, not elsewhere specified", which we use as a proxy. The latest is 2024: 249 t and $4.9 million to the United States. That is large against the 62 t that would cancel the fall in China's share, so its missing 2025 file matters.
 
 ## What was tried and what is missing
 

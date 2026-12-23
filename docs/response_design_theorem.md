@@ -70,7 +70,7 @@ $$-\frac{k}{a\,r(1-r)}\le-\frac{4k}{a}.$$
 
 **Consequences.**
 
-- The bias is about seven times the largest response in the registered range and has the opposite sign to adaptation.
+- Inside the model, at hypothetical parameters, the bias is about seven times the largest response in the registered range and has the opposite sign to adaptation. It is not an estimate of a bias in real data.
 - "Restrictions were eased where capability grew" is what a model *without* adaptation predicts.
 - Under the assumptions of (c), a naive slope is a lower bound. A clearly positive one would be evidence for adaptation. A negative one says nothing.
 - The bound can fail if the actor restricts more when the target is stronger, or if shocks to motive and growth are related. A technology race could do both.

@@ -7,6 +7,7 @@ import csv
 import json
 import sys
 from concurrent.futures import ProcessPoolExecutor
+from decimal import ROUND_CEILING, ROUND_FLOOR, Decimal
 from pathlib import Path
 
 import matplotlib
@@ -34,11 +35,20 @@ def write(name, table):
     with (OUT / f"{name}.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, table[0], lineterminator="\n")
         w.writeheader()
-        w.writerows({k: f"{float(v):.6g}" if isinstance(v, float) else v for k, v in r.items()} for r in table)
+        w.writerows({k: directed(v, k.endswith("_high")) if isinstance(v, float) and k.endswith(("_low", "_high")) and name == "decomposition"
+                     else f"{float(v):.6g}" if isinstance(v, float) else v for k, v in r.items()} for r in table)
+
+
+def directed(x, up, digits=6):
+    """Decimal text at or beyond x in the stated direction."""
+    d = Decimal(x).quantize(Decimal(1).scaleb(-digits), ROUND_CEILING if up else ROUND_FLOOR)
+    return f"{d:f}"
 
 
 def split(point, side):
-    """Outward bounds of each part from the certified intervals. Every part is monotone in the action bounds."""
+    """Outward bounds of each part from the certified intervals. Every part is monotone in the action bounds.
+
+    The 1e-9 margin covers double-precision logarithms. Printing then rounds outward."""
     get = lambda name: [float(point[f"{name}_{side}_{e}"]) for e in ("low", "high")]
     u0, u1, r1, beta = get("action"), get("steady_action"), get("steady_target_capability"), float(point[OWN[side]])
     parts = [erosion.decomposition(START, r, a, b, GROWTH[side], DELTA[side], beta) for r in r1 for a in u0 for b in u1]

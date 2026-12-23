@@ -83,19 +83,19 @@ At the registered baseline the left side is .0245. The condition is sufficient o
 
 | Certificate (response of China, of U.S.) | One application | Two applications | Contraction | Action margin | Largest action error |
 |---|---:|---:|---:|---:|---:|
-| −.7, −.7 | 1.121 | 0.940 | 0.0012 | 0.243 | 5.8e-06 |
-| −.7, .7 | 1.165 | 0.975 | 0.024 | 0.246 | 5.1e-05 |
-| 0, 0 | 0.344 | 0.100 | 1.1e-10 | 0.294 | 6.3e-11 |
-| .7, −.7 | 1.162 | 0.965 | 0.011 | 0.240 | 3.1e-05 |
-| **.7, .7** | 1.009 | 0.878 | 0.002 | 0.218 | 2.5e-05 |
-| Substitution scenario, .7 | 1.100 | 0.964 | 0.023 | 0.103 | 8.0e-05 |
-| Response square, 139 cells (worst) | 1.174 | 0.993 | 0.69 | 0.212 | 3.1e-03 |
-| Region: responses (−0.70,−0.70) ±0.005, rates ±0.50% | 1.135 | 0.977 | 0.47 | 0.242 | 8.8e-04 |
-| Region: responses (+0.00,+0.00) ±0.2, rates ±10.00% | 0.757 | 0.574 | 0.53 | 0.238 | 3.9e-02 |
-| Region: responses (+0.70,−0.70) ±0.0025, rates ±0.25% | 1.168 | 0.967 | 0.31 | 0.238 | 8.3e-04 |
-| Region: responses (+0.70,+0.70) ±0.01, rates ±1.00% | 1.050 | 0.916 | 0.13 | 0.211 | 1.0e-03 |
+| −.7, −.7 | 1.122 | 0.9396 | 1.2e-03 | 0.2433 | 5.9e-06 |
+| −.7, .7 | 1.165 | 0.9751 | 2.5e-02 | 0.2464 | 5.1e-05 |
+| 0, 0 | 0.345 | 0.1002 | 1.1e-10 | 0.2941 | 6.4e-11 |
+| .7, −.7 | 1.163 | 0.9647 | 1.1e-02 | 0.2401 | 3.1e-05 |
+| **.7, .7** | 1.010 | 0.8779 | 2.1e-03 | 0.2181 | 2.5e-05 |
+| Substitution scenario, .7 | 1.100 | 0.9642 | 2.4e-02 | 0.1031 | 8.1e-05 |
+| Response square, 139 cells (worst) | 1.174 | 0.9934 | 7.0e-01 | 0.2118 | 3.2e-03 |
+| Region: responses (−0.70,−0.70) ±0.005, rates ±0.50% | 1.136 | 0.9772 | 4.8e-01 | 0.2420 | 8.9e-04 |
+| Region: responses (+0.00,+0.00) ±0.2, rates ±10.00% | 0.758 | 0.5737 | 5.4e-01 | 0.2384 | 3.9e-02 |
+| Region: responses (+0.70,−0.70) ±0.0025, rates ±0.25% | 1.169 | 0.9667 | 3.2e-01 | 0.2378 | 8.3e-04 |
+| Region: responses (+0.70,+0.70) ±0.01, rates ±1.00% | 1.051 | 0.9162 | 1.4e-01 | 0.2110 | 1.1e-03 |
 
-Every number is an upper bound rounded up, except the margin, which is rounded down. The uniqueness that comes with each certificate is local, inside a ball of analytic value functions. Neighbouring cells of the square agree within their stated errors where they overlap. They have not been joined into one proved branch.
+Every number is an upper bound rounded up, except the margin, which is rounded down. (Several entries were rounded to nearest before December 23, 2026. The referee found four of them. All are now rounded in the safe direction by a script and tested.) The uniqueness that comes with each certificate is local, inside a ball of analytic value functions. Neighbouring cells were later [joined into one proved branch](equilibrium_branch_review.md).
 
 ## Why −.7 failed, and what that shows
 
@@ -159,5 +159,5 @@ So a target that adapts faster makes *both* sides restrict less. It harms the si
 
 - All parameters are hypothetical. Discounted payoffs are in each actor's own units and are never compared across actors.
 - Uniqueness is local. The cells were later shown to form [one connected branch](equilibrium_branch_review.md). Other equilibria, including nonsmooth ones, are not excluded.
-- Steady states and long-run shares are certified. Convergence to them along the equilibrium path is an ordinary numerical observation.
+- Steady states and long-run shares are certified. Convergence to them was numerical here and was [proved later](equilibrium_branch_review.md#one-rest-state-and-signs-on-the-whole-square) for the certified policies.
 - This review was done by the same agent that wrote the first proof. It is adversarial, and it is not an outside specialist review.

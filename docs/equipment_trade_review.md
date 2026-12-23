@@ -1,6 +1,6 @@
 # Did China's access to foreign chip-making machines shrink?
 
-**Finding.** Not by value, through 2025. China's recorded imports of these machines rose 22% in 2024 and 3% in 2025, to $34.7bn. The U.S.-origin part fell 35% in 2025, a loss of $1.1bn. Malaysian origin rose $1.8bn. If 61% of that rise came from U.S.-controlled producers, U.S.-controlled supply did not fall at all. Trade records do not show who controls a machine's maker.
+**Finding.** Recorded import value did not fall through 2025. **That does not show that access to restricted tools held up,** because the heading mixes tool generations, used machines and stockpiling. China's recorded imports of these machines rose 22% in 2024 and 3% in 2025, to $34.7bn. The U.S.-origin part fell 35% in 2025, a loss of $1.1bn. Malaysian origin rose $1.8bn. If 61% of that rise came from U.S.-controlled producers, U.S.-controlled supply did not fall at all. Trade records do not show who controls a machine's maker.
 
 [Rule fixed before the files were requested](../configs/claude_iteration5.yaml) · [Run](../scripts/run_equipment_trade.py) · [Outputs](../outputs/empirical/equipment_trade) · [Sources](../metadata/equipment_trade_sources.json)
 
@@ -52,7 +52,7 @@ This part is exploratory. It was added after the first reading. The registered p
 
 ## What this bounds
 
-- **Access in value terms** is observed up to the mirror gap. It rose. This argues against describing 2023–2025 as a general loss of foreign equipment.
+- **Import value for the whole heading** is observed up to the mirror gap. It rose. It says nothing about any one tool generation, about used machines or about access that was refused.
 - **It does not contradict the 2026 result.** [ASML's fall](equipment_peer_panel_review.md) is in the first half of 2026. No annual file covers it.
 - **ASML and Dutch origin differ in 2025.** ASML's China system sales fell between 7% and 12% in euros. China's recorded Dutch imports rose 3% in dollars. Currency, timing, freight and other Dutch makers could explain that. It is not reconciled here.
 

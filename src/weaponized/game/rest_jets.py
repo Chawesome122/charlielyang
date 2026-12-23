@@ -1,4 +1,11 @@
-"""Search for every smooth interior equilibrium candidate at a rest point.
+"""WITHDRAWN. Kept for the record. No current result uses this module.
+
+The derivation below is wrong. Differentiating player i's equation twice at rest leaves
+C_i d_ab u_j, the curvature of the RIVAL's policy, which contains third derivatives of the
+values. ``residual`` drops it, so its roots solve a quadratic truncation of the game and are
+not equilibrium candidates. certificates/verify_curvature.py encloses the omitted term.
+
+Original text: search for every smooth interior equilibrium candidate at a rest point.
 
 If policies are interior and the value pair is three times differentiable near a rest
 state z*, then F(z*) = 0 removes third derivatives, so z*, the gradients and the

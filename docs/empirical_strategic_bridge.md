@@ -24,7 +24,7 @@ The normalized comparison derives an exact single-crossing criterion for initial
 
 ### What the second December 22 iteration adds
 
-- **Substitution.** Japan's reported direct exports do not contain the added U.S. flow. The two-year change in China's mass share runs from −5.5 to +2.2 points, depending on where that flow was made. Neither sign of a substitution effect can be fixed from customs origin. [Export match](japan_exports_review.md)
+- **Substitution.** Japan's reported direct exports fell while the U.S. record of Japanese origin rose. Mixed shipping times could still reconcile the totals. The two-year change in China's mass share runs from −5.5 to +2.2 points, depending on where that flow was made. Neither sign of a substitution effect can be fixed from customs origin. [Export match](japan_exports_review.md)
 - **Relative vulnerability.** Two-year retention of China equipment sales is about 40% for ASML and 80% for Tokyo Electron. A national access state cannot be read from one supplier. [Peer comparison](equipment_peers_review.md)
 - **Timing.** The modelled two-year adaptation effect is 5.2 points. Both ranges above are larger. [Signal review](adaptation_signal_review.md)
 
@@ -34,8 +34,8 @@ No structural parameter is calibrated, and all 12 national forecast cells stay e
 
 The [identification map](identification_map_review.md) replaces the comparisons above where they differ.
 
-- **Substitution.** China's share decline is not established, because 62 t of misattributed Japanese flow would cancel it. The fall in Chinese tonnage from early 2024 to early 2026 is established under any treatment of Japan. [Attribution](japan_attribution_review.md)
-- **Relative vulnerability.** With all four peers read, ASML's own factor is .58 to .77 in the registered comparison. "Equipment" has no single retention value. [Peer panel](equipment_peer_panel_review.md)
+- **Substitution.** China's share decline is not established, because 62 t of Chinese-made flow under the Japanese label would cancel it. The fall in Chinese tonnage from early 2024 to early 2026 survives any reattribution of that one label. [Attribution](japan_attribution_review.md)
+- **Relative vulnerability.** With all four peers read, ASML kept .58 to .77 of what each peer kept in the registered comparison. How much of its fall is common to the industry is not identified. China's share of revenue fell at all five firms. "Equipment" has no single retention value. [Peer panel](equipment_peer_panel_review.md)
 - **Mechanism.** Leverage loss splits exactly into catch-up, adaptation and withdrawal. Adaptation is the smallest part in the certified equilibria from low capability. [Theorem](leverage_erosion_theorem.md)
 
 ### Where the industries actually meet

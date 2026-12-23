@@ -38,10 +38,10 @@ def main():
            "Machine-readable source/config/code/output hashes and principal manuscript claim links generated from actual files.",
            "Independent-machine release verification remains C38; no self-hash is claimed.")
     full_container=container.get("passed") and container.get("scope")=="clean_container_full_recomputation"
-    update("T15","VERIFIED" if full_container else "PARTIAL" if container.get("passed") else "BLOCKED",
+    update("T15","PARTIAL" if container.get("passed") else "BLOCKED",  # the full container recomputation belongs to an earlier release
            "Dockerfile;scripts/build_container.py;outputs/diagnostics/container_build.json;outputs/diagnostics/container_validation.json;outputs/diagnostics/end_to_end_replication.json",
-           f"Current-instance replication passed={end.get('passed',False)};clean-container check passed={container.get('passed',False)};container scope={container.get('scope','not completed')}.",
-           "Second independent machine remains unavailable; same-host clean-container verification is complete only when full recomputation passed.")
+           f"Qualified by release on 2026-12-23. An earlier release passed a full clean-container recomputation (scope={container.get('scope','not completed')}). The current release passed={end.get('passed',False)} on the host and reruns only its extension steps in a disconnected container on the same machine.",
+           "A full clean-container recomputation of every manuscript exhibit at the current release, and a second machine.")
     if full_container:
         update("C36","VERIFIED","pyproject.toml;uv.lock;Dockerfile;scripts/build_container.py;outputs/diagnostics/container_build.json;outputs/diagnostics/container_validation.json",
                "Python3.12.14 base pulled by verified digest; uv0.12.23 installed; frozen resolved dependencies and noneditable src wheel built; full network-disabled clean-container computation and133tests passed.",
@@ -286,12 +286,12 @@ def main():
          "Global uniqueness, calibration and outside review remain open."),
         (["14-16", "14-17", "14-O4", "T13", "C29", "C33", "C34"],
          "docs/equilibrium_branch_review.md", "outputs/scenario/feedback_certificates/branch.json",
-         "The 139 cells carry one connected analytic branch. Thirteen retention ties are bracketed with certified signs. A numerical search finds one "
-         "stable rest candidate per case. Global uniqueness is not proved."),
+         "The 139 cells carry one connected analytic branch. Thirteen retention ties are bracketed with certified signs. An earlier search over 32 second-order rest-state "
+         "equations is withdrawn, because those equations omit the rival's policy curvature. Global uniqueness is not proved."),
         (["14-16", "14-17", "14-O4", "T13", "C29", "C33", "C34"],
          "docs/binding_action_theorem.md", "outputs/scenario/binding_actions",
          "Exact equilibria with an action at its upper limit are certified at complementarity .4 for all response pairs in [-.2, .2] squared, at "
-         "(+-.3, +-.3), (.4, .4) and (.4, -.4) from capability zero, and at (.5, .5) from .1. The proof was reviewed and four steps repaired. Lower limits, "
+         "(+-.3, +-.3), (.4, .4) and (.4, -.4) from capability zero, and at (.5, .5) from .1. An independent AI referee found the global construction incomplete. It was rebuilt from a closed system and the referee has not seen the new proof. Lower limits, "
          "(.7, .7) with binding limits and outside review remain open."),
         (["14-16", "14-17", "14-O4", "T13", "C29", "C31", "C33", "C34"],
          "docs/weak_response_theorem.md", "outputs/scenario/weak_response",
@@ -316,11 +316,11 @@ def main():
          "Bounds on administrative completion for plans that need several projects, under any dependence. No commissioning is observed."),
         (["14-10", "14-21", "C14", "C15"],
          "docs/equipment_peer_panel_review.md", "outputs/empirical/equipment_peer_panel",
-         "All four chosen peers are read for the registered contrast, two from a supervisor transcription without original bytes. The rule gives an ASML-specific "
-         "decline. Other periods give a multi-firm decline. No series measures controlled tools or capability."),
+         "All four chosen peers are read for the registered contrast, two from a supervisor transcription without original bytes. The rule, applied to sales, gives an ASML-specific "
+         "decline. Other periods give a multi-firm decline, and China's share of revenue fell at all five firms. No common factor or licensing effect is identified. No series measures controlled tools or capability."),
         (["14-04", "14-06", "14-21", "C02", "C03"],
          "docs/japan_attribution_review.md", "outputs/empirical/japan_attribution",
-         "The share decline is cancelled if 62 t of the recorded Japanese flow is Chinese-made. Route, manufacture and melt origin stay unidentified."),
+         "The share decline is cancelled if 62 t of the recorded Japanese flow is Chinese-made, and is secure only if more than 132 t match direct shipments that were not. An earlier reversed bound is corrected. Route, manufacture and melt origin stay unidentified."),
         (["14-04", "14-06", "14-21", "C02", "C03"],
          "docs/china_exports_review.md", "outputs/empirical/china_exports",
          "China's annual exports to the U.S. moved closer to U.S.-recorded Chinese origin in 2025. Only Japan and Vietnam among eleven trading partners received more "
@@ -330,11 +330,11 @@ def main():
          "Held-out-state forecasts are consistent with calibration, with wide ranges. Between 26 and 33 percent of projects due by 2025 were reported completed."),
         (["14-04", "14-06", "14-21", "C02", "C03"],
          "docs/japan_mechanism_review.md", "outputs/empirical/japan_mechanism",
-         "Japan's added mass is piece weight. Archived feed terms bound the grades that non-Chinese heavy output could have supplied. "
+         "Japan's added mass is piece weight. At grade UH the first quarter of 2026 needs slightly more dysprosium oxide than Lynas's whole combined Dy and Tb output, so feasibility turns on unreported stock. "
          "Grades, input lots and buyer qualification were not obtained."),
         (["14-04", "14-06", "14-21", "C02", "C03"],
          "docs/japan_exports_review.md", "outputs/empirical/japan_exports",
-         "Japan's reported direct exports fell while U.S. records of Japanese origin doubled, August to December 2024 to 2025. "
+         "Japan's reported direct exports fell while U.S. records of Japanese origin doubled, August to December 2024 to 2025. Mixed shipping times can still reconcile the totals (outputs/empirical/lag_allocation). "
          "The route, plant and melt origin of the added flow are not identified, and no misdeclaration is shown."),
         (["14-10", "14-21", "C14", "C15"],
          "docs/equipment_peers_review.md", "outputs/empirical/equipment_peers",
@@ -346,7 +346,7 @@ def main():
          "These are administrative labels and fill no registered national forecast cell."),
         (["14-16", "14-21", "C31", "C34"],
          "docs/adaptation_signal_review.md", "outputs/scenario/adaptation_signal",
-         "One constant intensity cannot identify the response. The modelled two-year adaptation effect lies inside documented "
+         "One constant outside intensity with a settled pipeline cannot identify the response. The modelled two-year adaptation effect lies inside documented "
          "measurement ambiguity. No structural parameter is estimated."),
     ]
     for ids, document, result_path, description in new_results:
@@ -357,6 +357,10 @@ def main():
             audit.loc[index, "executed_evidence"] = before + label + " " + description
             paths = str(audit.loc[index, "evidence_paths"]).split(";")
             audit.loc[index, "evidence_paths"] = ";".join(dict.fromkeys(paths + [document, result_path]))
+    # Lowered after the independent AI review of commit 78773f8: a withdrawn root search had been labelled as evidence on multiplicity.
+    audit.loc[audit.requirement_id.eq("14-17"), ["status", "remaining_requirement"]] = [
+        "PARTIAL", "Lowered on 2026-12-23. A rest-state search over an incomplete equation system had been reported as evidence on multiplicity and stability and is withdrawn. "
+        "The proof for binding limits was incomplete and has been rebuilt. An independent reading of the corrected statements is needed before this is verified again. Global uniqueness is not claimed."]
     audit.to_csv(ROOT/"audit/blueprint_requirements.csv",index=False)
     counts=audit.status.value_counts().to_dict()
     text=f"""# Research status — resumable execution ledger
@@ -373,23 +377,23 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - [Total ASML China system sales](docs/china_system_sales_review.md) fell EUR 1,345m to 1,473m from 2024Q2 to 2026Q2 after a 2025Q4 level near the 2024 peak. The ordering against magnet retention holds in most same-quarter tests and reverses in one.
 - [Australian model challenge](docs/australian_stage_challenge_review.md): target dates explain most held-out completion skill. Stage adds an unresolved gain.
 - [Exact feedback for every response pair](docs/feedback_certificates_review.md) between -.7 and .7, on printed boxes, with a [standalone verifier](certificates/README.md). This corrects a gap in the [first-iteration proof](docs/response_continuation_review.md) and settles -.7. The 139 cells form [one connected branch](docs/equilibrium_branch_review.md). Each policy has one attracting rest state, a stronger target response lowers long-run leverage everywhere on the square, and the retention ties form one increasing curve.
-- [Equilibria with a binding limit](docs/binding_action_theorem.md) are certified at complementarity .4 for every response pair between -.2 and .2, at larger and unequal responses up to .4 from capability zero, and at .5 from capability .1. The registered complementarity scenario is certified too. Its limits do not bind, which corrects the second iteration.
+- [Equilibria with a binding limit](docs/binding_action_theorem.md) are certified at complementarity .4 for every response pair between -.2 and .2, at larger and unequal responses up to .4 from capability zero, and at .5 from capability .1. The written proof was rebuilt after an independent AI referee found a gap, and awaits outside review. The registered complementarity scenario is certified too. Its limits do not bind, which corrects the second iteration.
 - [A formula for how adaptation lowers leverage](docs/weak_response_theorem.md): direct, reaction and restraint in advance. More than half is the actor's own withdrawal at the baseline. A counterexample shows that restraint can change sign.
 - [What could reveal adaptation](docs/response_design_theorem.md): if policy reacts to capability, the raw relation is biased against finding it.
 - [Leverage loss has three parts](docs/leverage_erosion_theorem.md): catch-up, adaptation and withdrawal. Adaptation is the smallest at every certified point from low capability.
-- [Japan's added magnets](docs/japan_mechanism_review.md) are weight per piece, priced near Chinese product. Offered Lynas heavy output could cover them up to grade UH and not at EH or AH.
-- [Japan's export records do not show the gain](docs/japan_exports_review.md). From August to December 2024 to the same months of 2025, U.S. records of Japanese-origin sintered magnets rose 100% by mass. Japan's exports to the U.S. under the wider heading fell 22%. Rises in other reporting countries' exports are too small to fill the gap. China, Vietnam and Taiwan have no matched monthly record.
-- [All four equipment peers](docs/equipment_peer_panel_review.md) are read for the registered contrast. Three of four grew while ASML fell 27% to 35%. Two other periods give the opposite wording. Relative to each peer, ASML's own factor is below one in every 2026 comparison.
+- [Japan's added magnets](docs/japan_mechanism_review.md) are weight per piece, priced near Chinese product. If all of grade UH, the first quarter of 2026 would need 8.1 t of dysprosium oxide against 8 t of combined Dy and Tb from Lynas. Opening stock is not reported.
+- [Japan's export records do not show the gain](docs/japan_exports_review.md). From August to December 2024 to the same months of 2025, U.S. records of Japanese-origin sintered magnets rose 100% by mass. Japan's exports to the U.S. under the wider heading fell 22%. With shipping times of one and two months mixed, direct exports could still cover the whole U.S. line. No route is identified. China, Vietnam and Taiwan have no matched monthly record.
+- [All four equipment peers](docs/equipment_peer_panel_review.md) are read for the registered contrast. Three of four grew while ASML fell 27% to 35%. Two other periods give the opposite wording. China's share of revenue fell at all five firms. ASML kept less of its China sales than each peer in every 2026 comparison. How much is common to the industry is not identified.
 - [Chip-making machines imported by China](docs/equipment_trade_review.md): total value rose 3% in 2025 while U.S. origin fell 35% and Malaysian origin more than doubled. Trade records do not show who controls a maker.
 - [Schedule risk](docs/schedule_risk_review.md): a plan needing two average projects both reported complete on time holds with probability at most one third, under any dependence.
 - [Both chokepoints on one construction](docs/two_channels_review.md): about two thirds of the rise under one other origin label would undo the fall in the restrictor's share, 64% for magnets and 67% for machines. Both flows fit every response studied.
 - [Integrated paper](manuscript/revised_paper.pdf), its [claim records](docs/evidence_to_claims.md), a [review packet](docs/independent_review_packet.md) and the [two paths to completion](docs/publication_path_assessment.md).
-- [Attribution bounds for Japan](docs/japan_attribution_review.md): 62 t of misattributed flow would cancel the fall in China's share. The fall in Chinese tonnage from early 2024 to early 2026 survives any treatment of Japan.
+- [Attribution bounds for Japan](docs/japan_attribution_review.md): 62 t of Chinese-made flow under the Japanese label would cancel the fall in China's share. It is secure only if more than 132 t match direct shipments that were not Chinese-made. The fall in Chinese tonnage from early 2024 to early 2026 survives any reattribution of that label.
 - [China's own export records](docs/china_exports_review.md) for 2025, released before the cutoff, give no sign of more direct shipments recorded under another origin. Among eleven trading partners only Japan and Vietnam received more Chinese magnets.
 - [Identification map](docs/identification_map_review.md): no measured margin identifies the sign of the response.
 - [Tokyo Electron's China sales](docs/equipment_peers_review.md) fell about 5% in the first half of 2026 from a year earlier, against 27% to 35% for ASML. Swapping the supplier changes three of eight equipment and magnet rankings.
 - [Locked Australian predictions](docs/australian_locked_forecast_review.md) for 411 projects precede any look at the next roster. Resolving stage against date would need about 9,200 project-years.
-- [Observed erosion cannot reveal adaptation](docs/adaptation_signal_review.md) from one intensity level. The modelled two-year effect is smaller than the ambiguity in the magnet records.
+- [Observed erosion cannot reveal adaptation](docs/adaptation_signal_review.md) from one constant outside intensity. The modelled two-year effect is smaller than the ambiguity in the magnet records.
 - [Joint policy correction](docs/joint_feedback_correction_review.md) gives fourth-order local regret on checked invariant domains and a strict counterexample to uniform improvement. [Reciprocal leverage](docs/relative_leverage_review.md) connects exposure timing, an analytical crossing rule and the sensitivity of relative observed margins to date alignment. [Measurement bridge](docs/empirical_strategic_bridge.md)
 
 - The strategic reassessment proves and checks an exact stable pure feedback MPE at zero induced adaptation. It bounds any unilateral improvement in discounted payoff from the same stage-feedback policy quadratically in small signed targeted adaptation, then executes signed strategic and gross-leverage reversal comparisons. See `docs/leverage_reversals_review.md`. Exact equilibria at listed nonzero responses are now proved separately in `docs/response_continuation_review.md`.

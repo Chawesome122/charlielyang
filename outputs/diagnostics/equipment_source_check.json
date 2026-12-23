@@ -1,0 +1,9 @@
+{
+ "meaning": "State of this run only. It differs between a checkout that holds the issuer files and one that does not.",
+ "kla_filings_present": true,
+ "kla_filings_hashed_and_read_again_in_this_run": true,
+ "kla_values_compared_with": "filings",
+ "tokyo_electron_reports_present": true,
+ "tokyo_electron_reports_read_again_by_this_script": false,
+ "applied_materials_and_lam_originals_ever_held": false
+}

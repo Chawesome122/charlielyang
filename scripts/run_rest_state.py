@@ -7,6 +7,7 @@ import csv
 import json
 import subprocess
 import sys
+from decimal import ROUND_CEILING, ROUND_FLOOR, Decimal
 from fractions import Fraction as Q
 from pathlib import Path
 
@@ -19,8 +20,11 @@ QUESTIONS = {
     "dGap_0": (-1, "The U.S. relative advantage in retention falls when China adapts more"), "dGap_1": (1, "The U.S. relative advantage in retention rises when the U.S. adapts more")}
 
 
-def ends(x):
-    return [float(Q(v)) for v in x]
+def directed(x, way):
+    """Four decimals, rounded outward."""
+    n = x * 10**4
+    n = n.numerator // n.denominator if way == ROUND_FLOOR else -(-n.numerator // n.denominator)
+    return f"{Decimal(n).scaleb(-4):f}"
 
 
 def main():
@@ -35,7 +39,7 @@ def main():
     for key, (want, words) in QUESTIONS.items():
         decided = [t for t in good if (Q(t[key][1]) < 0 if want < 0 else Q(t[key][0]) > 0)]
         table.append(dict(quantity=key, statement=words, decided_tiles=len(decided), tiles=len(tiles), decided_area_share=round(sum(map(area, decided)) / total, 6),
-                          lowest=min(ends(t[key])[0] for t in good), highest=max(ends(t[key])[1] for t in good)))
+                          lowest=directed(min(Q(t[key][0]) for t in good), ROUND_FLOOR), highest=directed(max(Q(t[key][1]) for t in good), ROUND_CEILING)))
     with (OUT / "signs.csv").open("w", newline="") as f:
         w = csv.DictWriter(f, table[0], lineterminator="\n")
         w.writeheader()

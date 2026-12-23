@@ -53,6 +53,10 @@
  "existence_certified": true,
  "global_uniqueness_established": false,
  "lower_limit_binding_certified": false,
+ "largest_horizon_years": 149,
+ "smallest_horizon_years": 11,
+ "global_construction": "one closed Lipschitz system; regions are read off its solution",
+ "referee_saw_this_construction": false,
  "parameters_empirical": false,
  "specialist_review": false,
  "numerical_path": {

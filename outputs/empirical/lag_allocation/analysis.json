@@ -1,0 +1,19 @@
+{
+ "classification": "empirical_feasibility_of_totals",
+ "passed": true,
+ "information_cutoff": "2026-10-11",
+ "window_chosen_after_seeing_the_step": true,
+ "one_common_lag_covers_the_line": false,
+ "mixed_lags_of_one_and_two_months_cover_the_line": true,
+ "part_of_the_exports_used_that_must_be_sintered": 0.9503059303420144,
+ "whole_heading_2025_covered": true,
+ "onward_kg_at_least": 92889.86,
+ "joint_mass_and_value_cases": 12,
+ "joint_cases_feasible": 2,
+ "joint_cases_certified_infeasible": 10,
+ "found_by": "independent AI referee, review of commit 78773f8",
+ "actual_route_identified": false,
+ "displacement_modelled": false,
+ "stocks_before_the_window_modelled": false,
+ "misdeclaration_shown": false
+}

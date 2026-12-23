@@ -20,11 +20,11 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-A country that restricts a chokepoint may teach its target to do without it. We develop a mathematical framework for this self-erosion of leverage and use it to read the semiconductor and rare-earth restrictions of the United States and China. In a dynamic game of mutual restriction we prove that interior feedback equilibria exist for every pair of adaptation responses in a square around zero, and that equilibria exist in which a restriction sits at its upper limit. On the whole square a stronger response by the target lowers long-run leverage against it. A closed form shows why: the target becomes more capable, the restrictor then restricts less, and it holds back in advance. To first order more than half of the loss is the restrictor's own withdrawal. This makes adaptation hard to observe. When policy reacts to capability, the data trace the restrictor's own rule and are biased against finding adaptation. The two cases show the problem at work. China's share of U.S. sintered magnet imports fell in late 2025, and so did the U.S. share of China's imports of chip-making machines. In both, about two thirds of the rise under one other origin label would undo the shift if it came from producers under the original control. Both records fit every response we study, with demand paths that differ by less than total recorded imports moved in a single year. The evidence establishes that the question matters and how far trade has shifted. It does not test or calibrate the theory, and we state what would.
+A country that restricts a chokepoint may teach its target to do without it. We develop a mathematical framework for this self-erosion of leverage and use it to read the semiconductor and rare-earth restrictions of the United States and China. In a dynamic game of mutual restriction we prove that interior feedback equilibria exist for every pair of adaptation responses in a square around zero, and that equilibria exist in which a restriction sits at its upper limit. On the whole square a stronger response by the target lowers long-run leverage against it. A closed form shows why: the target becomes more capable, the restrictor then restricts less, and it holds back in advance. To first order more than half of that effect is the restrictor's own withdrawal. This makes adaptation hard to observe. When policy reacts to capability, the data trace the restrictor's own rule and are biased against finding adaptation. The two cases show the problem at work. China's share of U.S. sintered magnet imports fell in late 2025, and so did the U.S. share of China's imports of chip-making machines. In both, the shift would vanish if about two thirds of the rise under one other origin label came from producers under the original control. Both records fit every response we study, with demand paths that differ by less than total recorded imports moved in a single year. The evidence establishes that the question matters and how far trade has shifted. It does not test or calibrate the theory, and we state what would.
 \end{abstract}
 \textbf{Keywords:} economic coercion; weaponized interdependence; export controls; dynamic games; partial identification; rare earths; semiconductor equipment.
 
-\textbf{Status.} All game parameters are hypothetical. The proofs are computer assisted and have had no outside review. A longer research record holds the full evidence, the wider empirical analyses and all negative results.
+\textbf{Status.} All game parameters are hypothetical. The proofs are computer assisted and have had no review by a specialist. An independent AI referee found errors in an earlier version. They are corrected here, and the corrections have not been reviewed. A longer research record holds the full evidence, the wider empirical analyses and all negative results.
 
 \section{Introduction}
 A chokepoint is valuable while others depend on it. Using it gives them a reason to stop depending. In October 2022 the United States restricted chip-making equipment and advanced computing for China \citep{BIS2022}. In April 2025 China put licences on exports of seven rare-earth element families \citep{MOFCOMREE18}. Each side now holds a chokepoint against the other, and each has a reason to look for alternatives. Does using such power destroy it?
@@ -118,9 +118,9 @@ For every policy pair of Theorem~\ref{thm:interior}, the closed loop has exactly
 Let $q_i=.4$ and keep the other values of Table~\ref{tab:base}. For every response pair in $[-.2,.2]^2$, and for $(\pm.3,\pm.3)$, $(.4,.4)$ and $(.4,-.4)$, there is a feedback equilibrium on a box that starts at capability zero, in which a restriction equals one on an open set of low capability. The same holds for $(.5,.5)$ on a box that starts at capability $.1$.
 \end{theorem}
 
-Theorem~\ref{thm:interior} rests on 139 overlapping certificates. A standalone program checks each in integer arithmetic. Appendix~\ref{app:interior} gives the argument, Appendix~\ref{app:rest} the one for Theorem~\ref{thm:rest} and Appendix~\ref{app:binding} a full proof of the general statement behind Theorem~\ref{thm:binding}.
+Theorem~\ref{thm:interior} rests on 139 overlapping certificates. A standalone program checks each in integer arithmetic. Appendix~\ref{app:interior} gives the argument, Appendix~\ref{app:rest} the one for Theorem~\ref{thm:rest} and Appendix~\ref{app:binding} a full proof of the general statement behind Theorem~\ref{thm:binding}. That proof is new in this version and is the one that most needs an outside reader.
 
-\textbf{Scope.} Uniqueness is local: another equilibrium with other policies could exist. In a numerical search over seven cases, only the certified branch had a stable rest state. No equilibrium with an action at its \emph{lower} limit is certified. At complementarity .4 and responses of .7, an interior equilibrium is certified on capabilities from .25 up. Whether an equilibrium with a binding limit exists there from low capability is open.
+\textbf{Scope.} Uniqueness is local: another equilibrium with other policies could exist. We searched for none and claim nothing about how many exist. No equilibrium with an action at its \emph{lower} limit is certified. At complementarity .4 and responses of .7, an interior equilibrium is certified on capabilities from .25 up. Whether an equilibrium with a binding limit exists there from low capability is open.
 
 \section{How adaptation lowers leverage}\label{sec:erode}
 \subsection{Three parts of any loss}
@@ -157,7 +157,7 @@ Direct & $-.227$ & $-.227$\\
 Reaction & $-.196$ & $-.198$\\
 Restraint in advance & $-.066$ & $-.061$\\
 \textbf{Total at zero} & $\mathbf{-.489}$ & $\mathbf{-.486}$\\\midrule
-\textbf{Everywhere on the square} & $-.76$ to $-.28$ & $-.75$ to $-.29$\\\bottomrule
+\textbf{Everywhere on the square} & $-.76$ to $-.27$ & $-.76$ to $-.28$\\\bottomrule
 \end{tabular}
 \end{table}
 
@@ -192,14 +192,14 @@ Suppose $r$, $\delta$, $\kappa$ and $u$ are known and $\ln g$ moves within a ban
 \end{theorem}
 
 \begin{theorem}[Imprecise measurement]\label{thm:interval}
-Compare two settled episodes with restrictions $u_a\in[a_1,a_2]$ and $u_b\in[b_1,b_2]$, $a_1>b_2$. Let the gap in log odds lie in $[\ell,h]$ and let $\ln(g/\delta)$ differ by at most $\eta$. If $\ell>\eta$, then $(\ell-\eta)/(a_2-b_1)\le\beta\le(h+\eta)/(a_1-b_2)$, and the bounds are sharp. If capability is seen only through an unknown increasing index and $\eta=0$, the sign is identified and the size is not restricted.
+Compare two settled episodes with restrictions $u_a\in[a_1,a_2]$ and $u_b\in[b_1,b_2]$, $a_1>b_2$. Let the gap in log odds lie in $[\ell,h]$ and let $\ln(g/\delta)$ differ by at most $\eta$. If $\ell>\eta$, then $(\ell-\eta)/(a_2-b_1)\le\beta\le(h+\eta)/(a_1-b_2)$, and the bounds are sharp. If capability is seen exactly, but only through an unknown increasing index that is the same in both episodes, and $\eta=0$, the sign is identified and the size is not restricted.
 \end{theorem}
-The \emph{order} of two restrictions is enough for the sign. Their size is not needed.
+The \emph{order} of two restrictions is enough for the sign. Their size is not needed. Both theorems take restriction as given from outside. Within one long episode at a constant, settled intensity $v$, only $ge^{\beta v}$ can be learned. A change in intensity, or a pipeline that is still filling, supplies the variation that is missing.
 
 \begin{theorem}[Policy that reacts]\label{thm:endogenous}
 Let targets differ only in $\ln(g/\delta)$, let the actor follow a rule $u=R(r)$ with $R'<0$, and observe targets at rest. (a) All observations lie on the rule. The same observations arise for every $\beta$, each with its own values of $g/\delta$. (b) The slope of log odds on restriction is $1/[R'(r)r(1-r)]<0$. With $R=a(1-r)/k$ it is at most $-4k/a$. (c) If the actor's motive also varies independently, the regression slope is, to first order, a weighted average of $\beta$ and the slope in (b). It lies below $\beta$ if $\beta$ exceeds that slope.
 \end{theorem}
-In the exact zero-response equilibrium the raw slope is between $-4.9$ and $-5.6$, although the true response is zero. That is seven times the largest response we study. Data in which restriction eased where capability grew are what a model \emph{without} adaptation predicts. A clearly positive slope would be informative. A negative one is not. The bound in (c) can fail if an actor restricts more when its target is stronger, as in a technology race.
+In the exact zero-response equilibrium the raw slope is between $-4.9$ and $-5.6$, although the true response is zero. This is the bias inside the model at hypothetical parameters. It is not an estimate of any bias in real data. It is seven times the largest response we study. Data in which restriction eased where capability grew are what a model \emph{without} adaptation predicts. A clearly positive slope would be informative. A negative one is not. The bound in (c) can fail if an actor restricts more when its target is stronger, as in a technology race.
 
 \begin{figure}[tbp]\centering
 \includegraphics[width=.84\textwidth]{../outputs/scenario/response_design/designs.pdf}
@@ -227,17 +227,17 @@ If nothing is known about $\varphi\in[0,1]$, a fall in the controlled share is e
 
 The two channels give nearly the same answer (Figure~\ref{fig:attribution}): $\varphi^*=64\%$ for magnets and 67\% for machines. Neither exceeds one, so \emph{neither record establishes that dependence on the restrictor fell.}
 
-\textbf{Magnets.} U.S. imports recorded as Japanese rose by 97 tonnes to 194 \citep{USITCMonthly}. If 62 of the 194 tonnes were Chinese-made, China's share would not have fallen. Japan's own records show no such rise \citep{UNComtradeMagnets}. Its direct exports of the wider heading to the U.S. fell 22\%. Third-country dispatch, coding and foreign manufacture all fit. The records do not show misdeclaration.
+\textbf{Magnets.} U.S. imports recorded as Japanese rose by 97 tonnes to 194 \citep{USITCMonthly}. If 62 of the 194 tonnes were Chinese-made, China's share would not have fallen. Japan's own exports of the wider heading to the U.S. fell 22\% in the same months \citep{UNComtradeMagnets}. This looks like proof of another route, and it is not. Lots can take different times. With one or two months at sea in changing proportions, Japan's direct exports from June to November were enough to cover every tonne of the U.S. line, provided that at least 95\% of them were sintered neodymium magnets. The year before that share was at most 48\%. Such an allocation shows only that the totals do not conflict. The fall in China's share is secure only if more than 132 tonnes are matched to direct shipments that were not Chinese-made. Nothing public does that. Third-country dispatch, coding and foreign manufacture remain possible. The records do not show misdeclaration.
 
 \textbf{Machines.} U.S. origin fell 35\% (48\% in U.S. records), or \usd{}1.1 billion, and Malaysian origin rose by \usd{}1.8 billion \citep{UNComtradeEquipment}. If 61\% of that rise came from U.S.-controlled producers, U.S.-controlled supply did not fall in dollars. Malaysia recorded \usd{}36 million of such exports to China in 2024, when China recorded \usd{}1.6 billion.
 
-\textbf{What holds whatever stands behind the label.} China's total machine imports rose 3\% in 2025 after 22\% in 2024, so foreign access did not shrink in value. Chinese magnet tonnage fell by 457 tonnes between January--July of 2024 and of 2026, more than the whole flow recorded as Japanese in the later window.
+\textbf{What holds whatever stands behind the label.} The recorded value of China's machine imports rose 3\% in 2025 after 22\% in 2024. The heading mixes tool generations, used machines and stockpiling, so this does not show that access to restricted tools held up. Chinese magnet tonnage fell by 457 tonnes between January--July of 2024 and of 2026, more than the whole 364 tonnes recorded as Japanese in the later window.
 
 \subsection{A flow fits every response}
 \begin{proposition}[Flow equivalence]\label{prop:flow}
-Let a recorded flow be $M(t)=D(t)(1-r(t))>0$, where $D$ collects demand, prices, stocks and refused licences. Fix every parameter except the response, the starting capability and the path of restriction. For each response $b$ exactly one path $D_b>0$ reproduces the flow, namely $D_b=M/(1-r_b)$. So the flow alone restricts neither the size nor the sign of the response.
+Let a recorded flow be $M(t)=D(t)(1-r(t))>0$, where $D$ collects demand, prices, stocks and refused licences. Suppose that $D$ is not observed and may be any positive path, and that $r$ obeys \eqref{eq:law} with every parameter except the response known, and with a known restriction path and starting capability $r(0)<1$. For each response $b$ exactly one path $D_b>0$ reproduces the flow, namely $D_b=M/(1-r_b)$. So the flow alone restricts neither the size nor the sign of the response.
 \end{proposition}
-This grants the data more than they have, since no parameter or restriction path is known. The useful question is how far apart the paths $D_b$ are. Table~\ref{tab:demand} computes them for both channels at the hypothetical baseline.
+The result rests on leaving $D$ free. A separate reading of demand would restrict the response. Knowing the parameters and the restriction path grants the data more than they have. The useful question is how far apart the paths $D_b$ are. Table~\ref{tab:demand} computes them for both channels at the hypothetical baseline.
 
 \begin{table}[H]\centering\small
 \caption{Demand that makes the model reproduce each recorded flow exactly. Restriction starts at .66 on the date in Table~\ref{tab:cases}. Baseline parameters of Table~\ref{tab:base}. Scenario calculation, not an estimate.}\label{tab:demand}
@@ -262,7 +262,7 @@ Two further kinds of evidence speak to the model's objects directly. Appendix~\r
 
 \textbf{Capability is limited by its scarcest input.} In the second quarter of 2026, the separated output reported by two named producers outside China, Lynas and Mountain Pass, could support at most 1{,}810 tonnes of magnets if a quarter of them were of a high-temperature grade. Dysprosium binds, and of the two only Lynas reports heavy output. Without that one owner the pair's ceiling for this mix is zero. A rising share of non-Chinese magnets can therefore coexist with dependence on a single source of heavy rare earths. New supply is slow: of 54 Australian resource projects due by 2025, 26--33\% were reported complete.
 
-\textbf{Restriction is not one number.} In the first half of 2026 ASML's system sales to China were 27--35\% below a year earlier, while three of four peers grew and one fell 5\%. A shock common to all suppliers cannot explain that alone. NVIDIA's quarterly revenue from China and Hong Kong was \usd{}3.9 billion above a year earlier, and its new licensed programme accounts for less than \usd{}0.9 billion \citep{NvidiaQ22027Access}. Chinese authorities publish totals of licensing decisions without sector or outcome \citep{MOFCOMDisclosure2025}. The dates of the rules are known. Their intensity is not.
+\textbf{Restriction is not one number.} In the first half of 2026 ASML's system sales to China were 27--35\% below a year earlier, while three of four peers grew and one fell 5\%. So suppliers did not change in one proportion. How much of ASML's fall was common to the industry is not identified, since its peers may have had offsetting gains. China's share of revenue fell at all five firms. No effect of licensing can be read from this. NVIDIA's quarterly revenue from China and Hong Kong was \usd{}3.9 billion above a year earlier, and its new licensed programme accounts for less than \usd{}0.9 billion \citep{NvidiaQ22027Access}. Chinese authorities publish totals of licensing decisions without sector or outcome \citep{MOFCOMDisclosure2025}. The dates of the rules are known. Their intensity is not.
 
 \subsection{Where the evidence stops}
 \begin{table}[H]\centering\small
@@ -338,38 +338,57 @@ On a cell the policy is $u=p+d$ with $p$ a known polynomial and $d$ analytic wit
 \emph{Signs.} At rest $s_i=u_i$ and $r_i/(1-r_i)=(g_i/\delta_i)e^{\beta_iu_i}$. Differentiating these equations and $u=u(z,\beta)$ gives linear equations for the derivatives of the rest state, with coefficients enclosed on $B$. The verifier solves them in rational intervals and obtains the stated signs on all 139 cells. Theorem~\ref{thm:signs}(c) follows from strict monotonicity and the implicit function theorem. \hfill$\square$
 
 \section{Proof of Theorem~\ref{thm:binding}}\label{app:binding}
-Let $X$ be a product of capability intervals and $[0,1]^2$, forward invariant for all admissible actions, and $k_i=1$. Let $V^*$ be analytic near $X$ and solve the system \emph{without} limits, with policies $u^*$. Put $D=\{u_1^*\le1,\,u_2^*\le1\}$, $\Gamma_i=\{u_i^*=1,\,u_j^*\le1\}$ and $\psi=r_1+r_2$. From $\Gamma_i$ extend backward in time with $u_i=1$ and $u_j=a_j(1-r_j)+\kappa_j\partial_{s_j}V_j+q_j$. Call $S_i$ the part reached with $u_j<1$, and use $u=(1,1)$ in the rest $B$ of $X$. Assume:
+Let $X$ be a product of capability intervals and $[0,1]^2$, and $k_i=1$. Let $V^*$ be analytic near $X$ and solve the system \emph{without} limits, with policies $u^*$. Put $D=\{x\in X:u_1^*\le1,\,u_2^*\le1\}$, $\psi=r_1+r_2$, $c_j=\partial_{s_j}\dot r_j$ and $\lambda_j=-\partial_{r_j}\dot r_j$.
+
+\textbf{A closed system.} Outside $D$ give each player a pair $w_j=(\pi_j,\sigma_j)$, a \emph{tentative action} $y_j=a_j(1-r_j)+\kappa_j\pi_j+q_j$ and the action $\hat u_j=\Pi_{[0,1]}(y_j)$, with
+\begin{equation}\label{eq:closed}
+ \pi_j'=(\rho_j+\kappa_j)\pi_j-c_j\sigma_j,\qquad \sigma_j'=(\rho_j+\lambda_j)\sigma_j+a_j\hat u_j\qquad\text{along }\dot z=F(z,\hat u),
+\end{equation}
+and $w_j=w_j^*=(\partial_{s_j}V_j^*,\partial_{r_j}V_j^*)$ where a path enters $D$. On $D$ put $\hat u=u^*$ and $w=w^*$. The tentative action is the best reply to a rival at the limit, so \eqref{eq:closed} contains no derivative of a policy. The regions are read off afterwards:
+\[
+ S_i=\{x\notin D:y_j<1\}\ (i\text{ at the limit, }j\text{ free}),\qquad B=\{x\notin D:y_1\ge1,\,y_2\ge1\}.
+\]
+In $S_i$ the pair $w_i$ of the limited player only indicates whether $i$ is at the limit. It is not the gradient of $V_i$ there.
+
+\textbf{Assumptions}, each checked by the verifier in exact arithmetic:
 \begin{enumerate}
-\item[(i)] $u^*>0$ on $X$ and $F\cdot\nabla u_i^*<0$ on $\Gamma_i$.
-\item[(ii)] $\dot\psi\ge c_0>0$ on $X\setminus D$ for all admissible actions.
-\item[(iii)] Along the constructed flow, the multiplier $\bar\mu_i$ of the limited action falls in $S_i$. The free action stays positive there and falls where it equals one. Both multipliers fall in $B$.
-\item[(iv)] The first and second value derivatives in use have finite backward-invariant bounds.
+\item[(H1)] $X$ is forward invariant for all admissible actions.
+\item[(H2)] $u^*>0$ on $X$. If $x\in D$ and $u_i^*(x)=1$, then $F(x,u^*)\cdot\nabla u_i^*<0$.
+\item[(H3)] $\dot\psi\ge c_0>0$ on the closure of $X\setminus D$. Capability drift does not depend on current actions.
+\item[(H4)] There are two closed boxes of derivative values, the first for $S_i$ and the second for $B$. They contain the exit values, the second contains the relevant part of the first, and for each derivative $y'=\gamma y-f$ one has $\gamma>0$ and $f/\gamma$ in the box whenever the arguments are.
+\item[(H5)] For derivatives in these boxes, the multiplier $\mu_i=a_i(1-r_i)+\kappa_i\partial_{s_i}V_i+q_i\hat u_j-1$ falls along the flow in $S_i$ wherever it is nonnegative, and $y_j>0$ there. Each tentative action falls along the flow wherever it is at least one.
 \end{enumerate}
-\emph{Claim: $X=D\cup S_1\cup S_2\cup B$, policies are single-valued and Lipschitz, the closed-loop payoffs are $C^1$, and the policies are an equilibrium against every measurable deviation.}
+\emph{Claim. \eqref{eq:closed} has exactly one Lipschitz solution on $X$. The payoffs of $\hat u$ are $C^1$, and $\hat u$ is an equilibrium against every measurable deviation, from every start in $X$.}
 
-\emph{Step 1.} On $D$ the actions $u^*$ are admissible. By (i) no path leaves $D$. So $D$ is forward invariant and $V^*$ is the discounted payoff there.
+\emph{Step 0. Core.} By (H2) no path leaves $D$, also not where both actions equal one. So $V^*$ is the discounted payoff on $D$, and after entry both $u^*<1$. On $\partial D$ with $u_i^*=1\ge u_j^*$ we get $y_j=u_j^*$ and $y_i=1+q_i(1-u_j^*)\ge1$. The two definitions of $\hat u$ agree.
 
-\emph{Step 2.} In $S_i$ the rival's action is constant. The free player's $\pi=\partial_{s_j}V_j$ and $\sigma=\partial_{r_j}V_j$ solve
+\emph{Step 1. Levels.} Let $P_c=X\cap\{\psi\ge c\}$, which is convex, and $Y_c=D\cup P_c$. A path from $P_c$ stays in $P_c$ until it enters $D$. At the largest $c_1$ of $\psi$ on the closure of $X\setminus D$ we have $P_{c_1}\subset D$, and $(u^*,w^*)$ is the solution there.
+
+\emph{Step 2. Entry times.} Let $\hat u$ be a given Lipschitz field with constant $\Lambda$ that equals $u^*$ on $D$. By (H2) and compactness, close to $x'\in\partial D$ each $u_k^*$ that is at least one falls at a rate of at least some $\nu>0$. So a path from $y'$ enters $D$ within time $C_1|x'-y'|$ if $|x'-y'|\le r_0(\Lambda)$, with $C_1$ independent of $\Lambda$. The surfaces $\{u_k^*=1\}$ may cross, touch or coincide.
+
+\emph{Step 3. One step down.} For every $M$ there is $\varepsilon(M)>0$ such that a solution on $Y_c$ with bounds and Lipschitz constants at most $M$ extends in exactly one way to $Y_{c-\varepsilon}$. Take Lipschitz functions $w$ on $P_{c-\varepsilon}$ that equal the known data on $Y_c$, with constant at most $M'$. Follow the field of $w$ to the first time $\theta\le\varepsilon/c_0$ in $Y_c$ and set
 \[
- F\cdot\nabla\pi=(\rho_j+\kappa_j)\pi-c_j\sigma,\qquad F\cdot\nabla\sigma=(\rho_j+\lambda_j)\sigma+a_ju_j,
+ (\mathcal Tw)(x)=w(\phi_\theta(x))-\int_0^\theta N(\phi_t(x),w(\phi_t(x)))\,dt,
 \]
-with $c_j=\partial_{s_j}\dot r_j$ and $\lambda_j=-\partial_{r_j}\dot r_j$. All equations share the characteristic field $F$. In $B$ they are linear. Across $\Gamma_i$ gradients are continuous. The Hessian of $V_j$ jumps by $\nu nn^\top$ with $n=\nabla u_i^*$ and $\nu=(\partial_{u_i}\pi_j+\kappa_i\partial_{s_i}V_j)/(F\cdot n)$. The difference $\omega=\partial_{s_j}\sigma-\partial_{r_j}\pi$ solves a linear homogeneous equation along $F$ and vanishes on $\Gamma_i$, so mixed derivatives agree.
+with $N$ the right side of \eqref{eq:closed}. Two starts at distance $d$ arrive within $Cd$ of each other in time, by (H3) at the level and by Step 2 at $\partial D$. So $\mathcal Tw$ has constant at most $C_2(M)+C_3(M')\varepsilon$. Two fields that differ by $e$ give results that differ by $O(\varepsilon e)$. With $M'=C_2+1$ and $\varepsilon$ small, $\mathcal T$ is a contraction. The field is one function from the start and not a union of swept sheets, so gaps and overlaps cannot arise.
 
-\emph{Step 3.} Each derivative $y$ in use obeys $y'=\gamma y-f$ with $\gamma>0$. If a product of intervals contains the exit values and all $f/\gamma$ that arise from it, $y$ cannot leave it backward in time.
+\emph{Step 4. Order of regions.} By (H3) each path enters $D$, once, after at most $\tau_{\max}=(\max_X\psi-\min_X\psi)/c_0$. Follow it backward from its entry point $x'$. By (H4) the pairs stay in the second box, and by (H5) each $y_k$ grows backward once it is at least one. If $u_i^*(x')=1>u_j^*(x')$, the path lies in $S_i$ until $y_j$ reaches one, if ever, and in $B$ before that. If both equal one, it lies in $B$ up to entry. So paths run $B\to S_i\to D$, $S_i\to D$ or $B\to D$.
 
-\emph{Step 4.} For a level $c$ let $Y_c=D\cup(X\cap\{\psi\ge c\})$, which is forward invariant. Let $\mathcal C$ be the levels for which $Y_c$ carries a unique field with the bounds of Step 3 and the signs of Step 5. The largest value of $\psi$ on the closure of $X\setminus D$ is in $\mathcal C$, since its maximizers lie on $\partial D$. $\mathcal C$ is closed below because the field has a uniform Lipschitz constant. It is open: $F$ crosses $\{\psi=c\}$ upward, and each switching surface is crossed at nonzero speed in one direction, so hitting times are Lipschitz. Behind the point where $u_i^*$ falls to one last lies $S_i$, and behind a common time lies $B$. The angle between $\Gamma_1$ and $\Gamma_2$ does not matter. In each region the characteristic system has a unique local $C^1$ solution. At a boundary point of $X$ extend the data smoothly outside; paths from $X$ never use the extension. Compactness gives one step length per level. A backward path cannot enter $D$: at a first entry point (i) makes the field point into $D$, so the path would already have been in $D$ just after that point. Hence $\mathcal C$ contains every level.
+\emph{Step 5. Smoothness in $S_i$.} Near a path in $S_i$ the pair $(z,w_j)$ solves an analytic system. Let $E=(E_z,E_w)$ be its backward solution from $\Gamma_i=\{u_i^*=1>u_j^*\}$. Since $F$ crosses $\Gamma_i$, $E$ is an immersion. By Step 3, $E_w=w_j\circ E_z$ with $w_j$ Lipschitz, so $|DE_wv|\le M|DE_zv|$. If $DE_zv=0$, then $DEv=0$ and $v=0$. Hence the projection $E_z$ is locally invertible and $w_j$ is analytic, up to the exit surface. Comparing \eqref{eq:closed} with the equations in $D$ gives the exit values: the Hessian of $V_j$ jumps by $G_jnn^\top/(F\cdot n)$ with $n=\nabla u_i^*$ and $G_j=\partial_{u_i}\pi_j^{\text{flow}}+\kappa_i\partial_{s_i}V_j^*$. The difference $\partial_{s_j}\sigma_j-\partial_{r_j}\pi_j$ solves a linear homogeneous equation and starts at zero, so $w_j$ is a gradient.
 
-\emph{Step 5.} The multiplier is zero on $\Gamma_i$ and by (iii) positive behind it. The free action lies in $(0,1)$ in $S_i$. In $B$ both multipliers are nonnegative. So the policies are the unique fixed point of the two projections.
-
-\emph{Step 6.} Time outside $D$ is at most $\tau_{\max}=(\max_X\psi-\min_X\psi)/c_0$. Hence
+\emph{Step 6. Values are $C^1$.} The field is Lipschitz, and $C^1$ except at the at most two switching times of each path. Difference quotients of the flow are bounded on finite horizons, and by dominated convergence their limit solves the variational equation, which has one solution. So the flow map is $C^1$. For one fixed $T>\tau_{\max}$,
 \[
- V_i(x)=\int_0^{\tau(x)}e^{-\rho_it}\pi_i\,dt+e^{-\rho_i\tau(x)}V_i^*(z(\tau(x))),\qquad\tau(x)\le\tau_{\max}.
+ V_i(x)=\int_0^Te^{-\rho_it}\pi_i\,dt+e^{-\rho_iT}V_i^*(\phi_T(x)),
 \]
-No derivative of an infinite-horizon integral is needed. $V_i$ is Lipschitz and $C^1$ inside each region, and its gradient solves the equations of Step 2 with the same exit values. That gradient is continuous on $X$. The switching surfaces have measure zero, so $V_i\in C^1(X)$ and $\rho_iV_i=\pi_i+F\cdot\nabla V_i$.
+so $V_i\in C^1(X)$ and $\rho_iV_i=\pi_i+F\cdot\nabla V_i$. No infinite-horizon integral and no switching time is differentiated. In $S_i$, and for both players in $B$, the pairs $w$ are the true derivatives.
 
-\emph{Step 7.} For a measurable deviation $v$ of player $i$, $\rho_iV_i\ge\pi_i(z,v,u_j)+F(z,v,u_j)\cdot\nabla V_i$. Integrating $e^{-\rho_it}V_i$ along the path gives a payoff of at most $V_i(x)$, with equality at the policy. \hfill$\square$
+\emph{Step 7. Multipliers.} Backward from $\Gamma_i$ the listed derivatives cannot leave the first box while $\mu_i\ge0$, and by (H5) $\mu_i$ then grows from zero. The set of times at which both hold is open and closed in the stay in $S_i$. In $B$ the same argument applies to both multipliers.
 
-The verifier checks (i)--(iv), invariance, $\tau_{\max}$ and the analytic core in exact arithmetic for the 24 certificates behind Theorem~\ref{thm:binding}. For responses of .4 and .5 the core uses a weighted coefficient norm. The method fails at (.7,.7) from low capability because transport alone expands the coefficient norm there by a factor of 1.2.
+\emph{Step 8. One step size.} The gradient of $\hat u$ is bounded in $D$ and, by (H4), in $S_i$. It is zero almost everywhere in $B$. $P_c$ is convex, so $\hat u$ has a Lipschitz constant that does not depend on $c$. By Gronwall and Step 2 the same holds for $w$. So one $\varepsilon$ serves every level, and finitely many steps reach $\min_X\psi$.
+
+\emph{Step 9. Optimality.} Both players' first-order conditions hold with the right multiplier signs, and Hamiltonians are concave in the own action. For a measurable deviation $v$ of player $i$ the path stays in $X$ and $\frac{d}{dt}(e^{-\rho_it}V_i)\le-e^{-\rho_it}\pi_i(z,v,\hat u_j)$ almost everywhere, whatever regions it visits. Integrating gives a payoff of at most $V_i(x)$, with equality at the policy. \hfill$\square$
+
+The verifier checks (H1)--(H5), $\tau_{\max}$ (11 to 149 model years) and the analytic core in exact arithmetic for the 24 certificates behind Theorem~\ref{thm:binding}. Steps 0 to 9 are a written argument, and no program tests them. For responses of .4 and .5 the core uses a weighted coefficient norm. The method fails at (.7,.7) from low capability because transport alone expands the coefficient norm there by a factor of 1.2.
 
 \section{Proofs for Sections~\ref{sec:erode} to \ref{sec:data}}\label{app:short}
 \textbf{Theorem~\ref{thm:weak}.} At $\beta=0$ capabilities do not depend on actions. Policies are the stage equilibrium, linear in $m$, and $V_i^0$ is quadratic in $(m,s_j)$ and free of $s_i$. Differentiate $i$'s equation in $\beta_i$ and then in $s_i$. The response contributes $g_im_i\partial_{r_i}V_i^0$. The change in the rival's policy has a factor free of $s_i$ and drops out. So $P_i=\partial_{\beta_i}\partial_{s_i}V_i$ solves $(\rho_i+\kappa_i)P_i=F\cdot\nabla P_i+g_im_i\partial_{r_i}V_i^0$, and $\partial_{\beta_i}u_i=k_j\kappa_iP_i/\Delta$. At rest $F=0$. Differentiating the equation of $V_i^0$ gives
@@ -405,18 +424,20 @@ The pipeline rises, so $A(\tau)\le1/(\rho+\lambda(\tau))$. Since $ge^{\beta s}/(
 \textbf{Attribution in other windows.} For magnets between January--July of 2024 and of 2026, China's share fell from 87.4\% to 82.0\%, and $\varphi^*=71\%$. Two German records from 2024, 248 tonnes together, have implausible unit values. Without them the recorded fall is 11.3 points instead of 5.5. In August--December 2025 Chinese tonnage rose, so the fall in share there is not a fall in volume. For machines the joint share of the three controlling origins fell from 67\% to 59\%.
 
 \begin{table}[H]\centering\small
-\caption{Change in sales to China, percent. Intervals reflect rounding in the source. Peers include parts and services, ASML systems only.}\label{tab:peers}
+\caption{Change in sales to China, percent. Intervals reflect rounding in the source. Peers include parts and services, ASML systems only. The last two rows give China's share of each firm's revenue.}\label{tab:peers}
 \begin{tabular}{lrrrrr}\toprule
  & ASML & Applied M. & Lam & KLA & Tokyo El.\\\midrule
 2026H1 against 2025H1 (fixed in advance) & $-35$ to $-27$ & 6 & 13 & 2 & $-5$\\
 2026H1 against 2025H2 (fixed in advance) & $-60$ to $-56$ & missing & $-10$ & $-21$ & $-4$\\
-2026Q2 against 2024Q2 (fixed in advance) & $-62$ to $-58$ & missing & missing & $-17$ & $-20$ to $-19$\\\bottomrule
+2026Q2 against 2024Q2 (fixed in advance) & $-62$ to $-58$ & missing & missing & $-17$ & $-20$ to $-19$\\\midrule
+China's share, 2025H1 & 26.5--27.5 & 30.0 & 33.4 & 28.1 & 36.2\\
+China's share, 2026H1 & 15.9--17.0 & 27.0 & 29.6 & 25.3 & 28.6\\\bottomrule
 \end{tabular}
 \end{table}
 
-\textbf{Suppliers} \citep{ASMLEnd,AMAT2026Q3,Lam2026K,KLA2026K,TokyoElectron2026}. Under the rule fixed in advance the decline in the first row is specific to ASML. In other periods most peers fell too. If each supplier's retained sales are a common factor times its own, ASML's own factor in the first row is .58 to .77 relative to the four peers. The Applied Materials and Lam values come from a transcription without archived originals. Order timing and product mix may differ, so this does not isolate licensing.
+\textbf{Suppliers} \citep{ASMLEnd,AMAT2026Q3,Lam2026K,KLA2026K,TokyoElectron2026}. Under the rule fixed in advance, which we applied to sales, the first row is labelled a decline specific to ASML. In shares of revenue all five firms fell. If each supplier's retained sales are a common factor $G$ times its own factor, ratios remove $G$ and leave ASML's retention relative to each peer, .58 to .77 in the first row. With $G=.70$ ASML's whole fall is common and the peers had offsetting gains. With $G=1$ none of it is. The panel cannot tell these apart. The Applied Materials and Lam values come from a transcription without archived originals.
 
-\textbf{Physical ceilings.} The 1{,}810 tonnes assume complete conversion, free pooling of both producers' output and published recipes for a mix with 25\% of grade SH \citep{MPQ22026,LynasHeavy2026Jun}. Under those recipes dysprosium binds once grade SH exceeds 4.9\% of the mix. Assumed recovery, route and qualification limits lower the ceiling to 440 tonnes. All reported heavy output is counted as dysprosium, which makes these ceilings generous. They are conditional bounds and not forecasts. For the added Japanese flow, heavy output that Lynas had offered to Japanese industry could have covered grades up to UH and not the two highest.
+\textbf{Physical ceilings.} The 1{,}810 tonnes assume complete conversion, free pooling of both producers' output and published recipes for a mix with 25\% of grade SH \citep{MPQ22026,LynasHeavy2026Jun}. Under those recipes dysprosium binds once grade SH exceeds 4.9\% of the mix. Assumed recovery, route and qualification limits lower the ceiling to 440 tonnes. All reported heavy output is counted as dysprosium, which makes these ceilings generous. They are conditional bounds and not forecasts. For the added Japanese flow the binding quarter is the first of 2026. If all of it were of grade UH it would need 8.1 tonnes of dysprosium oxide, against 8 tonnes of combined dysprosium and terbium from Lynas in that quarter \citep{LynasHeavy2026Jun}. Three quarters of that output, the share that a March 2026 agreement offers Japanese industry across \emph{all} heavy oxides, would be 6 tonnes. Earlier stocks could close the gap, and nobody reports them. A pooled half year hides this shortfall.
 
 \textbf{Projects} \citep{AUSREMP2024,AUSREMP2025}. Of 54 projects due by 2025 in the 2024 roster, 14 were reported complete a year later and four could not be linked. Among 14 critical-mineral projects two were complete. A plan that needs two average projects both complete holds with probability at most one third, whatever their dependence. Completion is an administrative label and not qualified output.
 

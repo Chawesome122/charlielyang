@@ -117,3 +117,57 @@ class Binding:
             total = total + h / 6 * (k[0][1] + 2 * k[1][1] + 2 * k[2][1] + k[3][1])
             t += h
         return np.array(rows), total + np.exp(-self.discount * t) * self.core(x)[0]
+
+    def backward(self, exit_point, low, high, years=60.):
+        """The closed system of the binding theorem, integrated backward from a point of the core boundary.
+
+        Returns states, (pi, sigma) of both players and both tentative actions. No region is chosen in advance."""
+        low, high = np.asarray(low), np.asarray(high)
+
+        def right(t, y):
+            z, w = y[:4], y[4:].reshape(2, 2)
+            act = np.clip(self.a * (1 - z[:2]) + self.kappa * w[:, 0] + self.q, 0, 1)
+            g = self.growth * np.exp(self.beta * z[2:])
+            return -np.r_[self.drift(z, act), np.c_[(self.discount + self.kappa) * w[:, 0] - self.beta * g * (1 - z[:2]) * w[:, 1],
+                                                    (self.discount + g + self.delta) * w[:, 1] + self.a * act].ravel()]
+
+        def leaves(t, y):
+            return min((y[:4] - low).min(), (high - y[:4]).min()) + 1e-12
+        leaves.terminal = True
+        grad = self.core(exit_point)[1]
+        out = solve_ivp(right, (0, years), np.r_[exit_point, np.c_[grad[[0, 1], [2, 3]], grad[[0, 1], [0, 1]]].ravel()], events=leaves, rtol=1e-9, atol=1e-11, max_step=.2)
+        y = out.y.T
+        return y[:, :4], y[:, 4:].reshape(-1, 2, 2), self.a * (1 - y[:, :2]) + self.kappa * y[:, [4, 6]] + self.q
+
+
+def crosscheck(cert, draws=700, compare=60, seed=1):
+    """Sweep the closed system backward from random points of the core boundary and compare with forward shooting."""
+    from scipy.spatial import cKDTree
+    game, rng = Binding(cert, (0.,) * len(cert["moves"])), np.random.default_rng(seed)
+    low, high = (np.array([float(Fraction(b[k])) for b in cert["box"]]) for k in (0, 1))
+    above = lambda z: game.core(z)[2].max() - 1
+    points, violations, two_stage, paths = [], 0, 0, 0
+    for _ in range(draws):
+        x, y = low + (high - low) * rng.random(4) * np.array([.35, .35, 1, 1]), low + (high - low) * rng.random(4)
+        if above(x) * above(y) > 0:
+            continue
+        x, y = (x, y) if above(x) > 0 else (y, x)
+        for _ in range(50):
+            m = (x + y) / 2
+            x, y = (m, y) if above(m) > 0 else (x, m)
+        z, w, tentative = game.backward(y, low, high)
+        if len(z) < 3:
+            continue
+        paths += 1
+        at_limit = tentative >= 1 - 1e-9
+        violations += int((~at_limit.any(1)).sum()) + sum(int((np.diff(tentative[:, i])[at_limit[:-1, i]] < -1e-9).sum()) for i in range(2))
+        violations += sum(above(p) < -1e-6 for p in z[1:])          # a backward path must not re-enter the core
+        two_stage += bool((~at_limit.all(1)).any() and at_limit.all(1).any())
+        points += [np.r_[z[k], np.clip(tentative[k], 0, 1)] for k in rng.integers(1, len(z), 3)]
+    p = np.array(points)
+    d, j = cKDTree(p[:, :4]).query(p[:, :4], k=4)
+    far = d[:, 1:] > 1e-6
+    slope = (np.abs(p[j[:, 1:], 4:] - p[:, None, 4:]).max(2)[far] / d[:, 1:][far]).max()
+    error = max(np.abs(game.policy(q[:4])[0] - q[4:]).max() for q in p[:compare])
+    return dict(name=cert["name"], backward_paths=paths, paths_through_both_regions=two_stage, order_violations=violations,
+                largest_action_slope_between_neighbours=round(float(slope), 2), states_compared=min(compare, len(p)), agrees_with_forward_shooting_to_1e_8=bool(error < 1e-8))

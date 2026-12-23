@@ -1,6 +1,6 @@
 # What is behind Japan's added magnet shipments?
 
-**Finding.** Japan's recorded gain is physical weight. The number of pieces did not rise. Published recipes and archived feed terms show that non-Chinese material could have supplied it at moderate dysprosium grades. They also show it could not have done so at the highest grades from Lynas output alone. The records do not say which happened.
+**Finding.** Japan's recorded gain is physical weight. The number of pieces did not rise. Published recipes show how much dysprosium it could have needed. Lynas output pooled over six months would cover moderate grades. **Quarter by quarter it does not cover grade UH without stock carried in,** and the element split, stocks, deliveries and recovery are unknown. The records cannot say whether non-Chinese material was used.
 
 [Code](../src/weaponized/rare_earths/japan_mechanism.py) · [Run](../scripts/run_japan_mechanism.py) · [Outputs](../outputs/empirical/japan_mechanism) · [Import totals](magnet_diversification_review.md)
 
@@ -36,18 +36,34 @@ The archived Lynas agreement sets a floor of USD 110/kg for NdPr. At published r
 
 ## Feed requirement by grade
 
-This compares January to June added mass with first-half 2026 Lynas output. The recipes are the U.S. Department of Energy reference grades, with no process loss.
+**Corrected on December 23, 2026.** An independent AI referee showed that pooling the half year hid a shortfall in its first quarter. The agreement's 75% also covers *all* heavy rare-earth oxides together. It does not promise 75% of the dysprosium and terbium. Earlier text called 20.25 t of combined Dy and Tb "the Japan offer". That reading is withdrawn.
 
-| Assumed grade | Dy oxide needed, t | Within the 75% Japan offer (20.25 t of Dy and Tb)? |
-|---|---:|---|
-| No suffix | 0 to 1.4 | yes |
-| M, H, SH | 3.9, 7.8, 11.8 | yes |
-| UH | 18.2 | yes, above the firm 50% (13.5 t) |
-| EH, AH | 23.8 to 30.8 | **no** |
+**What is assumed below.** The recipes are U.S. Department of Energy reference grades. All combined Dy and Tb counts as dysprosium, all of it serves U.S.-bound magnets, and nothing is lost. Each favors feasibility. "Three quarters" assumes that the contract share applies proportionally to Dy and Tb, which no document states. The agreement is dated March 10, 2026, so its use for the whole first quarter is also an assumption.
 
-NdPr is not the constraint. The added flow needs at most 87 t of NdPr oxide against 3,853 t from Lynas in the half year. The offered heavy output supports an average of at most **7.2% dysprosium** across the added flow.
+| Added flow over the same quarter of 2024 | 2025 Q3 | 2025 Q4 | 2026 Q1 | 2026 Q2 |
+|---|---:|---:|---:|---:|
+| Added mass, t | 45.8 | 58.4 | 108.8 | 135.4 |
+| Dy oxide needed at SH, t | 2.2 | 2.8 | 5.2 | 6.5 |
+| Dy oxide needed at UH, t | 3.4 | 4.4 | **8.1** | 10.1 |
+| Dy oxide needed at EH or AH, t | 4.5–5.8 | 5.7–7.4 | **10.6–13.7** | 13.2–17.1 |
+| Lynas Dy and Tb, ready for sale, t | 9 | 26 | 8 | 19 |
+| Three quarters of it, t | 6.75 | 19.5 | 6 | 14.25 |
 
-These figures give the most favorable case for independence. The whole Japanese offer would have to go to U.S.-bound magnets, all combined Dy and Tb would have to count as Dy, and nothing could be lost. Other sources and stocks could relax the limit. The contract gives availability and not deliveries.
+In 2026 Q1 grade UH needs more than three quarters of the output, and even slightly more than all of it. The pooled half year compares 18.2 t with 20.25 t and hides this.
+
+**Stock needed at the start of 2026,** in tonnes of Dy oxide:
+
+| Assumed grade | Same-quarter use, no loss | One quarter from oxide to import | One quarter and 80% recovery |
+|---|---:|---:|---:|
+| H, three quarters available | 0 | 3.5 | 4.4 |
+| SH, three quarters available | 0 | 5.8 | 8.7 |
+| UH, three quarters available | 2.1 | 12.2 | 16.8 |
+| UH, all output available | .1 | 10.2 | 14.8 |
+| EH or AH, three quarters available | 4.6–10.6 | 17.8–24.8 | 23.8–32.5 |
+
+Such stock is not impossible. Lynas made 35 t in the second half of 2025. If all of the surplus had been kept for this use, no opening stock would be needed at UH from July 2025 with same-quarter use. Nobody reports whether it was. The lead time and the 80% are sensitivities and not measurements. [Balance](../outputs/empirical/japan_mechanism/quarterly_balance.csv) · [Stocks](../outputs/empirical/japan_mechanism/opening_stock.csv)
+
+NdPr is not the constraint. The added January–June flow needs at most 87 t of NdPr oxide against 3,853 t from Lynas in the half year. Reported output is ready-for-sale oxide. It is not metal, alloy or magnets, and it is not qualified supply or a delivery to Japan.
 
 ## What stays unresolved
 
