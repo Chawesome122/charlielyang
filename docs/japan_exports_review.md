@@ -38,7 +38,7 @@ Every reporting country's exports to the United States under 8505.11 were read f
 Even if every rise elsewhere were Japanese product, it would not fill the gap at any lag. Canada's exports to the United States rose by 2 t while Japan's shipments to Canada and Mexico rose by 67 t.
 
 - **What this assumes.** A country with flat or falling exports carried no added Japanese goods. It could have replaced its own sales with them, and totals cannot show that. Mexico's exports fell by 239 t, so there is room.
-- **Who is missing.** China, Vietnam and Taiwan have no matched monthly record. They remain possible places of dispatch. No evidence here points to one of them.
+- **Who is missing.** China, Vietnam and Taiwan have no matched monthly record. They remain possible places of dispatch. No evidence here points to one of them. China's annual file for 2025 was read later: see [China's export records](china_exports_review.md).
 - **Late files.** Malaysia, Germany, Türkiye, Bulgaria and Greece were revised after the cutoff. They appear only in the last column and support no claim.
 - **Design.** This screen was added after the gap was found. Months are matched by calendar month in both years.
 

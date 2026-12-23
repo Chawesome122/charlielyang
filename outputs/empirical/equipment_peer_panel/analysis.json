@@ -28,14 +28,14 @@
   {
    "contrast": "2026Q2 against 2024Q2",
    "status": "registered secondary",
-   "peers": 1,
+   "peers": 2,
    "rule_wording": "undetermined_missing_peers",
    "full_unit_rounding": "undetermined_missing_peers"
   },
   {
    "contrast": "2025Q4 against 2024Q3",
    "status": "registered secondary",
-   "peers": 1,
+   "peers": 2,
    "rule_wording": "undetermined_missing_peers",
    "full_unit_rounding": "undetermined_missing_peers"
   },
@@ -170,9 +170,9 @@
    "contrast": "2026Q2 against 2024Q2",
    "status": "registered secondary",
    "issuer": "KLA",
-   "change_lower": "",
-   "change_upper": "",
-   "disclosed": false
+   "change_lower": -0.16524636621502653,
+   "change_upper": -0.1652431645285778,
+   "disclosed": true
   },
   {
    "contrast": "2026Q2 against 2024Q2",
@@ -210,9 +210,9 @@
    "contrast": "2025Q4 against 2024Q3",
    "status": "registered secondary",
    "issuer": "KLA",
-   "change_lower": "",
-   "change_upper": "",
-   "disclosed": false
+   "change_lower": -0.16975220425842993,
+   "change_upper": -0.16975067689389467,
+   "disclosed": true
   },
   {
    "contrast": "2025Q4 against 2024Q3",
@@ -330,8 +330,8 @@
    "contrast": "2025H2 against 2024H2",
    "status": "exploratory",
    "issuer": "KLA",
-   "change_lower": -0.012564878231907212,
-   "change_upper": -0.012563143108081445,
+   "change_lower": -0.012565309269867573,
+   "change_upper": -0.012563574147175542,
    "disclosed": true
   },
   {
@@ -347,21 +347,52 @@
   "2026H1 against 2025H2: Applied Materials",
   "2026Q2 against 2024Q2: Applied Materials",
   "2026Q2 against 2024Q2: Lam Research",
-  "2026Q2 against 2024Q2: KLA",
   "2025Q4 against 2024Q3: Applied Materials",
   "2025Q4 against 2024Q3: Lam Research",
-  "2025Q4 against 2024Q3: KLA",
   "2025H2 against 2024H2: Applied Materials"
  ],
  "provenance": {
   "ASML": "issuer PDF with archived hash",
   "Applied Materials": "supervisor_transcription, transcribed_without_original_bytes",
   "Lam Research": "supervisor_transcription, transcribed_without_original_bytes",
-  "KLA": "supervisor_transcription, transcribed_without_original_bytes",
+  "KLA": "issuer filing with archived hash",
   "Tokyo Electron": "issuer PDF with archived hash"
  },
- "original_bytes_verified_for_us_peers": false,
- "us_peer_non_china_revenue_available": false,
+ "us_peers_with_original_bytes": [
+  "KLA"
+ ],
+ "original_bytes_verified_for_all_us_peers": false,
+ "supplied_kla_values_equal_to_filings": 6,
+ "kla_change_outside_china": {
+  "2026H1 against 2025H1": [
+   0.17839472942141557,
+   0.17839764299339125
+  ],
+  "2026H1 against 2025H2": [
+   0.2453646193210182,
+   0.24536720636318426
+  ],
+  "2026Q2 against 2024Q2": [
+   0.8984886325853936,
+   0.8984967823339414
+  ],
+  "2025Q4 against 2024Q3": [
+   0.4010480533240184,
+   0.40105097566690096
+  ],
+  "2026Q1 against 2025Q1": [
+   0.13891088943178104,
+   0.13891277381522935
+  ],
+  "2026Q2 against 2025Q2": [
+   0.21884534830038868,
+   0.218849353644255
+  ],
+  "2025H2 against 2024H2": [
+   0.17014972030817374,
+   0.17015211326621751
+  ]
+ },
  "pooled_index": false,
  "controlled_tools_identified": false,
  "installed_access_identified": false,

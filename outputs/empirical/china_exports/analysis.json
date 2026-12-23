@@ -1,0 +1,39 @@
+{
+ "classification": "empirical_descriptive",
+ "passed": true,
+ "information_cutoff": "2026-10-11",
+ "hub_list_fixed_before_data": false,
+ "difference_2024_usd_million": 47.307886,
+ "difference_2025_usd_million": 15.529494,
+ "difference_change_usd_million": -31.778392000000004,
+ "japanese_origin_gain_usd_million": 4.271166999999998,
+ "hubs_with_more_chinese_magnets": [
+  "Japan",
+  "Vietnam"
+ ],
+ "hub_changes_t": {
+  "Canada": -70.4,
+  "Hong Kong": -409.6,
+  "Japan": 395.0,
+  "Korea": -39.8,
+  "Malaysia": -411.2,
+  "Mexico": -508.5,
+  "Taiwan": -457.5,
+  "Philippines": -423.1,
+  "Singapore": -232.9,
+  "Vietnam": 231.5,
+  "Thailand": -446.6
+ },
+ "japan_recorded_imports_from_china_t": {
+  "2024": 3682.183,
+  "2025": 3976.7889999999998
+ },
+ "monthly_chinese_exports_2025_available": false,
+ "vietnam_after_2023_available": false,
+ "taiwan_2025_available": false,
+ "dispatch_route_identified": false,
+ "misdeclaration_shown": false,
+ "misdeclaration_excluded": false,
+ "china_content_identified": false,
+ "original_at_vintage_bytes_certified": false
+}

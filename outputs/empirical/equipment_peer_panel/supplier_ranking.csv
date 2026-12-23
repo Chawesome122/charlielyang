@@ -19,5 +19,5 @@ contrast,issuer,magnet_months,magnet_mass_retained,equipment_retained_lower,equi
 2026H1 against 2025H1,Tokyo Electron,calendar,1.0412,0.946441,0.947778,equipment_kept_less
 2025H2 against 2024H2,ASML,calendar,1.08976,1.04709,1.10516,unresolved
 2025H2 against 2024H2,Lam Research,calendar,1.08976,1.42738,1.42738,equipment_kept_more
-2025H2 against 2024H2,KLA,calendar,1.08976,0.987435,0.987437,equipment_kept_less
+2025H2 against 2024H2,KLA,calendar,1.08976,0.987435,0.987436,equipment_kept_less
 2025H2 against 2024H2,Tokyo Electron,calendar,1.08976,0.836417,0.83749,equipment_kept_less

@@ -49,5 +49,32 @@ def test_supplied_values_are_not_presented_as_archived_originals():
     meta = json.loads((ROOT / "metadata/equipment_peer_sources.json").read_text())
     assert all(s["sha256"] is None for s in meta["sources"]) and "without_original_bytes" in meta["provenance_label"]
     a = json.loads((ROOT / "outputs/empirical/equipment_peer_panel/analysis.json").read_text())
-    assert a["registered_outcome"] == "asml_specific_decline" and not a["original_bytes_verified_for_us_peers"]
+    assert a["registered_outcome"] == "asml_specific_decline" and not a["original_bytes_verified_for_all_us_peers"] and a["us_peers_with_original_bytes"] == ["KLA"]
     assert {r["contrast"]: r["rule_wording"] for r in a["outcomes"]}["2026Q2 against 2025Q2"] == "multi_firm_decline"
+
+
+FILING = b"""<html xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi">
+<xbrli:context id="t"><xbrli:period><xbrli:startDate>2025-07-01</xbrli:startDate><xbrli:endDate>2026-03-31</xbrli:endDate></xbrli:period></xbrli:context>
+<xbrli:context id="c"><xbrli:segment><xbrldi:explicitMember dimension="srt:StatementGeographicalAxis">country:CN</xbrldi:explicitMember></xbrli:segment>
+<xbrli:period><xbrli:startDate>2025-07-01</xbrli:startDate><xbrli:endDate>2026-03-31</xbrli:endDate></xbrli:period></xbrli:context>
+<ix:nonFraction name="us-gaap:Revenues" contextRef="t" scale="3">1,000</ix:nonFraction><ix:nonFraction name="us-gaap:Revenues" contextRef="c" scale="3">CHINA</ix:nonFraction></html>"""
+
+
+def test_kla_reader_checks_totals_and_refuses_conflicts():
+    from weaponized.semiconductors.kla_revenue import check_total, regional_revenue
+    whole = regional_revenue(FILING.replace(b"CHINA", b"1,000"))
+    assert whole == {("2026-03-31", 9, "total"): 1000, ("2026-03-31", 9, "country:CN"): 1000}
+    check_total(whole)
+    with pytest.raises(ValueError):
+        check_total(regional_revenue(FILING.replace(b"CHINA", b"999")))
+    with pytest.raises(ValueError):
+        regional_revenue(FILING.replace(b"CHINA", b"1.5"))
+    twice = FILING.replace(b"CHINA", b"1,000").replace(b"</html>", b'<ix:nonFraction name="us-gaap:Revenues" contextRef="t" scale="3">2</ix:nonFraction></html>')
+    with pytest.raises(ValueError):
+        regional_revenue(twice)
+
+
+def test_supplied_kla_figures_equal_the_filings():
+    with (ROOT / "data/processed/kla/regional_revenue.csv").open() as f:
+        filed = {(r["period_end"], r["months"]): r["usd_thousand"] for r in csv.DictReader(f) if r["region"] == "country:CN"}
+    assert all(filed[r["period_end"], r["months"]] == r["china_revenue"] for r in supplied("KLA"))

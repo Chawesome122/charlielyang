@@ -127,6 +127,7 @@ def main():
         ["scripts/run_japan_mechanism.py"],
         ["scripts/run_japan_exports.py"],
         ["scripts/run_japan_attribution.py"],
+        ["scripts/run_china_exports.py"],
         ["scripts/run_equipment_peers.py"],
         ["scripts/run_equipment_peer_panel.py"],
         ["scripts/run_australian_locked_forecast.py"],

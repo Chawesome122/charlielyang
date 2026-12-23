@@ -1,7 +1,8 @@
-"""Complete the registered peer comparison with the supplied values for the three U.S. suppliers."""
+"""Complete the registered peer comparison: supplied values for two U.S. suppliers, KLA from its own filings."""
 
 import csv
 import json
+from hashlib import sha256
 from fractions import Fraction as F
 from pathlib import Path
 
@@ -9,7 +10,8 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from weaponized.semiconductors.peer_panel import add, fiscal_months, periods, rule_text
+from weaponized.semiconductors.kla_revenue import CHINA, check_total, regional_revenue
+from weaponized.semiconductors.peer_panel import add, fiscal_months, periods, rule_text, subtract
 from weaponized.semiconductors.peer_sales import classify, printed_interval, relative_change
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -39,11 +41,49 @@ def write(name, table):
         w.writerows({k: f"{v:.6g}" if isinstance(v, float) else v for k, v in r.items()} for r in table)
 
 
+def kla():
+    """KLA's tagged revenue by region. The filings are outside Git, so a checkout without them uses the committed table.
+
+    With the filings present every value is read again and must equal the committed table.
+    """
+    path, fields = ROOT / "data/processed/kla/regional_revenue.csv", ("source_id", "period_end", "months", "region", "usd_thousand")
+    sources = json.loads((ROOT / "metadata/kla_sources.json").read_text())
+    reread = all((ROOT / s["archive_path"]).exists() for s in sources)
+    if reread:
+        table, seen = [], {}
+        for s in sources:
+            data = (ROOT / s["archive_path"]).read_bytes()
+            if sha256(data).hexdigest() != s["sha256"]:
+                raise ValueError(s["source_id"])
+            found = regional_revenue(data)
+            check_total(found)
+            for (end, n, region), v in sorted(found.items()):
+                if seen.setdefault((end, n, region), v) != v:
+                    raise ValueError(f"Two filings disagree on {end}, {n} months, {region}")
+                table.append(dict(zip(fields, (s["source_id"], end, str(n), region, str(v)))))
+        if path.exists() and rows("data/processed/kla/regional_revenue.csv") != table:
+            raise ValueError("The committed KLA table differs from the filings")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fields, lineterminator="\n")
+            w.writeheader()
+            w.writerows(table)
+    return {(r["period_end"], int(r["months"]), r["region"]): int(r["usd_thousand"]) for r in rows("data/processed/kla/regional_revenue.csv")}, reread
+
+
+def kla_rows(table, region):
+    """Rows in the shape of the supplied table, from fiscal 2024 on."""
+    kinds = {3: "quarter", 9: "year_to_date", 12: "fiscal_year"}
+    return [dict(measure=kinds[n], period_end=end, china_revenue=v, rounding_unit=1) for (end, n, r), v in table.items()
+            if r == region and n in kinds and end >= ("2024-06-30" if n == 12 else "2023-09-30")]
+
+
 def panel(width=F(1, 2)):
     """Quarterly and half-year intervals by issuer. Nothing is summed across issuers."""
     supplied, out = rows("data/processed/equipment_peers/supervisor_transcription.csv"), {}
-    for name in PEERS[:3]:
+    for name in PEERS[:2]:
         out[name] = periods([r for r in supplied if r["issuer"] == name], width)
+    out["KLA"] = periods(kla_rows(kla()[0], CHINA), width)
     out["Tokyo Electron"] = ({r["quarter"]: (printed_interval(F(r["jpy_billion"])), "printed", None)
                               for r in rows("data/processed/tokyo_electron/regional_sales.csv") if r["region"] == "China"}, {})
     out["ASML"] = ({r["quarter"]: ((F(r["china_lower"]), F(r["china_upper"])), "total times rounded share", None)
@@ -81,6 +121,18 @@ def main():
     contrasts = [dict(contrast=n, status=CONTRASTS[n][2], issuer=i, change_lower="" if v is None else float(v[0]), change_upper="" if v is None else float(v[1]),
                       disclosed=v is not None) for (n, i), v in result.items()]
     write("contrasts", contrasts)
+
+    # KLA is the only U.S. peer whose sales outside China can be read from an original
+    tagged, reread = kla()
+    supplied = [r for r in rows("data/processed/equipment_peers/supervisor_transcription.csv") if r["issuer"] == "KLA"]
+    months = {"quarter": 3, "year_to_date": 9, "fiscal_year": 12}
+    if any(tagged[r["period_end"], months[r["measure"]], CHINA] != int(r["china_revenue"]) for r in supplied):
+        raise ValueError("A supplied KLA value differs from the filing")
+    china, total = data["KLA"][0], periods(kla_rows(tagged, "total"))[0]
+    abroad = {q: subtract(total[q][0], china[q][0]) for q in china}
+    write("kla_regions", [dict(quarter=q, china_usd_thousand=int(sum(china[q][0]) / 2), elsewhere_usd_thousand=int(sum(abroad[q]) / 2),
+                               china_share=float(sum(china[q][0]) / sum(total[q][0])), derivation=china[q][1]) for q in sorted(china)])
+    outside = {n: [float(x) for x in relative_change([abroad[q] for q in b], [abroad[q] for q in a])] for n, (b, a, _) in CONTRASTS.items()}
     known = lambda table, n: [table[n, i] for i in PEERS if table[n, i] is not None]
     primary = "2026H1 against 2025H1"
     outcomes = [dict(contrast=n, status=CONTRASTS[n][2], peers=len(known(result, n)), rule_wording=rule_text(known(result, n)),
@@ -145,8 +197,9 @@ def main():
         classification="empirical_descriptive", passed=True, information_cutoff="2026-10-11", rule="configs/claude_iteration2.yaml, equipment_peers",
         registered_outcome=classify(known(result, primary)), peers_in_primary=PEERS, outcomes=outcomes, contrasts=contrasts,
         missing_contrasts=[f"{n}: {i}" for (n, i), v in result.items() if v is None],
-        provenance={i: "issuer PDF with archived hash" if i in ("ASML", "Tokyo Electron") else sources["provenance_label"] for i in ["ASML", *PEERS]},
-        original_bytes_verified_for_us_peers=False, us_peer_non_china_revenue_available=False, pooled_index=False,
+        provenance={i: "issuer PDF with archived hash" if i in ("ASML", "Tokyo Electron") else "issuer filing with archived hash" if i == "KLA" else sources["provenance_label"] for i in ["ASML", *PEERS]},
+        us_peers_with_original_bytes=["KLA"], original_bytes_verified_for_all_us_peers=False, supplied_kla_values_equal_to_filings=len(supplied),
+        kla_change_outside_china=outside, pooled_index=False,
         controlled_tools_identified=False, installed_access_identified=False, domestic_capability_identified=False, causal_effect_identified=False,
         reading="The severe year-on-year fall was not shared by the four chosen peers. It does not show that ASML alone declined, or why.")
     (OUT / "analysis.json").write_text(json.dumps(analysis, indent=1) + "\n")

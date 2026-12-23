@@ -1,0 +1,4 @@
+year,china_exports_to_us_usd_million,us_imports_of_chinese_origin_usd_million,difference_usd_million,us_imports_of_japanese_origin_usd_million,china_exports_to_us_t,china_mass_estimated,us_sintered_line_chinese_origin_t,us_sintered_line_japanese_origin_t
+2023,508.484,434.672,73.812,26.715,15800.090,False,,
+2024,395.313,348.006,47.308,19.674,17748.539,True,5760.525,177.289
+2025,300.601,285.072,15.529,23.945,11308.215,False,5547.500,311.043

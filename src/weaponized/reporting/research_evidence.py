@@ -107,8 +107,9 @@ ADDITIONAL_ANALYSIS_PATHS = {
         "analysis.json", "decomposition.csv", "tie_formula.csv", "observation_design.csv", "odds_design.csv", "decomposition.pdf",
     ),
     "outputs/empirical/equipment_peer_panel": (
-        "analysis.json", "china_revenue.csv", "contrasts.csv", "rule_sensitivity.csv", "supplier_ranking.csv", "equipment_peer_panel.pdf",
+        "analysis.json", "china_revenue.csv", "contrasts.csv", "kla_regions.csv", "rule_sensitivity.csv", "supplier_ranking.csv", "equipment_peer_panel.pdf",
     ),
+    "outputs/empirical/china_exports": ("analysis.json", "mirror.csv", "destination_changes.csv", "taiwan_vietnam.csv"),
     "outputs/empirical/japan_attribution": ("analysis.json", "thresholds.csv", "sensitivity.csv", "japan_attribution.pdf"),
     "outputs/empirical/australian_calibration": ("analysis.json", "calibration.csv", "schedule_outcomes.csv"),
     "outputs/empirical/identification_map": ("analysis.json", "identification_map.csv", "supplier_factor_bounds.csv"),
@@ -181,7 +182,7 @@ CONTINUATION_DIAGNOSTICS = {
     "australian_progression": "outputs/empirical/australian_progression/analysis.json",
     **{module: f"outputs/empirical/{module}/analysis.json" for module in
        ("magnet_diversification", "china_system_sales", "australian_stage_challenge", "japan_mechanism", "australian_locked_forecast",
-        "japan_exports", "equipment_peers", "equipment_peer_panel", "japan_attribution", "australian_calibration", "identification_map")},
+        "japan_exports", "equipment_peers", "equipment_peer_panel", "japan_attribution", "china_exports", "australian_calibration", "identification_map")},
     "import_mass_allocation": "outputs/conditional/rare_earths/import_mass_allocation/analysis.json",
     **{module: f"outputs/scenario/{module}/analysis.json" for module in
        ("feedback_best_response", "stage_feedback_stability", "strategic_regimes", "joint_feedback_correction", "relative_leverage", "response_continuation",

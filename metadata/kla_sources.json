@@ -1,0 +1,122 @@
+[
+ {
+  "source_id": "KLA-10-Q-2024-03-31",
+  "source_url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-24-000012/klac-20240331.htm",
+  "archive_path": "data/raw/kla/c42e891b44161602f84e970c22864b5db66c3b4f67f33c602099b523965dad79.htm",
+  "sha256": "c42e891b44161602f84e970c22864b5db66c3b4f67f33c602099b523965dad79",
+  "size": 2671681,
+  "retrieved_utc": "2026-12-23T03:16:23+00:00",
+  "original_at_vintage_bytes_certified": false,
+  "form": "10-Q",
+  "period_end": "2024-03-31",
+  "info_public_date": "2024-04-26"
+ },
+ {
+  "source_id": "KLA-10-K-2024-06-30",
+  "source_url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-24-000021/klac-20240630.htm",
+  "archive_path": "data/raw/kla/7fb46c61bec689301ea23e344a9ee98d7f2961b9b7a9f02532d71b2b9548abbd.htm",
+  "sha256": "7fb46c61bec689301ea23e344a9ee98d7f2961b9b7a9f02532d71b2b9548abbd",
+  "size": 3202752,
+  "retrieved_utc": "2026-12-23T03:16:24+00:00",
+  "original_at_vintage_bytes_certified": false,
+  "form": "10-K",
+  "period_end": "2024-06-30",
+  "info_public_date": "2024-08-05"
+ },
+ {
+  "source_id": "KLA-10-Q-2024-09-30",
+  "source_url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-24-000027/klac-20240930.htm",
+  "archive_path": "data/raw/kla/8e6c72d636969b6ab08bdc518b48169a14213d55f941d4c0c39b600f1a70605c.htm",
+  "sha256": "8e6c72d636969b6ab08bdc518b48169a14213d55f941d4c0c39b600f1a70605c",
+  "size": 1996250,
+  "retrieved_utc": "2026-12-23T03:16:26+00:00",
+  "original_at_vintage_bytes_certified": false,
+  "form": "10-Q",
+  "period_end": "2024-09-30",
+  "info_public_date": "2024-10-31"
+ },
+ {
+  "source_id": "KLA-10-Q-2024-12-31",
+  "source_url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-25-000006/klac-20241231.htm",
+  "archive_path": "data/raw/kla/593b9ef7dbab26779283576c5effec7da7033bd0d08785e523e696ff89312bef.htm",
+  "sha256": "593b9ef7dbab26779283576c5effec7da7033bd0d08785e523e696ff89312bef",
+  "size": 2439901,
+  "retrieved_utc": "2026-12-23T03:16:27+00:00",
+  "original_at_vintage_bytes_certified": false,
+  "form": "10-Q",
+  "period_end": "2024-12-31",
+  "info_public_date": "2025-01-31"
+ },
+ {
+  "source_id": "KLA-10-Q-2025-03-31",
+  "source_url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-25-000012/klac-20250331.htm",
+  "archive_path": "data/raw/kla/bcb94681c0953bc6db3fe6c78de2735a32bd28d1d42b0b8177abad851d37c671.htm",
+  "sha256": "bcb94681c0953bc6db3fe6c78de2735a32bd28d1d42b0b8177abad851d37c671",
+  "size": 2504728,
+  "retrieved_utc": "2026-12-23T03:16:33+00:00",
+  "original_at_vintage_bytes_certified": false,
+  "form": "10-Q",
+  "period_end": "2025-03-31",
+  "info_public_date": "2025-05-01"
+ },
+ {
+  "source_id": "KLA-10-K-2025-06-30",
+  "source_url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-25-000024/klac-20250630.htm",
+  "archive_path": "data/raw/kla/f039f5fc93dff150218998ecfa33ba2dee0aebc9cd446ac3665d9e3a89910d17.htm",
+  "sha256": "f039f5fc93dff150218998ecfa33ba2dee0aebc9cd446ac3665d9e3a89910d17",
+  "size": 2891232,
+  "retrieved_utc": "2026-12-23T03:16:34+00:00",
+  "original_at_vintage_bytes_certified": false,
+  "form": "10-K",
+  "period_end": "2025-06-30",
+  "info_public_date": "2025-08-08"
+ },
+ {
+  "source_id": "KLA-10-Q-2025-09-30",
+  "source_url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-25-000034/klac-20250930.htm",
+  "archive_path": "data/raw/kla/3d689a84f97fb3651fc348eced3293c82209d2bbf2754a26c95a074430545336.htm",
+  "sha256": "3d689a84f97fb3651fc348eced3293c82209d2bbf2754a26c95a074430545336",
+  "size": 1694167,
+  "retrieved_utc": "2026-12-23T03:16:36+00:00",
+  "original_at_vintage_bytes_certified": false,
+  "form": "10-Q",
+  "period_end": "2025-09-30",
+  "info_public_date": "2025-10-31"
+ },
+ {
+  "source_id": "KLA-10-Q-2025-12-31",
+  "source_url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000008/klac-20251231.htm",
+  "archive_path": "data/raw/kla/b50df69a9e2a368b34d4511f48bea661dc8c02b335302a6d0617e0499e17790f.htm",
+  "sha256": "b50df69a9e2a368b34d4511f48bea661dc8c02b335302a6d0617e0499e17790f",
+  "size": 2174028,
+  "retrieved_utc": "2026-12-23T03:16:42+00:00",
+  "original_at_vintage_bytes_certified": false,
+  "form": "10-Q",
+  "period_end": "2025-12-31",
+  "info_public_date": "2026-01-30"
+ },
+ {
+  "source_id": "KLA-10-Q-2026-03-31",
+  "source_url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000016/klac-20260331.htm",
+  "archive_path": "data/raw/kla/58d59aa106c4eaec11e516f825def04fc2b7fd0f5dbd355ad28576559871a78f.htm",
+  "sha256": "58d59aa106c4eaec11e516f825def04fc2b7fd0f5dbd355ad28576559871a78f",
+  "size": 2245456,
+  "retrieved_utc": "2026-12-23T03:16:43+00:00",
+  "original_at_vintage_bytes_certified": false,
+  "form": "10-Q",
+  "period_end": "2026-03-31",
+  "info_public_date": "2026-04-30"
+ },
+ {
+  "source_id": "KLA-10-K-2026-06-30",
+  "source_url": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000027/klac-20260630.htm",
+  "archive_path": "data/raw/kla/b300ebc7ba2fad7d6818ce1793782e87451eb1235053837612d73242e91ae566.htm",
+  "sha256": "b300ebc7ba2fad7d6818ce1793782e87451eb1235053837612d73242e91ae566",
+  "size": 2917388,
+  "retrieved_utc": "2026-12-23T03:16:45+00:00",
+  "original_at_vintage_bytes_certified": false,
+  "form": "10-K",
+  "period_end": "2026-06-30",
+  "info_public_date": "2026-08-06"
+ }
+]

@@ -12,12 +12,12 @@ contrast,status,issuer,change_lower,change_upper,disclosed
 2026Q2 against 2024Q2,registered secondary,ASML,-0.624831,-0.582366,True
 2026Q2 against 2024Q2,registered secondary,Applied Materials,,,False
 2026Q2 against 2024Q2,registered secondary,Lam Research,,,False
-2026Q2 against 2024Q2,registered secondary,KLA,,,False
+2026Q2 against 2024Q2,registered secondary,KLA,-0.165246,-0.165243,True
 2026Q2 against 2024Q2,registered secondary,Tokyo Electron,-0.195778,-0.194801,True
 2025Q4 against 2024Q3,registered secondary,ASML,-0.0436753,0.00471082,True
 2025Q4 against 2024Q3,registered secondary,Applied Materials,,,False
 2025Q4 against 2024Q3,registered secondary,Lam Research,,,False
-2025Q4 against 2024Q3,registered secondary,KLA,,,False
+2025Q4 against 2024Q3,registered secondary,KLA,-0.169752,-0.169751,True
 2025Q4 against 2024Q3,registered secondary,Tokyo Electron,-0.250214,-0.249091,True
 2026Q1 against 2025Q1,exploratory,ASML,-0.267566,-0.185881,True
 2026Q1 against 2025Q1,exploratory,Applied Materials,0.175824,0.177051,True
@@ -32,5 +32,5 @@ contrast,status,issuer,change_lower,change_upper,disclosed
 2025H2 against 2024H2,exploratory,ASML,0.047088,0.105157,True
 2025H2 against 2024H2,exploratory,Applied Materials,,,False
 2025H2 against 2024H2,exploratory,Lam Research,0.42738,0.427382,True
-2025H2 against 2024H2,exploratory,KLA,-0.0125649,-0.0125631,True
+2025H2 against 2024H2,exploratory,KLA,-0.0125653,-0.0125636,True
 2025H2 against 2024H2,exploratory,Tokyo Electron,-0.163583,-0.16251,True

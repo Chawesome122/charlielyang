@@ -297,11 +297,15 @@ def main():
          "Leverage loss splits exactly into catch-up, adaptation and withdrawal. The observation design states when the response sign is identified. No parameter is estimated."),
         (["14-10", "14-21", "C14", "C15"],
          "docs/equipment_peer_panel_review.md", "outputs/empirical/equipment_peer_panel",
-         "All four chosen peers are read for the registered contrast, three from a supervisor transcription without original bytes. The rule gives an ASML-specific "
+         "All four chosen peers are read for the registered contrast, two from a supervisor transcription without original bytes. The rule gives an ASML-specific "
          "decline. Other periods give a multi-firm decline. No series measures controlled tools or capability."),
         (["14-04", "14-06", "14-21", "C02", "C03"],
          "docs/japan_attribution_review.md", "outputs/empirical/japan_attribution",
          "The share decline is cancelled if 62 t of the recorded Japanese flow is Chinese-made. Route, manufacture and melt origin stay unidentified."),
+        (["14-04", "14-06", "14-21", "C02", "C03"],
+         "docs/china_exports_review.md", "outputs/empirical/china_exports",
+         "China's annual exports to the U.S. moved closer to U.S.-recorded Chinese origin in 2025. Only Japan and Vietnam among eleven trading partners received more "
+         "Chinese magnets. No route is identified."),
         (["14-07", "14-08", "14-21", "C04", "C05", "C06"],
          "docs/australian_calibration_review.md", "outputs/empirical/australian_calibration",
          "Held-out-state forecasts are consistent with calibration, with wide ranges. Between 26 and 33 percent of projects due by 2025 were reported completed."),
@@ -356,6 +360,7 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - [Japan's export records do not show the gain](docs/japan_exports_review.md). From August to December 2024 to the same months of 2025, U.S. records of Japanese-origin sintered magnets rose 100% by mass. Japan's exports to the U.S. under the wider heading fell 22%. Rises in other reporting countries' exports are too small to fill the gap. China, Vietnam and Taiwan have no matched monthly record.
 - [All four equipment peers](docs/equipment_peer_panel_review.md) are read for the registered contrast. Three of four grew while ASML fell 27% to 35%. Two other periods give the opposite wording. Relative to each peer, ASML's own factor is below one in every 2026 comparison.
 - [Attribution bounds for Japan](docs/japan_attribution_review.md): 62 t of misattributed flow would cancel the fall in China's share. The fall in Chinese tonnage from early 2024 to early 2026 survives any treatment of Japan.
+- [China's own export records](docs/china_exports_review.md) for 2025, released before the cutoff, give no sign of more direct shipments recorded under another origin. Among eleven trading partners only Japan and Vietnam received more Chinese magnets.
 - [Identification map](docs/identification_map_review.md): no measured margin identifies the sign of the response.
 - [Tokyo Electron's China sales](docs/equipment_peers_review.md) fell about 5% in the first half of 2026 from a year earlier, against 27% to 35% for ASML. Swapping the supplier changes three of eight equipment and magnet rankings.
 - [Locked Australian predictions](docs/australian_locked_forecast_review.md) for 411 projects precede any look at the next roster. Resolving stage against date would need about 9,200 project-years.

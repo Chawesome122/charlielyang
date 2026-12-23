@@ -6,7 +6,9 @@ contrast,status,peer,asml_kept_low,asml_kept_high,peer_kept_low,peer_kept_high,a
 2026H1 against 2025H2,registered secondary,Lam Research,0.3978,0.4408,0.8980,0.8980,0.4430,0.4909,True
 2026H1 against 2025H2,registered secondary,KLA,0.3978,0.4408,0.7897,0.7897,0.5038,0.5582,True
 2026H1 against 2025H2,registered secondary,Tokyo Electron,0.3978,0.4408,0.9621,0.9634,0.4129,0.4582,True
+2026Q2 against 2024Q2,registered secondary,KLA,0.3752,0.4176,0.8348,0.8348,0.4494,0.5003,True
 2026Q2 against 2024Q2,registered secondary,Tokyo Electron,0.3752,0.4176,0.8042,0.8052,0.4659,0.5193,True
+2025Q4 against 2024Q3,registered secondary,KLA,0.9563,1.0047,0.8302,0.8302,1.1519,1.2101,True
 2025Q4 against 2024Q3,registered secondary,Tokyo Electron,0.9563,1.0047,0.7498,0.7509,1.2736,1.3400,True
 2026Q1 against 2025Q1,exploratory,Applied Materials,0.7324,0.8141,1.1758,1.1771,0.6223,0.6924,True
 2026Q1 against 2025Q1,exploratory,Lam Research,0.7324,0.8141,1.3610,1.3610,0.5382,0.5982,True
