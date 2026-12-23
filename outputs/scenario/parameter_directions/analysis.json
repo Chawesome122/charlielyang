@@ -1,0 +1,57 @@
+{
+ "classification": "hypothetical_scenario",
+ "certified": false,
+ "parameters_empirical": false,
+ "method": "numerical collocation, not certified",
+ "passed": true,
+ "claims": {
+  "long_run_leverage": {
+   "statement": "A stronger response by the target lowers long-run leverage against it.",
+   "holds": 52,
+   "cases": 52,
+   "fails": []
+  },
+  "share_kept": {
+   "statement": "It lowers the share of starting leverage kept.",
+   "holds": 52,
+   "cases": 52,
+   "fails": []
+  },
+  "start_action": {
+   "statement": "It lowers the restrictor's starting action.",
+   "holds": 52,
+   "cases": 52,
+   "fails": []
+  },
+  "restrictor_value": {
+   "statement": "It lowers the restrictor's discounted value from capability .25.",
+   "holds": 52,
+   "cases": 52,
+   "fails": []
+  },
+  "target_value": {
+   "statement": "It raises the target's discounted value from capability .25.",
+   "holds": 52,
+   "cases": 52,
+   "fails": []
+  },
+  "cumulative": {
+   "statement": "It lowers discounted cumulative leverage from capability .25.",
+   "holds": 52,
+   "cases": 52,
+   "fails": []
+  },
+  "one_rest_state": {
+   "statement": "All paths in the box approach one rest state (numerical bound).",
+   "holds": 52,
+   "cases": 52,
+   "fails": []
+  }
+ },
+ "largest_residual": 1.8124446388156912e-11,
+ "cases_with_an_action_outside_limits": [],
+ "tie_slope_range": [
+  0.6872366100415771,
+  1.4671258873275521
+ ]
+}

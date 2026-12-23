@@ -1,0 +1,18 @@
+{
+ "classification": "hypothetical_scenario",
+ "passed": true,
+ "tiles": 139,
+ "tiles_with_one_attracting_rest_state": 139,
+ "slowest_contraction_rate": 0.102134203333,
+ "contraction_rate_is_negative_log_norm": true,
+ "retention_gap_monotone_everywhere": true,
+ "tie_is_one_increasing_curve": true,
+ "tie_slope_bounds": [
+  0.03083089757170477,
+  30.09741150598275
+ ],
+ "tiles_the_tie_may_cross": 26,
+ "rest_state_unique_for_this_policy_only": true,
+ "global_equilibrium_uniqueness": false,
+ "parameters_empirical": false
+}

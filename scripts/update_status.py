@@ -290,8 +290,16 @@ def main():
          "stable rest candidate per case. Global uniqueness is not proved."),
         (["14-16", "14-17", "14-O4", "T13", "C29", "C33", "C34"],
          "docs/binding_action_theorem.md", "outputs/scenario/binding_actions",
-         "Exact equilibria with an action at its upper limit are certified at complementarity .4 for all response pairs in [-.2, .2] squared. "
-         "The registered complementarity scenario is certified as interior. Lower limits, larger responses with binding limits and outside review remain open."),
+         "Exact equilibria with an action at its upper limit are certified at complementarity .4 for all response pairs in [-.2, .2] squared, at "
+         "(+-.3, +-.3), (.4, .4) and (.4, -.4) from capability zero, and at (.5, .5) from .1. The proof was reviewed and four steps repaired. Lower limits, "
+         "(.7, .7) with binding limits and outside review remain open."),
+        (["14-16", "14-17", "14-O4", "T13", "C29", "C31", "C33", "C34"],
+         "docs/weak_response_theorem.md", "outputs/scenario/weak_response",
+         "A closed form gives the first-order effect of adaptation on equilibrium leverage. Exact programs show one attracting rest state per certified policy "
+         "and certified signs for long-run leverage on the whole square. Parameters are hypothetical. Outside review remains open."),
+        (["14-16", "14-21", "C31", "C34"],
+         "docs/response_design_theorem.md", "outputs/scenario/response_design",
+         "Sharp identified sets under drift, interval intensity and ordinal indices, and the bias when policy reacts to capability. No response is estimated."),
         (["14-16", "14-21", "C31", "C34"],
          "docs/leverage_erosion_theorem.md", "outputs/scenario/erosion_theorem",
          "Leverage loss splits exactly into catch-up, adaptation and withdrawal. The observation design states when the response sign is identified. No parameter is estimated."),
@@ -353,8 +361,10 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - [Matched January to July imports](docs/magnet_diversification_review.md): China's mass share fell from 87.43% to 81.97% between 2024 and 2026 with all origins retained. The fall depends on Japan. Qualified independent supply remains unidentified.
 - [Total ASML China system sales](docs/china_system_sales_review.md) fell EUR 1,345m to 1,473m from 2024Q2 to 2026Q2 after a 2025Q4 level near the 2024 peak. The ordering against magnet retention holds in most same-quarter tests and reverses in one.
 - [Australian model challenge](docs/australian_stage_challenge_review.md): target dates explain most held-out completion skill. Stage adds an unresolved gain.
-- [Exact feedback for every response pair](docs/feedback_certificates_review.md) between -.7 and .7, on printed boxes, with a [standalone verifier](certificates/README.md). This corrects a gap in the [first-iteration proof](docs/response_continuation_review.md) and settles -.7. The 139 cells form [one connected branch](docs/equilibrium_branch_review.md), and 13 retention ties are bracketed.
-- [Equilibria with a binding limit](docs/binding_action_theorem.md) are certified at complementarity .4 for every response pair between -.2 and .2. The registered complementarity scenario is certified too. Its limits do not bind, which corrects the second iteration.
+- [Exact feedback for every response pair](docs/feedback_certificates_review.md) between -.7 and .7, on printed boxes, with a [standalone verifier](certificates/README.md). This corrects a gap in the [first-iteration proof](docs/response_continuation_review.md) and settles -.7. The 139 cells form [one connected branch](docs/equilibrium_branch_review.md). Each policy has one attracting rest state, a stronger target response lowers long-run leverage everywhere on the square, and the retention ties form one increasing curve.
+- [Equilibria with a binding limit](docs/binding_action_theorem.md) are certified at complementarity .4 for every response pair between -.2 and .2, at larger and unequal responses up to .4 from capability zero, and at .5 from capability .1. The registered complementarity scenario is certified too. Its limits do not bind, which corrects the second iteration.
+- [A formula for how adaptation lowers leverage](docs/weak_response_theorem.md): direct, reaction and restraint in advance. More than half is the actor's own withdrawal at the baseline. A counterexample shows that restraint can change sign.
+- [What could reveal adaptation](docs/response_design_theorem.md): if policy reacts to capability, the raw relation is biased against finding it.
 - [Leverage loss has three parts](docs/leverage_erosion_theorem.md): catch-up, adaptation and withdrawal. Adaptation is the smallest at every certified point from low capability.
 - [Japan's added magnets](docs/japan_mechanism_review.md) are weight per piece, priced near Chinese product. Offered Lynas heavy output could cover them up to grade UH and not at EH or AH.
 - [Japan's export records do not show the gain](docs/japan_exports_review.md). From August to December 2024 to the same months of 2025, U.S. records of Japanese-origin sintered magnets rose 100% by mass. Japan's exports to the U.S. under the wider heading fell 22%. Rises in other reporting countries' exports are too small to fill the gap. China, Vietnam and Taiwan have no matched monthly record.
@@ -481,7 +491,9 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - Four positive fine-grid starts originally hit an80-iteration budget; original attempts preserved and budget extended to120with unchanged thresholds. Negative-beta fine-grid nonlinear failures remain unresolved.
 - The first iteration's existence proof inferred surjectivity from a lower norm bound. That step was incomplete. A Neumann-series argument from the same checked quantities closes it, and all 15 earlier polynomials pass the new verifier.
 - Wider atlas cells, three six-parameter regions near the corners and the complementarity scenario were refused. Subdivision replaced every refused atlas cell. A weighted norm later certified the complementarity scenario.
-- Four binding-limit cases were refused: (-.3, -.3), (.3, -.3), (-.3, .3) and (.4, .4). The bounds were too wide. Nonexistence is not shown. See `outputs/scenario/binding_actions/search_log.csv`.
+- Four binding-limit cases were refused: (-.3, -.3), (.3, -.3), (-.3, .3) and (.4, .4). The bounds were too wide. Sharper bounds and a weighted norm certified all four in the fourth iteration. (.6, .6), (.7, 0), (0, .7) and (.7, .7) were refused there. Nonexistence is not shown. See `outputs/scenario/binding_actions/search_log.csv` and `search_log_wide.csv`.
+- The first version of the binding proof said that discounting dominates because derivative bounds are finite. That does not follow. A finite-time formula replaced it, and three smaller gaps were closed.
+- The revised binding verifier first refused two older certificates because a new optional bound divided by a rate that can be zero. The bound is now dropped where its rate is not positive.
 - All refusals stay in `outputs/scenario/feedback_certificates/search_log_*.csv`.
 - After the user allowed the hosts, Japan's trade records and Tokyo Electron's reports were obtained. The Australian site closed the connection twice and was not tried again. NBER, SEC and the Applied Materials site refused the automated request (HTTP 403). No value was taken from search summaries.
 - In the third iteration the user allowed eight more hosts. KLA's filings and the UN annual files were obtained. Applied Materials and Lam refused the request (HTTP 403). China's customs site has a certificate that cannot be verified. Vietnam's and Taiwan's sites closed the connection. data.gov.au links only to the 2025 Australian edition. KLA's server cut four downloads short without an error, so the fetcher now accepts complete pages only.

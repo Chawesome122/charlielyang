@@ -23,6 +23,8 @@ OUT = ROOT / "outputs/scenario/binding_actions"
 WEIGHTED = base.load(ROOT / "certificates/complementarity.json")
 CERTS = {c["name"]: c for c in base.load(ROOT / "certificates/binding.json.gz")["certificates"]}
 
+WIDE = {c["name"]: c for c in base.load(ROOT / "certificates/binding_wide.json.gz")["certificates"]}
+
 
 def test_weighted_norm_is_needed_and_refuses_an_overstated_bound():
     """The full weighted check takes minutes and runs in scripts/run_binding_actions.py."""
@@ -79,10 +81,22 @@ def test_policy_solves_the_constrained_equation_where_one_limit_binds():
 
 def test_saved_results_cover_the_square_and_no_deviation_gains():
     rows = list(csv.DictReader((OUT / "binding_certificates.csv").open()))
-    assert len(rows) == len(CERTS) == 18 and all(r["verified"] == "True" and float(r["least_multiplier_fall"]) > 0 for r in rows)
+    assert len(rows) == len(CERTS) + len(WIDE) and len(CERTS) == 18 and all(r["verified"] == "True" and float(r["least_multiplier_fall"]) > 0 for r in rows)
     lost = list(csv.DictReader((OUT / "numerical_deviations.csv").open()))
     assert max(float(r["payoff_change"]) for r in lost) < 1e-6 and {r["player"] for r in lost} == {"us", "china"}
     a = json.loads((OUT / "analysis.json").read_text())
     assert a["passed"] and a["binding_square_covered"] and not a["complementarity_limits_bind"] and not a["global_uniqueness_established"] and not a["specialist_review"]
     refused = [r for r in csv.DictReader((OUT / "search_log.csv").open()) if r["accepted"] == "False"]
     assert len(refused) == 4 and all(r["reason"] for r in refused)
+    wide = list(csv.DictReader((OUT / "search_log_wide.csv").open()))
+    assert len(wide) == 10 and {r["name"] for r in wide if r["accepted"] == "True"} == set(WIDE) and all(r["reason"] for r in wide if r["accepted"] == "False")
+    assert all(float(r["longest_years_outside_core"]) > 0 for r in rows)
+
+
+def test_wide_certificates_reach_the_limit_and_refuse_a_smaller_restriction_cost():
+    cert = copy.deepcopy(WIDE["wide[-3/10,-3/10]"])
+    game = Binding(cert)
+    assert game.policy(np.array([.02, .02, 0., 0.]))[1] == "both"
+    cert["parameters"]["cost"] = ["9/10", "9/10"]      # the polynomial no longer solves the game
+    with pytest.raises(base.Refused):
+        vb.verify(cert)

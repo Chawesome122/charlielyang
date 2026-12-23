@@ -1,0 +1,11 @@
+name,least_capability,degree,floating_transport_ratio,accepted,reason
+"wide[-3/10,-3/10]",0,12,0.736,True,
+"wide[3/10,-3/10]",0,12,0.789,True,
+"wide[-3/10,3/10]",0,12,0.793,True,
+"wide[2/5,-2/5]",0,13,0.891,True,
+"wide[2/5,2/5]",0,14,0.852,True,
+"wide[1/2,1/2]",1/10,14,0.900,True,
+"wide[3/5,3/5]",3/20,14,0.959,False,"a finite column needs theta above 0.9919: component 0, exponent (0, 0, 10, 13), 10 columns"
+"wide[7/10,0]",1/10,14,0.994,False,"a finite column needs theta above 1.4600: component 0, exponent (0, 0, 23, 0), 2900 columns"
+"wide[0,7/10]",1/10,14,0.961,False,"a finite column needs theta above 1.5079: component 1, exponent (0, 0, 0, 23), 5378 columns"
+"wide[7/10,7/10]",0,14,1.214,False,column outside the integer range

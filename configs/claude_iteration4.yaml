@@ -1,0 +1,24 @@
+# Registered 2026-12-23 before any of these cases was computed. Hypothetical parameters throughout.
+classification: hypothetical_scenario
+base: configs/game.yaml baseline values (growth .12/.10, depreciation .08/.07, adjustment .5, discount .2, revenue .8, harm .5, cost 1, pipeline harm .05, spillover .2, complementarity .15)
+responses:            # beta of China's capability, beta of U.S. capability
+  - [0.4, 0.4]
+  - [-0.4, -0.4]
+  - [0.4, -0.4]
+  - [-0.4, 0.4]
+directions:           # one at a time, both players together
+  cost: {values: [0.85, 1.5], why: "Only the ratio of revenue to cost matters for actions, so this also covers revenue. Below .85 the action limit binds."}
+  damage: {values: [0.0, 1.0], why: "Harm enters a player's choice only through the rival's reaction, so it tests the strategic channel."}
+  complementarity: {values: [0.0, 0.3], why: "It carries one side's change to the other. Zero removes the direct link."}
+  discount: {values: [0.05, 0.5], why: "A patient actor should hold back more when restriction builds capability."}
+  adjustment: {values: [0.25, 1.0], why: "Speed at which restriction reaches the pipeline."}
+  depreciation: {factors: [0.5, 1.5], why: "Persistence of capability once built."}
+claims:
+  long_run_leverage: "A stronger response by the target lowers long-run leverage against it."
+  share_kept: "It lowers the share of starting leverage kept."
+  start_action: "It lowers the restrictor's starting action."
+  restrictor_value: "It lowers the restrictor's discounted value from capability .25."
+  target_value: "It raises the target's discounted value from capability .25."
+  cumulative: "It lowers discounted cumulative leverage from capability .25."
+  one_rest_state: "All paths in the box approach one rest state (numerical bound)."
+rule: "A claim holds in a case if both players' derivatives have the stated sign. Every failure is reported. No case may be added or dropped after computation."

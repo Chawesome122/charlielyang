@@ -50,16 +50,16 @@ def deviations(game, start, i):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     weighted = base.load(ROOT / "certificates/complementarity.json")
-    cells = base.load(ROOT / "certificates/binding.json.gz")["certificates"]
+    cells = [c for f in ("binding", "binding_wide") for c in base.load(ROOT / f"certificates/{f}.json.gz")["certificates"]]
     with ProcessPoolExecutor(4) as pool:
         reports = list(pool.map(check, [weighted, *cells]))
         table = []
         for cert, r in zip(cells, reports[1:]):
             half = max((abs(Fraction(m["beta"][i])) for m in cert["moves"] for i in range(2)), default=Fraction(0))
             table.append(dict(name=r["name"], beta_target_china=float(Fraction(cert["parameters"]["beta"][0])), beta_target_us=float(Fraction(cert["parameters"]["beta"][1])),
-                              half_width=float(half), verified=r["verified"], least_multiplier_fall=min(map(float, r["multiplier_fall_one_limit"] + r["multiplier_fall_both_limits"])),
+                              half_width=float(half), least_capability=float(Fraction(cert["box"][0][0])), verified=r["verified"], least_multiplier_fall=min(map(float, r["multiplier_fall_one_limit"] + r["multiplier_fall_both_limits"])),
                               least_free_action_fall_at_limit=min(map(float, r["free_action_fall_at_limit"])), least_switching_speed=float(r["least_switching_speed"]),
-                              least_action=min(float(r["least_unlimited_action"]), *map(float, r["free_action_least"])), subboxes=r["cells"],
+                              least_action=min(float(r["least_unlimited_action"]), *map(float, r["free_action_least"])), longest_years_outside_core=float(r["longest_time_outside_core"]), subboxes=r["cells"],
                               subboxes_with_a_limit_binding_throughout=r["cells_entirely_binding"], value_error=max(map(float, r["value_error"]))))
         write("binding_certificates", table)
         square = [c for c in cells if c["name"].startswith("binding_square")]
@@ -101,7 +101,7 @@ def main():
     result = dict(
         classification="hypothetical_scenario", passed=all(r["verified"] for r in reports) and covered and max(r["payoff_change"] for r in lost) < 1e-6,
         complementarity=reports[0], complementarity_limits_bind=False, binding_certificates=len(cells), binding_square_covered=covered, binding_square_half_side=.2,
-        state_box="capabilities [0, 0.9], pipelines [0, 1]", existence_certified=True, global_uniqueness_established=False, lower_limit_binding_certified=False,
+        state_box="capabilities from the listed least value up to an invariant bound, pipelines [0, 1]", existence_certified=True, global_uniqueness_established=False, lower_limit_binding_certified=False,
         parameters_empirical=False, specialist_review=False, numerical_path=dict(responses=[.3, .3], start=list(start), first_action_leaves_limit_by_year=limit_until),
         largest_numerical_deviation_gain=max(r["payoff_change"] for r in lost))
     (OUT / "analysis.json").write_text(json.dumps(result, indent=1) + "\n")

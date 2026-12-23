@@ -16,11 +16,15 @@ In S_i the free player's pair (pi, sigma) = (dV_j/ds_j, dV_j/dr_j) solves a clos
 first-order system along the flow. Every first and second derivative used obeys
     y' = c y - f   with c > 0,
 so backward in time it stays in any interval that holds its exit value and f/c.
+The pipeline values dV_i/ds_i are also bounded relative to e_i = (1-r_i) exp(beta_i s_i):
+w = (dV_i/ds_i)/e_i obeys w' = (c + r_i'/(1-r_i) - beta_i s_i') w - f/e_i.
 The program finds such intervals and then checks, with exact rational intervals,
   1. u* > 0 on X, and u*_i falls along the flow wherever u*_i = 1 and u*_j <= 1;
-  2. r_0 + r_1 rises at a positive rate everywhere outside D, whatever the actions;
+  2. r_0 + r_1 rises at a positive rate everywhere outside D, whatever the actions, so
+     a path spends at most a computable time outside D;
   3. the limit's multiplier D_i + q_i u_j - 1 falls along the flow in S_i, u_j falls
      where it equals one in S_i, and both multipliers fall in B.
+In S_i, sigma_sj = pi_rj: both solve the same linear equation from equal exit values.
 docs/binding_action_theorem.md proves that 1-3 give a feedback Nash equilibrium on
 all of X, against every measurable unilateral deviation.
 """
@@ -142,6 +146,16 @@ class Range:
         return Q(mean - spread, UNIT), Q(mean + spread, UNIT)
 
 
+def steepest(t, k):
+    """max over n of n t^(n-1) for k = 1, of n(n-1) t^(n-2) for k = 2. Both rise up to n = (k-1+t)/(1-t) and then fall."""
+    need(0 <= t < 1, "a derivative was asked for at the edge of the polydisc")
+    t = Q(base.up(t, 20), 1 << 20)                        # coarser and larger, so that the powers stay short
+    need(t < 1, "a derivative was asked for at the edge of the polydisc")
+    f = (lambda n: n * t**(n - 1)) if k == 1 else (lambda n: n * (n - 1) * t**(n - 2))
+    top = int((k - 1 + t) / (1 - t))
+    return max(f(n) for n in range(max(k, top), top + 3))
+
+
 class Core:
     """Enclosures of V*, its first two derivatives and u* on sub-boxes of X."""
 
@@ -158,9 +172,9 @@ class Core:
         reach = [max(abs(e - o["center"][l]) for e in o["box"][l]) / R[l] for l in range(4)]
         need(max(reach) < 1, "the box is not inside the open polydisc")
         # w = V* - polynomial has summed coefficients at most value_error, and R_l mu_l |dw/dz_l| <= slope. For second
-        # derivatives: sum_e e(e-1) t^(e-2) = 2/(1-t)^3 and (sum_e e t^(e-1))^2 = 1/(1-t)^4.
+        # derivatives each coefficient is multiplied by at most max_n n(n-1) t^(n-2), or max_n n t^(n-1) twice.
         first = [slope / (R[l] * mu[l]) for l in range(4)]
-        second = lambda a, b: size / (R[a] * R[b]) * (2 / (1 - reach[a])**3 if a == b else 1 / ((1 - reach[a]) * (1 - reach[b]))**2)
+        second = lambda a, b: size / (R[a] * R[b]) * (steepest(reach[a], 2) if a == b else steepest(reach[a], 1) * steepest(reach[b], 1))
         self.poly = {}
         for i in range(2):
             self.poly["u", i] = (o["u"][i], result["action_error"][i])
@@ -209,18 +223,38 @@ class Model:
         """c_i = d r_i'/d s_i"""
         return self.beta[i] * self.growth[i] * (1 - r) * self.lift(i, s)
 
+    def scale(self, i, r, s):
+        """(1-r_i) exp(beta_i s_i)"""
+        return (1 - r) * self.lift(i, s)
+
+    def drag(self, i, r, s, u):
+        """Minus the growth rate of scale(i) along the flow."""
+        return self.rate(i, r, s) / (1 - r) - self.beta[i] * self.kappa[i] * (u - s)
+
     def loss(self, i, s):
         """lambda_i = -d r_i'/d r_i"""
         return self.growth[i] * self.lift(i, s) + self.delta[i]
 
 
 UNITS = I(0, 1)
+RATIOS = ("w_pi", "w_p", "w")       # optional sharper bounds on p / scale; no other equation uses them
+NO_BOUND = I(-10**9, 10**9)         # true of every ratio: |p| < 50 below and scale >= (1 - top) exp(-|beta|)
 
 
 def settle(start, equations, steps=200):
-    """Intervals containing the exit values and every f/c; y' = c y - f then cannot leave them backward in time."""
-    y = dict(start)
+    """Intervals containing the exit values and every f/c; y' = c y - f then cannot leave them backward in time.
+
+    A ratio whose rate c is not positive has no such interval. It is dropped, and its trivial bound is used."""
+    y, dropped = dict(start), set()
+    whole = equations
+
+    def equations(y):
+        return {k: v for k, v in whole(y).items() if k not in dropped}
     for _ in range(steps):
+        for k in RATIOS:
+            if k in y and k not in dropped and (y[k].holds(NO_BOUND) or whole(y)[k][0].lo <= 0):
+                dropped.add(k)
+                y[k] = NO_BOUND
         wanted = {k: f / c for k, (c, f) in equations(y).items()}
         loose = [k for k in wanted if not y[k].holds(wanted[k])]
         if not loose:
@@ -229,8 +263,14 @@ def settle(start, equations, steps=200):
         for k in loose:                                   # step past the wanted value so that the search ends
             lo, hi = max(Q(0), y[k].lo - wanted[k].lo), max(Q(0), wanted[k].hi - y[k].hi)
             y[k] = I(y[k].lo - lo * Q(5, 4) - (lo > 0) * Q(1, 10**7), y[k].hi + hi * Q(5, 4) + (hi > 0) * Q(1, 10**7))
-        need(max(abs(x) for v in y.values() for x in (v.lo, v.hi)) < 50, "no backward-invariant derivative bounds were found")
+        need(max(abs(x) for k, v in y.items() if k not in dropped for x in (v.lo, v.hi)) < 50, "no backward-invariant derivative bounds were found")
     raise Refused("the derivative bounds did not settle")
+
+
+def both(x, y):
+    """Intersection of two enclosures, None if they are disjoint."""
+    lo, hi = max(x.lo, y.lo), min(x.hi, y.hi)
+    return I(lo, hi) if lo <= hi else None
 
 
 def exit_values(m, core, i, cell, u, F):
@@ -255,6 +295,8 @@ def exit_values(m, core, i, cell, u, F):
         if name != "sj":
             out["sigma_" + name] = sigma[a] + jump * n[j] * n[a]
         out["p_" + name] = p[i][a]
+    size = [m.scale(k, r[k], I(*cell[2 + k])) for k in range(2)]
+    out["w_pi"], out["w_p"] = out["pi"] / size[j], out["p_si"] / size[i]
     return out, speed
 
 
@@ -293,20 +335,63 @@ def one_limit(m, i, start):
             "p_ri": (rho[i] + li, K[j] * y["pi_ri"] * Gi - m.a[i]),
             "p_sj": (I(rho[i] + K[j]), cj * y["p_rj"] + K[j] * y["pi_sj"] * Gi - m.h[i] * UNITS),
             "p_rj": (rho[i] + lj, m.b[i] + m.damage[i] * uj + turn * Gi),
+            "w_pi": (rho[j] + K[j] + m.drag(j, rj, UNITS, uj), m.beta[j] * m.growth[j] * y["sigma"]),
+            "w_p": (rho[i] + K[i] + m.drag(i, ri, UNITS, I(1)), m.beta[i] * m.growth[i] * y["p_ri"] + K[j] * y["pi_si"] * Gi / m.scale(i, ri, UNITS)),
         }
     y = settle(start, equations)
     cap, least, ri, rj = region(y)
     eq = equations(y)
     rise = lambda name: eq[name][0] * y[name] - eq[name][1]
-    # a_i r_i' + q_i a_j r_j' falls in both states, so its least value on the region is at a vertex
     A, B = m.a[i], m.q[i] * m.a[j]
-    corners = [(ri.hi, least), (max(Q(0), (cap - B * rj.hi) / A), rj.hi)]
-    drive = min((A * m.rate(i, I(x), UNITS) + B * m.rate(j, I(z), UNITS)).lo for x, z in corners)
-    multiplier = drive - (K[i] * rise("p_si") + m.q[i] * K[j] * rise("pi")).hi
-    need(multiplier > 0, f"the multiplier of limit {i} is not shown to fall: {float(multiplier):.4f}")
-    edge = min(m.top[j], (m.a[j] + m.q[j] - 1 + (K[j] * y["pi"]).hi) / m.a[j])
-    free = m.a[j] * m.rate(j, I(max(Q(0), edge)), UNITS).lo - (K[j] * rise("pi")).hi
-    need(free > 0, "the free action is not shown to fall where it meets its limit")
+
+    def multiplier_fall(si, sj, r_i, r_j):
+        """Least fall of the limit's multiplier on a sub-box, None if the sub-box lies outside S_i."""
+        pi, p = both(y["pi"], m.scale(j, r_j, sj) * y["w_pi"]), both(y["p_si"], m.scale(i, r_i, si) * y["w_p"])
+        if pi is None or p is None:
+            return None
+        ci, uj = m.push(i, r_i, si), m.a[j] * (1 - r_j) + K[j] * pi + m.q[j]
+        if uj.lo > 1 or (m.a[i] * (1 - r_i) + K[i] * p + m.q[i] * uj).hi < 1:
+            return None
+        uj = uj.meet(0, 1)
+        Gi = m.q[i] - m.damage[i] * (1 - r_j) + K[j] * y["p_sj"]
+        own = (m.discount[i] + K[i]) * p - ci * y["p_ri"] - K[j] * y["pi_si"] * Gi
+        free = (m.discount[j] + K[j]) * pi - m.push(j, r_j, sj) * y["sigma"]
+        return (A * m.rate(i, r_i, si) + B * m.rate(j, r_j, sj) - K[i] * own - m.q[i] * K[j] * free).lo
+
+    cut = lambda x, n: [I(x.lo + (x.hi - x.lo) * Q(k, n), x.lo + (x.hi - x.lo) * Q(k + 1, n)) for k in range(n)]
+    multiplier, stack = None, [(UNITS, UNITS, ri, rj, 0)]
+    while stack:                                          # bisect only where the coarse bound does not decide
+        si, sj, r_i, r_j, depth = stack.pop()
+        if A * r_i.lo + B * r_j.lo > cap:                 # outside S_i, where the multiplier would be negative
+            continue
+        fall = multiplier_fall(si, sj, r_i, r_j)
+        if fall is None:
+            continue
+        if fall <= 0 and depth < 7:
+            pick = [("r", r_i, r_j), ("s", si, sj)][depth % 2]
+            for x in cut(pick[1], 2):
+                for z in cut(pick[2], 2):
+                    stack.append((si, sj, x, z, depth + 1) if pick[0] == "r" else (x, z, r_i, r_j, depth + 1))
+            continue
+        need(fall > 0, f"the multiplier of limit {i} is not shown to fall: {float(fall):.4f}")
+        multiplier = fall if multiplier is None else min(multiplier, fall)
+    need(multiplier is not None, "empty one-limit region")
+    free, stack = None, [(rj, UNITS, y["pi"], 0)]
+    while stack:                                          # points of S_i where the free action equals one
+        r_j, sj, pi, depth = stack.pop()
+        pi = both(pi, m.scale(j, r_j, sj) * y["w_pi"])
+        if pi is None:
+            continue
+        act = m.a[j] * (1 - r_j) + K[j] * pi + m.q[j]
+        if act.lo > 1 or act.hi < 1:
+            continue
+        got = (m.a[j] * m.rate(j, r_j, sj) - K[j] * ((m.discount[j] + K[j]) * pi - m.push(j, r_j, sj) * y["sigma"])).lo
+        if got <= 0 and depth < 7:
+            stack += [(*v, depth + 1) for v in product(*[cut(v, 2) for v in (r_j, sj, pi)])]
+            continue
+        need(got > 0, f"the free action is not shown to fall where it meets its limit: {float(got):.4f}")
+        free = got if free is None else min(free, got)
+    need(free is not None, "the free action never meets its limit")
     action = m.a[j] * (1 - rj) + K[j] * y["pi"] + m.q[j]
     need(action.lo > 0, "the free action may reach zero")
     return y, dict(multiplier_fall=multiplier, free_action_fall=free, free_action_least=action.lo, region=(ri, rj))
@@ -322,11 +407,23 @@ def both_limits(m, start):
         def equations(y):
             r = I(0, edge(y))
             return {"p_si": (I(m.discount[i] + m.kappa[i]), m.push(i, r, UNITS) * y["p_ri"]),
-                    "p_ri": (m.discount[i] + m.loss(i, UNITS), I(-m.a[i]))}
+                    "p_ri": (m.discount[i] + m.loss(i, UNITS), I(-m.a[i])),
+                    "w": (m.discount[i] + m.kappa[i] + m.drag(i, r, UNITS, I(1)), m.beta[i] * m.growth[i] * y["p_ri"])}
         y = settle(start[i], equations)
-        c, f = equations(y)["p_si"]
-        fall = m.a[i] * m.rate(i, I(edge(y)), UNITS).lo - (m.kappa[i] * (c * y["p_si"] - f)).hi
-        need(fall > 0, f"multiplier {i} is not shown to fall where both limits bind: {float(fall):.4f}")
+        fall, stack = None, [(I(0, edge(y)), UNITS, y["p_si"], 0)]
+        while stack:                                      # bisect capability, pipeline and pipeline value together
+            r, x, p, depth = stack.pop()
+            p = both(p, m.scale(i, r, x) * y["w"])
+            if p is None or m.a[i] * r.lo > m.a[i] + m.q[i] - 1 + (m.kappa[i] * p).hi:      # the limit would not bind
+                continue
+            got = (m.a[i] * m.rate(i, r, x) - m.kappa[i] * ((m.discount[i] + m.kappa[i]) * p - m.push(i, r, x) * y["p_ri"])).lo
+            if got <= 0 and depth < 7:
+                halves = [[I(v.lo, (v.lo + v.hi) / 2), I((v.lo + v.hi) / 2, v.hi)] for v in (r, x, p)]
+                stack += [(*v, depth + 1) for v in product(*halves)]
+                continue
+            need(got > 0, f"multiplier {i} is not shown to fall where both limits bind: {float(got):.4f}")
+            fall = got if fall is None else min(fall, got)
+        need(fall is not None, "both limits are never shown to bind together")
         out.append((y, fall))
     return out
 
@@ -350,7 +447,7 @@ def verify(cert, extra=3):
         gain, stretch = min(gains), (1, 1)
     result = base.conclude(cert, o, gain, stretch, interior=False)
     m, core, box = Model(o), Core(cert, o, result), o["box"]
-    need(box[0][0] == box[1][0] == 0 and max(m.top) < 1, "the capability box must start at zero and end below one")
+    need(min(box[0][0], box[1][0]) >= 0 and max(m.top) < 1, "the capability box must lie between zero and one")
     parts = [int(x) for x in cert["grid"]]
     edges = [[lo + (hi - lo) * Q(k, n) for k in range(n + 1)] for (lo, hi), n in zip(box, parts)]
     exits, binding, falls, lowest, climb = [None, None], 0, [], None, None
@@ -383,10 +480,12 @@ def verify(cert, extra=3):
     need(lowest > 0, f"u* may reach zero: {float(lowest):.4f}")
     need(climb is not None and binding > 0, "no action limit binds on this box")
     need(climb > 0, f"total capability is not shown to rise outside D: {float(climb):.4f}")
+    stay = sum(hi - lo for lo, hi in box[:2]) / climb     # longest possible time outside D
     need(None not in exits, "one of the two switching surfaces is empty")
     sides = [one_limit(m, i, exits[i]) for i in range(2)]
-    joint = both_limits(m, [{"p_si": sides[i][0]["p_si"].hull(sides[1 - i][0]["pi"]), "p_ri": sides[i][0]["p_ri"].hull(sides[1 - i][0]["sigma"])} for i in range(2)])
-    result.update(verified=True, core_action_least=lowest, switching_speed=min(falls), climb=climb, binding_cells=binding, cells=cells,
+    joint = both_limits(m, [{"p_si": sides[i][0]["p_si"].hull(sides[1 - i][0]["pi"]), "p_ri": sides[i][0]["p_ri"].hull(sides[1 - i][0]["sigma"]),
+                             "w": sides[i][0]["w_p"].hull(sides[1 - i][0]["w_pi"])} for i in range(2)])
+    result.update(verified=True, core_action_least=lowest, switching_speed=min(falls), climb=climb, stay=stay, binding_cells=binding, cells=cells,
                   sides=[x[1] for x in sides], bounds=[x[0] for x in sides], joint_fall=[x[1] for x in joint], joint=[x[0] for x in joint])
     return result
 
@@ -398,7 +497,7 @@ def report(result):
         "inverse_bound": outward(0, result["inverse_bound"])[1], "contraction": outward(0, result["contraction"], 15)[1],
         "value_error": [outward(0, x, 15)[1] for x in result["value_error"]],
         "least_unlimited_action": low(result["core_action_least"]), "least_switching_speed": low(result["switching_speed"]),
-        "least_capability_climb_outside_core": low(result["climb"]), "cells": result["cells"], "cells_entirely_binding": result["binding_cells"],
+        "least_capability_climb_outside_core": low(result["climb"]), "longest_time_outside_core": outward(0, result["stay"])[1], "cells": result["cells"], "cells_entirely_binding": result["binding_cells"],
         "multiplier_fall_one_limit": [low(x["multiplier_fall"]) for x in result["sides"]],
         "free_action_fall_at_limit": [low(x["free_action_fall"]) for x in result["sides"]],
         "free_action_least": [low(x["free_action_least"]) for x in result["sides"]],

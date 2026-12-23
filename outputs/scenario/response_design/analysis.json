@@ -1,0 +1,14 @@
+{
+ "classification": "synthetic_and_scenario",
+ "passed": true,
+ "empirical_response_estimated": false,
+ "designs": 5,
+ "best_without_comparison": [
+  0.004892428982642382,
+  "Off for years 7 to 14"
+ ],
+ "best_with_comparison": [
+  0.015403810214853361,
+  "Ended after 10 years"
+ ]
+}

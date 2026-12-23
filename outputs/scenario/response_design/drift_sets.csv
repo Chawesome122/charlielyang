@@ -1,0 +1,26 @@
+design,drift_allowed,true_response,lowest,highest,sign_revealed,pipeline_range
+"Constant from a standing start, years 8 to 20",0,0.3,0.3,0.3,True,0.0120584
+"Constant from a standing start, years 8 to 20",0.1,0.3,-7.993,8.593,False,0.0120584
+"Constant from a standing start, years 8 to 20",0.2,0.3,-16.286,16.886,False,0.0120584
+"Constant from a standing start, years 8 to 20",0.3,0.3,-24.579,25.179,False,0.0120584
+"Constant from a standing start, years 8 to 20",0.5,0.3,-41.165,41.765,False,0.0120584
+Ended after 10 years,0,0.3,0.3,0.3,True,0.655553
+Ended after 10 years,0.1,0.3,0.147457,0.452543,True,0.655553
+Ended after 10 years,0.2,0.3,-0.00508596,0.605086,False,0.655553
+Ended after 10 years,0.3,0.3,-0.157629,0.757629,False,0.655553
+Ended after 10 years,0.5,0.3,-0.462715,1.06271,False,0.655553
+Imposed after 10 years,0,0.3,0.3,0.3,True,0.655553
+Imposed after 10 years,0.1,0.3,0.147457,0.452543,True,0.655553
+Imposed after 10 years,0.2,0.3,-0.00508596,0.605086,False,0.655553
+Imposed after 10 years,0.3,0.3,-0.157629,0.757629,False,0.655553
+Imposed after 10 years,0.5,0.3,-0.462715,1.06271,False,0.655553
+Off for years 7 to 14,0,0.3,0.3,0.3,True,0.64007
+Off for years 7 to 14,0.1,0.3,0.143767,0.456233,True,0.64007
+Off for years 7 to 14,0.2,0.3,-0.012466,0.612466,False,0.64007
+Off for years 7 to 14,0.3,0.3,-0.168699,0.768699,False,0.64007
+Off for years 7 to 14,0.5,0.3,-0.481165,1.08116,False,0.64007
+Halved after 10 years,0,0.3,0.3,0.3,True,0.655553
+Halved after 10 years,0.1,0.3,0.147457,0.452543,True,0.655553
+Halved after 10 years,0.2,0.3,-0.00508596,0.605086,False,0.655553
+Halved after 10 years,0.3,0.3,-0.157629,0.757629,False,0.655553
+Halved after 10 years,0.5,0.3,-0.462715,1.06271,False,0.655553

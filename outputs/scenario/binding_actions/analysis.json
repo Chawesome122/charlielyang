@@ -46,10 +46,10 @@
   "finite_columns": 175000
  },
  "complementarity_limits_bind": false,
- "binding_certificates": 18,
+ "binding_certificates": 24,
  "binding_square_covered": true,
  "binding_square_half_side": 0.2,
- "state_box": "capabilities [0, 0.9], pipelines [0, 1]",
+ "state_box": "capabilities from the listed least value up to an invariant bound, pipelines [0, 1]",
  "existence_certified": true,
  "global_uniqueness_established": false,
  "lower_limit_binding_certified": false,

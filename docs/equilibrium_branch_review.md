@@ -3,8 +3,10 @@
 **Results.**
 
 1. The 139 certified cells carry **one connected real-analytic equilibrium branch** over every response pair in [−.7, .7]².
-2. For 13 levels of China's response, the U.S. response at which both sides keep equal long-run shares is **bracketed with certified signs**. It exceeds China's response at every one.
-3. A numerical search finds other algebraic candidates at rest. In every case tried, exactly one of them is stable, and it is the certified branch. **This is evidence and not a uniqueness proof.**
+2. **Each certified policy has one rest state in its box, and every path from the box approaches it.** Proved exactly on all 139 cells.
+3. **A stronger response by the target lowers long-run leverage against it, and the share kept, at every pair in the square.** Between .28 and .76 log points per unit of response.
+4. **There is at most one retention tie at each level of either response, and all ties lie on one increasing curve.** For 13 levels of China's response, the U.S. response at which both sides keep equal long-run shares is **bracketed with certified signs**. It exceeds China's response at every one.
+5. A numerical search finds other algebraic candidates at rest. In every case tried, exactly one of them is stable, and it is the certified branch. **This is evidence and not a uniqueness proof.**
 
 All parameters are hypothetical.
 
@@ -61,7 +63,34 @@ At each level of China's response, exact intervals show China keeping the larger
 - **Existence.** The interval at each end holds for every interior steady state in the box, because the enclosing radius uses a Lipschitz bound valid on the whole box. Along the segment, Browder's theorem gives a connected set of steady states over the responses. The share gap changes sign on it, so a tie exists in the bracket.
 - **Width.** Middle brackets are wide because those cells carry larger certified errors. The numerical ties are accurate to about .001.
 - **Upper corner.** At (.7, .7) China's lead is certified.
-- **Undecided.** That each level has only one tie, and the sign inside each bracket.
+- **One tie per level.** Proved in the next section. The sign inside a bracket remains undecided.
+
+## One rest state, and signs on the whole square
+
+[Verifier](../certificates/verify_rest.py) · [Run](../scripts/run_rest_state.py) · [Signs](../outputs/scenario/rest_state/signs.csv) · [All cells](../outputs/scenario/rest_state/tiles.json)
+
+Signs of policy derivatives do not settle these questions, because the rest state moves too. The program therefore works with the certified policy itself, $u=p+d$, where $p$ is a known polynomial and $d$ is analytic with coefficients summing to at most $e$.
+
+1. **Derivatives of the unknown part.** For $|x_l|\le t<1$, $|\partial_{x_l}d|\le e\max_n nt^{n-1}$. This holds in the states and in the two responses alike.
+2. **Squeeze.** If all states in a box $B$ give actions in $U$, then every path's pipeline ends up in $U$ (up to an arbitrarily small margin, which the program adds), and capability ends up between the rest points at the ends of $U$. Repeating this shrinks the invariant box to a small box that every path enters.
+3. **Contraction.** In that box the closed-loop Jacobian has a negative logarithmic norm in $\max(|r_i|,|s_i|/w)$. So two paths approach each other at a fixed rate, at least .10 a year in every cell. A rest state exists by Brouwer's theorem, it is unique, and all paths from the invariant box converge to it.
+4. **Signs.** Implicit differentiation at the rest state gives rational intervals for the derivatives of long-run leverage, the share kept and the gap between the two sides' shares.
+
+| Effect of a stronger response, log points per unit | Range over the square | Sign certified on |
+|---|---:|---:|
+| China's response on long-run U.S. leverage | −.76 to −.28 | 100% |
+| U.S. response on long-run Chinese leverage | −.75 to −.29 | 100% |
+| China's response on the share the U.S. keeps | −.70 to −.16 | 100% |
+| U.S. response on the share China keeps | −.71 to −.17 | 100% |
+| China's response on the U.S. lead in shares | −.78 to −.02 | 100% |
+| U.S. response on the U.S. lead in shares | +.02 to +.77 | 100% |
+| Either response on the *same* side's own leverage | −.15 to +.05 | 60% |
+
+**The tie.** The gap falls strictly in China's response and rises strictly in the U.S. response. So each level has at most one tie, and the implicit function theorem makes the ties an increasing analytic curve. The 13 brackets lie on it. Its slope is [.997 at zero](weak_response_theorem.md). The interval bounds on the slope elsewhere are too wide to be useful.
+
+**What is still open.** The last row: whether one's own adaptation lowers one's own long-run leverage. It does at zero (−.04), and the bounds do not settle it for 40% of the square.
+
+**What this is not.** The rest state is unique *given the certified policy*. Another feedback equilibrium could have another policy.
 
 ## Other equilibria
 

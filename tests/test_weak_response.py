@@ -1,0 +1,97 @@
+"""The exact zero-response derivative: against the closed form, against certified cells, and where a sign claim fails."""
+
+import csv
+import json
+import sys
+from fractions import Fraction as Q
+from pathlib import Path
+
+import numpy as np
+import pytest
+from numpy.linalg import solve
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "certificates"))
+
+import verify_certificate as base  # noqa: E402
+
+from weaponized.game import response_design as rd  # noqa: E402
+from weaponized.game import rest_jets  # noqa: E402
+from weaponized.game.weak_response import Weak, baseline  # noqa: E402
+
+OUT = ROOT / "outputs/scenario"
+
+
+@pytest.mark.parametrize("change", [{}, dict(q=("0", "0")), dict(q=("2/5", "1/10"), damage=("5", "1/3")), dict(cost=("3/2", "2"), discount=("1/20", "1/2"), kappa=("1/4", "1"))])
+def test_closed_form_equals_the_linear_solve(change):
+    w = Weak(baseline(**change))
+    for i in range(2):
+        assert w.formula(i) == w.parts(i)[2]                       # exact rationals
+    if change == dict(q=("0", "0")):
+        p, m = w.p, 1 - w.rest[0]
+        simple = -p["a"][0] * m / p["cost"][0] * (2 * w.rest[0] + p["kappa"][0] * p["growth"][0] / ((p["discount"][0] + p["kappa"][0]) * (p["discount"][0] + p["growth"][0] + p["delta"][0])))
+        assert w.long_run(0, 0) == simple
+
+
+def test_values_solve_the_zero_response_equation():
+    """Independent check: discounted payoff along the explicit path."""
+    w = Weak(baseline())
+    g, d = np.array([.12, .10]), np.array([.08, .07])
+    t = np.linspace(0, 80, 160001)
+    z0 = np.array([.25, .4, .1, .3])
+    r = [g[i] / (g[i] + d[i]) + (z0[i] - g[i] / (g[i] + d[i])) * np.exp(-(g[i] + d[i]) * t) for i in range(2)]
+    u = [(.8 * (1 - r[i]) + .15 * .8 * (1 - r[1 - i])) / (1 - .15**2) for i in range(2)]
+    s = np.empty((2, len(t)))
+    s[:, 0] = z0[2:]
+    h = t[1] - t[0]
+    for i in range(2):
+        for n in range(len(t) - 1):
+            s[i, n + 1] = s[i, n] * np.exp(-.5 * h) + (u[i][n] + u[i][n + 1]) / 2 * (1 - np.exp(-.5 * h))
+    from weaponized.game.weak_response import at
+    for i in range(2):
+        j = 1 - i
+        flow = .8 * u[i] * (1 - r[i]) - .5 * u[j] * (1 - r[j]) - u[i]**2 / 2 - .025 * s[j]**2 + .2 * r[j] + .15 * u[i] * u[j]
+        assert np.trapezoid(np.exp(-.2 * t) * flow, t) == pytest.approx(float(at(w.V[i], [Q(x) for x in z0])), abs=2e-6)
+
+
+def test_derivative_agrees_with_the_certified_branch():
+    """A certified cell near zero, by numerical differentiation of its policy in the response."""
+    cells = base.load(ROOT / "certificates/response_square.json.gz")["certificates"]
+    cell = next(c for c in cells if all(abs(Q(c["tile"][k])) <= Q(c["tile"][2]) for k in (0, 1)))
+    w = Weak(baseline())
+    A = np.array([float(x) for x in cell["center"]]) if not isinstance(cell["center"][0], str) else np.array([float(Q(x)) for x in cell["center"]])
+    R, E = np.array([float(Q(x)) for x in cell["radii"]]), np.array(cell["exponents"])
+    V = np.array([[int(x) for x in row] for row in cell["value"]], float) / base.UNIT
+    mid, width = [float(Q(x)) for x in cell["parameters"]["beta"]], [float(Q(cell["moves"][j]["beta"][j])) for j in range(2)]
+    z = np.array([float(x) for x in w.rest])
+
+    def action(beta):
+        x = np.r_[(z - A) / R, (np.array(beta) - mid) / width]
+        dv = [sum(V[i] * E[:, 2 + i] * np.prod(np.where(E - np.eye(6, dtype=int)[2 + i] >= 0, x**np.maximum(E - np.eye(6, dtype=int)[2 + i], 0), 0), axis=1)) / R[2 + i] for i in range(2)]
+        return solve([[1, -.15], [-.15, 1]], .8 * (1 - z[:2]) + .5 * np.array(dv))
+    slope = (action([1e-3, 0]) - action([-1e-3, 0])) / 2e-3
+    assert slope[0] == pytest.approx(float(w.action_slope(0, 0, w.rest)), abs=2e-4) and slope[1] == pytest.approx(float(w.action_slope(1, 0, w.rest)), abs=2e-4)
+
+
+def test_restraint_can_reverse_but_total_leverage_still_falls():
+    w = Weak(baseline(q=("2/5",) * 2, damage=("5",) * 2, cost=("3/2",) * 2))
+    assert w.interior(((Q(1, 4), Q(3, 4)),) * 2)
+    for i in range(2):
+        assert w.parts(i)[2] > 0 > w.long_run(i, i)
+        assert w.action_slope(i, i, (Q(1, 4), Q(1, 4), Q(0), Q(0))) > 0
+
+
+def test_discounted_bound_holds_away_from_the_saved_cases():
+    rng = np.random.default_rng(3)
+    for _ in range(12):
+        beta, u, g, delta, rho, r0 = rng.uniform([.1, .2, .05, .03, .05, .02], [3, 1, .3, .2, .4, .8])
+        h = 1e-3
+        up, down = (rd.discounted_leverage(u * np.exp(e), beta, g, delta, rho, r0) for e in (h, -h))
+        assert 1 - np.log(up / down) / (2 * h) <= rd.undone(beta * u, g, delta, rho) + 1e-4
+
+
+def test_registered_directions_are_all_reported():
+    a = json.loads((OUT / "parameter_directions/analysis.json").read_text())
+    rows = list(csv.DictReader((OUT / "parameter_directions/cases.csv").open()))
+    assert len(rows) == 52 and max(float(r["residual"]) for r in rows) < 1e-8
+    assert all(c["cases"] == 52 and c["holds"] + len(c["fails"]) == 52 for c in a["claims"].values())

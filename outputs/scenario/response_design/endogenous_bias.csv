@@ -1,0 +1,12 @@
+source,factor,restriction_before,restriction_after,naive_response,true_response
+"capability growth changes, policy reacts",1/2,0.377915,0.518214,-4.94048,0
+"capability growth changes, policy reacts",3/4,0.377915,0.435685,-4.97975,0
+"capability growth changes, policy reacts",9/10,0.377915,0.398811,-5.04221,0
+"capability growth changes, policy reacts",11/10,0.377915,0.359385,-5.14352,0
+"capability growth changes, policy reacts",4/3,0.377915,0.323354,-5.27267,0
+"capability growth changes, policy reacts",2,0.377915,0.255153,-5.64626,0
+the actor's own motive changes,1/2,0.377915,0.214232,0,0
+the actor's own motive changes,3/4,0.377915,0.296073,0,0
+the actor's own motive changes,5/4,0.377915,0.459756,0,0
+"both kinds of shock, regression across 4,000 simulated targets",,,,-2.20608,0
+"both kinds of shock, regression across 4,000 simulated targets",,,,-2.26176,0.3

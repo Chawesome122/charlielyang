@@ -1,0 +1,31 @@
+design,comparison_target,drift_order,noise_positive,noise_negative
+Constant from a standing start,False,0,0.0130812,0.00700528
+Constant from a standing start,False,1,0.0101632,0.00316596
+Constant from a standing start,False,2,0.00490545,0.00133126
+Constant from a standing start,True,0,0.0130812,0.00700528
+Constant from a standing start,True,1,0.0116751,0.0051951
+Constant from a standing start,True,2,0.00760758,0.00212757
+Ended after 10 years,False,0,0.0407454,0.0499804
+Ended after 10 years,False,1,0.0337426,0.00344155
+Ended after 10 years,False,2,0.00316021,0.00248182
+Ended after 10 years,True,0,0.0407454,0.0499804
+Ended after 10 years,True,1,0.0383016,0.0197268
+Ended after 10 years,True,2,0.0167557,0.0154038
+Imposed after 10 years,False,0,0.0454276,0.0234985
+Imposed after 10 years,False,1,0.00490087,0.0185981
+Imposed after 10 years,False,2,0.00430291,0.00208075
+Imposed after 10 years,True,0,0.0454276,0.0234985
+Imposed after 10 years,True,1,0.0237248,0.0223764
+Imposed after 10 years,True,2,0.0191976,0.00979123
+Off for years 7 to 14,False,0,0.0300318,0.0343979
+Off for years 7 to 14,False,1,0.0279947,0.00566689
+Off for years 7 to 14,False,2,0.0158285,0.00489243
+Off for years 7 to 14,True,0,0.0300318,0.0343979
+Off for years 7 to 14,True,1,0.0283301,0.0230737
+Off for years 7 to 14,True,2,0.0223916,0.0136377
+Halved after 10 years,False,0,0.0281752,0.0236566
+Halved after 10 years,False,1,0.0200002,0.00172865
+Halved after 10 years,False,2,0.00275567,0.0012599
+Halved after 10 years,True,0,0.0281752,0.0236566
+Halved after 10 years,True,1,0.0248822,0.0122135
+Halved after 10 years,True,2,0.0113599,0.00750215

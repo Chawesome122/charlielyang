@@ -91,3 +91,9 @@ Columns two and three use log changes of .1 and .2.
 ## Limits
 
 The path calculation is local, assumes independent noise and treats policy as known. The equilibrium path is one actor's certified policy integrated numerically. Constant-restriction results are not equilibrium results.
+
+## Later results
+
+- [A formula for the effect of a stronger response](weak_response_theorem.md), with its direct, reaction and restraint parts.
+- [Drift, imprecise intensity and policy that reacts to capability](response_design_theorem.md). With drift, ending a restriction is no longer enough. An unrestricted comparison target is needed.
+- [Certified signs on the whole square](equilibrium_branch_review.md#one-rest-state-and-signs-on-the-whole-square).

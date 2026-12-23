@@ -101,11 +101,15 @@ ADDITIONAL_ANALYSIS_PATHS = {
         "cell_bounds.json", "connection.json", "branch.json", "tie_brackets.csv", "rest_candidates.csv", "rest_candidate_counts.csv",
     ),
     "outputs/scenario/binding_actions": (
-        "analysis.json", "binding_certificates.csv", "search_log.csv", "path_from_low_capability.csv", "numerical_deviations.csv", "binding_path.pdf",
+        "analysis.json", "binding_certificates.csv", "search_log.csv", "search_log_wide.csv", "path_from_low_capability.csv", "numerical_deviations.csv", "binding_path.pdf",
     ),
     "outputs/scenario/erosion_theorem": (
         "analysis.json", "decomposition.csv", "tie_formula.csv", "observation_design.csv", "odds_design.csv", "decomposition.pdf",
     ),
+    "outputs/scenario/weak_response": ("analysis.json", "decomposition.csv", "backfire.csv"),
+    "outputs/scenario/rest_state": ("analysis.json", "signs.csv", "tiles.json"),
+    "outputs/scenario/parameter_directions": ("analysis.json", "cases.csv"),
+    "outputs/scenario/response_design": ("analysis.json", "designs.csv", "drift_sets.csv", "endogenous_bias.csv", "interval_intensity.csv", "designs.pdf"),
     "outputs/empirical/equipment_peer_panel": (
         "analysis.json", "china_revenue.csv", "contrasts.csv", "kla_regions.csv", "rule_sensitivity.csv", "supplier_ranking.csv", "equipment_peer_panel.pdf",
     ),
@@ -186,7 +190,7 @@ CONTINUATION_DIAGNOSTICS = {
     "import_mass_allocation": "outputs/conditional/rare_earths/import_mass_allocation/analysis.json",
     **{module: f"outputs/scenario/{module}/analysis.json" for module in
        ("feedback_best_response", "stage_feedback_stability", "strategic_regimes", "joint_feedback_correction", "relative_leverage", "response_continuation",
-        "feedback_certificates", "adaptation_signal", "binding_actions", "erosion_theorem")},
+        "feedback_certificates", "adaptation_signal", "binding_actions", "erosion_theorem", "weak_response", "rest_state", "parameter_directions", "response_design")},
 }
 
 CONTINUATION_SOURCE_REGISTRIES = (

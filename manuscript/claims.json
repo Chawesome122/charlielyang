@@ -825,13 +825,55 @@
     "claim": "Feedback equilibria exist in which a restriction sits at its upper limit, at complementarity .4 and every response pair between -.2 and .2.",
     "classification": "theoretical_computer_assisted_existence",
     "evidence": "outputs/scenario/binding_actions/binding_certificates.csv",
-    "sha256": "ec0ad0d33458ece986b5df6ecfdf3edca48ab4f9663fc8fdd3dfd05c45d36c59"
+    "sha256": "cee67a1c3a29501ce0a5627bb23f31d84cf280835a6dc5e147957ea09a768f34"
+  },
+  {
+    "claim": "With a binding upper limit at complementarity .4, equilibria are certified from capability zero at equal responses of .4 and at unequal responses of .4 and -.4, and from capability .1 at .5.",
+    "classification": "theoretical_computer_assisted_existence",
+    "evidence": "outputs/scenario/binding_actions/search_log_wide.csv",
+    "sha256": "fd60d59275d963254466d8423cbc08f4ec3e19c21987728bb6380769351658e1"
+  },
+  {
+    "claim": "Each certified policy on the response square has one rest state in its box and all paths from the box approach it.",
+    "classification": "theoretical_computer_assisted_stability",
+    "evidence": "outputs/scenario/rest_state/analysis.json",
+    "sha256": "ea24a9583655190815dfd8c3ec75d978b1c743dd79b86a07944dd222420e7c46"
+  },
+  {
+    "claim": "On the whole response square a stronger response by the target lowers long-run leverage against it and the share kept, and the retention tie is one increasing curve.",
+    "classification": "theoretical_computer_assisted_comparative_statics",
+    "evidence": "outputs/scenario/rest_state/signs.csv",
+    "sha256": "49bcf8a64f001371495bcf7783fe5cdf1f3e553619588cc004638151279013fd"
+  },
+  {
+    "claim": "To first order in the responses, the equilibrium leverage loss from adaptation is a closed form in the primitives with direct, reaction and restraint parts.",
+    "classification": "theoretical_closed_form",
+    "evidence": "outputs/scenario/weak_response/decomposition.csv",
+    "sha256": "76bab6edd80d5c526874eb30fd4e55a3de774965d9d36dbd9aeef13864c00b29"
+  },
+  {
+    "claim": "In 52 numerical equilibria under directions fixed in advance, a stronger target response lowers long-run and discounted leverage.",
+    "classification": "numerical_robustness_at_hypothetical_parameters",
+    "evidence": "outputs/scenario/parameter_directions/cases.csv",
+    "sha256": "af1ee74970a2c09e4637ae7fa38929f4b5b733d1483a47db1b35ab89c96be40f"
+  },
+  {
+    "claim": "When policy reacts to capability, the raw relation of capability to restriction is negative without any adaptation.",
+    "classification": "theoretical_nonidentification",
+    "evidence": "outputs/scenario/response_design/endogenous_bias.csv",
+    "sha256": "6dc29f73228e1c4cb889e02cedcc0db0caf1865cb67732e58195bd3f6f7ae03f"
+  },
+  {
+    "claim": "With drifting growth the response sign is revealed exactly when the capability index moves by more than the drift bound.",
+    "classification": "theoretical_partial_identification",
+    "evidence": "outputs/scenario/response_design/drift_sets.csv",
+    "sha256": "19428d87ff6e769c6ee50260792a65b864d6eb7836086f0c1943a207486d0029"
   },
   {
     "claim": "The registered complementarity scenario has an exact interior equilibrium at responses of .7.",
     "classification": "theoretical_computer_assisted_existence",
     "evidence": "outputs/scenario/binding_actions/analysis.json",
-    "sha256": "a5bb2365fc77a23203c1520daac7b2713d146d1c2b4499cad24964da93ad9467"
+    "sha256": "5fdc0e7514d0caf910cc8afc5a85899e6a7d6f13fd9ac19635276d9b1b6482ec"
   },
   {
     "claim": "Long-run leverage loss splits exactly into catch-up, adaptation and withdrawal, and adaptation is the smallest part at every certified point from low capability.",

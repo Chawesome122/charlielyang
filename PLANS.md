@@ -237,3 +237,10 @@ Next in order: outside review of the existence proof, dispatch records for the a
 - **Unchanged.** All 12 original empirical forecast cells are unestimated. The original audit statuses did not move.
 
 Next in order: outside review of the proofs, entry-level records for the added magnets, a capability series on a fixed definition at two settled intensities, then binding limits at larger responses. [Handoff](CLAUDE_HANDOFF.md)
+
+## Fourth iteration, December 23
+
+- **Done.** Four weak steps in the binding proof repaired. Binding equilibria certified at responses up to .4 from capability zero and .5 from .1. One attracting rest state per certified policy. Signs of long-run leverage and retention on the whole square. A closed form for the first-order cost of adaptation, with a counterexample on restraint. Identification under drift, interval intensity, ordinal indices and reacting policy.
+- **Corrected.** Ending a restriction is the most informative design only without drift. The third iteration did not say this.
+- **Open.** A binding limit at (.7, .7) from low capability. Lower limits. Global uniqueness. The effect of a side's own response on its own long-run leverage, on 40% of the square.
+- **Unchanged.** All 12 original empirical forecast cells are unestimated. The original audit statuses did not move.
