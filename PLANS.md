@@ -249,7 +249,13 @@ Next in order: outside review of the proofs, entry-level records for the added m
 
 - **Done.** China's imports of chip-making machines under a rule written first. Schedule bounds for plans that need several projects. A [ranked closure table](docs/evidence_closure_table.md). The [two paths to completion](docs/publication_path_assessment.md), with a recommendation. A 14-page [revised paper](manuscript/revised_paper.pdf), [claim records](docs/evidence_to_claims.md) and a [review packet](docs/independent_review_packet.md).
 - **Checked.** 123 pipeline steps and 797 tests on host and in a disconnected container on the same machine. All 571 compared outputs matched byte for byte. The absent NBER original is the one failure. [Record](outputs/diagnostics/claude_iteration5_validation.json)
-- **Decision for the supervisor.** One paper or two. The recommendation is two, theory first.
+- **Decided by the user, December 23.** One integrated paper, not two. See the next section.
 - **Unchanged.** All 12 original empirical forecast cells are unestimated. The original audit statuses did not move.
 
 Next in order: a specialist reading of the binding proof, full texts of four papers, then entry-level records for the Japanese and Malaysian labels.
+
+## One integrated paper, December 23
+
+- **Decision.** One interdisciplinary paper. The framework for self-eroding leverage is the center. The semiconductor and rare-earth cases show relevance, trends, uncertainty and the limits of identification. They are not presented as validation or calibration.
+- **Done.** The [draft](manuscript/revised_paper.pdf) is reorganized and now has 20 pages. The cases open the paper and return after the theory. A new [common construction](docs/two_channels_review.md) gives both channels the same two questions. Proofs and detailed evidence are in appendices. The [98-page record](manuscript/main.pdf) and all earlier outputs are unchanged.
+- **Open.** Outside review of the proofs, four papers to read in full, and the choice of venue.

@@ -1,0 +1,24 @@
+{
+ "classification": "scenario_compatibility_of_a_record_with_every_response",
+ "passed": true,
+ "parameters_calibrated": false,
+ "response_identified": false,
+ "demand_gap_between_responses_percent": {
+  "magnets, restriction 0.66": [
+   2.081,
+   2.039
+  ],
+  "magnets, restriction 1.0": [
+   3.184,
+   3.12
+  ],
+  "machines, restriction 0.66": [
+   12.917,
+   12.221
+  ],
+  "machines, restriction 1.0": [
+   20.54,
+   19.401
+  ]
+ }
+}

@@ -139,6 +139,7 @@ def main():
         ["scripts/run_schedule_risk.py"],
         ["scripts/run_equipment_trade.py"],
         ["scripts/run_identification_map.py"],
+        ["scripts/run_two_channels.py"],
     ]
     if args.full:
         commands += [

@@ -303,6 +303,8 @@ def main():
         "parameter_directions": ("certified", "parameters_empirical"),
         "response_design": ("empirical_response_estimated",),
         "equipment_trade": ("capability_identified", "control_behind_origin_identified"),
+        "two_channels": ("registered_before_data", "control_observed", "policy_effect_identified"),
+        "flow_equivalence": ("parameters_calibrated", "response_identified"),
         "schedule_risk": ("fixed_before_data", "physical_commissioning_verified", "transfers_to_rare_earths_shown", "next_roster_opened"),
         "china_exports": ("dispatch_route_identified", "misdeclaration_shown", "misdeclaration_excluded", "china_content_identified",
                           "hub_list_fixed_before_data", "original_at_vintage_bytes_certified"),

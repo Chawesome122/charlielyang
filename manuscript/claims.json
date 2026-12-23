@@ -942,6 +942,18 @@
     "sha256": "3dc3e702e8450de74ad5032da92f57f16de2ba22cbf15d41dfa0dc3b919553fe"
   },
   {
+    "claim": "About two thirds of the rise under one other origin label, 64 percent for U.S. magnet imports and 67 percent for China's machine imports, would undo the fall in the restrictor's share.",
+    "classification": "exploratory_partial_identification",
+    "evidence": "outputs/empirical/two_channels/attribution.csv",
+    "sha256": "0d2e30f6c95b6dc611dbd30745449ec201dc484997d137e514d649c155538040"
+  },
+  {
+    "claim": "At hypothetical parameters both recorded flows fit adaptation responses of -.7, 0 and .7 exactly, with demand changes that differ by 2 to 3 percent for magnets and 12 to 21 percent for machines.",
+    "classification": "scenario_compatibility_not_calibration",
+    "evidence": "outputs/scenario/flow_equivalence/demand_requirement.csv",
+    "sha256": "c9ccbce0c252a0511eab930f1cbeedc782431de82b98572d06dc43882ae4d626"
+  },
+  {
     "claim": "No measured margin in the study identifies the sign of the adaptation response.",
     "classification": "identification_audit",
     "evidence": "outputs/empirical/identification_map/identification_map.csv",

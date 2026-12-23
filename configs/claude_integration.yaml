@@ -1,0 +1,15 @@
+# Written 2026-12-23, after every trade record used here had been read. Exploratory, not registered in advance.
+# Question: what do the recorded shifts in the two channels say about the model's objects, on one common construction?
+attribution:
+  meaning: part of the rise under one other origin label that was made by producers under the original control
+  magnets: {window: "August to December, 2024 to 2025", original: China, rising_label: Japan, unit: tonnes}
+  machines: {years: [2024, 2025], original: United States, rising_label: Malaysia, unit: USD million}
+demand:
+  meaning: change in demand that makes the model reproduce the recorded flow from the original origin exactly
+  flow: "demand times the target's remaining dependence; demand also absorbs price, stocks and licence refusals"
+  parameters: hypothetical baseline of configs/game.yaml, held fixed
+  responses: [-0.7, 0.0, 0.7]
+  restrictions: [0.66, 1.0]        # a middle level and the largest the model allows
+  starts: [0.25, rest]             # baseline capability, and the rest point without restriction
+  magnets: {target: u, onset: 2025.2548, before: [2024.0, 2024.5833], after: [2026.0, 2026.5833]}   # Announcement No. 18, April 4, 2025; January to July
+  machines: {target: c, onset: 2022.7644, before: [2021.0, 2022.0], after: [2025.0, 2026.0]}        # first equipment controls, October 7, 2022; calendar years

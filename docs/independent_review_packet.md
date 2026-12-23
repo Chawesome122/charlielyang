@@ -6,7 +6,7 @@ Prepared for whoever the author chooses. No reviewer has been contacted. The pap
 
 **Question.** When does a restriction on a chokepoint erode its own leverage, and what data could show it?
 
-**Paper.** [Revised draft](../manuscript/revised_paper.pdf), 14 pages with proofs. Everything else in the repository is background.
+**Paper.** [Revised draft](../manuscript/revised_paper.pdf), 20 pages with proofs and an evidence appendix. Everything else in the repository is background.
 
 **Claims.** [One record per conclusion](evidence_to_claims.md), with its status and what speaks against it.
 
@@ -26,7 +26,7 @@ Prepared for whoever the author chooses. No reviewer has been contacted. The pap
 
 6. Is the payoff in equation (2) a fair minimal model? Which conclusion would change first under another?
 7. Is the bias in Theorem 9 already standard in work on endogenous sanctions?
-8. Does the evidence section help the paper or distract from it? The [case for two papers](publication_path_assessment.md).
+8. Section 8 reads both cases through the model without testing it. Is that boundary clear throughout, and are Propositions 10 and 11 the right bridge? [Method](two_channels_review.md)
 
 ### Trade data (third priority)
 
@@ -57,6 +57,12 @@ python scripts/replicate.py
 
 It ends with exit code 1, because one licensed original (R02) is not distributed. The [run record](../outputs/diagnostics/end_to_end_replication.json) shows which steps passed.
 
+The comparison of the two chokepoints:
+
+```bash
+python scripts/run_two_channels.py
+```
+
 ## Pinned inputs
 
 | Input | Pin |
@@ -71,7 +77,7 @@ It ends with exit code 1, because one licensed original (R02) is not distributed
 1. [Three parts of leverage loss](../outputs/scenario/erosion_theorem/decomposition.pdf)
 2. [Closed form and its parts](weak_response_theorem.md)
 3. [Precision needed by design](../outputs/scenario/response_design/designs.pdf)
-4. [Machines to China by origin](../outputs/empirical/equipment_trade/equipment_trade.pdf)
+4. [Both chokepoints under relabelling](../outputs/empirical/two_channels/attribution.pdf)
 5. [Table of what is and is not identified](evidence_to_claims.md#unidentified)
 
 ## What to return

@@ -1,0 +1,12 @@
+{
+ "classification": "retrospective_partial_identification",
+ "passed": true,
+ "exploratory": true,
+ "registered_before_data": false,
+ "control_observed": false,
+ "policy_effect_identified": false,
+ "part_of_rise_that_cancels": {
+  "magnets": 0.636716,
+  "machines": 0.668227
+ }
+}

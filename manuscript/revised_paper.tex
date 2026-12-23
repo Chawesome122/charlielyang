@@ -1,6 +1,6 @@
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
-\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,float,xcolor}
+\usepackage{amsmath,amssymb,amsthm,array,booktabs,graphicx,float,xcolor}
 \usepackage[round,authoryear]{natbib}
 \usepackage{xurl}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
@@ -14,34 +14,59 @@
 \renewcommand{\labelitemi}{$\bullet$} % text bullet and dollar sign would need a bitmap font
 \newcommand{\usd}{\symbol{36}}
 \title{When Restrictions Erode Their Own Leverage\\[0.4em]
-\large Equilibrium, identification and what trade records show}
+\large A dynamic theory, read against semiconductor and rare-earth chokepoints}
 \author{Research working draft\\Authorship and specialist review pending}
 \date{Information freeze: 11 October 2026\\Draft: 23 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-A country that restricts a chokepoint may teach its target to do without it. We ask when this lowers the restrictor's future leverage, and what it would take to see it. In a dynamic game between two countries that restrict each other, we prove that interior feedback equilibria exist for every pair of adaptation responses in a square around zero. A second proof covers cases where a restriction sits at its upper limit. On the whole square, a stronger response by the target lowers long-run leverage against it. A closed form shows why: the target becomes more capable, the restrictor then restricts less, and it holds back in advance. To first order more than half of the loss is the restrictor's own withdrawal. This makes adaptation hard to observe. When policy reacts to capability, the data trace the restrictor's own rule and are biased against finding adaptation. We give the exact set of responses that remains possible under drifting growth and imprecise measurement. We then read public records for two real chokepoints. China's share of U.S. sintered magnet imports fell in late 2025, and U.S. origin fell 35\% in China's imports of chip-making machines in 2025. In each case, about three fifths of the rise under one other origin label would undo the shift if it came from producers under the original control. Trade records do not show who controls a producer. They identify neither capability nor the response.
+A country that restricts a chokepoint may teach its target to do without it. We develop a mathematical framework for this self-erosion of leverage and use it to read the semiconductor and rare-earth restrictions of the United States and China. In a dynamic game of mutual restriction we prove that interior feedback equilibria exist for every pair of adaptation responses in a square around zero, and that equilibria exist in which a restriction sits at its upper limit. On the whole square a stronger response by the target lowers long-run leverage against it. A closed form shows why: the target becomes more capable, the restrictor then restricts less, and it holds back in advance. To first order more than half of the loss is the restrictor's own withdrawal. This makes adaptation hard to observe. When policy reacts to capability, the data trace the restrictor's own rule and are biased against finding adaptation. The two cases show the problem at work. China's share of U.S. sintered magnet imports fell in late 2025, and so did the U.S. share of China's imports of chip-making machines. In both, about two thirds of the rise under one other origin label would undo the shift if it came from producers under the original control. Both records fit every response we study, with demand paths that differ by less than total recorded imports moved in a single year. The evidence establishes that the question matters and how far trade has shifted. It does not test or calibrate the theory, and we state what would.
 \end{abstract}
-\textbf{Keywords:} economic coercion; export controls; dynamic games; partial identification; rare earths; semiconductor equipment.
+\textbf{Keywords:} economic coercion; weaponized interdependence; export controls; dynamic games; partial identification; rare earths; semiconductor equipment.
 
-\textbf{Status.} All game parameters are hypothetical. The proofs are computer assisted and have had no outside review. A companion volume holds the full evidence, the wider empirical analyses and all negative results.
+\textbf{Status.} All game parameters are hypothetical. The proofs are computer assisted and have had no outside review. A longer research record holds the full evidence, the wider empirical analyses and all negative results.
 
 \section{Introduction}
-A chokepoint is valuable while others depend on it. Using it gives them a reason to stop depending. Whether this makes restrictions self-defeating is central to the current debate on semiconductor controls and rare-earth restrictions. Two questions are often merged. Does adaptation lower the restrictor's future leverage in equilibrium? And would we see it if it did?
+A chokepoint is valuable while others depend on it. Using it gives them a reason to stop depending. In October 2022 the United States restricted chip-making equipment and advanced computing for China \citep{BIS2022}. In April 2025 China put licences on exports of seven rare-earth element families \citep{MOFCOMREE18}. Each side now holds a chokepoint against the other, and each has a reason to look for alternatives. Does using such power destroy it?
+
+The question has three parts that are often merged. The first belongs to theory: does adaptation lower the restrictor's future leverage once both sides choose policy with that in mind? The second is one of measurement: would we see it if it did? The third is about the world: what do the records of these two restrictions show? We treat them in one framework, because the answer to the first decides how the other two must be read.
 
 \textbf{Answers.}
 \begin{enumerate}
 \item \emph{In every certified interior equilibrium, a stronger response by the target lowers long-run leverage against it.} To first order, more than half of the loss comes from the restrictor's own choice to restrict less (Section~\ref{sec:erode}).
 \item \emph{Observed leverage or trade does not reveal it.} Capability would have grown anyway. Policy reacts to capability, so the raw relation can have the wrong sign (Section~\ref{sec:identify}).
-\item \emph{Public records of two chokepoints show changed origin labels. They do not show changed control.} The apparent diversification depends on who stands behind one label in each case (Section~\ref{sec:data}).
+\item \emph{The records of both chokepoints show changed origin labels. They do not show changed control or adaptation.} We measure how much relabelling, or how much movement in demand, would be enough to hide the truth in each case (Section~\ref{sec:data}).
 \end{enumerate}
 
-\textbf{Contributions.} The first is a set of exact existence and comparative-statics results for a nonlinear, infinite-horizon game with four states and bounded actions. Existing theory gives no general existence result for such feedback equilibria. We prove it case by case with a verifiable certificate. The second is a closed form for the equilibrium cost of adaptation in the primitives. The third is an identification analysis under stated observation regimes. The fourth is a pair of attribution thresholds from official records.
+\textbf{Contributions.} The central one is the framework: exact existence and comparative-statics results for a nonlinear, infinite-horizon game with four states and bounded actions, and a closed form for the equilibrium cost of adaptation. We found no general existence theorem that covers such feedback equilibria, so we prove existence case by case with a verifiable certificate. The second is an identification analysis under stated observation regimes. The third is an empirical account of two active chokepoints on one common construction, which turns the identification results into numbers.
 
-\textbf{What we do not claim.} We estimate no response, welfare ranking or national forecast. The game parameters are not calibrated. Equilibrium uniqueness is open. The empirical section measures trade and not capability.
+\textbf{How theory and evidence are joined.} The cases supply the problem, the timing and the size of the visible shifts. The theory supplies the quantity that matters and the reasons it cannot be read from those shifts. No parameter is taken from the data and no equilibrium is tested against them. We estimate no response, welfare ranking or national forecast. Equilibrium uniqueness is open.
+
+\section{Two chokepoints}\label{sec:cases}
+\textbf{Chips.} The first U.S. equipment rules took effect on October 7, 2022, before their publication on October 13 \citep{BIS2022}. Rules since then have added products, firms and exceptions \citep{BIS2024HBM,BIS2026}. Three origins, the United States, Japan and the Netherlands, supplied 67\% of China's imports of chip-making machines by value in 2024.
+
+\textbf{Magnets.} In 2024 China made about 94\% of the world's sintered permanent magnets and refined 91\% of the rare earths they need \citep{IEARareEarth2025}. Announcement No.~18 of April 4, 2025 requires an export licence for listed items in seven element families, among them dysprosium and terbium \citep{MOFCOMREE18}. Both are used in magnets for high temperatures \citep{DOEMagnets2022}. Broader rules announced in October were suspended on November 7, five of their phases before taking effect \citep{MOFCOMREE70}. The April rule stayed. From January to July 2024 China supplied 87\% of U.S. sintered magnet imports by mass.
+
+\begin{table}[H]\centering\small
+\caption{Two active chokepoints as recorded. Trade by customs origin, in editions public by the cutoff except the U.S. magnet file, a retrospective export.}\label{tab:cases}
+\begin{tabular}{lll}\toprule
+ & Chips: machines to China & Magnets to the United States\\\midrule
+Restrictor and target & United States, China & China, United States\\
+First rule in effect & October 7, 2022 & April 4, 2025\\
+Recorded line & HS 8486.20, customs value & HTS 8505.11.0070, mass\\
+Periods compared & 2024 and 2025 & Aug.--Dec.\ 2024 and 2025\\
+Total imports & \usd{}33.5bn to \usd{}34.7bn & 2{,}502 t to 2{,}928 t\\
+Restrictor's share & 9.5\% to 6.0\% & 91.3\% to 89.2\%\\
+Label that rose & Malaysia, \usd{}1.6bn to \usd{}3.4bn & Japan, 97 t to 194 t\\\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:cases} looks like diversification in both directions. The restrictor's share fell and another origin rose. A natural reading is that restriction is eroding itself. The rest of the paper asks when that reading would be right. It needs a model of what the share is supposed to stand for, since a target can lose access without gaining capability, and a restrictor can lose leverage without any adaptation.
+
+The chokepoints also differ. Machines are capital goods that embody a technology. A magnet is a material input, and a small quantity of a heavy rare earth may be the only scarce part of it. And they meet: ASML reports preparing from early 2024 for restrictions on the magnets in its own machines, with no material effect on customers by its annual report \citep{ASMLAnnual2025}. The model below treats the two capabilities as separate and leaves out that input link.
 
 \section{Related work}
-\citet{R01} explain how network position creates coercive power. \citet{R02} study how a hegemon's coercion and other countries' security policies fragment trade. There, countries choose to reduce dependence. Here, dependence falls through a law of motion that restriction itself speeds up, and policy is a feedback on the current state. \citet{R04} analyse a dynamic game of rare earths, so we claim no priority for such a game. \citet{R36} study sabotage of foreign productivity in a trade model.
+\citet{R01} explain how network position creates coercive power, the mechanism behind \emph{weaponized interdependence}. We take that power as given and study how it decays. \citet{R02} study how a hegemon's coercion and other countries' security policies fragment trade. There, countries choose to reduce dependence. Here, dependence falls through a law of motion that restriction itself speeds up, and policy is a feedback on the current state. \citet{R04} analyse a dynamic game of rare earths, so we claim no priority for such a game. \citet{R36} study sabotage of foreign productivity in a trade model.
 
 Firm-level studies of export controls report mixed responses. \citet{R05} find innovation responses with adverse effects on U.S. suppliers. \citet{R06} find more research input with little or negative effect on innovation output. \citet{R07} find no significant effect on research investment. These outcomes are inputs or patents and not qualified production. They motivate leaving the sign of the response free.
 
@@ -153,6 +178,8 @@ At $x=.7$ these shares are at most 53\% and 32\%. A tougher permanent restrictio
 At an upper limit there is no marginal choice. Reaction and restraint vanish and leverage falls only through capability. From capability .05 at complementarity .4 and responses of .3, that phase lasts about 1.6 years.
 
 \section{What data could reveal it?}\label{sec:identify}
+Theorems~\ref{thm:weak} and \ref{thm:signs} say that adaptation matters for leverage. This section asks when it can be seen, first with capability in hand. Section~\ref{sec:data} turns to trade records, which are further from the model.
+
 Consider one target and drop the index. Let growth $g(t)$ vary over time and define
 \[
  x(t)=\ln\frac{\dot r+\delta r}{1-r}=\ln g(t)+\beta s(t).
@@ -174,8 +201,6 @@ Let targets differ only in $\ln(g/\delta)$, let the actor follow a rule $u=R(r)$
 \end{theorem}
 In the exact zero-response equilibrium the raw slope is between $-4.9$ and $-5.6$, although the true response is zero. That is seven times the largest response we study. Data in which restriction eased where capability grew are what a model \emph{without} adaptation predicts. A clearly positive slope would be informative. A negative one is not. The bound in (c) can fail if an actor restricts more when its target is stronger, as in a technology race.
 
-\textbf{Trade is not capability.} Imports or sales are $D(t)u(t)(1-r(t))$ with unknown demand $D$. Another response with another demand path gives the same series. At a response of .3, removing a restriction of .66 changes the last factor by 12 log points. Demand would have to be known more precisely than that.
-
 \begin{figure}[tbp]\centering
 \includegraphics[width=.84\textwidth]{../outputs/scenario/response_design/designs.pdf}
 \caption{Precision needed when growth may follow an unknown quadratic trend. Twenty yearly readings, true response $\pm.7$ (the worse sign is shown), 1.96 standard errors. Synthetic calculation.}\label{fig:design}
@@ -183,33 +208,88 @@ In the exact zero-response equilibrium the raw slope is between $-4.9$ and $-5.6
 
 \textbf{A design that works.} Figure~\ref{fig:design} compares restriction histories. Without drift, ending a restriction is most informative and tolerates noise of .041. A quadratic trend cuts that to .002. An unrestricted comparison target with the same trend restores .015. A test therefore needs (i) a change in restriction for reasons unrelated to the target's capability, (ii) a comparable untouched target, (iii) capability in physical terms with a stable denominator, and (iv) yearly readings good to about one point in a hundred.
 
-\section{Two chokepoints in public records}\label{sec:data}
-We ask what official records show about each channel, using editions public by October 11, 2026. They measure trade by recorded origin. Section~\ref{sec:identify} explains why that cannot give $\beta$. It can test a weaker claim often made with such data: that dependence on the restricting side has fallen.
+\section{Reading the two chokepoints through the model}\label{sec:data}
+We now return to the shifts in Table~\ref{tab:cases}. In the model leverage is $u(1-r)$. A trade record can differ from it in two ways: the label may not show who controls supply, and the flow may move for other reasons. We put a number on each. This section was designed after the records had been read, so it is exploratory.
 
-\textbf{Magnets to the United States.} From August--December 2024 to the same months of 2025, U.S. imports recorded as Japanese in the sintered magnet line rose by 97 tonnes to 194 \citep{USITCMonthly}. Chinese tonnage rose too, but China's share fell by 2.1 points. Japan's own records show no such rise \citep{UNComtradeMagnets}. Its direct exports of the wider heading to the U.S. fell 22\%. If 62 of the 194 tonnes were Chinese-made, 64\% of the rise, China's share would not have fallen. Chinese tonnage fell by 457 tonnes between January--July of 2024 and of 2026, however the Japanese flow is attributed.
-
-\textbf{Machines to China.} We fixed the product, the measure and the wording before requesting the files. China's recorded imports of chip-making machines (HS 8486.20) \citep{UNComtradeEquipment} rose 22\% in 2024 and 3\% in 2025, to \usd{}34.7 billion. Foreign access did not shrink in value. U.S. origin fell 35\% (48\% in U.S. records), or \usd{}1.1 billion. Malaysian origin rose by \usd{}1.8 billion (Figure~\ref{fig:machines}). If 61\% of that rise came from U.S.-controlled producers, U.S.-controlled supply did not fall. Malaysia recorded \usd{}36 million of such exports to China in 2024, when China recorded \usd{}1.6 billion.
+\subsection{Origin is not control}
+\begin{proposition}[Attribution]\label{prop:label}
+Let the restrictor's recorded share fall from $W_0/N_0$ to $W_1/N_1$ while another label gains $J>0$. If a part $\varphi$ of that gain was made under the restrictor's control and all else is recorded correctly, the controlled share changes by $W_1/N_1-W_0/N_0+\varphi J/N_1$. It is unchanged at
+\[
+ \varphi^*=\frac{N_1W_0/N_0-W_1}{J}.
+\]
+If nothing is known about $\varphi\in[0,1]$, a fall in the controlled share is established exactly when $\varphi^*>1$.
+\end{proposition}
 
 \begin{figure}[tbp]\centering
-\includegraphics[width=.78\textwidth]{../outputs/empirical/equipment_trade/equipment_trade.pdf}
-\caption{China's recorded imports of chip-making machines by origin. Customs value is not capability, control or controlled status.}\label{fig:machines}
+\includegraphics[width=\textwidth]{../outputs/empirical/two_channels/attribution.pdf}
+\caption{Change in the restrictor's share if part of one other label belongs to it. Left: August--December 2024 to 2025, by mass. Right: 2024 to 2025, by value. The lines are accounting identities. No record shows where on them the truth lies.}\label{fig:attribution}
 \end{figure}
 
-\begin{table}[H]\centering
-\caption{The same gap in two channels. The two thresholds answer different questions: a share of imports for magnets and a dollar level for machines.}\label{tab:parallel}
-\begin{tabular}{lll}\toprule
- & Magnets to the U.S. & Machines to China\\\midrule
-What fell & China's share & U.S. origin, in dollars\\
-Origin that rose most & Japan & Malaysia\\
-Part of the rise that undoes the shift & 64\% & 61\%\\
-Rise visible in that origin's exports & No & Not testable by the cutoff\\
-Controlling firm observed & No & No\\\bottomrule
+The two channels give nearly the same answer (Figure~\ref{fig:attribution}): $\varphi^*=64\%$ for magnets and 67\% for machines. Neither exceeds one, so \emph{neither record establishes that dependence on the restrictor fell.}
+
+\textbf{Magnets.} U.S. imports recorded as Japanese rose by 97 tonnes to 194 \citep{USITCMonthly}. If 62 of the 194 tonnes were Chinese-made, China's share would not have fallen. Japan's own records show no such rise \citep{UNComtradeMagnets}. Its direct exports of the wider heading to the U.S. fell 22\%. Third-country dispatch, coding and foreign manufacture all fit. The records do not show misdeclaration.
+
+\textbf{Machines.} U.S. origin fell 35\% (48\% in U.S. records), or \usd{}1.1 billion, and Malaysian origin rose by \usd{}1.8 billion \citep{UNComtradeEquipment}. If 61\% of that rise came from U.S.-controlled producers, U.S.-controlled supply did not fall in dollars. Malaysia recorded \usd{}36 million of such exports to China in 2024, when China recorded \usd{}1.6 billion.
+
+\textbf{What holds whatever stands behind the label.} China's total machine imports rose 3\% in 2025 after 22\% in 2024, so foreign access did not shrink in value. Chinese magnet tonnage fell by 457 tonnes between January--July of 2024 and of 2026, more than the whole flow recorded as Japanese in the later window.
+
+\subsection{A flow fits every response}
+\begin{proposition}[Flow equivalence]\label{prop:flow}
+Let a recorded flow be $M(t)=D(t)(1-r(t))>0$, where $D$ collects demand, prices, stocks and refused licences. Fix every parameter except the response, the starting capability and the path of restriction. For each response $b$ exactly one path $D_b>0$ reproduces the flow, namely $D_b=M/(1-r_b)$. So the flow alone restricts neither the size nor the sign of the response.
+\end{proposition}
+This grants the data more than they have, since no parameter or restriction path is known. The useful question is how far apart the paths $D_b$ are. Table~\ref{tab:demand} computes them for both channels at the hypothetical baseline.
+
+\begin{table}[H]\centering\small
+\caption{Demand that makes the model reproduce each recorded flow exactly. Restriction starts on the first rule's date at .66. Baseline parameters of Table~\ref{tab:base}. Scenario calculation, not an estimate.}\label{tab:demand}
+\begin{tabular}{lrr}\toprule
+Percent & Magnets & Machines\\
+ & Jan--Jul, 2024 to 2026 & 2021 to 2025\\\midrule
+Recorded change, restrictor's origin & $-13$ & $-44$\\
+Recorded change, all origins & $-7$ & $+64$\\\midrule
+Demand change that fits, capability starts at .25 & & \\
+\quad response $-.7$ / 0 / $+.7$ & $-1.5$ / $-.6$ / $+.5$ & $-30$ / $-26$ / $-21$\\
+Demand change that fits, capability starts at rest & & \\
+\quad response $-.7$ / 0 / $+.7$ & $-13.9$ / $-13.1$ / $-12.2$ & $-47$ / $-44$ / $-40$\\\midrule
+Gap in demand between responses $-.7$ and $+.7$ & 2 to 3 & 12 to 21\\
+Largest recorded change in one year, all origins & 19 & 47\\\bottomrule
 \end{tabular}
 \end{table}
 
-\textbf{Firms.} In the first half of 2026 ASML's system sales to China were 27--35\% below a year earlier, while three of four peers grew and one fell 5\% \citep{ASMLEnd,AMAT2026Q3,Lam2026K,KLA2026K,TokyoElectron2026}. Under the rule fixed in advance the decline is specific to ASML. It is not for two other periods. The peers' values come partly from a transcription without archived originals.
+Every row fits its record exactly. To tell a response of $+.7$ from $-.7$, demand would have to be known to within 2--3\% for magnets and 12--21\% for machines, where the upper figure is for full restriction. Recorded imports from all origins moved by 19\% and 47\% in a single year. The unknown starting level matters as much: it shifts the required demand by about 13 and 18 points at zero response. In the machine channel the required fall in $D$ may itself be the restriction at work, since refused licences sit in $D$.
 
-\textbf{What is and is not learned.} The records reject a general fall in China's access to foreign machines by value through 2025. They leave open whether dependence on either controlling side fell. That needs entry-level data on the manufacturer. No public source we found gives capability in physical terms in either channel, a cleared measure of restriction intensity, or an outside change in restriction with an untouched comparison.
+\subsection{What bounds capability and restriction}
+Two further kinds of evidence speak to the model's objects directly. Appendix~\ref{app:evidence} gives the details.
+
+\textbf{Capability is limited by its scarcest input.} In the second quarter of 2026, the separated output reported by two named producers outside China, Lynas and Mountain Pass, could support at most 1{,}810 tonnes of magnets if a quarter of them were of a high-temperature grade. Dysprosium binds, and of the two only Lynas reports heavy output. Without that one owner the pair's ceiling for this mix is zero. A rising share of non-Chinese magnets can therefore coexist with dependence on a single source of heavy rare earths. New supply is slow: of 54 Australian resource projects due by 2025, 26--33\% were reported complete.
+
+\textbf{Restriction is not one number.} In the first half of 2026 ASML's system sales to China were 27--35\% below a year earlier, while three of four peers grew and one fell 5\%. A shock common to all suppliers cannot explain that alone. NVIDIA's quarterly revenue from China and Hong Kong was \usd{}3.9 billion above a year earlier, and its new licensed programme accounts for less than \usd{}0.9 billion \citep{NvidiaQ22027Access}. Chinese authorities publish totals of licensing decisions without sector or outcome \citep{MOFCOMDisclosure2025}. The dates of the rules are known. Their intensity is not.
+
+\subsection{Where the evidence stops}
+\begin{table}[H]\centering\small
+\caption{The model's objects and what public records say about them. The ranges in the second row vary only the attribution of one label.}\label{tab:map}
+\begin{tabular}{>{\raggedright\arraybackslash}p{.18\textwidth}>{\raggedright\arraybackslash}p{.29\textwidth}>{\raggedright\arraybackslash}p{.29\textwidth}p{.13\textwidth}}\toprule
+Object & Machines to China & Magnets to the U.S. & Status\\\midrule
+Trade by origin & Annual value & Monthly mass & Measured\\
+Share under the restrictor's control & Fell by 3.5 points or rose by up to 1.8 & Fell by 2.1 points or rose by up to 1.2 & Bounded\\
+Capability $r$ & No qualified output & Ceilings under assumed grades & Unidentified\\
+Restriction $u$ & Rule dates, supplier sales & Rule dates & Unidentified\\
+Demand $D$ & Mixed with licences & Total imports only & Unidentified\\
+Response $\beta$ & Every value fits & Every value fits & Unidentified\\
+Gains, harms, discounting & Assumed & Assumed & Assumed\\\bottomrule
+\end{tabular}
+\end{table}
+
+Section~\ref{sec:identify} lists four requirements for a test. Neither case meets one of them in full. No capability series exists in physical terms with a stable denominator. No change in restriction has been shown to be unrelated to the target's progress. The suspension of November 2025 comes closest, but most of the rules it covered had not taken effect, and nothing shows that its timing was unrelated to progress on either side. No untouched comparison target has been found, and no yearly capability reading exists whose precision could be judged.
+
+\section{What the framework implies for coercive policy}\label{sec:policy}
+These statements follow from the model under its assumptions. The cases illustrate them and do not confirm them.
+\begin{itemize}
+\item \textbf{A restrictor's restraint is not evidence of failure.} Easing is part of equilibrium, both as a reaction to a stronger target and in advance of one. An observer who sees leverage fall and policy soften cannot infer that restriction backfired.
+\item \textbf{Erosion is a cost to weigh, not a reason never to restrict.} Within the range studied a tougher permanent restriction still leaves more leverage. Backfiring needs a response well outside it.
+\item \textbf{Much of the loss would come anyway.} Where the target starts far below its own rest point, catch-up can exceed adaptation several times over. Crediting all progress of the target to the restriction would then overstate its effect.
+\item \textbf{Rules of origin and rules of control answer different questions.} A diversification target written in terms of customs origin can be met while control stays where it was.
+\item \textbf{The two sides cannot yet be ranked.} The model gives a curve of ties between the two responses. Neither response is known, so public evidence does not say whose leverage erodes faster.
+\end{itemize}
 
 \section{Limits}
 \begin{itemize}
@@ -217,11 +297,15 @@ Controlling firm observed & No & No\\\bottomrule
 \item \textbf{Other equilibria may exist,} including ones with other policies, kinks or threats.
 \item \textbf{The law of motion is assumed.} The response is exponential, capability is one number and there is no uncertainty.
 \item \textbf{The proofs need outside review.} The programs check inequalities. The written argument links them to equilibrium.
+\item \textbf{The cases do not test the theory.} They share its question and not its parameters. Trade in machines is access to an input of chip capability and not the capability itself.
+\item \textbf{The input link is left out.} Magnets enter chip-making machines, so the two capabilities are not fully separate.
 \item \textbf{Trade files are current editions.} Four relevant files were last released after the cutoff and were not used.
 \end{itemize}
 
 \section{Conclusion}
-Restrictions can erode their own leverage. In every interior equilibrium we certify, a stronger response by the target lowers it in the long run. To first order, most of that effect is the restrictor's own withdrawal. This is why it is hard to see: the data record a restrictor who eases off as its target catches up, which happens with or without adaptation. The records of two active chokepoints show trade moving between origin labels, and they do not show who controls it. The most useful next evidence is not another trade series. It is capability in physical terms around a restriction that changed for outside reasons, next to a target that it did not touch.
+Restrictions can erode their own leverage. In every interior equilibrium we certify, a stronger response by the target lowers it in the long run. To first order, most of that effect is the restrictor's own withdrawal. The same mechanism hides it: the data record a restrictor who eases off as its target catches up, which happens with or without adaptation.
+
+The semiconductor and rare-earth restrictions show that this is a practical problem. In both, the restrictor's recorded share has fallen and one other origin has risen. In both, about two thirds of that rise would undo the shift if control had not moved, and the record fits every response we study. What the evidence supports is a measured shift in labels, a bound on what it can mean, and a list of what is missing. The most useful next evidence is not another trade series. It is capability in physical terms around a restriction that changed for outside reasons, next to a target that it did not touch.
 
 \bibliographystyle{plainnat}
 \bibliography{references,primary_sources}
@@ -287,7 +371,7 @@ No derivative of an infinite-horizon integral is needed. $V_i$ is Lipschitz and 
 
 The verifier checks (i)--(iv), invariance, $\tau_{\max}$ and the analytic core in exact arithmetic for the 24 certificates behind Theorem~\ref{thm:binding}. For responses of .4 and .5 the core uses a weighted coefficient norm. The method fails at (.7,.7) from low capability because transport alone expands the coefficient norm there by a factor of 1.2.
 
-\section{Proofs for Sections~\ref{sec:erode} and \ref{sec:identify}}\label{app:short}
+\section{Proofs for Sections~\ref{sec:erode} to \ref{sec:data}}\label{app:short}
 \textbf{Theorem~\ref{thm:weak}.} At $\beta=0$ capabilities do not depend on actions. Policies are the stage equilibrium, linear in $m$, and $V_i^0$ is quadratic in $(m,s_j)$ and free of $s_i$. Differentiate $i$'s equation in $\beta_i$ and then in $s_i$. The response contributes $g_im_i\partial_{r_i}V_i^0$. The change in the rival's policy has a factor free of $s_i$ and drops out. So $P_i=\partial_{\beta_i}\partial_{s_i}V_i$ solves $(\rho_i+\kappa_i)P_i=F\cdot\nabla P_i+g_im_i\partial_{r_i}V_i^0$, and $\partial_{\beta_i}u_i=k_j\kappa_iP_i/\Delta$. At rest $F=0$. Differentiating the equation of $V_i^0$ gives
 \[
  (\rho_i+g_i+\delta_i)\partial_{r_i}V_i^0=-a_iu_i-\frac{q_ja_i}{\Delta}G_i,\qquad(\rho_i+\kappa_j)\partial_{s_j}V_i^0=-h_iu_j .
@@ -305,6 +389,38 @@ The pipeline rises, so $A(\tau)\le1/(\rho+\lambda(\tau))$. Since $ge^{\beta s}/(
 \textbf{Theorem~\ref{thm:interval}.} The log-odds gap equals $\beta(u_a-u_b)+\epsilon$ with $|\epsilon|\le\eta$. So $\beta(u_a-u_b)\in[\ell-\eta,h+\eta]$ and $u_a-u_b\in[a_1-b_2,a_2-b_1]$, with all combinations possible. For an unknown index, rest capability rises in $\beta u$ when $\eta=0$, so its order gives the sign. For any response of that sign some increasing index maps the two rest levels to the two readings. \hfill$\square$
 
 \textbf{Theorem~\ref{thm:endogenous}.} (a) Each observation satisfies $u=R(r)$ and $\ln\frac r{1-r}=\ln(g/\delta)+\beta u$. For another response $b$ take $\ln(g/\delta)+(\beta-b)u$. (b) Differentiate, using $r(1-r)\le\frac14$. (c) Linearize to $x=\varepsilon+\beta u$ and $u=\nu-cx$ with $c>0$, $1+c\beta>0$ and $\varepsilon,\nu$ independent. The slope is $w\beta+(1-w)(-1/c)$ with $w=\sigma_\nu^2/(\sigma_\nu^2+c^2\sigma_\varepsilon^2)$. \hfill$\square$
+
+\textbf{Proposition~\ref{prop:label}.} The controlled amount in the second period is $W_1+\varphi J$ and the total is still $N_1$. The change is linear and increasing in $\varphi$, negative at zero, and zero only at $\varphi^*$. It is negative on all of $[0,1]$ exactly when $\varphi^*>1$. \hfill$\square$
+
+\textbf{Proposition~\ref{prop:flow}.} From \eqref{eq:law}, $1-r_b(t)>0$ at all times if it is positive at the start, because $\frac{d}{dt}(1-r)\ge-g(1-r)e^{\beta s}$. So $D_b$ is well defined and positive, and no other path gives $M$. \hfill$\square$
+
+\section{Evidence in more detail}\label{app:evidence}
+\textbf{Records.} Trade files are archived with address, retrieval time, release date and SHA256 digest. U.S. magnet imports come from a retrospective monthly export \citep{USITCMonthly}, so earlier vintages are not certified. Annual machine imports come from UN Comtrade in editions released by the cutoff \citep{UNComtradeEquipment}. We fixed the product, the measure and the wording before requesting the machine files. Under that rule the outcome is \emph{origin specific}: the total did not fall by more than 5\%, and one controlling origin fell by more than 10\%.
+
+\begin{figure}[H]\centering
+\includegraphics[width=.74\textwidth]{../outputs/empirical/equipment_trade/equipment_trade.pdf}
+\caption{China's recorded imports of chip-making machines by origin. Customs value is not capability, control or controlled status.}\label{fig:machines}
+\end{figure}
+
+\textbf{Attribution in other windows.} For magnets between January--July of 2024 and of 2026, China's share fell from 87.4\% to 82.0\%, and $\varphi^*=71\%$. Two German records from 2024, 248 tonnes together, have implausible unit values. Without them the recorded fall is 11.3 points instead of 5.5. In August--December 2025 Chinese tonnage rose, so the fall in share there is not a fall in volume. For machines the joint share of the three controlling origins fell from 67\% to 59\%.
+
+\begin{table}[H]\centering\small
+\caption{Change in sales to China, percent. Intervals reflect rounding in the source. Peers include parts and services, ASML systems only.}\label{tab:peers}
+\begin{tabular}{lrrrrr}\toprule
+ & ASML & Applied M. & Lam & KLA & Tokyo El.\\\midrule
+2026H1 against 2025H1 (fixed in advance) & $-35$ to $-27$ & 6 & 13 & 2 & $-5$\\
+2026H1 against 2025H2 (fixed in advance) & $-60$ to $-56$ & missing & $-10$ & $-21$ & $-4$\\
+2026Q2 against 2024Q2 (fixed in advance) & $-62$ to $-58$ & missing & missing & $-17$ & $-20$ to $-19$\\\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Suppliers} \citep{ASMLEnd,AMAT2026Q3,Lam2026K,KLA2026K,TokyoElectron2026}. Under the rule fixed in advance the decline in the first row is specific to ASML. In other periods most peers fell too. If each supplier's retained sales are a common factor times its own, ASML's own factor in the first row is .58 to .77 relative to the four peers. The Applied Materials and Lam values come from a transcription without archived originals. Order timing and product mix may differ, so this does not isolate licensing.
+
+\textbf{Physical ceilings.} The 1{,}810 tonnes assume complete conversion, free pooling of both producers' output and published recipes for a mix with 25\% of grade SH \citep{MPQ22026,LynasHeavy2026Jun}. Under those recipes dysprosium binds once grade SH exceeds 4.9\% of the mix. Assumed recovery, route and qualification limits lower the ceiling to 440 tonnes. All reported heavy output is counted as dysprosium, which makes these ceilings generous. They are conditional bounds and not forecasts. For the added Japanese flow, heavy output that Lynas had offered to Japanese industry could have covered grades up to UH and not the two highest.
+
+\textbf{Projects} \citep{AUSREMP2024,AUSREMP2025}. Of 54 projects due by 2025 in the 2024 roster, 14 were reported complete a year later and four could not be linked. Among 14 critical-mineral projects two were complete. A plan that needs two average projects both complete holds with probability at most one third, whatever their dependence. Completion is an administrative label and not qualified output.
+
+\textbf{Left out.} The longer record also contains an index of policy opacity without admitted observations, forecasts of producer output, and grid approximations of the game. None is needed for the claims here. Its twelve planned national forecasts remain empty, because the inputs in Table~\ref{tab:map} are missing.
 
 \section{Checking the results}\label{app:check}
 Every theorem that uses the baseline has a certificate file and a standalone program in the \texttt{certificates} folder. The programs use integers and outward-rounded rationals. They do not import the search code. Trade files are archived with their address, retrieval time, release date and SHA256 digest. The rules for the machine data and the parameter directions were written before the files were requested and the cases were computed. The repository records them in the same commits as the results, so outsiders cannot verify that order.

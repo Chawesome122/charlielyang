@@ -111,6 +111,8 @@ ADDITIONAL_ANALYSIS_PATHS = {
     "outputs/scenario/parameter_directions": ("analysis.json", "cases.csv"),
     "outputs/scenario/response_design": ("analysis.json", "designs.csv", "drift_sets.csv", "endogenous_bias.csv", "interval_intensity.csv", "designs.pdf"),
     "outputs/empirical/equipment_trade": ("analysis.json", "china_imports_by_origin.csv", "concentration.csv", "mirror.csv", "changes.csv", "label_check.csv", "equipment_trade.pdf"),
+    "outputs/empirical/two_channels": ("analysis.json", "attribution.csv", "recorded_flows.csv", "attribution.pdf"),
+    "outputs/scenario/flow_equivalence": ("analysis.json", "demand_requirement.csv"),
     "outputs/empirical/schedule_risk": ("analysis.json", "completion_bounds.csv", "joint_plans.csv"),
     "outputs/empirical/equipment_peer_panel": (
         "analysis.json", "china_revenue.csv", "contrasts.csv", "kla_regions.csv", "rule_sensitivity.csv", "supplier_ranking.csv", "equipment_peer_panel.pdf",
@@ -188,11 +190,11 @@ CONTINUATION_DIAGNOSTICS = {
     "australian_progression": "outputs/empirical/australian_progression/analysis.json",
     **{module: f"outputs/empirical/{module}/analysis.json" for module in
        ("magnet_diversification", "china_system_sales", "australian_stage_challenge", "japan_mechanism", "australian_locked_forecast",
-        "japan_exports", "equipment_peers", "equipment_peer_panel", "japan_attribution", "china_exports", "australian_calibration", "schedule_risk", "equipment_trade", "identification_map")},
+        "japan_exports", "equipment_peers", "equipment_peer_panel", "japan_attribution", "china_exports", "australian_calibration", "schedule_risk", "equipment_trade", "identification_map", "two_channels")},
     "import_mass_allocation": "outputs/conditional/rare_earths/import_mass_allocation/analysis.json",
     **{module: f"outputs/scenario/{module}/analysis.json" for module in
        ("feedback_best_response", "stage_feedback_stability", "strategic_regimes", "joint_feedback_correction", "relative_leverage", "response_continuation",
-        "feedback_certificates", "adaptation_signal", "binding_actions", "erosion_theorem", "weak_response", "rest_state", "parameter_directions", "response_design")},
+        "feedback_certificates", "adaptation_signal", "binding_actions", "erosion_theorem", "weak_response", "rest_state", "parameter_directions", "response_design", "flow_equivalence")},
 }
 
 CONTINUATION_SOURCE_REGISTRIES = (

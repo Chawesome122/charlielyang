@@ -1,10 +1,10 @@
 # Two paths to a finished paper
 
-**Recommendation.** Finish the revised-scope work as **two papers, theory first**. The theory paper is [drafted](../manuscript/revised_paper.pdf). Keep the full original project as a separate, data-dependent plan. No submission is authorized.
+**Decision, December 23, 2026.** The author keeps the revised-scope work as **one integrated paper**. Its center is the mathematical framework for self-eroding leverage, supported by the semiconductor and rare-earth cases. The paper is [drafted](../manuscript/revised_paper.pdf). The full original project stays a separate, data-dependent plan. No submission is authorized.
 
 ## Path 1: the original full-scope paper
 
-The original audit has 22 of 85 criteria verified, 58 partial, 4 blocked and 1 not attempted. Four iterations have not moved these counts, because the missing items are measurements and not analysis.
+The original audit has 22 of 85 criteria verified, 58 partial, 4 blocked and 1 not attempted. Five iterations have not moved these counts, because the missing items are measurements and not analysis.
 
 | Central claim of the original | Evidence that would make it identifiable | Truly needed? | Feasibility |
 |---|---|---|---|
@@ -28,31 +28,35 @@ The original audit has 22 of 85 criteria verified, 58 partial, 4 blocked and 1 n
 |---|---|---|
 | Theory | Exact equilibria, signs on the whole square, and a [closed form](weak_response_theorem.md) | Proved, awaiting outside review |
 | Identification | [Reacting policy traces the restrictor's own rule](response_design_theorem.md). Exact sets under drift | Proved |
-| Evidence | In both channels about three fifths of the rise under one origin label would undo the visible shift | Bounded, with control unobserved |
-| Link | The theory says which quantity is needed. The records show it is missing | Argument, not a test |
+| Evidence | In both channels [about two thirds of the rise under one origin label](two_channels_review.md) would undo the fall in the restrictor's share | Bounded, with control unobserved |
+| Link | The theory says which quantity is needed. Both records fit every response studied | Proved for the flow equation. Not a test |
 
 **Must be excluded:** any estimate of the response, any ranking of the two countries' leverage in common units, national service forecasts, the opacity index, causal effects of licensing, and "restrictions are self-defeating" as a general statement.
 
-## One paper or two?
+## One integrated paper
 
-| | One paper | Two papers |
+An earlier version of this page recommended two papers, theory first. The author chose one. The draft is now organized around that choice.
+
+| Part | Role in the argument | Where |
 |---|---|---|
-| For | The question is one question. The evidence shows why the theory matters | Each has one contribution, one audience and one kind of referee |
-| Against | A theory referee cannot judge customs records, and a trade referee cannot judge the proofs. The evidence does not test the theory | The link is weaker, and the evidence paper has no model |
+| Two cases | Pose the problem: the restrictor's recorded share fell in both | Section 2 |
+| Theory | The central contribution: when adaptation lowers leverage, and why | Sections 4 to 6 |
+| Identification | What would have to be observed | Section 7 |
+| Cases read through the model | [How much relabelling or demand would hide the truth](two_channels_review.md) | Section 8 |
+| Implications | What follows for policy if the model holds | Section 9 |
+| Proofs and detailed evidence | Complete, but out of the main line | Appendices |
 
-**Choice: two.**
+**Two risks remain, and the draft handles them openly.**
 
-1. **Theory and identification.** The present draft, 14 pages, with the records as a short motivating section. Audience: economic theory, dynamic games or international economics.
-2. **Measurement.** "Origin is not control": the Japanese and Malaysian labels, the equipment suppliers and the schedule bounds. It would gain most from entry-level records (AR-11), so it should wait for them or be framed as a bounding exercise.
-
-**The trade-off.** Splitting gives up the ambition of one integrated empirical account. It avoids implying that the records test the model, which they do not. If a single paper is preferred, the present draft already works as one.
+1. **Readers may take the cases as a test.** The paper says in the abstract, the introduction, Section 8 and the limits that they are not one. No parameter comes from the data.
+2. **No single referee covers both halves.** The [review packet](independent_review_packet.md) splits the questions by specialist. An interdisciplinary journal in political economy or economic security would fit better than a pure theory outlet.
 
 ## What stands between the draft and submission
 
 | Gate | Needed | Who |
 |---|---|---|
 | R0 · Sources | R02 original with the registered hash. Originals for two suppliers. Historical versions of some files | User |
-| R8 · Manuscript | Full-text reading of four papers. A named author's decision on scope and venue. A final edit | User and author |
+| R8 · Manuscript | Full-text reading of four papers. A named author's choice of venue. A final edit | User and author |
 | R9 · Outside checks | A differential-games specialist, a trade-data specialist and a run on a second machine | Independent people |
 
 The proofs are the largest risk. One specialist reading the [binding theorem](binding_action_theorem.md) and the interior argument would reduce it more than any further computation.

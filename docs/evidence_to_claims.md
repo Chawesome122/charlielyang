@@ -1,6 +1,6 @@
 # What supports each central conclusion
 
-One record per conclusion of the [revised paper](../manuscript/revised_paper.pdf). Game parameters are hypothetical throughout. No proof has had outside review.
+One record per conclusion of the [integrated paper](../manuscript/revised_paper.pdf). Game parameters are hypothetical throughout. No proof has had outside review.
 
 | Status | Meaning |
 |---|---|
@@ -92,7 +92,21 @@ One record per conclusion of the [revised paper](../manuscript/revised_paper.pdf
 - **Support:** [label check](../outputs/empirical/equipment_trade/label_check.csv).
 - **Alternatives:** Malaysian or other foreign producers, or goods in transit. The maker is not observed.
 
-### 13. ASML's fall in 2026 was larger than its peers'
+### 13. The two chokepoints show the same gap
+- **Status:** bounded, exploratory. The comparison was designed after the records had been read.
+- **Statement:** Proposition 10. About two thirds of the rise under one other label, 64% for magnets and 67% for machines, would undo the fall in the restrictor's share.
+- **Assumptions:** only that label is wrong, and only for the added flow.
+- **Support:** [review](two_channels_review.md), [numbers](../outputs/empirical/two_channels/attribution.csv).
+- **Against it:** a mass and a value are compared. The likeness of the two numbers has no known cause and should not be read as a law.
+
+### 14. Both flows fit every response studied
+- **Status:** established for the flow equation. The sizes are a scenario.
+- **Statement:** Proposition 11. Telling −.7 from +.7 would need demand to within 2–3% for magnets and 12–21% for machines.
+- **Assumptions:** hypothetical baseline, treated as known, which favors the data.
+- **Support:** [demand paths](../outputs/scenario/flow_equivalence/demand_requirement.csv).
+- **Not claimed:** any value of the response.
+
+### 15. ASML's fall in 2026 was larger than its peers'
 - **Status:** established for the periods read. Two peers rest on a transcription without originals.
 - **Size:** −27% to −35%, against +13% to −5% for the four peers.
 - **Support:** [contrasts](../outputs/empirical/equipment_peer_panel/contrasts.csv).

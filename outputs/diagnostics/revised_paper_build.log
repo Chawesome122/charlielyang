@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.22)  23 DEC 2026 06:11
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.22)  23 DEC 2026 15:40
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -140,25 +140,35 @@ Package: amsthm 2020/05/29 v2.20.6
 \thm@headsep=\skip55
 \dth@everypar=\toks29
 )
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty
+Package: array 2023/10/16 v2.5g Tabular extension package (FMi)
+\col@sep=\dimen158
+\ar@mcellbox=\box53
+\extrarowheight=\dimen159
+\NC@list=\toks30
+\extratabsurround=\skip56
+\backup@length=\skip57
+\ar@cellbox=\box54
+)
 (/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
-\heavyrulewidth=\dimen158
-\lightrulewidth=\dimen159
-\cmidrulewidth=\dimen160
-\belowrulesep=\dimen161
-\belowbottomsep=\dimen162
-\aboverulesep=\dimen163
-\abovetopsep=\dimen164
-\cmidrulesep=\dimen165
-\cmidrulekern=\dimen166
-\defaultaddspace=\dimen167
+\heavyrulewidth=\dimen160
+\lightrulewidth=\dimen161
+\cmidrulewidth=\dimen162
+\belowrulesep=\dimen163
+\belowbottomsep=\dimen164
+\aboverulesep=\dimen165
+\abovetopsep=\dimen166
+\cmidrulesep=\dimen167
+\cmidrulekern=\dimen168
+\defaultaddspace=\dimen169
 \@cmidla=\count276
 \@cmidlb=\count277
-\@aboverulesep=\dimen168
-\@belowrulesep=\dimen169
+\@aboverulesep=\dimen170
+\@belowrulesep=\dimen171
 \@thisruleclass=\count278
 \@lastruleclass=\count279
-\@thisrulewidth=\dimen170
+\@thisrulewidth=\dimen172
 )
 (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
 Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
@@ -177,16 +187,16 @@ Package graphics Info: Driver file: pdftex.def on input line 107.
 (/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def
 File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
 ))
-\Gin@req@height=\dimen171
-\Gin@req@width=\dimen172
+\Gin@req@height=\dimen173
+\Gin@req@width=\dimen174
 )
 (/usr/share/texlive/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \c@float@type=\count280
-\float@exts=\toks30
-\float@box=\box53
-\@float@everytoks=\toks31
-\@floatcapt=\box54
+\float@exts=\toks31
+\float@box=\box55
+\@float@everytoks=\toks32
+\@floatcapt=\box56
 )
 (/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
 Package: xcolor 2023/11/15 v3.01 LaTeX color extensions (UK)
@@ -209,8 +219,8 @@ Package xcolor Info: Model `wave' substituted by `hsb' on input line 1373.
 )
 (/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty
 Package: natbib 2010/09/13 8.31b (PWD, AO)
-\bibhang=\skip56
-\bibsep=\skip57
+\bibhang=\skip58
+\bibsep=\skip59
 LaTeX Info: Redefining \cite on input line 694.
 \c@NAT@ctr=\count281
 )
@@ -271,7 +281,7 @@ Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
 \etb@tempcnta=\count283
 )
-\@linkdim=\dimen173
+\@linkdim=\dimen175
 \Hy@linkcounter=\count284
 \Hy@pagecounter=\count285
 
@@ -300,7 +310,7 @@ Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4446.
 \c@Hy@tempcnt=\count287
 LaTeX Info: Redefining \url on input line 4784.
-\XeTeXLinkMargin=\dimen174
+\XeTeXLinkMargin=\dimen176
 
 (/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
@@ -310,8 +320,8 @@ Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
 ))
 \Fld@menulength=\count288
-\Field@Width=\dimen175
-\Fld@charsize=\dimen176
+\Field@Width=\dimen177
+\Fld@charsize=\dimen178
 Package hyperref Info: Hyper figures OFF on input line 6063.
 Package hyperref Info: Link nesting OFF on input line 6068.
 Package hyperref Info: Hyper index ON on input line 6071.
@@ -350,19 +360,19 @@ Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 85.
 )
-\Hy@SectionHShift=\skip58
+\Hy@SectionHShift=\skip60
 )
 (/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
 Package: microtype 2023/03/13 v3.1a Micro-typographical refinements (RS)
-\MT@toks=\toks32
-\MT@tempbox=\box55
+\MT@toks=\toks33
+\MT@tempbox=\box57
 \MT@count=\count294
 LaTeX Info: Redefining \noprotrusionifhmode on input line 1059.
 LaTeX Info: Redefining \leftprotrusion on input line 1060.
-\MT@prot@toks=\toks33
+\MT@prot@toks=\toks34
 LaTeX Info: Redefining \rightprotrusion on input line 1078.
 LaTeX Info: Redefining \textls on input line 1368.
-\MT@outer@kern=\dimen177
+\MT@outer@kern=\dimen179
 LaTeX Info: Redefining \textmicrotypecontext on input line 1988.
 \MT@listname@count=\count295
 
@@ -371,7 +381,7 @@ File: microtype-pdftex.def 2023/03/13 v3.1a Definitions specific to pdftex (RS)
 
 LaTeX Info: Redefining \lsstyle on input line 902.
 LaTeX Info: Redefining \lslig on input line 902.
-\MT@outer@space=\skip59
+\MT@outer@space=\skip61
 )
 Package microtype Info: Loading configuration file microtype.cfg.
 
@@ -383,7 +393,7 @@ File: microtype.cfg 2023/03/13 v3.1a microtype main configuration file (RS)
 (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count297
-\l__pdf_internal_box=\box56
+\l__pdf_internal_box=\box58
 )
 (./revised_paper.aux)
 \openout1 = `revised_paper.aux'.
@@ -444,16 +454,16 @@ LaTeX Font Info:    ... okay on input line 20.
 (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count298
-\scratchdimen=\dimen178
-\scratchbox=\box57
+\scratchdimen=\dimen180
+\scratchbox=\box59
 \nofMPsegments=\count299
 \nofMParguments=\count300
-\everyMPshowfont=\toks34
+\everyMPshowfont=\toks35
 \MPscratchCnt=\count301
-\MPscratchDim=\dimen179
+\MPscratchDim=\dimen181
 \MPnumerator=\count302
 \makeMPintoPDFobject=\count303
-\everyMPtoPDFconversion=\toks35
+\everyMPtoPDFconversion=\toks36
 ) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
@@ -509,56 +519,67 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 ) [1
 
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] [2] [3]
-<../outputs/scenario/erosion_theorem/decomposition.pdf, id=150, 520.34402pt x 2
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] [2] [3] [4]
+<../outputs/scenario/erosion_theorem/decomposition.pdf, id=212, 520.34402pt x 2
 09.58301pt>
 File: ../outputs/scenario/erosion_theorem/decomposition.pdf Graphic file (type 
 pdf)
 <use ../outputs/scenario/erosion_theorem/decomposition.pdf>
 Package pdftex.def Info: ../outputs/scenario/erosion_theorem/decomposition.pdf 
- used on input line 109.
+ used on input line 134.
 (pdftex.def)             Requested size: 403.9896pt x 162.72575pt.
- [4 <../outputs/scenario/erosion_theorem/decomposition.pdf>] [5]
-<../outputs/scenario/response_design/designs.pdf, id=217, 476.98201pt x 209.583
+ [5 <../outputs/scenario/erosion_theorem/decomposition.pdf>] [6]
+<../outputs/scenario/response_design/designs.pdf, id=281, 476.98201pt x 209.583
 01pt>
 File: ../outputs/scenario/response_design/designs.pdf Graphic file (type pdf)
 <use ../outputs/scenario/response_design/designs.pdf>
 Package pdftex.def Info: ../outputs/scenario/response_design/designs.pdf  used 
-on input line 180.
+on input line 205.
 (pdftex.def)             Requested size: 394.59248pt x 173.3846pt.
- [6]
-<../outputs/empirical/equipment_trade/equipment_trade.pdf, id=235, 462.52798pt 
+ [7]
+<../outputs/empirical/two_channels/attribution.pdf, id=293, 476.98201pt x 195.1
+29pt>
+File: ../outputs/empirical/two_channels/attribution.pdf Graphic file (type pdf)
+
+<use ../outputs/empirical/two_channels/attribution.pdf>
+Package pdftex.def Info: ../outputs/empirical/two_channels/attribution.pdf  use
+d on input line 224.
+(pdftex.def)             Requested size: 469.75502pt x 192.1749pt.
+ [8 <../outputs/scenario/response_design/designs.pdf>] [9 <../outputs/empirical
+/two_channels/attribution.pdf>] [10]
+[11] (./revised_paper.bbl
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `cmtt' (encoding: OT1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+ [12] [13] [14]) [15] [16
+
+] [17] [18]
+<../outputs/empirical/equipment_trade/equipment_trade.pdf, id=555, 462.52798pt 
 x 224.037pt>
 File: ../outputs/empirical/equipment_trade/equipment_trade.pdf Graphic file (ty
 pe pdf)
 <use ../outputs/empirical/equipment_trade/equipment_trade.pdf>
 Package pdftex.def Info: ../outputs/empirical/equipment_trade/equipment_trade.p
-df  used on input line 194.
-(pdftex.def)             Requested size: 366.40834pt x 177.48637pt.
- [7 <../outputs/scenario/response_design/designs.pdf>] (./revised_paper.bbl [8 
-<../outputs/empirical/equipment_trade/equipment_trade.pdf>]
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `cmtt' (encoding: OT1).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
- [9]) [10] [11
-
-] [12] [13] [14] (./revised_paper.aux)
+df  used on input line 401.
+(pdftex.def)             Requested size: 347.62129pt x 168.38626pt.
+ [19 <../outputs/empirical/equipment_trade/equipment_trade.pdf>] [20] (./revise
+d_paper.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
 Package rerunfilecheck Info: File `revised_paper.out' has not changed.
-(rerunfilecheck)             Checksum: CA9EDCD65215C8816AA5874083EE2A6F;2711.
+(rerunfilecheck)             Checksum: 22290E45DF0994E9870CA254EBBD4BA6;4176.
  ) 
 Here is how much of TeX's memory you used:
- 13428 strings out of 476106
- 205492 string characters out of 5793932
- 1946975 words of memory out of 5000000
- 34993 multiletter control sequences out of 15000+600000
- 574927 words of font info for 176 fonts, out of 8000000 for 9000
+ 13661 strings out of 476106
+ 209205 string characters out of 5793932
+ 1955975 words of memory out of 5000000
+ 35148 multiletter control sequences out of 15000+600000
+ 578442 words of font info for 205 fonts, out of 8000000 for 9000
  59 hyphenation exceptions out of 8191
- 75i,11n,79p,1464b,589s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,11n,79p,1557b,621s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texl
@@ -577,10 +598,10 @@ xlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti8.pfb></usr/share/texlive/t
 exmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-d
 ist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-di
 st/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on revised_paper.pdf (14 pages, 359592 bytes).
+Output written on revised_paper.pdf (20 pages, 404445 bytes).
 PDF statistics:
- 526 PDF objects out of 1000 (max. 8388607)
- 343 compressed objects within 4 object streams
- 72 named destinations out of 1000 (max. 500000)
- 33432 words of extra memory for PDF output out of 35830 (max. 10000000)
+ 739 PDF objects out of 1000 (max. 8388607)
+ 501 compressed objects within 6 object streams
+ 105 named destinations out of 1000 (max. 500000)
+ 41685 words of extra memory for PDF output out of 42996 (max. 10000000)
 
