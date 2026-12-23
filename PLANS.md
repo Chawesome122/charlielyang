@@ -233,6 +233,7 @@ Next in order: outside review of the existence proof, dispatch records for the a
 - **Done.** Registered peer comparison completed. Equilibria with a binding upper limit certified. The 139 cells joined in one branch. Leverage loss split into three parts, with an observation design. Attribution bounds for Japan, and China's annual exports by destination. Identification map and Australian calibration. One pinned figure font.
 - **Corrected.** The second iteration said the complementarity scenario was refused because an action limit binds. The limits do not bind there. The bound was too weak, and a weighted norm certifies it.
 - **Open.** Global uniqueness. Lower limits, and binding limits at larger responses. Dispatch country and manufacturer of the added magnets. China's monthly exports for 2025, Vietnam's after 2023 and Taiwan's for 2025. The 2023 Australian roster. Originals for Applied Materials and Lam.
+- **Checked.** 115 pipeline steps and 751 tests on host and in a disconnected container on the same machine. All 546 outputs matched byte for byte. The absent NBER original is the one failure. [Record](outputs/diagnostics/claude_iteration3_validation.json)
 - **Unchanged.** All 12 original empirical forecast cells are unestimated. The original audit statuses did not move.
 
 Next in order: outside review of the proofs, entry-level records for the added magnets, a capability series on a fixed definition at two settled intensities, then binding limits at larger responses. [Handoff](CLAUDE_HANDOFF.md)
