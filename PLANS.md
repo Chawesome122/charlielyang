@@ -258,4 +258,5 @@ Next in order: a specialist reading of the binding proof, full texts of four pap
 
 - **Decision.** One interdisciplinary paper. The framework for self-eroding leverage is the center. The semiconductor and rare-earth cases show relevance, trends, uncertainty and the limits of identification. They are not presented as validation or calibration.
 - **Done.** The [draft](manuscript/revised_paper.pdf) is reorganized and now has 20 pages. The cases open the paper and return after the theory. A new [common construction](docs/two_channels_review.md) gives both channels the same two questions. Proofs and detailed evidence are in appendices. The [98-page record](manuscript/main.pdf) and all earlier outputs are unchanged.
+- **Checked.** 124 pipeline steps and 808 tests on host and in a disconnected container on the same machine. All 577 compared outputs matched byte for byte. The absent NBER original is the one failure. [Record](outputs/diagnostics/claude_integrated_validation.json)
 - **Open.** Outside review of the proofs, four papers to read in full, and the choice of venue.

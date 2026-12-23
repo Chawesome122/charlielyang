@@ -1,0 +1,69 @@
+{
+ "scope": "One integrated paper, 23 December 2026. Separate from the records of earlier releases.",
+ "code_commit": "a9e02c54ec3b03014106a986949680c20607c661",
+ "code_note": "The host run started from 31950ea. Between that commit and a9e02c5 only the text of the revised paper and one document changed.",
+ "host_outputs_commit": "5b1c35d",
+ "complete_validation_passed": false,
+ "host": {
+  "command": "python scripts/replicate.py",
+  "seconds": 2883,
+  "resumed": false,
+  "steps": 124,
+  "failed_steps": [
+   "scripts/validate.py"
+  ],
+  "tests": 808,
+  "test_failures": 0,
+  "validation_checks": 15965,
+  "validation_failures": [
+   "Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"
+  ]
+ },
+ "container": {
+  "command": "python scripts/container_extension_check.py",
+  "network": "none",
+  "image_built_from": "git archive of a9e02c5, project Dockerfile, pinned base image",
+  "image": "sha256:ea4c3a007561411ea00c8988f240c7a99428a86764f9426197a3de4633bc1465",
+  "exit_code": 1,
+  "seconds": 3367,
+  "steps": 124,
+  "failed_steps": [
+   "scripts/validate.py"
+  ],
+  "tests": 808,
+  "test_failures": 0,
+  "validation_checks": 15965,
+  "validation_failures": [
+   "Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"
+  ],
+  "artifacts_compared": 577,
+  "artifacts_identical": 577,
+  "scripts_equal_to_host": 136,
+  "claims_compared": 161,
+  "claims_scientifically_identical": true,
+  "manuscripts": "main 98 pages and integrated paper 20 pages, identical text",
+  "report": "outputs/diagnostics/claude_integrated_container_replay.json"
+ },
+ "wider_comparison": {
+  "folders": [
+   "outputs/empirical",
+   "outputs/scenario",
+   "outputs/conditional"
+  ],
+  "files": 684,
+  "identical": 674,
+  "differ_only_in_run_time_or_python_version": 10
+ },
+ "corrected_before_release": [
+  "Two total tonnages in Table 1 of the first draft had no source. They were replaced by 2,502 t and 2,928 t from the archived monthly file before any commit.",
+  "A rounding slip for one supplier, found by the new table test."
+ ],
+ "only_integrity_failure": {
+  "path": "data/raw/literature/R02_pdf.pdf",
+  "sha256": "94c7f7f943ef253244ac54e69ef683f4a55169741d75c0571fa5f7c7802d46f6"
+ },
+ "large_games_recomputed": false,
+ "same_machine": true,
+ "second_machine_reproduction": false,
+ "external_specialist_review": false
+}

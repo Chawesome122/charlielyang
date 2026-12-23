@@ -20,7 +20,7 @@
     "Dockerfile": "08d8b0e10d4ab32a6206b870ed4c82c4fb8a66d1f22d3575d2982fcf6a7a7bd6",
     "LICENSE": "66088611b2ddb1c139ace15a0245b3c5a616e862a50f0d2f180449b6cc11e560",
     "Makefile": "e5f8964d49dbd5d59587b53ae4209cc89ae1acf1b5951109a8eb0a533aa954cc",
-    "PLANS.md": "5b5cd9fd9f8437e7b6f1c3e4b7ce602d78662e9762e693e3c41f165107389958",
+    "PLANS.md": "2dae9e76c7b66d31c044df1bcd65c4851eef0c2d95ade0c6088b54ca5f9a41cc",
     "README.md": "464f44dda12fa04c8c9db907ab3a1b65d08287f93d363525860464d7f24f5549",
     "RESEARCH_HANDOFF.md": "2b19f24af1eea147e043fbba4ac3f311d09c09554122091b3e35eb284a4f671e",
     "RESEARCH_STATUS.md": "cbd1178d8ff21a1060b12b57310301cc18c971af69729c92c552af58d07f5ce1",
@@ -1633,6 +1633,8 @@
     "outputs/diagnostics/australian_cohort_validation.json": "7b6c80a8edbd4bad82be4dfa58703081401d0472319d9ac6c9fdf065119a7eb3",
     "outputs/diagnostics/australian_endpoint_followup_validation.json": "fd15e4457c609795160c3e8b0585e20146a320221ceae71ff88f8cd2422907d1",
     "outputs/diagnostics/china_ree_legal_validation.json": "09cf43c44e53502a7ea41473e2387fc98ac68e95ec990c5df5e54836a290367f",
+    "outputs/diagnostics/claude_integrated_container_replay.json": "c2bf85c8df8cc15f90fd3939d7d0335c7bbda10d0687b939d92bf1da5855cee8",
+    "outputs/diagnostics/claude_integrated_validation.json": "a3bc15321b64600fc40d4829206b74136516f827a7e229fe5e685307d68f5aff",
     "outputs/diagnostics/claude_iteration1_validation.json": "d62cf526d30275c1405e21fecb607e68544d1e788ad2a57f5a4d3f6b715e69e0",
     "outputs/diagnostics/claude_iteration2_container_replay.json": "0cde1fed8f5dc5d08303a5d590ccec59fd31b47316fd9861f0f0027ae33df00f",
     "outputs/diagnostics/claude_iteration2_validation.json": "c19a5e4f369154bd43af405a3cfb91f4588f02600691a6db98153a32cba4a4e1",
@@ -3009,7 +3011,7 @@
     "tests/test_white_mesa_bridge.py": "efeb9aefd478a009b7ec1e9c527f9af8fc684617a4eac264533bb591bd0daa07",
     "uv.lock": "734b00cb3137ec51e1e9109a450dff6ec83ecb59598dd13eeac7701770e2e742"
   },
-  "git_commit": "a9e02c54ec3b03014106a986949680c20607c661",
+  "git_commit": "5b1c35d52838371716c6f7f4695c0fdaffc79dd6",
   "git_state_note": "git_commit records HEAD at generation time; file digests identify the exact working files, including uncommitted changes",
   "limitations": [
     "Current-host and clean-container results are not an independent second-machine replication",
