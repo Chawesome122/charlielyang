@@ -1,6 +1,6 @@
 {
   "freeze": "2026-10-11",
-  "tests": 709,
+  "tests": 751,
   "test_failures": 0,
   "rare_earth_versioned_observations": 87,
   "rare_earth_latest_observations": 53,
@@ -1305,6 +1305,492 @@
       "category_difference": "ASML's split covers net system sales. Tokyo Electron's split covers all net sales, including parts and services.",
       "nonidentification": "Sales by destination do not measure controlled tools, installed access, yield or domestic capability."
     },
+    "equipment_peer_panel": {
+      "classification": "empirical_descriptive",
+      "passed": true,
+      "information_cutoff": "2026-10-11",
+      "rule": "configs/claude_iteration2.yaml, equipment_peers",
+      "registered_outcome": "asml_specific_decline",
+      "peers_in_primary": [
+        "Applied Materials",
+        "Lam Research",
+        "KLA",
+        "Tokyo Electron"
+      ],
+      "outcomes": [
+        {
+          "contrast": "2026H1 against 2025H1",
+          "status": "registered primary",
+          "peers": 4,
+          "rule_wording": "asml_specific_decline",
+          "full_unit_rounding": "asml_specific_decline"
+        },
+        {
+          "contrast": "2026H1 against 2025H2",
+          "status": "registered secondary",
+          "peers": 3,
+          "rule_wording": "multi_firm_decline",
+          "full_unit_rounding": "multi_firm_decline"
+        },
+        {
+          "contrast": "2026Q2 against 2024Q2",
+          "status": "registered secondary",
+          "peers": 2,
+          "rule_wording": "undetermined_missing_peers",
+          "full_unit_rounding": "undetermined_missing_peers"
+        },
+        {
+          "contrast": "2025Q4 against 2024Q3",
+          "status": "registered secondary",
+          "peers": 2,
+          "rule_wording": "undetermined_missing_peers",
+          "full_unit_rounding": "undetermined_missing_peers"
+        },
+        {
+          "contrast": "2026Q1 against 2025Q1",
+          "status": "exploratory",
+          "peers": 4,
+          "rule_wording": "asml_specific_decline",
+          "full_unit_rounding": "asml_specific_decline"
+        },
+        {
+          "contrast": "2026Q2 against 2025Q2",
+          "status": "exploratory",
+          "peers": 4,
+          "rule_wording": "multi_firm_decline",
+          "full_unit_rounding": "multi_firm_decline"
+        },
+        {
+          "contrast": "2025H2 against 2024H2",
+          "status": "exploratory",
+          "peers": 3,
+          "rule_wording": "undetermined_missing_peers",
+          "full_unit_rounding": "undetermined_missing_peers"
+        }
+      ],
+      "contrasts": [
+        {
+          "contrast": "2026H1 against 2025H1",
+          "status": "registered primary",
+          "issuer": "ASML",
+          "change_lower": -0.34550691539862977,
+          "change_upper": -0.2667572192370946,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026H1 against 2025H1",
+          "status": "registered primary",
+          "issuer": "Applied Materials",
+          "change_lower": 0.06222530650011566,
+          "change_upper": 0.06317981948623004,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026H1 against 2025H1",
+          "status": "registered primary",
+          "issuer": "Lam Research",
+          "change_lower": 0.12555853203894896,
+          "change_upper": 0.12556046210816837,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026H1 against 2025H1",
+          "status": "registered primary",
+          "issuer": "KLA",
+          "change_lower": 0.01973466945284958,
+          "change_upper": 0.01973812842285355,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026H1 against 2025H1",
+          "status": "registered primary",
+          "issuer": "Tokyo Electron",
+          "change_lower": -0.05355916685740444,
+          "change_upper": -0.05222171323866239,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026H1 against 2025H2",
+          "status": "registered secondary",
+          "issuer": "ASML",
+          "change_lower": -0.6021641645544941,
+          "change_upper": -0.5592214279424597,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026H1 against 2025H2",
+          "status": "registered secondary",
+          "issuer": "Applied Materials",
+          "change_lower": "",
+          "change_upper": "",
+          "disclosed": false
+        },
+        {
+          "contrast": "2026H1 against 2025H2",
+          "status": "registered secondary",
+          "issuer": "Lam Research",
+          "change_lower": -0.10200897293269141,
+          "change_upper": -0.1020078147959525,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026H1 against 2025H2",
+          "status": "registered secondary",
+          "issuer": "KLA",
+          "change_lower": -0.21031317637822008,
+          "change_upper": -0.2103111519394389,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026H1 against 2025H2",
+          "status": "registered secondary",
+          "issuer": "Tokyo Electron",
+          "change_lower": -0.037924616100511864,
+          "change_upper": -0.03655413271245635,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026Q2 against 2024Q2",
+          "status": "registered secondary",
+          "issuer": "ASML",
+          "change_lower": -0.6248313491221669,
+          "change_upper": -0.5823660366244521,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026Q2 against 2024Q2",
+          "status": "registered secondary",
+          "issuer": "Applied Materials",
+          "change_lower": "",
+          "change_upper": "",
+          "disclosed": false
+        },
+        {
+          "contrast": "2026Q2 against 2024Q2",
+          "status": "registered secondary",
+          "issuer": "Lam Research",
+          "change_lower": "",
+          "change_upper": "",
+          "disclosed": false
+        },
+        {
+          "contrast": "2026Q2 against 2024Q2",
+          "status": "registered secondary",
+          "issuer": "KLA",
+          "change_lower": -0.16524636621502653,
+          "change_upper": -0.1652431645285778,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026Q2 against 2024Q2",
+          "status": "registered secondary",
+          "issuer": "Tokyo Electron",
+          "change_lower": -0.1957776975821003,
+          "change_upper": -0.1948005055064091,
+          "disclosed": true
+        },
+        {
+          "contrast": "2025Q4 against 2024Q3",
+          "status": "registered secondary",
+          "issuer": "ASML",
+          "change_lower": -0.04367533542444469,
+          "change_upper": 0.004710818187097149,
+          "disclosed": true
+        },
+        {
+          "contrast": "2025Q4 against 2024Q3",
+          "status": "registered secondary",
+          "issuer": "Applied Materials",
+          "change_lower": "",
+          "change_upper": "",
+          "disclosed": false
+        },
+        {
+          "contrast": "2025Q4 against 2024Q3",
+          "status": "registered secondary",
+          "issuer": "Lam Research",
+          "change_lower": "",
+          "change_upper": "",
+          "disclosed": false
+        },
+        {
+          "contrast": "2025Q4 against 2024Q3",
+          "status": "registered secondary",
+          "issuer": "KLA",
+          "change_lower": -0.16975220425842993,
+          "change_upper": -0.16975067689389467,
+          "disclosed": true
+        },
+        {
+          "contrast": "2025Q4 against 2024Q3",
+          "status": "registered secondary",
+          "issuer": "Tokyo Electron",
+          "change_lower": -0.2502136752136752,
+          "change_upper": -0.24909129784049605,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026Q1 against 2025Q1",
+          "status": "exploratory",
+          "issuer": "ASML",
+          "change_lower": -0.2675657527998784,
+          "change_upper": -0.18588137833093354,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026Q1 against 2025Q1",
+          "status": "exploratory",
+          "issuer": "Applied Materials",
+          "change_lower": 0.17582417582417584,
+          "change_upper": 0.17705102903862419,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026Q1 against 2025Q1",
+          "status": "exploratory",
+          "issuer": "Lam Research",
+          "change_lower": 0.36095289339361186,
+          "change_upper": 0.3609545024410507,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026Q1 against 2025Q1",
+          "status": "exploratory",
+          "issuer": "KLA",
+          "change_lower": 0.04628416875345653,
+          "change_upper": 0.04628674956661351,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026Q1 against 2025Q1",
+          "status": "exploratory",
+          "issuer": "Tokyo Electron",
+          "change_lower": -0.15153538050734314,
+          "change_upper": -0.15030060120240482,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026Q2 against 2025Q2",
+          "status": "exploratory",
+          "issuer": "ASML",
+          "change_lower": -0.4254535294729182,
+          "change_upper": -0.3497143936175235,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026Q2 against 2025Q2",
+          "status": "exploratory",
+          "issuer": "Applied Materials",
+          "change_lower": -0.01687267019815578,
+          "change_upper": -0.016094210009813543,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026Q2 against 2025Q2",
+          "status": "exploratory",
+          "issuer": "Lam Research",
+          "change_lower": -0.06250701038135385,
+          "change_upper": -0.06250490046608878,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026Q2 against 2025Q2",
+          "status": "exploratory",
+          "issuer": "KLA",
+          "change_lower": -0.002219313660563902,
+          "change_upper": -0.0022151466387444166,
+          "disclosed": true
+        },
+        {
+          "contrast": "2026Q2 against 2025Q2",
+          "status": "exploratory",
+          "issuer": "Tokyo Electron",
+          "change_lower": 0.050188501413760606,
+          "change_upper": 0.0516387644423485,
+          "disclosed": true
+        },
+        {
+          "contrast": "2025H2 against 2024H2",
+          "status": "exploratory",
+          "issuer": "ASML",
+          "change_lower": 0.04708798796344609,
+          "change_upper": 0.10515689607991432,
+          "disclosed": true
+        },
+        {
+          "contrast": "2025H2 against 2024H2",
+          "status": "exploratory",
+          "issuer": "Applied Materials",
+          "change_lower": "",
+          "change_upper": "",
+          "disclosed": false
+        },
+        {
+          "contrast": "2025H2 against 2024H2",
+          "status": "exploratory",
+          "issuer": "Lam Research",
+          "change_lower": 0.42737995238526916,
+          "change_upper": 0.427381625747406,
+          "disclosed": true
+        },
+        {
+          "contrast": "2025H2 against 2024H2",
+          "status": "exploratory",
+          "issuer": "KLA",
+          "change_lower": -0.012565309269867573,
+          "change_upper": -0.012563574147175542,
+          "disclosed": true
+        },
+        {
+          "contrast": "2025H2 against 2024H2",
+          "status": "exploratory",
+          "issuer": "Tokyo Electron",
+          "change_lower": -0.16358325219084713,
+          "change_upper": -0.16250974279033514,
+          "disclosed": true
+        }
+      ],
+      "missing_contrasts": [
+        "2026H1 against 2025H2: Applied Materials",
+        "2026Q2 against 2024Q2: Applied Materials",
+        "2026Q2 against 2024Q2: Lam Research",
+        "2025Q4 against 2024Q3: Applied Materials",
+        "2025Q4 against 2024Q3: Lam Research",
+        "2025H2 against 2024H2: Applied Materials"
+      ],
+      "provenance": {
+        "ASML": "issuer PDF with archived hash",
+        "Applied Materials": "supervisor_transcription, transcribed_without_original_bytes",
+        "Lam Research": "supervisor_transcription, transcribed_without_original_bytes",
+        "KLA": "issuer filing with archived hash",
+        "Tokyo Electron": "issuer PDF with archived hash"
+      },
+      "us_peers_with_original_bytes": [
+        "KLA"
+      ],
+      "original_bytes_verified_for_all_us_peers": false,
+      "supplied_kla_values_equal_to_filings": 6,
+      "kla_change_outside_china": {
+        "2026H1 against 2025H1": [
+          0.17839472942141557,
+          0.17839764299339125
+        ],
+        "2026H1 against 2025H2": [
+          0.2453646193210182,
+          0.24536720636318426
+        ],
+        "2026Q2 against 2024Q2": [
+          0.8984886325853936,
+          0.8984967823339414
+        ],
+        "2025Q4 against 2024Q3": [
+          0.4010480533240184,
+          0.40105097566690096
+        ],
+        "2026Q1 against 2025Q1": [
+          0.13891088943178104,
+          0.13891277381522935
+        ],
+        "2026Q2 against 2025Q2": [
+          0.21884534830038868,
+          0.218849353644255
+        ],
+        "2025H2 against 2024H2": [
+          0.17014972030817374,
+          0.17015211326621751
+        ]
+      },
+      "pooled_index": false,
+      "controlled_tools_identified": false,
+      "installed_access_identified": false,
+      "domestic_capability_identified": false,
+      "causal_effect_identified": false,
+      "reading": "The severe year-on-year fall was not shared by the four chosen peers. It does not show that ASML alone declined, or why."
+    },
+    "japan_attribution": {
+      "classification": "empirical_partial_identification",
+      "passed": true,
+      "information_cutoff": "2026-10-11",
+      "window_chosen_after_seeing_the_step": true,
+      "decline_survives_when_direct_shipments_are_taken_as_japanese_made": true,
+      "critical_direct_share": [
+        0.8390001208598954,
+        0.750196422069994,
+        0.7266388120806647
+      ],
+      "earlier_sintered_mix_most": [
+        0.4804282634018191,
+        0.4757659948361001,
+        0.47221031297501653
+      ],
+      "manufacture_identified": false,
+      "upstream_origin_identified": false,
+      "dispatch_country_identified": false,
+      "misdeclaration_identified": false
+    },
+    "china_exports": {
+      "classification": "empirical_descriptive",
+      "passed": true,
+      "information_cutoff": "2026-10-11",
+      "hub_list_fixed_before_data": false,
+      "difference_2024_usd_million": 47.307886,
+      "difference_2025_usd_million": 15.529494,
+      "difference_change_usd_million": -31.778392000000004,
+      "japanese_origin_gain_usd_million": 4.271166999999998,
+      "hubs_with_more_chinese_magnets": [
+        "Japan",
+        "Vietnam"
+      ],
+      "hub_changes_t": {
+        "Canada": -70.4,
+        "Hong Kong": -409.6,
+        "Japan": 395.0,
+        "Korea": -39.8,
+        "Malaysia": -411.2,
+        "Mexico": -508.5,
+        "Taiwan": -457.5,
+        "Philippines": -423.1,
+        "Singapore": -232.9,
+        "Vietnam": 231.5,
+        "Thailand": -446.6
+      },
+      "japan_recorded_imports_from_china_t": {
+        "2024": 3682.183,
+        "2025": 3976.7889999999998
+      },
+      "monthly_chinese_exports_2025_available": false,
+      "vietnam_after_2023_available": false,
+      "taiwan_2025_available": false,
+      "dispatch_route_identified": false,
+      "misdeclaration_shown": false,
+      "misdeclaration_excluded": false,
+      "china_content_identified": false,
+      "original_at_vintage_bytes_certified": false
+    },
+    "australian_calibration": {
+      "passed": true,
+      "information_cutoff": "2026-10-11",
+      "retrospective": true,
+      "out_of_time": false,
+      "locked_predictions_sha256": "2e5c80545ce488dcba83020ebd58f3635fa47e3948b066277459ddee96ec6b5a",
+      "next_roster_opened": false,
+      "physical_commissioning_verified": false,
+      "model_choice_blind_to_outcomes": false
+    },
+    "identification_map": {
+      "classification": "empirical_partial_identification",
+      "passed": true,
+      "structural_parameters_estimated": 0,
+      "national_forecast_cells_identified": 0,
+      "sign_of_response_identified": false,
+      "own_factor_primary": [
+        0.5814821066846725,
+        0.7747373105639571
+      ],
+      "contrasts": 7,
+      "common_factor_alone_excluded_in": 22,
+      "pairs": 22
+    },
     "import_mass_allocation": {
       "passed": true,
       "positive_origins": 41,
@@ -1641,6 +2127,104 @@
       "asml_retention_width": 0.042465258226280556,
       "response_estimated_from_data": false,
       "common_unit_claimed": false
+    },
+    "binding_actions": {
+      "classification": "hypothetical_scenario",
+      "passed": true,
+      "complementarity": {
+        "name": "complementarity",
+        "verified": true,
+        "monomials": 5985,
+        "inverse_bound": "100.000000000000",
+        "residual_norm": "0.000000000813181523",
+        "quadratic_constant": "3.920516313913",
+        "contraction": "0.004590851650043",
+        "action_margin": "0.078235281261",
+        "action_error": [
+          "0.000001439338469",
+          "0.000001383563608"
+        ],
+        "value_error": [
+          "0.000004879089133",
+          "0.000004879089133"
+        ],
+        "center_values": [
+          [
+            "0.709183232916",
+            "0.709192991095"
+          ],
+          [
+            "0.818459017635",
+            "0.818468775815"
+          ]
+        ],
+        "center_actions": [
+          [
+            "0.905989336238",
+            "0.905992214916"
+          ],
+          [
+            "0.908100107080",
+            "0.908102874208"
+          ]
+        ],
+        "weighted_one_step": "0.990000000000",
+        "weight_range": [
+          "0.166666666666",
+          "1.000000000000"
+        ],
+        "finite_columns": 175000
+      },
+      "complementarity_limits_bind": false,
+      "binding_certificates": 18,
+      "binding_square_covered": true,
+      "binding_square_half_side": 0.2,
+      "state_box": "capabilities [0, 0.9], pipelines [0, 1]",
+      "existence_certified": true,
+      "global_uniqueness_established": false,
+      "lower_limit_binding_certified": false,
+      "parameters_empirical": false,
+      "specialist_review": false,
+      "numerical_path": {
+        "responses": [
+          0.3,
+          0.3
+        ],
+        "start": [
+          0.05,
+          0.05,
+          0.0,
+          0.0
+        ],
+        "first_action_leaves_limit_by_year": 1.6000000000000003
+      },
+      "largest_numerical_deviation_gain": 0.0
+    },
+    "erosion_theorem": {
+      "classification": "hypothetical_scenario",
+      "passed": true,
+      "parameters_empirical": false,
+      "response_identified_from_data": false,
+      "decomposition_exact": true,
+      "backfire_threshold_beta_times_u": {
+        "us": 1.2006630479362332,
+        "china": 1.2089561091585592
+      },
+      "retention_tie_constant_intensity": {
+        "log_odds_gap": 0.04879016416943204,
+        "at_zero_response_steady_action": 0.12772062908572934
+      },
+      "lower_share_with_higher_value": {
+        "us": {
+          "value_rises": true,
+          "share_falls": true
+        },
+        "china": {
+          "value_rises": true,
+          "share_falls": true
+        }
+      },
+      "certified_points": 25
     }
   }
 }

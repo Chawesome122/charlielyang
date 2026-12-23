@@ -255,7 +255,7 @@
     "claim": "Finite-grid candidates do not certify a continuum MPE; negative beta fine grids failed",
     "classification": "numerical_scenario",
     "evidence": "outputs/scenario/game/independent_saved_candidate_audit.json",
-    "sha256": "339619eea09e1dda4480a6e427d8dbe3dec27fc4d049de2ecbade7b9e1883a7d"
+    "sha256": "719b036d4d780d06f78f4d82947c43661abe51aa37c27a37a68942cfa3a2b897"
   },
   {
     "claim": "White Mesa reported by July 29 that Phase 1 heavy-circuit construction was underway. August prose and table retain different Tb and Dy design figures, and the prior July combined NdPr differs from the August table.",
@@ -681,7 +681,7 @@
     "claim": "The empirical evidence operates at activity, physical and product scopes with a defined missing bridge to nationally calibrated game states.",
     "classification": "audited_empirical_strategic_scope",
     "evidence": "metadata/empirical_state_bridge.csv",
-    "sha256": "d3d30c15c37b01e8604be69106219400aa572ca52443a5a85105f45c5e90e6ee"
+    "sha256": "f43981d2269e5692276cf15499728cb00617b8046292abb2c47ab5c4b6d65b40"
   },
   {
     "claim": "With every origin retained, China's January to July share of direct magnet imports fell from 2024 to 2026 by mass and value.",
@@ -802,6 +802,90 @@
     "classification": "prospective_administrative_prediction",
     "evidence": "outputs/empirical/australian_locked_forecast/predictions.csv",
     "sha256": "2e5c80545ce488dcba83020ebd58f3635fa47e3948b066277459ddee96ec6b5a"
+  },
+  {
+    "claim": "All 139 certified cells carry one connected real-analytic equilibrium branch over the response square.",
+    "classification": "theoretical_computer_assisted_continuation",
+    "evidence": "outputs/scenario/feedback_certificates/connection.json",
+    "sha256": "6cdcc7beb73fb60a3c1c78a5fa749334589461a16bdb8883019136ee3e82cddd"
+  },
+  {
+    "claim": "At thirteen levels of China's response, certified signs bracket a U.S. response at which both sides keep equal long-run leverage shares.",
+    "classification": "theoretical_computer_assisted_comparative_statics",
+    "evidence": "outputs/scenario/feedback_certificates/tie_brackets.csv",
+    "sha256": "0508e2222bead9d242fe5f62a9a58018ed08a46313ab467de92c2f42f1b31839"
+  },
+  {
+    "claim": "Of the rest-state candidates found numerically in seven cases, one per case is stable.",
+    "classification": "numerical_candidate_search_not_uniqueness",
+    "evidence": "outputs/scenario/feedback_certificates/rest_candidate_counts.csv",
+    "sha256": "43be0d970eea838ba9801f86d548b63790bf366b858ddd81861f88ae3d953ef2"
+  },
+  {
+    "claim": "Feedback equilibria exist in which a restriction sits at its upper limit, at complementarity .4 and every response pair between -.2 and .2.",
+    "classification": "theoretical_computer_assisted_existence",
+    "evidence": "outputs/scenario/binding_actions/binding_certificates.csv",
+    "sha256": "ec0ad0d33458ece986b5df6ecfdf3edca48ab4f9663fc8fdd3dfd05c45d36c59"
+  },
+  {
+    "claim": "The registered complementarity scenario has an exact interior equilibrium at responses of .7.",
+    "classification": "theoretical_computer_assisted_existence",
+    "evidence": "outputs/scenario/binding_actions/analysis.json",
+    "sha256": "a5bb2365fc77a23203c1520daac7b2713d146d1c2b4499cad24964da93ad9467"
+  },
+  {
+    "claim": "Long-run leverage loss splits exactly into catch-up, adaptation and withdrawal, and adaptation is the smallest part at every certified point from low capability.",
+    "classification": "theoretical_decomposition_at_hypothetical_parameters",
+    "evidence": "outputs/scenario/erosion_theorem/decomposition.csv",
+    "sha256": "85053a5407c2999fe2632204244ea9db11e75932742a1768c3c629e6a5297236"
+  },
+  {
+    "claim": "The sign of the response can be read from capability at two settled intensities only if the log-odds gap exceeds other drift and reading error.",
+    "classification": "theoretical_observation_design",
+    "evidence": "outputs/scenario/erosion_theorem/odds_design.csv",
+    "sha256": "21e82ddda3530fdbb3b739bf1fcce350995c7548ddd4c58ebd5329740fdab5c5"
+  },
+  {
+    "claim": "In the first half of 2026 ASML's China sales fell 27 to 35 percent from a year earlier while three of four peers grew and Tokyo Electron fell about 5 percent.",
+    "classification": "retrospective_issuer_sales_partly_transcribed",
+    "evidence": "outputs/empirical/equipment_peer_panel/contrasts.csv",
+    "sha256": "fde3066e5168e2e8848bb049e66f9e7a80aa0c62b6b42e8a3a35c14741bf12ac"
+  },
+  {
+    "claim": "Relative to each peer read, ASML's own factor in China sales is below one in every 2026 comparison.",
+    "classification": "retrospective_bound_under_common_factor",
+    "evidence": "outputs/empirical/identification_map/supplier_factor_bounds.csv",
+    "sha256": "7e3c6aab63904a3455e6665b212d98a478eac44295aa671d5ad58e58a6d14504"
+  },
+  {
+    "claim": "Sixty-two tonnes recorded as Japanese would have to be Chinese-made to cancel the late-2025 fall in China's share of U.S. sintered magnet imports.",
+    "classification": "retrospective_partial_identification",
+    "evidence": "outputs/empirical/japan_attribution/thresholds.csv",
+    "sha256": "312ec4c6236fd8b00016463226e4ac9ca232daec08e4d45c633f3ccc3249cc27"
+  },
+  {
+    "claim": "China's reported magnet exports to the U.S. exceeded U.S.-recorded Chinese origin by USD 47 million in 2024 and 16 million in 2025.",
+    "classification": "retrospective_observed_trade_records",
+    "evidence": "outputs/empirical/china_exports/mirror.csv",
+    "sha256": "d2ebcd6f614468e5435fde858ece2fe8c0132aa3c49eb1db616946d92b7d66de"
+  },
+  {
+    "claim": "Of eleven Asian and North American trading partners, only Japan and Vietnam received more Chinese magnets by mass in 2025 than in 2024.",
+    "classification": "retrospective_observed_trade_records",
+    "evidence": "outputs/empirical/china_exports/destination_changes.csv",
+    "sha256": "1d95fb46298b9a5cddb2fea716e31ea173360b56c0770b7380de670987fd5193"
+  },
+  {
+    "claim": "Between 26 and 33 percent of Australian projects due by 2025 were reported completed by October 2025.",
+    "classification": "retrospective_administrative_schedule_bound",
+    "evidence": "outputs/empirical/australian_calibration/schedule_outcomes.csv",
+    "sha256": "8820a7cb31e0caab1ec894e51a9ace44f929bb5d0138565c81484075a64d5d35"
+  },
+  {
+    "claim": "No measured margin in the study identifies the sign of the adaptation response.",
+    "classification": "identification_audit",
+    "evidence": "outputs/empirical/identification_map/identification_map.csv",
+    "sha256": "020f8d876938ad0ca3cb2a47dbc8c7809cd18e49337c0c636011816cd38e9937"
   },
   {
     "claim": "Complex characteristic directions make the frozen linearized terminal-value problem ill-posed without excluding stationary equilibria.",

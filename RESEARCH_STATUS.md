@@ -1,6 +1,6 @@
 # Research status — resumable execution ledger
 
-Information freeze: **2026-10-11**. Research execution date: 2026-12-22 (UTC). Methodological attachment: 49 pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
+Information freeze: **2026-10-11**. Research execution date: 2026-12-23 (UTC). Methodological attachment: 49 pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
 
 ## Implemented and executed
 
@@ -11,9 +11,15 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-22 (UTC). M
 - [Matched January to July imports](docs/magnet_diversification_review.md): China's mass share fell from 87.43% to 81.97% between 2024 and 2026 with all origins retained. The fall depends on Japan. Qualified independent supply remains unidentified.
 - [Total ASML China system sales](docs/china_system_sales_review.md) fell EUR 1,345m to 1,473m from 2024Q2 to 2026Q2 after a 2025Q4 level near the 2024 peak. The ordering against magnet retention holds in most same-quarter tests and reverses in one.
 - [Australian model challenge](docs/australian_stage_challenge_review.md): target dates explain most held-out completion skill. Stage adds an unresolved gain.
-- [Exact feedback for every response pair](docs/feedback_certificates_review.md) between -.7 and .7, on printed boxes, with a [standalone verifier](certificates/README.md). This corrects a gap in the [first-iteration proof](docs/response_continuation_review.md) and settles -.7. The complementarity scenario stays open because an action limit binds.
+- [Exact feedback for every response pair](docs/feedback_certificates_review.md) between -.7 and .7, on printed boxes, with a [standalone verifier](certificates/README.md). This corrects a gap in the [first-iteration proof](docs/response_continuation_review.md) and settles -.7. The 139 cells form [one connected branch](docs/equilibrium_branch_review.md), and 13 retention ties are bracketed.
+- [Equilibria with a binding limit](docs/binding_action_theorem.md) are certified at complementarity .4 for every response pair between -.2 and .2. The registered complementarity scenario is certified too. Its limits do not bind, which corrects the second iteration.
+- [Leverage loss has three parts](docs/leverage_erosion_theorem.md): catch-up, adaptation and withdrawal. Adaptation is the smallest at every certified point from low capability.
 - [Japan's added magnets](docs/japan_mechanism_review.md) are weight per piece, priced near Chinese product. Offered Lynas heavy output could cover them up to grade UH and not at EH or AH.
 - [Japan's export records do not show the gain](docs/japan_exports_review.md). From August to December 2024 to the same months of 2025, U.S. records of Japanese-origin sintered magnets rose 100% by mass. Japan's exports to the U.S. under the wider heading fell 22%. Rises in other reporting countries' exports are too small to fill the gap. China, Vietnam and Taiwan have no matched monthly record.
+- [All four equipment peers](docs/equipment_peer_panel_review.md) are read for the registered contrast. Three of four grew while ASML fell 27% to 35%. Two other periods give the opposite wording. Relative to each peer, ASML's own factor is below one in every 2026 comparison.
+- [Attribution bounds for Japan](docs/japan_attribution_review.md): 62 t of misattributed flow would cancel the fall in China's share. The fall in Chinese tonnage from early 2024 to early 2026 survives any treatment of Japan.
+- [China's own export records](docs/china_exports_review.md) for 2025, released before the cutoff, give no sign of more direct shipments recorded under another origin. Among eleven trading partners only Japan and Vietnam received more Chinese magnets.
+- [Identification map](docs/identification_map_review.md): no measured margin identifies the sign of the response.
 - [Tokyo Electron's China sales](docs/equipment_peers_review.md) fell about 5% in the first half of 2026 from a year earlier, against 27% to 35% for ASML. Swapping the supplier changes three of eight equipment and magnet rankings.
 - [Locked Australian predictions](docs/australian_locked_forecast_review.md) for 411 projects precede any look at the next roster. Resolving stage against date would need about 9,200 project-years.
 - [Observed erosion cannot reveal adaptation](docs/adaptation_signal_review.md) from one intensity level. The modelled two-year effect is smaller than the ambiguity in the magnet records.
@@ -75,8 +81,8 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-22 (UTC). M
 - Reciprocal constant-commitment benchmark: **9 hypothetical scenarios / 27 starts** satisfy sufficient concavity/contraction bounds within the constant-path strategy class. Full original four-state payoff crosschecks: 54; maximum refined gradient KKT residual 5.74e-12. Not feedback or unrestricted open-loop equilibrium; ordinary numerical ODE integration is not interval certified.
 - Fixed-opponent dynamic audit: **8 unilateral discounted-control solves / 4 original archives**, all converged. Ordinary floating-point comparison bounds leave positive17/21 regret below 5.35e-10 and show explicit gains for failed negative17 policies, maximizing over model grid states, not empirical probabilities.
 - Safeguarded negative-response iteration: **12 registered attempts**, 3 accepted coarse candidates, 0 accepted fine candidates and 9 fine failures. Original gain/action/linear conditions preserved; source-hashed archives separately audited.
-- Strongest supported academic draft written and compiled: **manuscript/main.pdf (93 pages)**; bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
-- Latest suite: **709 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
+- Strongest supported academic draft written and compiled: **manuscript/main.pdf (96 pages)**; bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
+- Latest suite: **751 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
 
 ## Replication outcome
 
@@ -132,8 +138,11 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-22 (UTC). M
 - A real BiCGSTAB stagnation was repaired by recorded GMRES recovery without disabling verification or relaxing residual tolerances.
 - Four positive fine-grid starts originally hit an 80-iteration budget; original attempts preserved and budget extended to 120 with unchanged thresholds. Negative-beta fine-grid nonlinear failures remain unresolved.
 - The first iteration's existence proof inferred surjectivity from a lower norm bound. That step was incomplete. A Neumann-series argument from the same checked quantities closes it, and all 15 earlier polynomials pass the new verifier.
-- Wider atlas cells, three six-parameter regions near the corners and the complementarity scenario were refused. Subdivision replaced every refused atlas cell. All refusals stay in `outputs/scenario/feedback_certificates/search_log_*.csv`.
+- Wider atlas cells, three six-parameter regions near the corners and the complementarity scenario were refused. Subdivision replaced every refused atlas cell. A weighted norm later certified the complementarity scenario.
+- Four binding-limit cases were refused: (-.3, -.3), (.3, -.3), (-.3, .3) and (.4, .4). The bounds were too wide. Nonexistence is not shown. See `outputs/scenario/binding_actions/search_log.csv`.
+- All refusals stay in `outputs/scenario/feedback_certificates/search_log_*.csv`.
 - After the user allowed the hosts, Japan's trade records and Tokyo Electron's reports were obtained. The Australian site closed the connection twice and was not tried again. NBER, SEC and the Applied Materials site refused the automated request (HTTP 403). No value was taken from search summaries.
+- In the third iteration the user allowed eight more hosts. KLA's filings and the UN annual files were obtained. Applied Materials and Lam refused the request (HTTP 403). China's customs site has a certificate that cannot be verified. Vietnam's and Taiwan's sites closed the connection. data.gov.au links only to the 2025 Australian edition. KLA's server cut four downloads short without an error, so the fetcher now accepts complete pages only.
 - Initial Docker setup failed because its default config path was read-only and proxy DNS was unavailable inside Docker. Supported writable configuration, the same proxy route and the platform-provided public CA were used; TLS verification was never disabled.
 
 ## Unresolved scientific requirements
