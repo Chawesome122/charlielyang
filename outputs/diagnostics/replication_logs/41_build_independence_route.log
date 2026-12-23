@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "source_records": 14,
+  "original_claims": 34,
+  "recognized_revenue_versions": 21,
+  "tested_rollups": 3,
+  "tested_contract_snapshots": 3,
+  "tested_contract_changes": 2,
+  "inferred_2025Q4_revenue_usd_thousands": 19897,
+  "origin_replay_rows": 442,
+  "observed_named_precursor_sales": true,
+  "observed_testing_deliveries": true,
+  "named_finished_receiver_lot_matched": false,
+  "observed_commercial_finished_magnet_tonnes": false,
+  "grade_demand_matched": false,
+  "empirical_service_identified": false
+}

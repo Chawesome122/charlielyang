@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "freeze": "2026-10-11",
+  "classification": "source_reported_product_specific_semiconductor_access_events",
+  "source_snapshots": 26,
+  "issuer_documents": 13,
+  "source_claims": 34,
+  "information_origins": 25,
+  "replay_rows": 100,
+  "product_licence_grants": [
+    "H20",
+    "H200",
+    "MI308",
+    "MI325"
+  ],
+  "products_with_positive_shipment_statements": [
+    "H200",
+    "MI308"
+  ],
+  "descriptive_measurement_checks": 2,
+  "h200_upper_bound_from_displayed_global_platform_revenue_usd_million": "890.23",
+  "observed_import_unit_quantity": false,
+  "buyer_deployment_identified": false,
+  "licence_denominator_identified": false,
+  "usable_foreign_access_score_identified": false,
+  "domestic_capability_identified": false,
+  "causal_comparison_identified": false
+}

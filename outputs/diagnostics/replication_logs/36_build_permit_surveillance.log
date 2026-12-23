@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "freeze": "2026-10-11",
+  "source_artifacts": 19,
+  "source_claims": 18,
+  "source_quote_checks": 53,
+  "information_origins": 15,
+  "origin_replay_rows": 54,
+  "administrative_episodes": 6,
+  "administrative_entries_dated": 5,
+  "administrative_exits_bounded": 3,
+  "administrative_withdrawals_bounded": 1,
+  "discovery_document_results": 112,
+  "named_title_candidates_screened_in": 4,
+  "doe_2618_named_phase_i_selectees": 2,
+  "industry_population_identified": false,
+  "eligible_physical_first_exit_spells": 0,
+  "physical_project_hazard_estimated": false,
+  "silence_as_censoring_used": false
+}

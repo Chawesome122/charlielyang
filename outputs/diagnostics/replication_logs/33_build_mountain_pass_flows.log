@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "freeze": "2026-10-11",
+  "original_html_archives": 3,
+  "reported_months": 21,
+  "printed_period_totals": 2,
+  "drill_assay_cells": 24,
+  "quarter_kpi_comparisons": 7,
+  "partition_identities": 23,
+  "native_quantity_comparisons": 14,
+  "recovery_checks_outside_print_precision": [
+    "2024-03-31"
+  ],
+  "first_period_prose_table_wet_ore_difference": 180,
+  "reported_wip_contained_treo_metric_tonnes": [
+    13700,
+    18158
+  ],
+  "routed_wip_shares_pct": [
+    30.139699,
+    47.030485
+  ],
+  "stock_or_separated_output_charge_observed": false,
+  "operating_element_feed_assays_observed": false,
+  "empirical_service_identified": false
+}
