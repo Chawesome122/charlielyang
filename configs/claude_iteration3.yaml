@@ -1,0 +1,17 @@
+# Rules for the third iteration. The peer rule itself stays in claude_iteration2.yaml.
+recorded: 2026-12-23
+information_cutoff: 2026-10-11
+
+equipment_peers:
+  inherits: configs/claude_iteration2.yaml, equipment_peers
+  seen: >-
+    All primary-contrast values, and the supervisor's expected outcome, were known
+    before the sensitivity checks below were chosen. The checks are exploratory.
+  derived_quarters: June quarter = fiscal year minus nine months to date. Both rounding errors propagate.
+  derived_halves: September plus December quarters = nine months to date minus March quarter.
+  exploratory_checks:
+    - the rule's wording applied to the March and June quarters separately
+    - the rule's wording applied to 2026H1 against 2025H2 with a missing peer left missing
+    - full-unit instead of half-unit rounding
+    - Chinese magnet mass summed over each issuer's own fiscal window, by month
+  never: [pooled index, adding issuers together, controlled-tool sales, installed access, policy effect]

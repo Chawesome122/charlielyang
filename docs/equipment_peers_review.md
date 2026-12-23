@@ -1,5 +1,7 @@
 # Did other equipment suppliers' China sales fall with ASML's?
 
+> **Superseded in part on 23 December 2026.** This review could read one of four peers. [The completed panel](equipment_peer_panel_review.md) has all four and applies the registered rule.
+
 **Finding.** Only one of four chosen peers could be read, so the rule fixed in advance gives no classification. Tokyo Electron's China sales fell about 5% in the first half of 2026 from a year earlier. ASML's fell 27% to 35%. The size and timing of the decline differ between the two suppliers.
 
 [Code](../src/weaponized/semiconductors/peer_sales.py) · [Run](../scripts/run_equipment_peers.py) · [Outputs](../outputs/empirical/equipment_peers) · [Rules fixed first](../configs/claude_iteration2.yaml) · [ASML series](china_system_sales_review.md)

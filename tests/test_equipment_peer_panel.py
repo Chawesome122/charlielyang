@@ -1,0 +1,53 @@
+"""Peer revenue: derived quarters, rounding, labels and the registered rule."""
+
+import csv
+import json
+from datetime import date
+from fractions import Fraction as F
+from pathlib import Path
+
+import pytest
+
+from weaponized.semiconductors.peer_panel import calendar_label, fiscal_months, periods, rule_text
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def supplied(issuer):
+    with (ROOT / "data/processed/equipment_peers/supervisor_transcription.csv").open() as f:
+        return [r for r in csv.DictReader(f) if r["issuer"] == issuer]
+
+
+@pytest.mark.parametrize("end,label", [((2025, 4, 27), "2025Q1"), ((2025, 7, 27), "2025Q2"), ((2026, 4, 26), "2026Q1"), ((2026, 7, 26), "2026Q2"), ((2025, 6, 29), "2025Q2")])
+def test_fiscal_quarters_take_the_majority_calendar_quarter(end, label):
+    assert calendar_label(date(*end)) == label
+
+
+def test_derived_quarters_match_the_supplied_ones_and_carry_both_rounding_errors():
+    q, h = periods(supplied("Lam Research"))
+    assert q["2025Q2"][0] == (1836560, 1836562) and q["2026Q2"][0] == (1721764, 1721766)
+    assert h["2025H2"][0] == (4141119, 4141121)
+    q, _ = periods(supplied("KLA"))
+    assert [sum(q[p][0]) / 2 for p in ("2025Q2", "2026Q2")] == [958854, 956728]
+
+
+def test_missing_peers_decide_only_what_they_cannot_change():
+    down, up, flat = (F(-2), F(-1)), (F(1), F(2)), (F(-1), F(1))
+    assert rule_text([down, down, down]) == "multi_firm_decline"
+    assert rule_text([up, up, up]) == "asml_specific_decline"
+    assert rule_text([up, up, down]) == "undetermined_missing_peers"
+    assert rule_text([up, up, up, down]) == "asml_specific_decline"
+    assert rule_text([up, up, flat, down]) == "mixed"
+
+
+def test_fiscal_months():
+    assert fiscal_months(date(2026, 4, 26)) == ["2026-02", "2026-03", "2026-04"]
+    assert fiscal_months(date(2026, 1, 25)) == ["2025-11", "2025-12", "2026-01"]
+
+
+def test_supplied_values_are_not_presented_as_archived_originals():
+    meta = json.loads((ROOT / "metadata/equipment_peer_sources.json").read_text())
+    assert all(s["sha256"] is None for s in meta["sources"]) and "without_original_bytes" in meta["provenance_label"]
+    a = json.loads((ROOT / "outputs/empirical/equipment_peer_panel/analysis.json").read_text())
+    assert a["registered_outcome"] == "asml_specific_decline" and not a["original_bytes_verified_for_us_peers"]
+    assert {r["contrast"]: r["rule_wording"] for r in a["outcomes"]}["2026Q2 against 2025Q2"] == "multi_firm_decline"

@@ -1,0 +1,17 @@
+issuer,measure,months,period_end,china_revenue,unit,rounding_unit,source_id
+Applied Materials,quarter,3,2025-04-27,1774,USD million,1,amat_2026_q2_release
+Applied Materials,quarter,3,2025-07-27,2548,USD million,1,amat_2026_q3_release
+Applied Materials,quarter,3,2026-04-26,2087,USD million,1,amat_2026_q2_release
+Applied Materials,quarter,3,2026-07-26,2506,USD million,1,amat_2026_q3_release
+Lam Research,quarter,3,2025-03-30,1467299,USD thousand,1,lam_2026_q3_10q
+Lam Research,year_to_date,9,2025-03-30,4368501,USD thousand,1,lam_2026_q3_10q
+Lam Research,quarter,3,2026-03-29,1996926,USD thousand,1,lam_2026_q3_10q
+Lam Research,year_to_date,9,2026-03-29,6138046,USD thousand,1,lam_2026_q3_10q
+Lam Research,fiscal_year,12,2025-06-29,6205062,USD thousand,1,lam_2026_10k
+Lam Research,fiscal_year,12,2026-06-28,7859811,USD thousand,1,lam_2026_10k
+KLA,quarter,3,2025-03-31,792884,USD thousand,1,kla_2026_q3_10q
+KLA,year_to_date,9,2025-03-31,3083713,USD thousand,1,kla_2026_q3_10q
+KLA,quarter,3,2026-03-31,829583,USD thousand,1,kla_2026_q3_10q
+KLA,year_to_date,9,2026-03-31,3091630,USD thousand,1,kla_2026_q3_10q
+KLA,fiscal_year,12,2025-06-30,4042567,USD thousand,1,kla_2026_10k
+KLA,fiscal_year,12,2026-06-30,4048358,USD thousand,1,kla_2026_10k

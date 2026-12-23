@@ -1,0 +1,371 @@
+{
+ "classification": "empirical_descriptive",
+ "passed": true,
+ "information_cutoff": "2026-10-11",
+ "rule": "configs/claude_iteration2.yaml, equipment_peers",
+ "registered_outcome": "asml_specific_decline",
+ "peers_in_primary": [
+  "Applied Materials",
+  "Lam Research",
+  "KLA",
+  "Tokyo Electron"
+ ],
+ "outcomes": [
+  {
+   "contrast": "2026H1 against 2025H1",
+   "status": "registered primary",
+   "peers": 4,
+   "rule_wording": "asml_specific_decline",
+   "full_unit_rounding": "asml_specific_decline"
+  },
+  {
+   "contrast": "2026H1 against 2025H2",
+   "status": "registered secondary",
+   "peers": 3,
+   "rule_wording": "multi_firm_decline",
+   "full_unit_rounding": "multi_firm_decline"
+  },
+  {
+   "contrast": "2026Q2 against 2024Q2",
+   "status": "registered secondary",
+   "peers": 1,
+   "rule_wording": "undetermined_missing_peers",
+   "full_unit_rounding": "undetermined_missing_peers"
+  },
+  {
+   "contrast": "2025Q4 against 2024Q3",
+   "status": "registered secondary",
+   "peers": 1,
+   "rule_wording": "undetermined_missing_peers",
+   "full_unit_rounding": "undetermined_missing_peers"
+  },
+  {
+   "contrast": "2026Q1 against 2025Q1",
+   "status": "exploratory",
+   "peers": 4,
+   "rule_wording": "asml_specific_decline",
+   "full_unit_rounding": "asml_specific_decline"
+  },
+  {
+   "contrast": "2026Q2 against 2025Q2",
+   "status": "exploratory",
+   "peers": 4,
+   "rule_wording": "multi_firm_decline",
+   "full_unit_rounding": "multi_firm_decline"
+  },
+  {
+   "contrast": "2025H2 against 2024H2",
+   "status": "exploratory",
+   "peers": 3,
+   "rule_wording": "undetermined_missing_peers",
+   "full_unit_rounding": "undetermined_missing_peers"
+  }
+ ],
+ "contrasts": [
+  {
+   "contrast": "2026H1 against 2025H1",
+   "status": "registered primary",
+   "issuer": "ASML",
+   "change_lower": -0.34550691539862977,
+   "change_upper": -0.2667572192370946,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026H1 against 2025H1",
+   "status": "registered primary",
+   "issuer": "Applied Materials",
+   "change_lower": 0.06222530650011566,
+   "change_upper": 0.06317981948623004,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026H1 against 2025H1",
+   "status": "registered primary",
+   "issuer": "Lam Research",
+   "change_lower": 0.12555853203894896,
+   "change_upper": 0.12556046210816837,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026H1 against 2025H1",
+   "status": "registered primary",
+   "issuer": "KLA",
+   "change_lower": 0.01973466945284958,
+   "change_upper": 0.01973812842285355,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026H1 against 2025H1",
+   "status": "registered primary",
+   "issuer": "Tokyo Electron",
+   "change_lower": -0.05355916685740444,
+   "change_upper": -0.05222171323866239,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026H1 against 2025H2",
+   "status": "registered secondary",
+   "issuer": "ASML",
+   "change_lower": -0.6021641645544941,
+   "change_upper": -0.5592214279424597,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026H1 against 2025H2",
+   "status": "registered secondary",
+   "issuer": "Applied Materials",
+   "change_lower": "",
+   "change_upper": "",
+   "disclosed": false
+  },
+  {
+   "contrast": "2026H1 against 2025H2",
+   "status": "registered secondary",
+   "issuer": "Lam Research",
+   "change_lower": -0.10200897293269141,
+   "change_upper": -0.1020078147959525,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026H1 against 2025H2",
+   "status": "registered secondary",
+   "issuer": "KLA",
+   "change_lower": -0.21031317637822008,
+   "change_upper": -0.2103111519394389,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026H1 against 2025H2",
+   "status": "registered secondary",
+   "issuer": "Tokyo Electron",
+   "change_lower": -0.037924616100511864,
+   "change_upper": -0.03655413271245635,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026Q2 against 2024Q2",
+   "status": "registered secondary",
+   "issuer": "ASML",
+   "change_lower": -0.6248313491221669,
+   "change_upper": -0.5823660366244521,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026Q2 against 2024Q2",
+   "status": "registered secondary",
+   "issuer": "Applied Materials",
+   "change_lower": "",
+   "change_upper": "",
+   "disclosed": false
+  },
+  {
+   "contrast": "2026Q2 against 2024Q2",
+   "status": "registered secondary",
+   "issuer": "Lam Research",
+   "change_lower": "",
+   "change_upper": "",
+   "disclosed": false
+  },
+  {
+   "contrast": "2026Q2 against 2024Q2",
+   "status": "registered secondary",
+   "issuer": "KLA",
+   "change_lower": "",
+   "change_upper": "",
+   "disclosed": false
+  },
+  {
+   "contrast": "2026Q2 against 2024Q2",
+   "status": "registered secondary",
+   "issuer": "Tokyo Electron",
+   "change_lower": -0.1957776975821003,
+   "change_upper": -0.1948005055064091,
+   "disclosed": true
+  },
+  {
+   "contrast": "2025Q4 against 2024Q3",
+   "status": "registered secondary",
+   "issuer": "ASML",
+   "change_lower": -0.04367533542444469,
+   "change_upper": 0.004710818187097149,
+   "disclosed": true
+  },
+  {
+   "contrast": "2025Q4 against 2024Q3",
+   "status": "registered secondary",
+   "issuer": "Applied Materials",
+   "change_lower": "",
+   "change_upper": "",
+   "disclosed": false
+  },
+  {
+   "contrast": "2025Q4 against 2024Q3",
+   "status": "registered secondary",
+   "issuer": "Lam Research",
+   "change_lower": "",
+   "change_upper": "",
+   "disclosed": false
+  },
+  {
+   "contrast": "2025Q4 against 2024Q3",
+   "status": "registered secondary",
+   "issuer": "KLA",
+   "change_lower": "",
+   "change_upper": "",
+   "disclosed": false
+  },
+  {
+   "contrast": "2025Q4 against 2024Q3",
+   "status": "registered secondary",
+   "issuer": "Tokyo Electron",
+   "change_lower": -0.2502136752136752,
+   "change_upper": -0.24909129784049605,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026Q1 against 2025Q1",
+   "status": "exploratory",
+   "issuer": "ASML",
+   "change_lower": -0.2675657527998784,
+   "change_upper": -0.18588137833093354,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026Q1 against 2025Q1",
+   "status": "exploratory",
+   "issuer": "Applied Materials",
+   "change_lower": 0.17582417582417584,
+   "change_upper": 0.17705102903862419,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026Q1 against 2025Q1",
+   "status": "exploratory",
+   "issuer": "Lam Research",
+   "change_lower": 0.36095289339361186,
+   "change_upper": 0.3609545024410507,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026Q1 against 2025Q1",
+   "status": "exploratory",
+   "issuer": "KLA",
+   "change_lower": 0.04628416875345653,
+   "change_upper": 0.04628674956661351,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026Q1 against 2025Q1",
+   "status": "exploratory",
+   "issuer": "Tokyo Electron",
+   "change_lower": -0.15153538050734314,
+   "change_upper": -0.15030060120240482,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026Q2 against 2025Q2",
+   "status": "exploratory",
+   "issuer": "ASML",
+   "change_lower": -0.4254535294729182,
+   "change_upper": -0.3497143936175235,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026Q2 against 2025Q2",
+   "status": "exploratory",
+   "issuer": "Applied Materials",
+   "change_lower": -0.01687267019815578,
+   "change_upper": -0.016094210009813543,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026Q2 against 2025Q2",
+   "status": "exploratory",
+   "issuer": "Lam Research",
+   "change_lower": -0.06250701038135385,
+   "change_upper": -0.06250490046608878,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026Q2 against 2025Q2",
+   "status": "exploratory",
+   "issuer": "KLA",
+   "change_lower": -0.002219313660563902,
+   "change_upper": -0.0022151466387444166,
+   "disclosed": true
+  },
+  {
+   "contrast": "2026Q2 against 2025Q2",
+   "status": "exploratory",
+   "issuer": "Tokyo Electron",
+   "change_lower": 0.050188501413760606,
+   "change_upper": 0.0516387644423485,
+   "disclosed": true
+  },
+  {
+   "contrast": "2025H2 against 2024H2",
+   "status": "exploratory",
+   "issuer": "ASML",
+   "change_lower": 0.04708798796344609,
+   "change_upper": 0.10515689607991432,
+   "disclosed": true
+  },
+  {
+   "contrast": "2025H2 against 2024H2",
+   "status": "exploratory",
+   "issuer": "Applied Materials",
+   "change_lower": "",
+   "change_upper": "",
+   "disclosed": false
+  },
+  {
+   "contrast": "2025H2 against 2024H2",
+   "status": "exploratory",
+   "issuer": "Lam Research",
+   "change_lower": 0.42737995238526916,
+   "change_upper": 0.427381625747406,
+   "disclosed": true
+  },
+  {
+   "contrast": "2025H2 against 2024H2",
+   "status": "exploratory",
+   "issuer": "KLA",
+   "change_lower": -0.012564878231907212,
+   "change_upper": -0.012563143108081445,
+   "disclosed": true
+  },
+  {
+   "contrast": "2025H2 against 2024H2",
+   "status": "exploratory",
+   "issuer": "Tokyo Electron",
+   "change_lower": -0.16358325219084713,
+   "change_upper": -0.16250974279033514,
+   "disclosed": true
+  }
+ ],
+ "missing_contrasts": [
+  "2026H1 against 2025H2: Applied Materials",
+  "2026Q2 against 2024Q2: Applied Materials",
+  "2026Q2 against 2024Q2: Lam Research",
+  "2026Q2 against 2024Q2: KLA",
+  "2025Q4 against 2024Q3: Applied Materials",
+  "2025Q4 against 2024Q3: Lam Research",
+  "2025Q4 against 2024Q3: KLA",
+  "2025H2 against 2024H2: Applied Materials"
+ ],
+ "provenance": {
+  "ASML": "issuer PDF with archived hash",
+  "Applied Materials": "supervisor_transcription, transcribed_without_original_bytes",
+  "Lam Research": "supervisor_transcription, transcribed_without_original_bytes",
+  "KLA": "supervisor_transcription, transcribed_without_original_bytes",
+  "Tokyo Electron": "issuer PDF with archived hash"
+ },
+ "original_bytes_verified_for_us_peers": false,
+ "us_peer_non_china_revenue_available": false,
+ "pooled_index": false,
+ "controlled_tools_identified": false,
+ "installed_access_identified": false,
+ "domestic_capability_identified": false,
+ "causal_effect_identified": false,
+ "reading": "The severe year-on-year fall was not shared by the four chosen peers. It does not show that ASML alone declined, or why."
+}

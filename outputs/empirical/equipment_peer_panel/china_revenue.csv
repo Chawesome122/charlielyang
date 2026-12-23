@@ -1,0 +1,43 @@
+issuer,unit,period,china_lower,china_upper,derivation,period_end
+ASML,EUR million,2023Q2,1317.29,1373.59,total times rounded share,
+ASML,EUR million,2023Q3,2414.91,2468.45,total times rounded share,
+ASML,EUR million,2023Q4,2187.76,2244.98,total times rounded share,
+ASML,EUR million,2024Q1,1923.27,1963.42,total times rounded share,
+ASML,EUR million,2024Q2,2308.84,2356.94,total times rounded share,
+ASML,EUR million,2024Q3,2755.36,2815.09,total times rounded share,
+ASML,EUR million,2024Q4,1885.61,1957.04,total times rounded share,
+ASML,EUR million,2025Q1,1520.97,1578.64,total times rounded share,
+ASML,EUR million,2025Q2,1482.81,1539.04,total times rounded share,
+ASML,EUR million,2025Q3,2304.7,2360.66,total times rounded share,
+ASML,EUR million,2025Q4,2692.14,2768.34,total times rounded share,
+ASML,EUR million,2026Q1,1156.25,1238.25,total times rounded share,
+ASML,EUR million,2026Q2,884.25,964.25,total times rounded share,
+Applied Materials,USD million,2025Q1,1773.5,1774.5,printed,2025-04-27
+Applied Materials,USD million,2025Q2,2547.5,2548.5,printed,2025-07-27
+Applied Materials,USD million,2026Q1,2086.5,2087.5,printed,2026-04-26
+Applied Materials,USD million,2026Q2,2505.5,2506.5,printed,2026-07-26
+Lam Research,USD thousand,2025Q1,1.4673e+06,1.4673e+06,printed,2025-03-30
+Lam Research,USD thousand,2025Q2,1.83656e+06,1.83656e+06,fiscal year less nine months,2025-06-29
+Lam Research,USD thousand,2026Q1,1.99693e+06,1.99693e+06,printed,2026-03-29
+Lam Research,USD thousand,2026Q2,1.72176e+06,1.72177e+06,fiscal year less nine months,2026-06-28
+Lam Research,USD thousand,2024H2,2.9012e+06,2.9012e+06,nine months less March quarter,2025-03-30
+Lam Research,USD thousand,2025H2,4.14112e+06,4.14112e+06,nine months less March quarter,2026-03-29
+KLA,USD thousand,2025Q1,792884,792884,printed,2025-03-31
+KLA,USD thousand,2025Q2,958853,958855,fiscal year less nine months,2025-06-30
+KLA,USD thousand,2026Q1,829582,829584,printed,2026-03-31
+KLA,USD thousand,2026Q2,956727,956729,fiscal year less nine months,2026-06-30
+KLA,USD thousand,2024H2,2.29083e+06,2.29083e+06,nine months less March quarter,2025-03-31
+KLA,USD thousand,2025H2,2.26205e+06,2.26205e+06,nine months less March quarter,2026-03-31
+Tokyo Electron,JPY billion,2023Q2,153.85,154,printed,
+Tokyo Electron,JPY billion,2023Q3,182.85,183,printed,
+Tokyo Electron,JPY billion,2023Q4,217.15,217.3,printed,
+Tokyo Electron,JPY billion,2024Q1,259.05,259.2,printed,
+Tokyo Electron,JPY billion,2024Q2,276.95,277.1,printed,
+Tokyo Electron,JPY billion,2024Q3,233.85,234,printed,
+Tokyo Electron,JPY billion,2024Q4,279.35,279.5,printed,
+Tokyo Electron,JPY billion,2025Q1,224.55,224.7,printed,
+Tokyo Electron,JPY billion,2025Q2,212.05,212.2,printed,
+Tokyo Electron,JPY billion,2025Q3,254.05,254.2,printed,
+Tokyo Electron,JPY billion,2025Q4,175.45,175.6,printed,
+Tokyo Electron,JPY billion,2026Q1,190.65,190.8,printed,
+Tokyo Electron,JPY billion,2026Q2,222.85,223,printed,
