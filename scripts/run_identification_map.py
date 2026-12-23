@@ -44,6 +44,7 @@ def main():
 
     jp = {r["window"]: r for r in rows("outputs/empirical/japan_attribution/thresholds.csv") if r["lag_months"] == "0"}
     au = {r["printed_target_in_2024"]: r for r in rows("outputs/empirical/australian_calibration/schedule_outcomes.csv")}["all due by 2025"]
+    mach = {r["origin"]: r for r in rows("outputs/empirical/equipment_trade/changes.csv") if (r["from_year"], r["to_year"]) == ("2024", "2025")}
     ds = [r for r in rows("outputs/scenario/erosion_theorem/odds_design.csv")]
     late, early = jp["August to December, 2024 to 2025"], jp["January to July, 2024 to 2026"]
     primary = [r for r in relative if r["contrast"] == "2026H1 against 2025H1"]
@@ -59,6 +60,8 @@ def main():
              model_object="u in the semiconductor channel is not one number", can_say="a shock common to all suppliers cannot explain it alone", cannot_say="that licensing caused it: order timing, product mix and services remain", closes_the_gap="sales by tool type and licence status"),
         dict(quantity="Schedules that held", value=f"{au['completed']} of {au['projects']} projects due by 2025, between {float(au['share_low']):.2f} and {float(au['share_high']):.2f}", status="administrative",
              model_object="timing of replacement supply, an input to g", can_say="printed start years overstate reported completion", cannot_say="any growth or adaptation rate: output, quality and qualification are not reported", closes_the_gap="dated first production and qualified output by project"),
+        dict(quantity="Foreign chip-making machines imported by China", value=f"total {float(mach['All origins']['china_records_percent']):+.0f}%, U.S. origin {float(mach['United States']['china_records_percent']):+.0f}%, Malaysian origin {float(mach['Malaysia']['china_records_percent']):+.0f}%, 2024 to 2025", status="measured by customs origin",
+             model_object="recorded trade, not capability and not u", can_say="access by value did not shrink through 2025", cannot_say="who controls the added supply: U.S.-controlled producers in Malaysia would leave U.S.-controlled supply unchanged", closes_the_gap="manufacturer and controlled status for each entry"),
         dict(quantity="Capability levels r", value="not measured", status="unidentified", model_object="r_1, r_2", can_say="nothing", cannot_say="a level, a rest point or a catch-up term", closes_the_gap="qualified output over eligible demand by grade or node, on a fixed definition"),
         dict(quantity="Restriction intensity u", value="dated rules, no scale", status="unidentified", model_object="u_1, u_2", can_say="when rules changed", cannot_say="by how much access fell", closes_the_gap="applications, approvals, denials and shipped quantities"),
         dict(quantity="Adaptation response beta", value="not estimated", status="unidentified", model_object="beta_1, beta_2", can_say="nothing about its sign", cannot_say="that observed erosion is adaptation",

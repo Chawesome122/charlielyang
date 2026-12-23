@@ -244,3 +244,11 @@ Next in order: outside review of the proofs, entry-level records for the added m
 - **Corrected.** Ending a restriction is the most informative design only without drift. The third iteration did not say this.
 - **Open.** A binding limit at (.7, .7) from low capability. Lower limits. Global uniqueness. The effect of a side's own response on its own long-run leverage, on 40% of the square.
 - **Unchanged.** All 12 original empirical forecast cells are unestimated. The original audit statuses did not move.
+
+## Fifth iteration, December 23
+
+- **Done.** China's imports of chip-making machines under a rule written first. Schedule bounds for plans that need several projects. A [ranked closure table](docs/evidence_closure_table.md). The [two paths to completion](docs/publication_path_assessment.md), with a recommendation. A 14-page [revised paper](manuscript/revised_paper.pdf), [claim records](docs/evidence_to_claims.md) and a [review packet](docs/independent_review_packet.md).
+- **Decision for the supervisor.** One paper or two. The recommendation is two, theory first.
+- **Unchanged.** All 12 original empirical forecast cells are unestimated. The original audit statuses did not move.
+
+Next in order: a specialist reading of the binding proof, full texts of four papers, then entry-level records for the Japanese and Malaysian labels.

@@ -20,7 +20,7 @@ def tex_diagnostics(log: str) -> list[str]:
     return [name for name, pattern in patterns.items() if re.search(pattern, text, re.I)]
 
 
-def build_manuscript(root: Path, max_settling_passes: int = 6) -> dict:
+def build_manuscript(root: Path, max_settling_passes: int = 6, name: str = "main") -> dict:
     """Let latexmk handle bibliography dependencies, then verify convergence.
 
     A successful latexmk exit alone has admitted stale TOC page numbers on a
@@ -30,28 +30,29 @@ def build_manuscript(root: Path, max_settling_passes: int = 6) -> dict:
     """
     directory = root / "manuscript"
     diagnostics = root / "outputs/diagnostics"
-    logpath = diagnostics / "replication_logs/manuscript.log"
+    prefix = "manuscript" if name == "main" else name
+    logpath = diagnostics / f"replication_logs/{prefix}.log"
     logpath.parent.mkdir(parents=True, exist_ok=True)
     diagnostics.mkdir(parents=True, exist_ok=True)
-    aux_names = ["main.aux", "main.toc", "main.out", "main.bbl"]
+    aux_names = [f"{name}.{suffix}" for suffix in ("aux", "toc", "out", "bbl")]
 
     def state():
-        return {name: hashlib.sha256((directory/name).read_bytes()).hexdigest()
-                if (directory/name).exists() else None for name in aux_names}
+        return {aux: hashlib.sha256((directory/aux).read_bytes()).hexdigest()
+                if (directory/aux).exists() else None for aux in aux_names}
 
     passes = []
     with logpath.open("w") as log:
-        command = ["latexmk", "-pdf", "-interaction=nonstopmode", "-halt-on-error", "main.tex"]
+        command = ["latexmk", "-pdf", "-interaction=nonstopmode", "-halt-on-error", f"{name}.tex"]
         result = subprocess.run(command, cwd=directory, stdout=log, stderr=subprocess.STDOUT)
         passes.append(dict(command=command, exit_code=result.returncode, phase="dependency_build"))
         converged = False
         if result.returncode == 0:
             for _ in range(max_settling_passes):
                 before = state()
-                command = ["pdflatex", "-interaction=nonstopmode", "-halt-on-error", "-recorder", "main.tex"]
+                command = ["pdflatex", "-interaction=nonstopmode", "-halt-on-error", "-recorder", f"{name}.tex"]
                 result = subprocess.run(command, cwd=directory, stdout=log, stderr=subprocess.STDOUT)
                 after = state()
-                issues = tex_diagnostics((directory/"main.log").read_text(errors="replace"))
+                issues = tex_diagnostics((directory/f"{name}.log").read_text(errors="replace"))
                 stable = before == after
                 passes.append(dict(command=command, exit_code=result.returncode,
                                    phase="convergence_verification", stable_auxiliary_files=stable,
@@ -61,11 +62,11 @@ def build_manuscript(root: Path, max_settling_passes: int = 6) -> dict:
                 if stable and not issues:
                     converged = True
                     break
-    if (directory/"main.log").exists():
-        shutil.copyfile(directory/"main.log", diagnostics/"manuscript_build.log")
+    if (directory/f"{name}.log").exists():
+        shutil.copyfile(directory/f"{name}.log", diagnostics/f"{prefix}_build.log")
     report = dict(passed=result.returncode == 0 and converged,
                   auxiliary_files_stable=converged, passes=passes,
                   max_settling_passes=max_settling_passes,
                   note="Dependency build plus actual final TeX passes; no ignored diagnostics or normalized TOC.")
-    (diagnostics/"manuscript_convergence.json").write_text(json.dumps(report, indent=2)+"\n")
+    (diagnostics/f"{prefix}_convergence.json").write_text(json.dumps(report, indent=2)+"\n")
     return report

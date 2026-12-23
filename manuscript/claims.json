@@ -924,10 +924,28 @@
     "sha256": "8820a7cb31e0caab1ec894e51a9ace44f929bb5d0138565c81484075a64d5d35"
   },
   {
+    "claim": "China's recorded imports of chip-making machines rose 3 percent in 2025 while U.S. origin fell 35 percent and Malaysian origin rose 113 percent.",
+    "classification": "retrospective_observed_trade_records",
+    "evidence": "outputs/empirical/equipment_trade/changes.csv",
+    "sha256": "ef7b285ade6809fb53809b43fcf2947ae5fa5e99e521e5610021ba630cbc72c5"
+  },
+  {
+    "claim": "If 61 percent of the added Malaysian-origin machines were U.S.-controlled, U.S.-controlled supply to China by value did not fall in 2025.",
+    "classification": "exploratory_partial_identification",
+    "evidence": "outputs/empirical/equipment_trade/analysis.json",
+    "sha256": "a7723c0804033d14679f920d98f5d45481b89fa210fe7ed4159cffb296655c7a"
+  },
+  {
+    "claim": "Whatever the dependence between projects, a plan that needs two projects of average record both reported completed on time holds with probability at most one third.",
+    "classification": "retrospective_administrative_schedule_bound",
+    "evidence": "outputs/empirical/schedule_risk/joint_plans.csv",
+    "sha256": "3dc3e702e8450de74ad5032da92f57f16de2ba22cbf15d41dfa0dc3b919553fe"
+  },
+  {
     "claim": "No measured margin in the study identifies the sign of the adaptation response.",
     "classification": "identification_audit",
     "evidence": "outputs/empirical/identification_map/identification_map.csv",
-    "sha256": "020f8d876938ad0ca3cb2a47dbc8c7809cd18e49337c0c636011816cd38e9937"
+    "sha256": "834a1dc15ea6a79dc434e986fbaec97a5811447840bb70cf22ccc0913d2b38f4"
   },
   {
     "claim": "Complex characteristic directions make the frozen linearized terminal-value problem ill-posed without excluding stationary equilibria.",

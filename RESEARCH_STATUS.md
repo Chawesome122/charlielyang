@@ -19,6 +19,9 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-23 (UTC). M
 - [Japan's added magnets](docs/japan_mechanism_review.md) are weight per piece, priced near Chinese product. Offered Lynas heavy output could cover them up to grade UH and not at EH or AH.
 - [Japan's export records do not show the gain](docs/japan_exports_review.md). From August to December 2024 to the same months of 2025, U.S. records of Japanese-origin sintered magnets rose 100% by mass. Japan's exports to the U.S. under the wider heading fell 22%. Rises in other reporting countries' exports are too small to fill the gap. China, Vietnam and Taiwan have no matched monthly record.
 - [All four equipment peers](docs/equipment_peer_panel_review.md) are read for the registered contrast. Three of four grew while ASML fell 27% to 35%. Two other periods give the opposite wording. Relative to each peer, ASML's own factor is below one in every 2026 comparison.
+- [Chip-making machines imported by China](docs/equipment_trade_review.md): total value rose 3% in 2025 while U.S. origin fell 35% and Malaysian origin more than doubled. Trade records do not show who controls a maker.
+- [Schedule risk](docs/schedule_risk_review.md): a plan needing two average projects both reported complete on time holds with probability at most one third, under any dependence.
+- [Revised paper](manuscript/revised_paper.pdf), its [claim records](docs/evidence_to_claims.md), a [review packet](docs/independent_review_packet.md) and the [two paths to completion](docs/publication_path_assessment.md).
 - [Attribution bounds for Japan](docs/japan_attribution_review.md): 62 t of misattributed flow would cancel the fall in China's share. The fall in Chinese tonnage from early 2024 to early 2026 survives any treatment of Japan.
 - [China's own export records](docs/china_exports_review.md) for 2025, released before the cutoff, give no sign of more direct shipments recorded under another origin. Among eleven trading partners only Japan and Vietnam received more Chinese magnets.
 - [Identification map](docs/identification_map_review.md): no measured margin identifies the sign of the response.
@@ -83,7 +86,7 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-23 (UTC). M
 - Reciprocal constant-commitment benchmark: **9 hypothetical scenarios / 27 starts** satisfy sufficient concavity/contraction bounds within the constant-path strategy class. Full original four-state payoff crosschecks: 54; maximum refined gradient KKT residual 5.74e-12. Not feedback or unrestricted open-loop equilibrium; ordinary numerical ODE integration is not interval certified.
 - Fixed-opponent dynamic audit: **8 unilateral discounted-control solves / 4 original archives**, all converged. Ordinary floating-point comparison bounds leave positive17/21 regret below 5.35e-10 and show explicit gains for failed negative17 policies, maximizing over model grid states, not empirical probabilities.
 - Safeguarded negative-response iteration: **12 registered attempts**, 3 accepted coarse candidates, 0 accepted fine candidates and 9 fine failures. Original gain/action/linear conditions preserved; source-hashed archives separately audited.
-- Strongest supported academic draft written and compiled: **manuscript/main.pdf (97 pages)**; bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
+- Strongest supported academic draft written and compiled: **manuscript/main.pdf (98 pages)**; bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
 - Latest suite: **751 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
 
 ## Replication outcome

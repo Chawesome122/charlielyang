@@ -136,6 +136,8 @@ def main():
         ["scripts/run_equipment_peer_panel.py"],
         ["scripts/run_australian_locked_forecast.py"],
         ["scripts/run_australian_calibration.py"],
+        ["scripts/run_schedule_risk.py"],
+        ["scripts/run_equipment_trade.py"],
         ["scripts/run_identification_map.py"],
     ]
     if args.full:
@@ -195,14 +197,15 @@ def main():
     complete = len(steps) == len(commands) and all(step["exit_code"] == 0 or only_absent_original(step["command"]) for step in steps)
     if complete and not args.no_pdf:
         from weaponized.reporting.latex import build_manuscript
-        build = build_manuscript(ROOT)
-        logpath = logdir/"manuscript.log"
-        steps.append(dict(command=["latexmk", "main.tex", "then_verified_convergent_pdflatex"], exit_code=int(not build["passed"]),
-                          log=str(logpath.relative_to(ROOT))))
-        passed &= build["passed"]
-        complete &= build["passed"]
-        if not build["passed"]:
-            print(logpath.read_text()[-6000:], file=sys.stderr)
+        for name, log in (("main", "manuscript"), ("revised_paper", "revised_paper")):
+            build = build_manuscript(ROOT, name=name)
+            logpath = logdir/f"{log}.log"
+            steps.append(dict(command=["latexmk", f"{name}.tex", "then_verified_convergent_pdflatex"], exit_code=int(not build["passed"]),
+                              log=str(logpath.relative_to(ROOT))))
+            passed &= build["passed"]
+            complete &= build["passed"]
+            if not build["passed"]:
+                print(logpath.read_text()[-6000:], file=sys.stderr)
     summary = dict(passed=passed, complete_except_absent_original=complete, absent_original=absent, scope="full_recomputation" if args.full else "rebuild_plus_independent_saved_game_verification",
                    freeze="2026-10-11", network_required=False, steps=steps,
                    steps_reused_from_interrupted_run=len(finished), inputs_unchanged_during_run=inputs_digest() == digest,

@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "auxiliary_files_stable": true,
+  "passes": [
+    {
+      "command": [
+        "latexmk",
+        "-pdf",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "revised_paper.tex"
+      ],
+      "exit_code": 0,
+      "phase": "dependency_build"
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-recorder",
+        "revised_paper.tex"
+      ],
+      "exit_code": 0,
+      "phase": "convergence_verification",
+      "stable_auxiliary_files": true,
+      "before_sha256": {
+        "revised_paper.aux": "a5b54c961ad8dc27949d06e4263b5b6c73925d5247d2d08fb9bfef8d178f27ea",
+        "revised_paper.toc": null,
+        "revised_paper.out": "662099148d0b26f9bdd04c36afe72e7453ece1b6af22478ac1d1261457314c5c",
+        "revised_paper.bbl": "87c750f431e12ad90be374d6696f6dec66cb6df4de1e59030cb965de5adcec97"
+      },
+      "after_sha256": {
+        "revised_paper.aux": "a5b54c961ad8dc27949d06e4263b5b6c73925d5247d2d08fb9bfef8d178f27ea",
+        "revised_paper.toc": null,
+        "revised_paper.out": "662099148d0b26f9bdd04c36afe72e7453ece1b6af22478ac1d1261457314c5c",
+        "revised_paper.bbl": "87c750f431e12ad90be374d6696f6dec66cb6df4de1e59030cb965de5adcec97"
+      },
+      "final_log_issues": []
+    }
+  ],
+  "max_settling_passes": 6,
+  "note": "Dependency build plus actual final TeX passes; no ignored diagnostics or normalized TOC."
+}

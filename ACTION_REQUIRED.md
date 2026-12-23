@@ -1,5 +1,7 @@
 # User actions for the research project
 
+What each item would unlock is ranked in the [closure table](docs/evidence_closure_table.md).
+
 **No immediate action is required for analysis to continue.** The two Australian workbooks and both USITC exports are archived and analyzed. The restricted evidence and independent reviews matter at the specified research or publication gates. All 11 documents from the earlier request list have already been admitted and analyzed. The information cutoff remains October 11, 2026. An export made later needs separately documented observation and publication dates before use at a historical origin. [Earlier requests](docs/INPUTS_NEEDED.md) · [Original acceptance audit](audit/blueprint_requirements.csv)
 
 ## Fulfilled uploads
@@ -48,6 +50,14 @@ Arrange independent engineering review of the provisional compute-stack target, 
 
 The filings establish some H200 and MI308 shipments and selected grants, revenue and uncertainty about clearance. The public records leave application denominators, operational deployment and domestic target performance open. These observations can require restricted agency, buyer or fab access. This action is essential to the original empirical capability and access objectives **14-10 and C14–C19**. It would support separately interpretable access and adaptation measurements. A causal analysis would additionally need a credible comparison design. [Target registration](configs/semiconductors.yaml) · [Issuer evidence and acquisition log](docs/semiconductor_access_review.md)
 
+**For machines the same gap has the same shape.** China's imports of chip-making machines recorded as Malaysian rose $1.8bn in 2025, more than U.S. origin fell. If 61% of the rise came from U.S.-controlled producers, U.S.-controlled supply did not fall. Entries under HS 8486.20 with Malaysian origin, by manufacturer, would settle it. [Machine trade](docs/equipment_trade_review.md)
+
+## Optional access from this environment
+
+### AR-12 · Two hosts for the literature check
+
+Four papers must be read in full before any novelty claim. Allowing `conference.nber.org` and `arxiv.org` in the environment would let the agent read three of them. A person with library access can do the same. [Comparison and reading list](docs/literature_comparison.md)
+
 ## Independent validation before publication
 
 ### AR-05 · Blinded disclosure coding
@@ -62,4 +72,4 @@ Give an independent operator access to the pinned final commit on a separate mac
 
 ### AR-07 · Independent specialist challenge
 
-Before submission, arrange independent written reviews from specialists in economics, materials processing or operations research, and semiconductor engineering or controls. Give reviewers the pinned paper, claims and source manifest, and acceptance rows. Ask each to identify conclusions that exceed the evidence and the specific tests or revisions needed. Return dated written reports and a clearance record for any resource or data they supply. A journal or institutional pre-submission review that separately covers those disciplines can serve the same purpose. Internal computational and source cross-review has run and independent specialist assessments remain outstanding. This action is essential for **C40, 14-O2 and 14-O5** and would challenge measurement, numerical scope and empirical claims before submission. [Independent review record](audit/independent_review.md)
+Before submission, arrange independent written reviews from specialists in economics, materials processing or operations research, and semiconductor engineering or controls. Give reviewers the pinned paper, claims and source manifest, and acceptance rows. Ask each to identify conclusions that exceed the evidence and the specific tests or revisions needed. Return dated written reports and a clearance record for any resource or data they supply. A journal or institutional pre-submission review that separately covers those disciplines can serve the same purpose. Internal computational and source cross-review has run and independent specialist assessments remain outstanding. A [packet for reviewers](docs/independent_review_packet.md) is ready, with questions by specialist. The first priority is a differential-games reading of the binding theorem. This action is essential for **C40, 14-O2 and 14-O5** and would challenge measurement, numerical scope and empirical claims before submission. [Independent review record](audit/independent_review.md)

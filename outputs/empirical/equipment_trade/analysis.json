@@ -1,0 +1,34 @@
+{
+ "classification": "retrospective_observed_trade_records",
+ "passed": true,
+ "registered_wording": {
+  "2024 to 2025": "origin_specific",
+  "2023 to 2025": "origin_specific"
+ },
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "capability_identified": false,
+ "controlled_tools_identified": false,
+ "installed_access_identified": false,
+ "control_behind_origin_identified": false,
+ "exploratory": {
+  "us_origin_lost_2025_usd_million": 1113.136929,
+  "malaysian_origin_gained_2025_usd_million": 1830.259277,
+  "share_of_gain_that_cancels_us_origin_fall": 0.6081853773332903,
+  "share_of_gain_that_restores_three_origin_share": 1.4256256378701637,
+  "kla_china_revenue_change_2025_percent": -9.47369916728934
+ },
+ "policy_effect_identified": false,
+ "original_at_vintage_bytes_certified": false,
+ "largest_mirror_gap_ratio": [
+  0.5614729838033038,
+  69.76081934541283
+ ]
+}

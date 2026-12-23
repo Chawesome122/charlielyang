@@ -1,0 +1,311 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,float,xcolor}
+\usepackage[round,authoryear]{natbib}
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{microtype}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb{R}}
+\renewcommand{\labelitemi}{$\bullet$} % text bullet and dollar sign would need a bitmap font
+\newcommand{\usd}{\symbol{36}}
+\title{When Restrictions Erode Their Own Leverage\\[0.4em]
+\large Equilibrium, identification and what trade records show}
+\author{Research working draft\\Authorship and specialist review pending}
+\date{Information freeze: 11 October 2026\\Draft: 23 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A country that restricts a chokepoint may teach its target to do without it. We ask when this lowers the restrictor's future leverage, and what it would take to see it. In a dynamic game between two countries that restrict each other, we prove that interior feedback equilibria exist for every pair of adaptation responses in a square around zero. A second proof covers cases where a restriction sits at its upper limit. On the whole square, a stronger response by the target lowers long-run leverage against it. A closed form shows why: the target becomes more capable, the restrictor then restricts less, and it holds back in advance. To first order more than half of the loss is the restrictor's own withdrawal. This makes adaptation hard to observe. When policy reacts to capability, the data trace the restrictor's own rule and are biased against finding adaptation. We give the exact set of responses that remains possible under drifting growth and imprecise measurement. We then read public records for two real chokepoints. China's share of U.S. sintered magnet imports fell in late 2025, and U.S. origin fell 35\% in China's imports of chip-making machines in 2025. In each case, about three fifths of the rise under one other origin label would undo the shift if it came from producers under the original control. Trade records do not show who controls a producer. They identify neither capability nor the response.
+\end{abstract}
+\textbf{Keywords:} economic coercion; export controls; dynamic games; partial identification; rare earths; semiconductor equipment.
+
+\textbf{Status.} All game parameters are hypothetical. The proofs are computer assisted and have had no outside review. A companion volume holds the full evidence, the wider empirical analyses and all negative results.
+
+\section{Introduction}
+A chokepoint is valuable while others depend on it. Using it gives them a reason to stop depending. Whether this makes restrictions self-defeating is central to the current debate on semiconductor controls and rare-earth restrictions. Two questions are often merged. Does adaptation lower the restrictor's future leverage in equilibrium? And would we see it if it did?
+
+\textbf{Answers.}
+\begin{enumerate}
+\item \emph{In every certified interior equilibrium, a stronger response by the target lowers long-run leverage against it.} To first order, more than half of the loss comes from the restrictor's own choice to restrict less (Section~\ref{sec:erode}).
+\item \emph{Observed leverage or trade does not reveal it.} Capability would have grown anyway. Policy reacts to capability, so the raw relation can have the wrong sign (Section~\ref{sec:identify}).
+\item \emph{Public records of two chokepoints show changed origin labels. They do not show changed control.} The apparent diversification depends on who stands behind one label in each case (Section~\ref{sec:data}).
+\end{enumerate}
+
+\textbf{Contributions.} The first is a set of exact existence and comparative-statics results for a nonlinear, infinite-horizon game with four states and bounded actions. Existing theory gives no general existence result for such feedback equilibria. We prove it case by case with a verifiable certificate. The second is a closed form for the equilibrium cost of adaptation in the primitives. The third is an identification analysis under stated observation regimes. The fourth is a pair of attribution thresholds from official records.
+
+\textbf{What we do not claim.} We estimate no response, welfare ranking or national forecast. The game parameters are not calibrated. Equilibrium uniqueness is open. The empirical section measures trade and not capability.
+
+\section{Related work}
+\citet{R01} explain how network position creates coercive power. \citet{R02} study how a hegemon's coercion and other countries' security policies fragment trade. There, countries choose to reduce dependence. Here, dependence falls through a law of motion that restriction itself speeds up, and policy is a feedback on the current state. \citet{R04} analyse a dynamic game of rare earths, so we claim no priority for such a game. \citet{R36} study sabotage of foreign productivity in a trade model.
+
+Firm-level studies of export controls report mixed responses. \citet{R05} find innovation responses with adverse effects on U.S. suppliers. \citet{R06} find more research input with little or negative effect on innovation output. \citet{R07} find no significant effect on research investment. These outcomes are inputs or patents and not qualified production. They motivate leaving the sign of the response free.
+
+For noncooperative differential games, \citet{BressanShen2004} show that the value equations can be ill-posed. \citet{BressanPriuli2006} give existence, nonexistence and multiplicity results on an infinite horizon. Our certificates bypass ill-posedness by working with analytic functions near a computed solution.
+
+\emph{Reading level.} We read the working-paper text of \citet{R02}. For the others we read abstracts or bibliographic records only. A specialist should check the comparison, above all with work on dynamic technology policy.
+
+\section{A game of mutual restriction}\label{sec:model}
+Two countries, $i\in\{1,2\}$, with rival $j\neq i$. Country 1 is the United States and country 2 is China. Country $i$ chooses a restriction $u_i\in[0,1]$. It acts on the rival's \emph{capability} $r_i\in[0,1]$: the share of its need that the rival can meet without $i$. So $r_1$ is China's capability in chips and $r_2$ is U.S. capability in magnets. Restriction works through a pipeline $s_i$:
+\begin{equation}\label{eq:law}
+ \dot r_i=g_i(1-r_i)e^{\beta_is_i}-\delta_ir_i,\qquad \dot s_i=\kappa_i(u_i-s_i).
+\end{equation}
+The \emph{response} $\beta_i$ is the parameter of interest. If $\beta_i>0$, restriction speeds up the target. If $\beta_i<0$, it slows it. \emph{Leverage} is $L_i=u_i(1-r_i)$, restriction times what the target still lacks.
+
+Country $i$ maximizes $\int_0^\infty e^{-\rho_it}\pi_i\,dt$ with
+\begin{equation}\label{eq:payoff}
+ \pi_i=\underbrace{a_iu_i(1-r_i)}_{\text{gain}}-\underbrace{d_iu_j(1-r_j)}_{\text{harm}}-\underbrace{\tfrac{k_i}2u_i^2}_{\text{cost}}-\tfrac{h_i}2s_j^2+b_ir_j+q_iu_iu_j .
+\end{equation}
+A strategy is a feedback $u_i(z)$ on the state $z=(r_1,r_2,s_1,s_2)$. An equilibrium is a pair of feedbacks such that neither side gains from any measurable deviation, from any state in the stated box.
+
+\begin{table}[H]\centering
+\caption{Hypothetical baseline. The start is $z_*=(.25,.25,0,0)$.}\label{tab:base}
+\begin{tabular}{lcc@{\qquad}lcc}\toprule
+ & U.S. ($i=1$) & China ($i=2$) & & U.S. & China\\\midrule
+Target's growth $g_i$ & .12 & .10 & Gain $a_i$ & .8 & .8\\
+Target's depreciation $\delta_i$ & .08 & .07 & Harm $d_i$ & .5 & .5\\
+Pipeline speed $\kappa_i$ & .5 & .5 & Cost $k_i$ & 1 & 1\\
+Discount rate $\rho_i$ & .2 & .2 & Complementarity $q_i$ & .15 & .15\\
+Pipeline damage $h_i$ & .05 & .05 & Own capability $b_i$ & .2 & .2\\\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Equilibrium}\label{sec:equilibrium}
+Let $V_i$ be $i$'s value and $\Delta=k_1k_2-q_1q_2>0$. The best response to $u_j$ is
+\[
+ u_i=\Pi_{[0,1]}\Bigl(\tfrac1{k_i}\bigl[a_i(1-r_i)+\kappa_i\partial_{s_i}V_i+q_iu_j\bigr]\Bigr).
+\]
+The second term is the shadow price of building the target's capability. The values solve $\rho_iV_i=\pi_i+F\cdot\nabla V_i$ with $F$ the drift. Where both actions are interior, this system has complex characteristic directions. Smooth-function methods then fail, although equilibria exist. We therefore look for analytic values.
+
+\begin{theorem}[Interior equilibria]\label{thm:interior}
+Fix Table~\ref{tab:base}. For every $(\beta_1,\beta_2)\in[-.7,.7]^2$ there is a box that contains $z_*$, is forward invariant under all admissible actions, and carries an exact feedback equilibrium with analytic values and strictly interior actions. These equilibria form one real-analytic family over the square.
+\end{theorem}
+
+\begin{theorem}[One attracting rest state]\label{thm:rest}
+For every policy pair of Theorem~\ref{thm:interior}, the closed loop has exactly one rest state in its box, and every path from the box converges to it.
+\end{theorem}
+
+\begin{theorem}[Binding upper limits]\label{thm:binding}
+Let $q_i=.4$ and keep the other values of Table~\ref{tab:base}. For every response pair in $[-.2,.2]^2$, and for $(\pm.3,\pm.3)$, $(.4,.4)$ and $(.4,-.4)$, there is a feedback equilibrium on a box that starts at capability zero, in which a restriction equals one on an open set of low capability. The same holds for $(.5,.5)$ on a box that starts at capability $.1$.
+\end{theorem}
+
+Theorem~\ref{thm:interior} rests on 139 overlapping certificates. A standalone program checks each in integer arithmetic. Appendix~\ref{app:interior} gives the argument, Appendix~\ref{app:rest} the one for Theorem~\ref{thm:rest} and Appendix~\ref{app:binding} a full proof of the general statement behind Theorem~\ref{thm:binding}.
+
+\textbf{Scope.} Uniqueness is local: another equilibrium with other policies could exist. In a numerical search over seven cases, only the certified branch had a stable rest state. No equilibrium with an action at its \emph{lower} limit is certified. At complementarity .4 and responses of .7, an interior equilibrium is certified on capabilities from .25 up. Whether an equilibrium with a binding limit exists there from low capability is open.
+
+\section{How adaptation lowers leverage}\label{sec:erode}
+\subsection{Three parts of any loss}
+Start at $(r_0,u_0)$ and settle at $(r_\infty,u_\infty)$. Write $r_f=g/(g+\delta)$ for the target's rest point without a response. From \eqref{eq:law},
+\begin{equation}\label{eq:split}
+ \ln\frac{L_\infty}{L_0}=\underbrace{\ln\frac{1-r_f}{1-r_0}}_{\text{catch-up}}+\underbrace{\ln\frac{g+\delta}{ge^{\beta u_\infty}+\delta}}_{\text{adaptation}}+\underbrace{\ln\frac{u_\infty}{u_0}}_{\text{withdrawal}} .
+\end{equation}
+Catch-up would happen anyway. Only the second part has the sign of $-\beta$. At responses of .7 the U.S. loses 151 log points (times 100): 63 from catch-up, 14 from adaptation and 75 from withdrawal (Figure~\ref{fig:split}). \emph{Falling leverage does not imply adaptation, and adaptation does not imply falling leverage.}
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=.86\textwidth]{../outputs/scenario/erosion_theorem/decomposition.pdf}
+\caption{Long-run leverage loss from capability .25 in certified equilibria with equal responses. Hypothetical parameters.}\label{fig:split}
+\end{figure}
+
+\subsection{What a stronger response does}
+\begin{theorem}[First-order cost of adaptation]\label{thm:weak}
+Suppose zero-response actions are interior and the analytic family passes through $\beta=0$. Let $r_i=g_i/(g_i+\delta_i)$, $m_i=1-r_i$, $u_i=(k_ja_im_i+q_ia_jm_j)/\Delta$, $x_i=k_ja_im_i/(\Delta u_i)$ and $G_i=q_iu_i-d_im_j-\kappa_jh_iu_j/(\rho_i+\kappa_j)$. Then
+\begin{equation}\label{eq:weak}
+ \frac{\partial\ln L_i}{\partial\beta_i}\Big|_{0}=\underbrace{-r_iu_i}_{\text{direct}}\;\underbrace{-\,x_ir_iu_i}_{\text{reaction}}\;\underbrace{-\,\frac{\kappa_ig_im_ik_ja_i\,(u_i+q_jG_i/\Delta)}{(\rho_i+\kappa_i)(\rho_i+g_i+\delta_i)\,\Delta\,u_i}}_{\text{restraint in advance}} .
+\end{equation}
+\end{theorem}
+The actor restricts less for two reasons. The target now lacks less, and restriction builds what it lacks. Three implications follow.
+\begin{itemize}
+\item \emph{Costs and benefits enter as a ratio.} Without complementarity the total is $-\frac{a_im_i}{k_i}\bigl[2r_i+\frac{\kappa_ig_i}{(\rho_i+\kappa_i)(\rho_i+g_i+\delta_i)}\bigr]$. Harm from the rival drops out.
+\item \emph{Patience works only through restraint.} Restraint doubles when the discount rate falls from .2 to .05.
+\item \emph{Restraint can reverse.} The first two parts are always negative. The third is positive when $q_jG_i+\Delta u_i<0$. With complementarity .4, harm 5 and cost 1.5 it is $+.014$: the actor starts tougher to deter its rival. Total leverage still falls.
+\end{itemize}
+
+\begin{table}[H]\centering
+\caption{Effect of the target's response on long-run leverage, log points per unit. The first four rows are exact at zero response. The last is a certified range over $[-.7,.7]^2$.}\label{tab:parts}
+\begin{tabular}{lrr}\toprule
+ & U.S. leverage & Chinese leverage\\\midrule
+Direct & $-.227$ & $-.227$\\
+Reaction & $-.196$ & $-.198$\\
+Restraint in advance & $-.066$ & $-.061$\\
+\textbf{Total at zero} & $\mathbf{-.489}$ & $\mathbf{-.486}$\\\midrule
+\textbf{Everywhere on the square} & $-.76$ to $-.28$ & $-.75$ to $-.29$\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{theorem}[Signs on the square]\label{thm:signs}
+Under Table~\ref{tab:base} and for every $(\beta_1,\beta_2)\in[-.7,.7]^2$, a stronger response by the target strictly lowers (a) long-run leverage against it and (b) the share of starting leverage kept. (c) The gap between the shares that the two sides keep is strictly monotone in each response, with opposite signs. So at most one $\beta_2$ gives equal shares for each $\beta_1$, and these ties form one increasing curve.
+\end{theorem}
+
+\textbf{Other primitives.} We fixed in advance changes in cost, harm, complementarity, discounting, pipeline speed and depreciation, each at four response pairs. In all 52 numerical equilibria a stronger response lowered long-run leverage, discounted leverage, the starting action and the restrictor's own value. The counterexample above lies outside these directions, so this is no proof of a general law.
+
+\textbf{Lower leverage is not lower welfare.} Raising both responses from 0 to .7 lowers the share kept from .286 to .220 for the U.S. and from .300 to .231 for China. Both sides' values rise. Each restricts less, suffers less and gains capability.
+
+\subsection{Self-eroding is not backfiring}
+\begin{proposition}\label{prop:backfire}
+Hold $u$ constant, let $\beta>0$ and $x=\beta u$. Adaptation undoes a share $xge^x/(\delta+ge^x)$ of a marginal rise in long-run leverage. From any start with an empty pipeline it undoes at most $xge^x/(\rho+\delta+ge^x)$ of a marginal rise in leverage discounted at $\rho$.
+\end{proposition}
+At $x=.7$ these shares are at most 53\% and 32\%. A tougher permanent restriction can lower long-run leverage only if $x>1.20$, and discounted leverage only if $x>1.51$. Both lie beyond the range studied. So a restriction can erode its own leverage while a tougher one would still leave more.
+
+At an upper limit there is no marginal choice. Reaction and restraint vanish and leverage falls only through capability. From capability .05 at complementarity .4 and responses of .3, that phase lasts about 1.6 years.
+
+\section{What data could reveal it?}\label{sec:identify}
+Consider one target and drop the index. Let growth $g(t)$ vary over time and define
+\[
+ x(t)=\ln\frac{\dot r+\delta r}{1-r}=\ln g(t)+\beta s(t).
+\]
+At rest $x$ equals the log odds of capability plus $\ln\delta$.
+
+\begin{theorem}[Drift]\label{thm:drift}
+Suppose $r$, $\delta$, $\kappa$ and $u$ are known and $\ln g$ moves within a band of width $\eta$ at an unknown level. The responses compatible with the data are exactly
+\(\{b:\max_t(x-bs)-\min_t(x-bs)\le\eta\}\). This is an interval of width at most $2\eta/(\max s-\min s)$. The sign of the response is identified exactly when $\max x-\min x>\eta$.
+\end{theorem}
+
+\begin{theorem}[Imprecise measurement]\label{thm:interval}
+Compare two settled episodes with restrictions $u_a\in[a_1,a_2]$ and $u_b\in[b_1,b_2]$, $a_1>b_2$. Let the gap in log odds lie in $[\ell,h]$ and let $\ln(g/\delta)$ differ by at most $\eta$. If $\ell>\eta$, then $(\ell-\eta)/(a_2-b_1)\le\beta\le(h+\eta)/(a_1-b_2)$, and the bounds are sharp. If capability is seen only through an unknown increasing index and $\eta=0$, the sign is identified and the size is not restricted.
+\end{theorem}
+The \emph{order} of two restrictions is enough for the sign. Their size is not needed.
+
+\begin{theorem}[Policy that reacts]\label{thm:endogenous}
+Let targets differ only in $\ln(g/\delta)$, let the actor follow a rule $u=R(r)$ with $R'<0$, and observe targets at rest. (a) All observations lie on the rule. The same observations arise for every $\beta$, each with its own values of $g/\delta$. (b) The slope of log odds on restriction is $1/[R'(r)r(1-r)]<0$. With $R=a(1-r)/k$ it is at most $-4k/a$. (c) If the actor's motive also varies independently, the regression slope is, to first order, a weighted average of $\beta$ and the slope in (b). It lies below $\beta$ if $\beta$ exceeds that slope.
+\end{theorem}
+In the exact zero-response equilibrium the raw slope is between $-4.9$ and $-5.6$, although the true response is zero. That is seven times the largest response we study. Data in which restriction eased where capability grew are what a model \emph{without} adaptation predicts. A clearly positive slope would be informative. A negative one is not. The bound in (c) can fail if an actor restricts more when its target is stronger, as in a technology race.
+
+\textbf{Trade is not capability.} Imports or sales are $D(t)u(t)(1-r(t))$ with unknown demand $D$. Another response with another demand path gives the same series. At a response of .3, removing a restriction of .66 changes the last factor by 12 log points. Demand would have to be known more precisely than that.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=.84\textwidth]{../outputs/scenario/response_design/designs.pdf}
+\caption{Precision needed when growth may follow an unknown quadratic trend. Twenty yearly readings, true response $\pm.7$ (the worse sign is shown), 1.96 standard errors. Synthetic calculation.}\label{fig:design}
+\end{figure}
+
+\textbf{A design that works.} Figure~\ref{fig:design} compares restriction histories. Without drift, ending a restriction is most informative and tolerates noise of .041. A quadratic trend cuts that to .002. An unrestricted comparison target with the same trend restores .015. A test therefore needs (i) a change in restriction for reasons unrelated to the target's capability, (ii) a comparable untouched target, (iii) capability in physical terms with a stable denominator, and (iv) yearly readings good to about one point in a hundred.
+
+\section{Two chokepoints in public records}\label{sec:data}
+We ask what official records show about each channel, using editions public by October 11, 2026. They measure trade by recorded origin. Section~\ref{sec:identify} explains why that cannot give $\beta$. It can test a weaker claim often made with such data: that dependence on the restricting side has fallen.
+
+\textbf{Magnets to the United States.} From August--December 2024 to the same months of 2025, U.S. imports recorded as Japanese in the sintered magnet line rose by 97 tonnes to 194 \citep{USITCMonthly}. Chinese tonnage rose too, but China's share fell by 2.1 points. Japan's own records show no such rise \citep{UNComtradeMagnets}. Its direct exports of the wider heading to the U.S. fell 22\%. If 62 of the 194 tonnes were Chinese-made, 64\% of the rise, China's share would not have fallen. Chinese tonnage fell by 457 tonnes between January--July of 2024 and of 2026, however the Japanese flow is attributed.
+
+\textbf{Machines to China.} We fixed the product, the measure and the wording before requesting the files. China's recorded imports of chip-making machines (HS 8486.20) \citep{UNComtradeEquipment} rose 22\% in 2024 and 3\% in 2025, to \usd{}34.7 billion. Foreign access did not shrink in value. U.S. origin fell 35\% (48\% in U.S. records), or \usd{}1.1 billion. Malaysian origin rose by \usd{}1.8 billion (Figure~\ref{fig:machines}). If 61\% of that rise came from U.S.-controlled producers, U.S.-controlled supply did not fall. Malaysia recorded \usd{}36 million of such exports to China in 2024, when China recorded \usd{}1.6 billion.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=.78\textwidth]{../outputs/empirical/equipment_trade/equipment_trade.pdf}
+\caption{China's recorded imports of chip-making machines by origin. Customs value is not capability, control or controlled status.}\label{fig:machines}
+\end{figure}
+
+\begin{table}[H]\centering
+\caption{The same gap in two channels. The two thresholds answer different questions: a share of imports for magnets and a dollar level for machines.}\label{tab:parallel}
+\begin{tabular}{lll}\toprule
+ & Magnets to the U.S. & Machines to China\\\midrule
+What fell & China's share & U.S. origin, in dollars\\
+Origin that rose most & Japan & Malaysia\\
+Part of the rise that undoes the shift & 64\% & 61\%\\
+Rise visible in that origin's exports & No & Not testable by the cutoff\\
+Controlling firm observed & No & No\\\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Firms.} In the first half of 2026 ASML's system sales to China were 27--35\% below a year earlier, while three of four peers grew and one fell 5\% \citep{ASMLEnd,AMAT2026Q3,Lam2026K,KLA2026K,TokyoElectron2026}. Under the rule fixed in advance the decline is specific to ASML. It is not for two other periods. The peers' values come partly from a transcription without archived originals.
+
+\textbf{What is and is not learned.} The records reject a general fall in China's access to foreign machines by value through 2025. They leave open whether dependence on either controlling side fell. That needs entry-level data on the manufacturer. No public source we found gives capability in physical terms in either channel, a cleared measure of restriction intensity, or an outside change in restriction with an untouched comparison.
+
+\section{Limits}
+\begin{itemize}
+\item \textbf{Parameters are hypothetical.} The signs in Theorem~\ref{thm:signs} hold for Table~\ref{tab:base}. Theorem~\ref{thm:weak} holds generally but only near zero response.
+\item \textbf{Other equilibria may exist,} including ones with other policies, kinks or threats.
+\item \textbf{The law of motion is assumed.} The response is exponential, capability is one number and there is no uncertainty.
+\item \textbf{The proofs need outside review.} The programs check inequalities. The written argument links them to equilibrium.
+\item \textbf{Trade files are current editions.} Four relevant files were last released after the cutoff and were not used.
+\end{itemize}
+
+\section{Conclusion}
+Restrictions can erode their own leverage. In every interior equilibrium we certify, a stronger response by the target lowers it in the long run. To first order, most of that effect is the restrictor's own withdrawal. This is why it is hard to see: the data record a restrictor who eases off as its target catches up, which happens with or without adaptation. The records of two active chokepoints show trade moving between origin labels, and they do not show who controls it. The most useful next evidence is not another trade series. It is capability in physical terms around a restriction that changed for outside reasons, next to a target that it did not touch.
+
+\bibliographystyle{plainnat}
+\bibliography{references,primary_sources}
+
+\clearpage\appendix
+\section{Proof of Theorem~\ref{thm:interior}}\label{app:interior}
+Center states at a rational $\bar z$ and fix radii $R\in\R_{>0}^4$. For pairs of power series in $y=z-\bar z$ let $\|w\|=\sum_{i,e}|w_{i,e}|R^e$. Take a polynomial pair $P$ with stage actions $u_P$ and residual $E_i=\rho_iP_i-\pi_i-F\cdot\nabla P_i$. Payoffs are quadratic and drift affine in actions. So $V=P+w$ solves the system without limits exactly when
+\[
+ \mathcal Lw=-E+Q(w),\qquad Q_i(w)=\tfrac12k_i(\delta u_i)^2+\kappa_j\,\delta u_j\,\partial_{s_j}w_i,
+\]
+where $K\delta u=(\kappa_k\partial_{s_k}w_k)_k$, $K$ is the matrix with diagonal $k_i$ and off-diagonal $-q_i$, and $(\mathcal Lw)_i=\rho_iw_i-F\cdot\nabla w_i-c_i\delta u_j$.
+
+Let $\mu_l>0$ be minus the coefficient of $y_l$ in $F_l$. Split $\mathcal L=A-B$ with $(Aw)_{k,e}=(\rho_k+\mu\cdot e)w_{k,e}$, a diagonal bijection from its domain onto the coefficient space. Then $\|\partial_{y_l}w_k\|\le\|Aw\|/(R_l\mu_l)$ and $T=BA^{-1}$ is bounded. If $\|T^n\|<1$, then $I-T$ is invertible, $\mathcal L=(I-T)A$ is a bijection and
+\[
+ \|A\mathcal L^{-1}\|\le G=\frac{1+\|T\|+\dots+\|T\|^{n-1}}{1-\|T^n\|}.
+\]
+$T$ acts on monomials, so its norm is a largest column sum, which the verifier bounds. There is an explicit $q$ with $\|Q(w)-Q(w')\|\le q(\|Aw\|+\|Aw'\|)\|A(w-w')\|$. If $4qG^2\|E\|<1$, the map $S\mapsto-E+Q(\mathcal L^{-1}S)$ contracts the ball of radius $2\|E\|$ and gives an exact solution. Responses enter as two further variables without transport, so one computation covers a cell of responses and the solution is analytic in them.
+
+Take a box in $|y_l|<R_l$ on which capability drift points inward and exact actions stay in $(0,1)$. For any measurable deviation the state stays in the box. The Hamiltonian is concave in the own action, so the first-order condition is a global maximum. Integrating the Hamilton--Jacobi inequality excludes a gain.
+
+\emph{One family.} On a common polydisc at most one solution satisfies $\|\mathcal L(V-P)\|<1/(2qG^2)$, because $S\mapsto-E+Q(\mathcal L^{-1}S)$ shrinks distances strictly there. For 431 of 432 touching pairs of cells the verifier places both solutions in one such ball at a common response pair. The inequality is strict and continuous, so they agree nearby and, by analyticity, on their common domain. The last pair agrees with a third cell on an open set and hence with each other. \hfill$\square$
+
+\section{Proof of Theorems~\ref{thm:rest} and \ref{thm:signs}}\label{app:rest}
+On a cell the policy is $u=p+d$ with $p$ a known polynomial and $d$ analytic with coefficients that sum to at most $e$ in the unit polydisc. For $|y_l|\le tR_l$ with $t<1$, $|\partial_{y_l}d|\le(e/R_l)\max_nnt^{n-1}$. The same bound holds in the responses.
+
+\emph{Squeeze.} If all states in $B$ give actions in $U$, then $\limsup s_i\le\sup U_i$ and $\liminf s_i\ge\inf U_i$. Capability is then squeezed between the rest points of \eqref{eq:law} at those pipelines. Starting from the invariant box and adding a positive margin at each step gives a small box $B$ that every path enters for good.
+
+\emph{Contraction.} On $B$ the closed-loop Jacobian has logarithmic norm below $-.10$ in $\max(|r_i|,|s_i|/w)$ for a suitable $w$. Two paths in $B$ therefore converge to each other. Brouwer's theorem gives a rest state in the invariant box. It is unique and attracts every path.
+
+\emph{Signs.} At rest $s_i=u_i$ and $r_i/(1-r_i)=(g_i/\delta_i)e^{\beta_iu_i}$. Differentiating these equations and $u=u(z,\beta)$ gives linear equations for the derivatives of the rest state, with coefficients enclosed on $B$. The verifier solves them in rational intervals and obtains the stated signs on all 139 cells. Theorem~\ref{thm:signs}(c) follows from strict monotonicity and the implicit function theorem. \hfill$\square$
+
+\section{Proof of Theorem~\ref{thm:binding}}\label{app:binding}
+Let $X$ be a product of capability intervals and $[0,1]^2$, forward invariant for all admissible actions, and $k_i=1$. Let $V^*$ be analytic near $X$ and solve the system \emph{without} limits, with policies $u^*$. Put $D=\{u_1^*\le1,\,u_2^*\le1\}$, $\Gamma_i=\{u_i^*=1,\,u_j^*\le1\}$ and $\psi=r_1+r_2$. From $\Gamma_i$ extend backward in time with $u_i=1$ and $u_j=a_j(1-r_j)+\kappa_j\partial_{s_j}V_j+q_j$. Call $S_i$ the part reached with $u_j<1$, and use $u=(1,1)$ in the rest $B$ of $X$. Assume:
+\begin{enumerate}
+\item[(i)] $u^*>0$ on $X$ and $F\cdot\nabla u_i^*<0$ on $\Gamma_i$.
+\item[(ii)] $\dot\psi\ge c_0>0$ on $X\setminus D$ for all admissible actions.
+\item[(iii)] Along the constructed flow, the multiplier $\bar\mu_i$ of the limited action falls in $S_i$. The free action stays positive there and falls where it equals one. Both multipliers fall in $B$.
+\item[(iv)] The first and second value derivatives in use have finite backward-invariant bounds.
+\end{enumerate}
+\emph{Claim: $X=D\cup S_1\cup S_2\cup B$, policies are single-valued and Lipschitz, the closed-loop payoffs are $C^1$, and the policies are an equilibrium against every measurable deviation.}
+
+\emph{Step 1.} On $D$ the actions $u^*$ are admissible. By (i) no path leaves $D$. So $D$ is forward invariant and $V^*$ is the discounted payoff there.
+
+\emph{Step 2.} In $S_i$ the rival's action is constant. The free player's $\pi=\partial_{s_j}V_j$ and $\sigma=\partial_{r_j}V_j$ solve
+\[
+ F\cdot\nabla\pi=(\rho_j+\kappa_j)\pi-c_j\sigma,\qquad F\cdot\nabla\sigma=(\rho_j+\lambda_j)\sigma+a_ju_j,
+\]
+with $c_j=\partial_{s_j}\dot r_j$ and $\lambda_j=-\partial_{r_j}\dot r_j$. All equations share the characteristic field $F$. In $B$ they are linear. Across $\Gamma_i$ gradients are continuous. The Hessian of $V_j$ jumps by $\nu nn^\top$ with $n=\nabla u_i^*$ and $\nu=(\partial_{u_i}\pi_j+\kappa_i\partial_{s_i}V_j)/(F\cdot n)$. The difference $\omega=\partial_{s_j}\sigma-\partial_{r_j}\pi$ solves a linear homogeneous equation along $F$ and vanishes on $\Gamma_i$, so mixed derivatives agree.
+
+\emph{Step 3.} Each derivative $y$ in use obeys $y'=\gamma y-f$ with $\gamma>0$. If a product of intervals contains the exit values and all $f/\gamma$ that arise from it, $y$ cannot leave it backward in time.
+
+\emph{Step 4.} For a level $c$ let $Y_c=D\cup(X\cap\{\psi\ge c\})$, which is forward invariant. Let $\mathcal C$ be the levels for which $Y_c$ carries a unique field with the bounds of Step 3 and the signs of Step 5. The largest value of $\psi$ on the closure of $X\setminus D$ is in $\mathcal C$, since its maximizers lie on $\partial D$. $\mathcal C$ is closed below because the field has a uniform Lipschitz constant. It is open: $F$ crosses $\{\psi=c\}$ upward, and each switching surface is crossed at nonzero speed in one direction, so hitting times are Lipschitz. Behind the point where $u_i^*$ falls to one last lies $S_i$, and behind a common time lies $B$. The angle between $\Gamma_1$ and $\Gamma_2$ does not matter. In each region the characteristic system has a unique local $C^1$ solution. At a boundary point of $X$ extend the data smoothly outside; paths from $X$ never use the extension. Compactness gives one step length per level. A backward path cannot enter $D$: at a first entry point (i) makes the field point into $D$, so the path would already have been in $D$ just after that point. Hence $\mathcal C$ contains every level.
+
+\emph{Step 5.} The multiplier is zero on $\Gamma_i$ and by (iii) positive behind it. The free action lies in $(0,1)$ in $S_i$. In $B$ both multipliers are nonnegative. So the policies are the unique fixed point of the two projections.
+
+\emph{Step 6.} Time outside $D$ is at most $\tau_{\max}=(\max_X\psi-\min_X\psi)/c_0$. Hence
+\[
+ V_i(x)=\int_0^{\tau(x)}e^{-\rho_it}\pi_i\,dt+e^{-\rho_i\tau(x)}V_i^*(z(\tau(x))),\qquad\tau(x)\le\tau_{\max}.
+\]
+No derivative of an infinite-horizon integral is needed. $V_i$ is Lipschitz and $C^1$ inside each region, and its gradient solves the equations of Step 2 with the same exit values. That gradient is continuous on $X$. The switching surfaces have measure zero, so $V_i\in C^1(X)$ and $\rho_iV_i=\pi_i+F\cdot\nabla V_i$.
+
+\emph{Step 7.} For a measurable deviation $v$ of player $i$, $\rho_iV_i\ge\pi_i(z,v,u_j)+F(z,v,u_j)\cdot\nabla V_i$. Integrating $e^{-\rho_it}V_i$ along the path gives a payoff of at most $V_i(x)$, with equality at the policy. \hfill$\square$
+
+The verifier checks (i)--(iv), invariance, $\tau_{\max}$ and the analytic core in exact arithmetic for the 24 certificates behind Theorem~\ref{thm:binding}. For responses of .4 and .5 the core uses a weighted coefficient norm. The method fails at (.7,.7) from low capability because transport alone expands the coefficient norm there by a factor of 1.2.
+
+\section{Proofs for Sections~\ref{sec:erode} and \ref{sec:identify}}\label{app:short}
+\textbf{Theorem~\ref{thm:weak}.} At $\beta=0$ capabilities do not depend on actions. Policies are the stage equilibrium, linear in $m$, and $V_i^0$ is quadratic in $(m,s_j)$ and free of $s_i$. Differentiate $i$'s equation in $\beta_i$ and then in $s_i$. The response contributes $g_im_i\partial_{r_i}V_i^0$. The change in the rival's policy has a factor free of $s_i$ and drops out. So $P_i=\partial_{\beta_i}\partial_{s_i}V_i$ solves $(\rho_i+\kappa_i)P_i=F\cdot\nabla P_i+g_im_i\partial_{r_i}V_i^0$, and $\partial_{\beta_i}u_i=k_j\kappa_iP_i/\Delta$. At rest $F=0$. Differentiating the equation of $V_i^0$ gives
+\[
+ (\rho_i+g_i+\delta_i)\partial_{r_i}V_i^0=-a_iu_i-\frac{q_ja_i}{\Delta}G_i,\qquad(\rho_i+\kappa_j)\partial_{s_j}V_i^0=-h_iu_j .
+\]
+The rest state moves by $\partial_{\beta_i}r_i=r_im_iu_i$. Collect terms in $\ln L_i$. \hfill$\square$
+
+\textbf{Proposition~\ref{prop:backfire}.} The first share follows from $L_\infty=u\delta/(\delta+ge^{\beta u})$. For the second let $m=1-r$, $C(u)=\int_0^\infty e^{-\rho t}um\,dt$ and $\lambda=\delta+ge^{\beta s}$. Then $y=\partial r/\partial u$ solves $y'=-\lambda y+\beta gme^{\beta s}\partial_us$ with $0\le\partial_us\le1$. Exchanging the order of integration,
+\[
+ \int_0^\infty e^{-\rho t}uy\,dt=\int_0^\infty e^{-\rho\tau}\beta ugme^{\beta s}\,\partial_us\,A(\tau)\,d\tau,\qquad A(\tau)=\int_\tau^\infty e^{-\rho(t-\tau)-\int_\tau^t\lambda}dt .
+\]
+The pipeline rises, so $A(\tau)\le1/(\rho+\lambda(\tau))$. Since $ge^{\beta s}/(\rho+\delta+ge^{\beta s})$ rises in $s\le u$, the integral is at most $S\int_0^\infty e^{-\rho\tau}m\,d\tau$ with $S=xge^x/(\rho+\delta+ge^x)$. Hence $uC'(u)\ge(1-S)C(u)$. \hfill$\square$
+
+\textbf{Theorem~\ref{thm:drift}.} Given $b$, the only growth path that reproduces the data is $\ln g=x-bs$. It is admissible exactly when its range is at most $\eta$. The range is convex in $b$, so the set is an interval. It is at least $|b-\beta|(\max s-\min s)-\eta$, so every admissible $b$ lies within $2\eta/(\max s-\min s)$ of $\beta$. More sharply, for two admissible values $b<b'$ the sum of their ranges is at least $(b'-b)(\max s-\min s)$, which gives the width. Finally $0$ belongs to the set iff $\max x-\min x\le\eta$. \hfill$\square$
+
+\textbf{Theorem~\ref{thm:interval}.} The log-odds gap equals $\beta(u_a-u_b)+\epsilon$ with $|\epsilon|\le\eta$. So $\beta(u_a-u_b)\in[\ell-\eta,h+\eta]$ and $u_a-u_b\in[a_1-b_2,a_2-b_1]$, with all combinations possible. For an unknown index, rest capability rises in $\beta u$ when $\eta=0$, so its order gives the sign. For any response of that sign some increasing index maps the two rest levels to the two readings. \hfill$\square$
+
+\textbf{Theorem~\ref{thm:endogenous}.} (a) Each observation satisfies $u=R(r)$ and $\ln\frac r{1-r}=\ln(g/\delta)+\beta u$. For another response $b$ take $\ln(g/\delta)+(\beta-b)u$. (b) Differentiate, using $r(1-r)\le\frac14$. (c) Linearize to $x=\varepsilon+\beta u$ and $u=\nu-cx$ with $c>0$, $1+c\beta>0$ and $\varepsilon,\nu$ independent. The slope is $w\beta+(1-w)(-1/c)$ with $w=\sigma_\nu^2/(\sigma_\nu^2+c^2\sigma_\varepsilon^2)$. \hfill$\square$
+
+\section{Checking the results}\label{app:check}
+Every theorem that uses the baseline has a certificate file and a standalone program in the \texttt{certificates} folder. The programs use integers and outward-rounded rationals. They do not import the search code. Trade files are archived with their address, retrieval time, release date and SHA256 digest. The rules for the machine data and the parameter directions were written before the files were requested and the cases were computed. The repository records them in the same commits as the results, so outsiders cannot verify that order.
+\end{document}

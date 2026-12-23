@@ -22,6 +22,7 @@ The [erosion theorem](leverage_erosion_theorem.md) splits leverage loss into cat
 | Chinese magnet tonnage, −457 t | Measured | Direct tonnage fell. Not why | Licence decisions, U.S. demand and stocks by grade |
 | ASML's own part of its China decline, factor .58 to .77 | Bounded under a common multiplicative factor | Restriction intensity is not one number across suppliers | Sales by tool type and licence status |
 | Australian projects due by 2025: 14 of 54 completed, 26% to 33% | Administrative | Timing of replacement supply | Dated first production and qualified output |
+| China's imports of chip-making machines, +3% in 2025, U.S. origin −35% | Measured by customs origin | Access by value did not shrink. Not who [controls the added Malaysian supply](equipment_trade_review.md) | Manufacturer and controlled status by entry |
 | Capability $r$ | **Unidentified** | – | Qualified output over eligible demand, fixed definition |
 | Restriction intensity $u$ | **Unidentified** | Rule dates only | Applications, denials and shipped quantities |
 | Response $\beta$ | **Unidentified** | Nothing about its sign | Capability at two settled intensities, read to within .052 for a response of .7 |

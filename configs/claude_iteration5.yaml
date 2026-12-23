@@ -1,0 +1,27 @@
+# Registered 2026-12-23 before any file on this product was requested.
+# Question: did China's access to foreign chip-making equipment, measured by customs value, shrink, and from which origins?
+equipment_trade:
+  product: "HS 8486.20, machines and apparatus for the manufacture of semiconductor devices or electronic integrated circuits"
+  reporter_primary: 156            # China, imports by origin (CIF, USD)
+  mirror_reporters: {528: Netherlands, 392: Japan, 842: United States, 410: Korea, 276: Germany, 702: Singapore}   # exports to China (FOB, USD)
+  years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+  source: UN Comtrade public preview, release date of every year at most 2026-10-11
+  measures:
+    - change in China's total and by origin, 2023 to 2024, 2024 to 2025 and 2023 to 2025
+    - share of the largest origin and of the three controlling origins (Netherlands, Japan, United States)
+    - for each mirror reporter, exports to China against China's recorded imports of that origin
+  classification:                  # applied to 2024 to 2025 and to 2023 to 2025, value, primary reporter
+    aggregate_decline: total falls by more than 5 percent
+    origin_specific: total does not fall by more than 5 percent while at least one controlling origin falls by more than 10 percent
+    no_decline: neither
+  robustness: the sign of each origin's change must agree between importer and exporter records to be called robust
+  exclusions:
+    - customs value is not capability, installation, controlled status or quality
+    - the line mixes process steps and generations, and new and used machines
+    - origin follows customs rules, so a U.S. firm's tool made in Malaysia or Singapore is not U.S. origin
+  asml_comparison: Netherlands exports of the line to China beside ASML system sales shipped to China, by calendar year where both exist
+  # Added after the first reading, in which Malaysian origin rose most in 2025. Marked exploratory.
+  exploratory:
+    mirror_reporters_added: {458: Malaysia}
+    label_threshold: share of the later added Malaysian-origin value that would have to come from U.S.-controlled producers for U.S.-controlled supply not to have fallen
+    issuer_check: KLA revenue from China by calendar year, from its archived filings

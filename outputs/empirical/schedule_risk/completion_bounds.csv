@@ -1,0 +1,7 @@
+group,projects,completed,unlinked,share_low,share_high,interval_low,interval_high
+all,54,14,4,0.259259,0.333333,0.149577,0.474745
+critical minerals,14,2,1,0.142857,0.214286,0.0177945,0.507976
+rare earths,2,0,0,0,0,0,0.841886
+other,40,12,3,0.3,0.375,0.165627,0.541985
+committed in 2024,31,10,2,0.322581,0.387097,0.166824,0.57813
+not committed in 2024,23,4,2,0.173913,0.26087,0.0495076,0.484052
