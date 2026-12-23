@@ -14,7 +14,7 @@ Let the restrictor's recorded share go from $W_0/N_0$ to $W_1/N_1$ while another
 |---|---:|---:|
 | Periods | Aug–Dec, 2024 and 2025 | 2024 and 2025 |
 | Restrictor's share | 91.3% to 89.2% | 9.5% to 6.0% |
-| Label that rose | Japan, +97 t | Malaysia, +$1.83bn |
+| Other origin that rose most | Japan, +97 t | Malaysia, +$1.83bn |
 | Change in share, none to all of the rise attributed | −2.1 to +1.2 points | −3.5 to +1.8 points |
 | **Part that undoes the shift** | **64%** | **67%** |
 
@@ -33,7 +33,7 @@ Write a flow as demand times what the target still lacks, $M=D(1-r)$. Demand abs
 | Demand gap between −.7 and +.7, restriction .66 to 1 | 2 to 3 | 12 to 21 |
 | Largest recorded change in one year, all origins | 19 | 47 |
 
-The parameters, the level of restriction and the starting capability are hypothetical. The dates are those of the first rule in each channel.
+The parameters, the level of restriction and the starting capability are hypothetical. The start dates are October 7, 2022 and April 4, 2025, when the main U.S. equipment rules and China's Announcement No. 18 took effect.
 
 ## Limits
 
