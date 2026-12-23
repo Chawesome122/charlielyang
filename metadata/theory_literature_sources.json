@@ -1,0 +1,111 @@
+{
+ "attempted_on": "2026-12-23",
+ "read": [
+  {
+   "source_id": "BAI-JIN-LU-2023",
+   "title": "Technological Rivalry and Optimal Dynamic Policy in an Open Economy",
+   "source_url": "https://econ.la.psu.edu/wp-content/uploads/sites/5/2023/08/Technological-Rivalry-and-Optimal-Dynamic-Policy-in-an-Open-Economy.pdf",
+   "archive_path": null,
+   "sha256": "dd8e1635bc2bc39bea3fe075b6f6e7b92430838f74c44baaa7c21f54e4db5dc8",
+   "size": 1378885,
+   "document_version": "Author working paper, file created 2023-09-11",
+   "first_public_date": null,
+   "retrieved_utc": "2026-12-23T20:19:40+00:00",
+   "published_by_cutoff_verified": true,
+   "original_at_vintage_bytes_certified": false,
+   "redistribution": "Copyrighted text. Not stored in Git.",
+   "reading_level": "Introduction, sections 3.1, 3.2 and part of 5, and appendix M on Nash tariffs. Proofs not checked",
+   "note": "Earlier than the July 2024 NBER version and the 2025 journal version. Those two were not read."
+  },
+  {
+   "source_id": "BRESSAN-PRIULI-2005",
+   "title": "Infinite Horizon Noncooperative Differential Games",
+   "source_url": "https://arxiv.org/pdf/math/0505212",
+   "archive_path": null,
+   "sha256": "50b2d739984800e2a4e41d0a9460dc9472b270e1c5918d93fbaec3bfd8b7d403",
+   "size": 269755,
+   "document_version": "arXiv v1",
+   "first_public_date": "2005-05-11",
+   "retrieved_utc": "2026-12-23T20:14:50+00:00",
+   "published_by_cutoff_verified": true,
+   "original_at_vintage_bytes_certified": false,
+   "redistribution": "Copyrighted text. Not stored in Git.",
+   "reading_level": "Introduction, definitions, theorems 1 to 4 and example 2. Proofs not checked",
+   "note": "Preprint of the 2006 journal article."
+  },
+  {
+   "source_id": "BRESSAN-NGUYEN-2016",
+   "title": "Stability of Feedback Solutions for Infinite Horizon Noncooperative Differential Games",
+   "source_url": "https://tnguye13.math.ncsu.edu/ih-game52.pdf",
+   "archive_path": null,
+   "sha256": "7a1888ba8be0de86e80e885dfeeadd1cef55ae3f8ae395c996520fd28e5c07da",
+   "size": 358074,
+   "document_version": "Author preprint dated 2016-09-28",
+   "first_public_date": "2016-09-28",
+   "retrieved_utc": "2026-12-23T20:14:51+00:00",
+   "published_by_cutoff_verified": true,
+   "original_at_vintage_bytes_certified": false,
+   "redistribution": "Copyrighted text. Not stored in Git.",
+   "reading_level": "Introduction, theorems 1 to 3, remarks 4 to 6. Proofs not checked",
+   "note": "Preprint of the 2018 journal article."
+  },
+  {
+   "source_id": "PRIULI-2006",
+   "title": "Infinite Horizon Noncooperative Differential Games with Non-Smooth Costs",
+   "source_url": "https://arxiv.org/pdf/math/0609729",
+   "archive_path": null,
+   "sha256": "a7ae41d7358d8d4943546ef092304c17d1f030c8c0a48882b6dbfe10918569c1",
+   "size": 254826,
+   "document_version": "arXiv v1",
+   "first_public_date": "2006-09-26",
+   "retrieved_utc": "2026-12-23T20:15:16+00:00",
+   "published_by_cutoff_verified": true,
+   "original_at_vintage_bytes_certified": false,
+   "redistribution": "Copyrighted text. Not stored in Git.",
+   "reading_level": "Introduction only",
+   "note": ""
+  },
+  {
+   "source_id": "VARGA-2026",
+   "title": "Approximate Feedback Nash Equilibria in Constrained Differential Games via Model Predictive Control with Upper Bound Guarantees",
+   "source_url": "https://arxiv.org/pdf/2610.04614",
+   "archive_path": null,
+   "sha256": "490af5c61cf51426f2c9bda3bc5681bd8a2e7bb3bc52cb3473be09122698bb81",
+   "size": 665644,
+   "document_version": "arXiv v1",
+   "first_public_date": "2026-10-03",
+   "retrieved_utc": "2026-12-23T20:15:16+00:00",
+   "published_by_cutoff_verified": true,
+   "original_at_vintage_bytes_certified": false,
+   "redistribution": "Copyrighted text. Not stored in Git.",
+   "reading_level": "Abstract and introduction only",
+   "note": ""
+  }
+ ],
+ "not_read": [
+  {
+   "title": "Bai, Jin and Lu, NBER working paper 31703, July 2024",
+   "source_url": "https://www.nber.org/system/files/working_papers/w31703/w31703.pdf",
+   "result": "HTTP 403 from the site",
+   "read": false
+  },
+  {
+   "title": "Bai, Jin and Lu, journal version, 2025",
+   "source_url": "https://www.journals.uchicago.edu/doi/10.1086/736924",
+   "result": "HTTP 403 from the site",
+   "read": false
+  },
+  {
+   "title": "Zou, Poncin and Bertinelli 2022, repository record",
+   "source_url": "https://hdl.handle.net/10993/50252",
+   "result": "Redirects to orbilu.uni.lu, whose certificate chain could not be verified. Verification was not bypassed",
+   "read": false
+  },
+  {
+   "title": "Poncin 2020 dissertation, related chapters",
+   "source_url": "https://orbilu.uni.lu/bitstream/10993/43749/1/Dissertation_Poncin_2020_13.pdf",
+   "result": "Certificate chain could not be verified. Verification was not bypassed",
+   "read": false
+  }
+ ]
+}

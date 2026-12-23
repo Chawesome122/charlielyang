@@ -54,9 +54,9 @@ The filings establish some H200 and MI308 shipments and selected grants, revenue
 
 ## Optional access from this environment
 
-### AR-12 · Two hosts for the literature check
+### AR-12 · Two texts for the literature check
 
-Four papers must be read in full before any novelty claim. Allowing `conference.nber.org` and `arxiv.org` in the environment would let the agent read three of them. A person with library access can do the same. [Comparison and reading list](docs/literature_comparison.md)
+The three closest papers have been read in earlier versions. Two texts are still unread: the journal version of Bai, Jin and Lu (2025), and Zou, Poncin and Bertinelli (2022). Both sites refuse or fail automated access, so a person must open them in a browser. [Comparison and access record](docs/literature_comparison.md)
 
 ## Independent validation before publication
 

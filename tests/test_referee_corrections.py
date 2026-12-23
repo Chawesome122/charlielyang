@@ -183,7 +183,7 @@ WITHDRAWN = ("foreign access did not shrink", "could have covered grades up to U
 
 
 @pytest.mark.parametrize("path", ["manuscript/revised_paper.tex", "manuscript/main.tex", "manuscript/claims.json", "docs/evidence_to_claims.md", "docs/identification_map_review.md", "docs/equipment_peer_panel_review.md",
-                                  "docs/equipment_trade_review.md", "docs/japan_attribution_review.md", "docs/japan_mechanism_review.md", "docs/adaptation_signal_review.md", "docs/evidence_closure_table.md", "RESEARCH_STATUS.md"])
+                                  "docs/equipment_trade_review.md", "docs/japan_attribution_review.md", "docs/japan_mechanism_review.md", "docs/adaptation_signal_review.md", "docs/evidence_closure_table.md", "docs/literature_comparison.md", "RESEARCH_STATUS.md"])
 def test_withdrawn_statements_are_gone(path):
     text = (ROOT / path).read_text()
     for phrase in WITHDRAWN:
@@ -212,3 +212,24 @@ def test_resume_refuses_changed_outputs():
     assert replicate.evidence_state() == replicate.evidence_state()
 
 
+
+
+def test_literature_record_separates_read_from_unread():
+    record = json.loads((ROOT / "metadata/theory_literature_sources.json").read_text())
+    assert len(record["read"]) == 5 and len(record["not_read"]) == 4 and not any(r["read"] for r in record["not_read"])
+    for r in record["read"]:
+        assert re.fullmatch("[0-9a-f]{64}", r["sha256"]) and r["retrieved_utc"].startswith("2026-12-23") and r["archive_path"] is None and not r["original_at_vintage_bytes_certified"]
+    page = (ROOT / "docs/literature_comparison.md").read_text()
+    assert "No statement here is a priority claim" in page and "appears to be new" not in page.lower()
+    assert "We make no claim of priority" in PAPER and "journal version not read" in (ROOT / "manuscript/primary_sources.bib").read_text()
+
+
+def test_zero_response_game_is_linear_quadratic():
+    """The sentence in Related work: at zero response the drift is affine and payoffs are quadratic."""
+    import sympy as sp
+    r, s, u, v, g, d, k, b, a, dd, kk, h, bb, q, rr = sp.symbols("r s u v g d k b a dd kk h bb q rr")
+    drift = g * (1 - r) * sp.exp(b * s) - d * r
+    assert sp.total_degree(sp.expand(drift.subs(b, 0)), r, s) == 1 and drift.has(sp.exp)
+    payoff = a * u * (1 - r) - dd * v * (1 - rr) - kk / 2 * u ** 2 - h / 2 * s ** 2 + bb * rr + q * u * v
+    assert sp.Poly(payoff, r, rr, s, u, v).total_degree() == 2
+    assert "At zero response our game is linear-quadratic" in PAPER

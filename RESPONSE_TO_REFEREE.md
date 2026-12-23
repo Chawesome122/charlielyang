@@ -22,6 +22,7 @@ Dated December 23, 2026. The report covers commit `78773f8`. **It does not cover
 | Minor | 16. Australian calibration wording and forecast lock | Corrected |
 | Major | 17. Release scope and resumed runs | Obsolete for this release. Resume check tightened |
 | Audit | 18. Items 14-17 and T15 | **Lowered to partial** |
+| Supervisor | 19. Position in the literature | Rewritten after reading three of the papers. Two texts still open |
 
 ## Theory
 
@@ -145,6 +146,15 @@ Weak calibration needs a zero intercept and a unit slope together. The ranges le
 | All 85 criteria: verified / partial / blocked / not attempted | 22 / 58 / 4 / 1 | **20 / 60 / 4 / 1** |
 
 Revised gate R5 no longer counts the binding-limit proof. National forecast cells stay at 0 of 12.
+
+### 19. Literature
+
+This was the supervisor's request and not a referee finding.
+
+- **Read:** Bai, Jin and Lu in the September 2023 working paper, Bressan and Priuli in the 2005 preprint, Bressan and Nguyen in the 2016 preprint. Proofs were not checked.
+- **Not read:** the July 2024 and journal versions of Bai, Jin and Lu, because both sites answer 403. Zou, Poncin and Bertinelli and the related dissertation, because the repository's certificate could not be verified here.
+- **Changed.** That policy can shape foreign technology is credited to Bai, Jin and Lu, as is the comparison of Ramsey and Markov policy. Our game at zero response is linear-quadratic, so Bressan and Nguyen's one-state stability question is the closest precedent. One-state games can have infinitely many equilibria, which is why we claim no count. The heading "What appears to be new" is gone.
+- [Comparison](docs/literature_comparison.md) · [Source record](metadata/theory_literature_sources.json) · Section 3 of the [paper](manuscript/revised_paper.pdf)
 
 ## Checklist for the next AI review
 

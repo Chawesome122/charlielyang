@@ -265,6 +265,7 @@ Next in order: a specialist reading of the binding proof, full texts of four pap
 
 - **Done.** Answered an [independent AI review](RESPONSE_TO_REFEREE.md) of commit `78773f8`. Rebuilt the proof for binding limits from a closed system. Withdrew the second-order rest-state search. Corrected a reversed bound for magnets, added mixed shipping times with exact certificates, and split the feed test by quarter. Reported China's share of revenue beside sales for five equipment firms. Limited the common-factor comparison to relative retention.
 - **Lowered.** Audit items 14-17 and T15 go from verified to partial.
-- **Open.** The new proof has had no outside reader. The R02 original is still missing. All 12 original empirical forecast cells are unestimated.
+- **Open.** The new proof has had no outside reader. The R02 original is still missing, and two papers are still unread. All 12 original empirical forecast cells are unestimated.
+- **Literature.** The [comparison](docs/literature_comparison.md) now rests on reading the three closest papers in earlier versions.
 
 Next in order: a specialist reading of Appendix C of the paper, then entry-level records for the Japanese label.
