@@ -20,7 +20,7 @@ def tex_diagnostics(log: str) -> list[str]:
     return [name for name, pattern in patterns.items() if re.search(pattern, text, re.I)]
 
 
-def build_manuscript(root: Path, max_settling_passes: int = 6, name: str = "main") -> dict:
+def build_manuscript(root: Path, max_settling_passes: int = 6, name: str = "main", logdir: Path | None = None) -> dict:
     """Let latexmk handle bibliography dependencies, then verify convergence.
 
     A successful latexmk exit alone has admitted stale TOC page numbers on a
@@ -31,7 +31,7 @@ def build_manuscript(root: Path, max_settling_passes: int = 6, name: str = "main
     directory = root / "manuscript"
     diagnostics = root / "outputs/diagnostics"
     prefix = "manuscript" if name == "main" else name
-    logpath = diagnostics / f"replication_logs/{prefix}.log"
+    logpath = (logdir or root / ".cache/latex_logs") / f"{prefix}.log"   # tracked logs of earlier runs stay untouched
     logpath.parent.mkdir(parents=True, exist_ok=True)
     diagnostics.mkdir(parents=True, exist_ok=True)
     aux_names = [f"{name}.{suffix}" for suffix in ("aux", "toc", "out", "bbl")]

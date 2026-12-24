@@ -11,6 +11,7 @@ import sys
 from weaponized.reporting.research_evidence import (
     ADDITIONAL_ANALYSIS_PATHS, CONTINUATION_DIAGNOSTICS, CONTINUATION_SOURCE_REGISTRIES, DATA_TABLES,
 )
+from weaponized.reporting.committed_claims import check_working_tree
 from weaponized.reporting.claim_comparison import claim_payloads, compare_claim_manifests
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -131,6 +132,9 @@ def main():
     before = {path: hashlib.sha256((ROOT/path).read_bytes()).hexdigest() for path in paths}
     claims_before=json.loads((ROOT/'manuscript/claims.json').read_text())
     evidence_before=claim_payloads(ROOT,claims_before)
+    committed = check_working_tree(ROOT)   # before the rebuild, which would replace a stale register
+    if not committed["passed"]:
+        print("The committed claim register is stale:", json.dumps(committed["problems"], indent=1), file=sys.stderr, flush=True)
     run = subprocess.run([sys.executable, "scripts/replicate.py"], cwd=ROOT)
     claims_after=json.loads((ROOT/'manuscript/claims.json').read_text())
     try:
@@ -139,7 +143,8 @@ def main():
         claim_check=dict(passed=False,error=str(error))
     checks = [dict(path=path, passed=hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == digest)
               for path, digest in before.items()]
-    report = dict(passed=run.returncode == 0 and all(row["passed"] for row in checks) and claim_check['passed'],
+    report = dict(passed=run.returncode == 0 and all(row["passed"] for row in checks) and claim_check['passed'] and committed['passed'],
+                  committed_claim_register=committed,
                   scope="clean_container_continuation_rebuild_and_saved_game_audit",
                   network="none", independent_machine=False, pipeline_exit_code=run.returncode,
                   tables_byte_identity=checks, claim_manifest_comparison=claim_check, large_games_recomputed=False,

@@ -15,6 +15,9 @@ import sys
 import time
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT/"src"))
+
+from weaponized.reporting.committed_claims import check_working_tree  # noqa: E402
 
 
 def only_absent_original(command):
@@ -23,6 +26,29 @@ def only_absent_original(command):
         return False
     failures = json.loads((ROOT/"outputs/diagnostics/data_validation.json").read_text())["failures"]
     return failures == ["Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"]
+
+
+def new_log_folder():
+    """One folder per run. Step numbers change between releases, so a shared folder would overwrite earlier logs."""
+    base = ROOT/"outputs/diagnostics/replication_runs"
+    stamp = time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())
+    for suffix in ("", *(f"-{n}" for n in range(2, 100))):
+        folder = base/f"{stamp}{suffix}"
+        try:
+            folder.mkdir(parents=True)
+            return folder
+        except FileExistsError:
+            continue
+    raise RuntimeError("No free log folder")
+
+
+def claim_check(when, out=None):
+    """The claim register as it stands now. Run before the first step, a stale digest is recorded and cannot be rebuilt away."""
+    result = check_working_tree(ROOT)
+    if out:
+        out.write_text(json.dumps(result, indent=1) + "\n")
+    print(f"Claim register {when}:", "valid" if result["passed"] else json.dumps(result["problems"], indent=1), flush=True)
+    return result
 
 
 def inputs_digest():
@@ -40,7 +66,7 @@ def evidence_state():
     digest = hashlib.sha256()
     for folder in ("data", "metadata", "outputs"):
         for path in sorted((ROOT/folder).rglob("*")):
-            if path.is_file() and "replication_logs" not in path.parts:
+            if path.is_file() and not {"replication_logs", "replication_runs"} & set(path.parts):
                 stat = path.stat()
                 digest.update(f"{path.relative_to(ROOT)}|{stat.st_size}|{stat.st_mtime_ns}\n".encode())
     return digest.hexdigest()
@@ -135,6 +161,7 @@ def main():
         ["scripts/run_binding_actions.py"],
         ["scripts/run_erosion_theorem.py"],
         ["scripts/run_weak_response.py"],
+        ["scripts/run_uncoupled.py"],
         ["scripts/run_rest_state.py"],
         ["scripts/run_parameter_directions.py"],
         ["scripts/run_response_design.py"],
@@ -177,17 +204,17 @@ def main():
     start = time.monotonic()
     progress, digest = ROOT/".cache/replication_progress.json", inputs_digest()
     progress.parent.mkdir(exist_ok=True)
-    finished = []
+    finished, logdir, claims_before = [], None, None
     if args.resume and progress.exists():
         saved = json.loads(progress.read_text())
         if saved["inputs_sha256"] == digest and saved["full"] == args.full and saved.get("evidence_state") == evidence_state():
-            finished = saved["steps"]
+            finished, logdir, claims_before = saved["steps"], ROOT/saved["logs"], saved["claims_before"]
         else:
             print("Code, configuration, data or outputs changed since the last finished step. Starting again.", flush=True)
-    logdir = ROOT/"outputs/diagnostics/replication_logs"
-    logdir.mkdir(parents=True, exist_ok=True)
+    logdir = logdir or new_log_folder()
+    claims_before = claims_before or claim_check("before any rebuild", logdir/"claims_before_rebuild.json")
     for i, command in enumerate(commands):
-        logpath = logdir/f"{i:02d}_{Path(command[0]).stem}.log"
+        logpath = logdir/f"{i:03d}_{Path(command[0]).stem}.log"
         stamp = time.monotonic()
         if i < len(finished) and finished[i]["command"] == command:
             steps.append(finished[i])
@@ -198,20 +225,20 @@ def main():
         steps.append(dict(command=command, exit_code=result.returncode,
                           seconds=time.monotonic()-stamp, log=str(logpath.relative_to(ROOT))))
         if not result.returncode:
-            progress.write_text(json.dumps(dict(inputs_sha256=digest, full=args.full, evidence_state=evidence_state(), steps=steps)))
+            progress.write_text(json.dumps(dict(inputs_sha256=digest, full=args.full, evidence_state=evidence_state(), steps=steps, logs=str(logdir.relative_to(ROOT)), claims_before=claims_before)))
         if result.returncode and only_absent_original(command):
             print("Validation incomplete: the omitted NBER original is absent. Continuing without a pass.", flush=True)
             continue
         if result.returncode:
             print(logpath.read_text()[-6000:], file=sys.stderr)
             break
-    passed = all(step["exit_code"] == 0 for step in steps) and len(steps) == len(commands)
+    passed = all(step["exit_code"] == 0 for step in steps) and len(steps) == len(commands) and claims_before["passed"]
     absent = any(step["exit_code"] and only_absent_original(step["command"]) for step in steps)
     complete = len(steps) == len(commands) and all(step["exit_code"] == 0 or only_absent_original(step["command"]) for step in steps)
     if complete and not args.no_pdf:
         from weaponized.reporting.latex import build_manuscript
         for name, log in (("main", "manuscript"), ("revised_paper", "revised_paper")):
-            build = build_manuscript(ROOT, name=name)
+            build = build_manuscript(ROOT, name=name, logdir=logdir)
             logpath = logdir/f"{log}.log"
             steps.append(dict(command=["latexmk", f"{name}.tex", "then_verified_convergent_pdflatex"], exit_code=int(not build["passed"]),
                               log=str(logpath.relative_to(ROOT))))
@@ -219,7 +246,9 @@ def main():
             complete &= build["passed"]
             if not build["passed"]:
                 print(logpath.read_text()[-6000:], file=sys.stderr)
-    summary = dict(passed=passed, complete_except_absent_original=complete, absent_original=absent, scope="full_recomputation" if args.full else "rebuild_plus_independent_saved_game_verification",
+    claims_after = claim_check("after the rebuild", logdir/"claims_after_rebuild.json")
+    passed &= claims_after["passed"]
+    summary = dict(passed=passed, claim_register_valid_before_rebuild=claims_before["passed"], claim_register_valid_after_rebuild=claims_after["passed"], log_folder=str(logdir.relative_to(ROOT)), complete_except_absent_original=complete, absent_original=absent, scope="full_recomputation" if args.full else "rebuild_plus_independent_saved_game_verification",
                    freeze="2026-10-11", network_required=False, steps=steps,
                    steps_reused_from_interrupted_run=len(finished), inputs_unchanged_during_run=inputs_digest() == digest,
                    total_seconds=time.monotonic()-start,

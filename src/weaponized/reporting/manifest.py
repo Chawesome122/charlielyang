@@ -30,7 +30,7 @@ def create_manifest(root: Path) -> dict:
                 publication_clock_audit="data/processed/finance_material/publication_clock_audit.csv",
                 seeds={"parameters":101,"projects":202,"process_yields":303,"common_shocks":404,"graphics":505},
                 limitations=["Current-host and clean-container results are not an independent second-machine replication",
-                             "The exact continuous-state MPE result is limited to zero induced adaptation under stage contraction",
+                             "Exact feedback equilibria are certified at one hypothetical parameter set and small boxes around it. The proofs are author-checked and have no specialist review",
                              "Real-world service threshold probabilities remain unestimated"])
 
 

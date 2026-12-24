@@ -1,0 +1,15 @@
+{
+ "classification": "hypothetical_scenario",
+ "parameters_empirical": false,
+ "complementarity": 0.0,
+ "computer_assisted_existence": false,
+ "passed": true,
+ "proof": "docs/uncoupled_theorem.md",
+ "specialist_review": false,
+ "registered_complementarity": 0.15,
+ "not_claimed": [
+  "uniqueness among strategies that condition on the rival's block",
+  "convergence at every positive parameter value",
+  "any estimate of a response"
+ ]
+}
