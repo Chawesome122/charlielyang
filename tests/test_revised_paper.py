@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TEX = (ROOT / "manuscript/revised_paper.tex").read_text()
 DOCS = ["two_channels_review", "evidence_closure_table", "evidence_to_claims", "independent_review_packet", "literature_comparison", "publication_path_assessment", "schedule_risk_review",
         "equipment_trade_review", "weak_response_theorem", "response_design_theorem", "binding_action_theorem", "equilibrium_branch_review", "japan_exports_review", "japan_attribution_review", "japan_mechanism_review", "equipment_peer_panel_review",
-        "identification_map_review", "leverage_erosion_theorem", "adaptation_signal_review", "lynas_heavy_supply_review", "feedback_certificates_review"]
+        "identification_map_review", "leverage_erosion_theorem", "adaptation_signal_review", "lynas_heavy_supply_review", "feedback_certificates_review", "uncoupled_theorem", "magnet_assumption_ladder"]
 
 
 def rows(path):
@@ -71,7 +71,7 @@ def test_claims_stay_inside_the_evidence():
 
 
 def test_cases_are_read_and_not_used_as_a_test():
-    for phrase in ("It does not test or calibrate the theory", "No parameter is taken from the data", "The cases do not test the theory", "so it is exploratory", "Scenario calculation, not an estimate"):
+    for phrase in ("They do not test or calibrate the theory", "No parameter is taken from the data", "The cases do not test the theory", "so it is exploratory", "Scenario calculation, not an estimate"):
         assert phrase in TEX, phrase
 
 

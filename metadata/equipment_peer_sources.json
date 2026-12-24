@@ -66,5 +66,28 @@
  ],
  "independent_check_note": "The independent AI referee read public rendered pages on 2026-12-23 and reported that all ten Applied Materials and Lam entries, the six supplied KLA entries, 264 KLA regional amounts and 420 Tokyo Electron amounts agree with them. That is agreement with rendered pages. It is not a check of bytes, and direct binary requests returned HTTP 403.",
  "referee_transcription_label": "referee_transcription, transcribed_without_original_bytes",
- "referee_transcription_file": "data/processed/equipment_peers/referee_transcription.csv"
+ "referee_transcription_file": "data/processed/equipment_peers/referee_transcription.csv",
+ "original_retrieval_attempts": [
+  {
+   "attempted_utc": "2026-12-24T06:51:15Z",
+   "target": "SEC EDGAR, Lam Research 10-Q for the March 2026 quarter",
+   "result": "HTTP 403. The site asks automated clients to identify a person. No personal details were sent"
+  },
+  {
+   "attempted_utc": "2026-12-24T06:51:15Z",
+   "target": "www.appliedmaterials.com, second quarter 2026 release",
+   "result": "HTTP 403"
+  },
+  {
+   "attempted_utc": "2026-12-24T06:51:15Z",
+   "target": "ir.appliedmaterials.com",
+   "result": "HTTP 403"
+  },
+  {
+   "attempted_utc": "2026-12-24T06:51:15Z",
+   "target": "investor.lamresearch.com",
+   "result": "Redirect loop behind a bot check. Not bypassed"
+  }
+ ],
+ "original_retrieval_status": "No original bytes obtained. No further automated attempt is planned."
 }

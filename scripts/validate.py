@@ -300,6 +300,7 @@ def main():
         "lag_allocation": ("actual_route_identified", "displacement_modelled", "misdeclaration_shown"),
         "erosion_theorem": ("parameters_empirical", "response_identified_from_data"),
         "weak_response": ("parameters_empirical",),
+        "uncoupled": ("parameters_empirical", "specialist_review", "computer_assisted_existence"),
         "rest_state": ("global_equilibrium_uniqueness", "parameters_empirical"),
         "parameter_directions": ("certified", "parameters_empirical"),
         "response_design": ("empirical_response_estimated",),

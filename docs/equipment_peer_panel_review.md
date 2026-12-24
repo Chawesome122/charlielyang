@@ -35,7 +35,7 @@ The peers' sales elsewhere grew faster than their China sales. The registered te
 
 ## What this means
 
-- **ASML kept less of its China sales than any peer in every 2026 comparison.** The closest case is Tokyo Electron in the first quarter: 85% against 73–81% for ASML. If every firm's printed figures were off by a full unit, that one ordering would no longer be certain. The registered label survives.
+- **ASML kept less of its China sales than any peer in every 2026 comparison.** The closest case is Tokyo Electron in the first quarter: 85% against 73–81% for ASML. If every firm's printed figures were off by a full unit, that one ordering would no longer be certain: the upper bound of the ratio is 1.011. All other 2026 ratios stay below one. The registered label survives.
 - **ASML was not the only supplier to decline.** Tokyo Electron fell in the primary contrast. In the June quarter alone Applied Materials, Lam and KLA were all below a year earlier, by 0.2% to 6.3%.
 - **From the previous half, every supplier in the registered data fell.** Three of four peers are down, which settles the rule's wording even with Applied Materials missing. Sales to China had been high in late 2025 at Lam and ASML.
 - **Direction in the rule ignores size.** KLA's June-quarter fall of 0.2% counts as much as ASML's 40%. The primary result is robust to full-unit rounding, but not to changing the period.

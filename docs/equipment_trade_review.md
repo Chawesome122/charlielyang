@@ -44,11 +44,12 @@ This part is exploratory. It was added after the first reading. The registered p
 |---|---|---|
 | Origin that fell | China | United States |
 | Origin that rose most | Japan | Malaysia |
-| Part of the rise that would cancel the fall | [64%](japan_attribution_review.md) | 61% |
+| Part of the rise that would cancel the fall *in share* | [64%](japan_attribution_review.md) | [67%](two_channels_review.md) |
+| Part that would cancel the fall *in the amount itself* | none, Chinese tonnage rose | 61% |
 | Does the rising origin's own export record show the rise? | No | Not in 2024. The 2025 edition postdates the cutoff |
 | Controlling firm observed? | No | No |
 
-**In both channels the visible diversification rests on one origin label, and about three fifths of it would have to be mislabelled in economic terms to undo it.** The equality of the two numbers is a coincidence. The shared structure is not: public trade records report where a good is said to come from, and leverage depends on who can stop it. The two percentages answer different questions. For magnets the comparison is a share of imports. For machines it is a dollar level.
+**In both channels the visible diversification rests on one origin label, and about two thirds of its rise would have to belong to the original controller to undo the fall in share.** The likeness of the two numbers has no known cause. The shared structure is not: public trade records report where a good is said to come from, and leverage depends on who can stop it. An earlier version set the 64% beside 61%, which compares a share with a dollar amount. That is corrected.
 
 ## What this bounds
 

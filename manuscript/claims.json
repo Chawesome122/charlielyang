@@ -864,6 +864,18 @@
     "sha256": "76bab6edd80d5c526874eb30fd4e55a3de774965d9d36dbd9aeef13864c00b29"
   },
   {
+    "claim": "Without complementarity and at all positive parameters, a stronger positive response lowers long-run leverage in equilibria whose paths settle, and more than half of the log loss is the controller's own withdrawal.",
+    "classification": "theoretical_closed_form_author_checked",
+    "evidence": "outputs/scenario/uncoupled/rest_states.csv",
+    "sha256": "7e3b1f75bbdb2e8d21888a77a7d5bd3978396d372f9353cd03da4e5c0c6f98fb"
+  },
+  {
+    "claim": "Without complementarity an explicit contraction bound gives exactly one equilibrium among strategies that depend on the own target only.",
+    "classification": "theoretical_written_proof_author_checked",
+    "evidence": "outputs/scenario/uncoupled/contraction.csv",
+    "sha256": "04a804c56ef2a5f87e5fca8f36b6a2778bd665c20c0e769f75fd42ffb5531fc3"
+  },
+  {
     "claim": "In 52 numerical equilibria under directions fixed in advance, a stronger target response lowers long-run and discounted leverage.",
     "classification": "numerical_robustness_at_hypothetical_parameters",
     "evidence": "outputs/scenario/parameter_directions/cases.csv",

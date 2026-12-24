@@ -297,6 +297,10 @@ def main():
          "docs/weak_response_theorem.md", "outputs/scenario/weak_response",
          "A closed form gives the first-order effect of adaptation on equilibrium leverage. Exact programs show one attracting rest state per certified policy "
          "and certified signs for long-run leverage on the whole square. Parameters are hypothetical. Outside review remains open."),
+        (["14-16", "14-17", "14-O4", "T13", "C29", "C31", "C33", "C34"],
+         "docs/uncoupled_theorem.md", "outputs/scenario/uncoupled",
+         "Without complementarity a hand proof covers all positive parameters: a stronger positive response lowers long-run leverage, and more than half of the log loss is the "
+         "controller's own withdrawal. Existence and uniqueness among own-target strategies hold under an explicit bound. Author-checked only. Parameters are hypothetical."),
         (["14-16", "14-21", "C31", "C34"],
          "docs/response_design_theorem.md", "outputs/scenario/response_design",
          "Sharp identified sets under drift, interval intensity and ordinal indices, and the bias when policy reacts to capability. No response is estimated."),
@@ -379,6 +383,8 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - [Exact feedback for every response pair](docs/feedback_certificates_review.md) between -.7 and .7, on printed boxes, with a [standalone verifier](certificates/README.md). This corrects a gap in the [first-iteration proof](docs/response_continuation_review.md) and settles -.7. The 139 cells form [one connected branch](docs/equilibrium_branch_review.md). Each policy has one attracting rest state, a stronger target response lowers long-run leverage everywhere on the square, and the retention ties form one increasing curve.
 - [Equilibria with a binding limit](docs/binding_action_theorem.md) are certified at complementarity .4 for every response pair between -.2 and .2, at larger and unequal responses up to .4 from capability zero, and at .5 from capability .1. The written proof was rebuilt after an independent AI referee found a gap, and awaits outside review. The registered complementarity scenario is certified too. Its limits do not bind, which corrects the second iteration.
 - [A formula for how adaptation lowers leverage](docs/weak_response_theorem.md): direct, reaction and restraint in advance. More than half is the actor's own withdrawal at the baseline. A counterexample shows that restraint can change sign.
+- [Erosion without complementarity](docs/uncoupled_theorem.md): for all positive parameters a stronger positive response lowers long-run leverage, and more than half of the loss, in logs, is the controller's own withdrawal. Checked by the author only.
+- [Which magnet conclusion needs which assumption](docs/magnet_assumption_ladder.md): labels changed. Supply shares, routes and independence are not established.
 - [What could reveal adaptation](docs/response_design_theorem.md): if policy reacts to capability, the raw relation is biased against finding it.
 - [Leverage loss has three parts](docs/leverage_erosion_theorem.md): catch-up, adaptation and withdrawal. Adaptation is the smallest at every certified point from low capability.
 - [Japan's added magnets](docs/japan_mechanism_review.md) are weight per piece, priced near Chinese product. If all of grade UH, the first quarter of 2026 would need 8.1 t of dysprosium oxide against 8 t of combined Dy and Tb from Lynas. Opening stock is not reported.

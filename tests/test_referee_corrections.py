@@ -216,9 +216,9 @@ def test_resume_refuses_changed_outputs():
 
 def test_literature_record_separates_read_from_unread():
     record = json.loads((ROOT / "metadata/theory_literature_sources.json").read_text())
-    assert len(record["read"]) == 5 and len(record["not_read"]) == 4 and not any(r["read"] for r in record["not_read"])
+    assert len(record["read"]) == 9 and len(record["not_read"]) == 6 and not any(r["read"] for r in record["not_read"])
     for r in record["read"]:
-        assert re.fullmatch("[0-9a-f]{64}", r["sha256"]) and r["retrieved_utc"].startswith("2026-12-23") and r["archive_path"] is None and not r["original_at_vintage_bytes_certified"]
+        assert re.fullmatch("[0-9a-f]{64}", r["sha256"]) and r["retrieved_utc"].startswith(("2026-12-23", "2026-12-24")) and r["archive_path"] is None and not r["original_at_vintage_bytes_certified"]
     page = (ROOT / "docs/literature_comparison.md").read_text()
     assert "No statement here is a priority claim" in page and "appears to be new" not in page.lower()
     assert "We make no claim of priority" in PAPER and "journal version not read" in (ROOT / "manuscript/primary_sources.bib").read_text()
@@ -233,3 +233,33 @@ def test_zero_response_game_is_linear_quadratic():
     payoff = a * u * (1 - r) - dd * v * (1 - rr) - kk / 2 * u ** 2 - h / 2 * s ** 2 + bb * rr + q * u * v
     assert sp.Poly(payoff, r, rr, s, u, v).total_degree() == 2
     assert "At zero response our game is linear-quadratic" in PAPER
+
+
+def test_share_and_amount_are_not_mixed():
+    """The machine channel needs 61% of the Malaysian rise in dollars and 67% in share."""
+    page = (ROOT / "docs/equipment_trade_review.md").read_text()
+    assert "*in share* | [64%](japan_attribution_review.md) | [67%](two_channels_review.md) |" in page and "*in the amount itself*" in page
+    assert "did not fall in \\emph{dollars}. Its \\emph{share} needs 67\\%" in PAPER
+
+
+def test_the_one_full_unit_exception_is_printed_wherever_the_ordering_is():
+    import csv
+    found = [(r["contrast"], r["peer"], float(r["relative_retention_high_full_unit"])) for r in csv.DictReader((ROOT / "outputs/empirical/identification_map/supplier_factor_bounds.csv").open()) if r["contrast"].startswith("2026")]
+    assert [(c, p) for c, p, v in found if v >= 1] == [("2026Q1 against 2025Q1", "Tokyo Electron")] and f"{max(v for *_, v in found):.3f}" == "1.011"
+    for text in (PAPER, (ROOT / "docs/equipment_peer_panel_review.md").read_text(), (ROOT / "docs/evidence_to_claims.md").read_text()):
+        assert "1.011" in text
+
+
+def test_magnet_ladder_uses_the_saved_bounds():
+    import csv
+    row = next(r for r in csv.DictReader((ROOT / "outputs/empirical/japan_attribution/thresholds.csv").open()) if r["window"].startswith("August") and r["lag_months"] == "0")
+    after, japan, before = float(row["china_share_after"]), float(row["us_line_after_t"]), float(row["china_share_before"])
+    total = float(row["reallocation_that_cancels_t"]) / (before - after)
+    assert round(100 * (after + japan / total), 1) == 95.8 and round(100 * (after + japan / total - before), 1) == 4.5
+    page = (ROOT / "docs/magnet_assumption_ladder.md").read_text()
+    assert "89.2% to 95.8%" in page and "4.5 higher" in PAPER and "2.1 points lower" in PAPER
+    assert "36.3, 17.7 or 12.0 t" in page and "36, 18 or 12 tonnes did not come directly" in PAPER
+
+
+def test_withdrawn_search_is_named_as_withdrawn():
+    assert "The system left out the curvature of policies and is withdrawn" in PAPER

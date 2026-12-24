@@ -1,30 +1,59 @@
 # How do the results compare with earlier work?
 
-Updated December 23, 2026. **No statement here is a priority claim.** We read five of these papers in full text or in part and checked none of their proofs. A specialist must check the comparison before submission.
+Updated December 24, 2026. **No statement here is a priority claim.** We read nine texts in full or in part and checked none of their proofs. A specialist must check the comparison before submission.
 
-## The three closest papers
+## What survives the comparison
 
-| | Bai, Jin and Lu | Bressan and Priuli 2006 | Bressan and Nguyen 2018 |
+1. **A sign and a share, for all parameter values.** Without complementarity, a target's stronger positive response strictly lowers long-run leverage at every positive parameter value. More than half of the loss, in logs, is the restrictor's own withdrawal. [Theorem B](uncoupled_theorem.md) proves both by hand. We did not find such a statement in what we read.
+2. **Exact equilibria with a binding limit,** in a game with four states and no noise. [Theorem 3](binding_action_theorem.md) is the strongest mathematical claim and the least secure one. It is under review.
+3. **An account of why the loss is hard to see,** joined to two active chokepoints. The parts are standard. The combination is ours.
+
+What does *not* survive: that a country may hold back today to keep a rival dependent. Becko and O'Connor have that idea. So do older papers on sellers who deter a substitute.
+
+## What kind of result is each one?
+
+| Result | Kind | Closest earlier work |
+|---|---|---|
+| Theorem A, equilibrium without complementarity | New statement, standard tools (contraction, first-order condition) | Poncin 2020 also restricts each country to its own stock |
+| Theorem B, erosion and the restrictor's share of it | New statement, short proof | None found |
+| Theorem 1, interior equilibria | Known method adapted to this game, computer-assisted | Bressan and Nguyen 2018, one state |
+| Theorems 2 and 5, rest state and signs | Computer-assisted application at one parameter set | Standard contraction and enclosure methods |
+| Theorem 3, binding limit | New proof for this structure, **not yet confirmed by anyone else** | Rowat 2007 for one bounded linear-quadratic class. Hamadène and Mannucci 2018 with noise |
+| Theorem 4, first-order parts | New calculation, standard perturbation | None found for this decomposition |
+| Proposition 6, backfiring | Elementary | |
+| Theorems 7 and 8, bounded drift and imprecise data | Partial identification applied to this model | Standard interval arguments |
+| Theorem 9, policy that reacts | Classic simultaneity bias, computed in this model | Textbook |
+| Propositions 10 and 11, labels and flows | Accounting identities | |
+| Tables of demand paths and the .7 responses | Numerical examples at hypothetical parameters | |
+
+## The closest economics
+
+| | Becko and O'Connor 2024 | Bai, Jin and Lu 2023 | Bertinelli, Poncin and Zou 2019, and Poncin 2020 | Here |
+|---|---|---|---|---|
+| Choice | Peacetime trade taxes and subsidies, and threats | Trade and innovation policy | Extraction from finite reserves | Restriction of a chokepoint |
+| Who is strategic | Home commits. Foreign chooses a geopolitical action. An extension gives it trade policy and subsidies | One government. Nash tariffs in an extension | Two suppliers | Two governments, each restricting the other |
+| Time | Two dates, peace and conflict | Infinite horizon | Continuous, with an entry date | Continuous, infinite horizon |
+| Equilibrium | Commitment | Ramsey and Markov | Open-loop. The dissertation also solves Markovian strategies in each country's own reserves | Feedback on the state, checked against all measurable deviations |
+| Does restriction change the rival's capability? | Yes, through private investment | Yes, through innovation | No. The rival's reserves do not respond | Yes, with an unknown sign |
+| Main finding | Peacetime policy should build foreign capital that makes foreign prices more sensitive to trade. In the calibration it promotes trade with China | Only the Markov government subsidizes its own innovation when private innovation is efficient | The entrant waits until reserves are equal. Open-loop play pays more overall | Response lowers leverage, mostly through the restrictor's own withdrawal |
+
+- **What theirs have and ours lacks.** Becko and O'Connor and Bai, Jin and Lu have households, prices and welfare. Ours takes payoffs as given. That is a weakness.
+- **Commitment.** We solve no commitment problem and cannot say how the result would change under one.
+- **Direction.** In Bai, Jin and Lu a higher export tax can discourage foreign innovation, so the dynamic motive can call for more restriction. Here a restriction can build the target's capability and then calls for less. Which applies is an empirical question that we leave open.
+- **Sellers and substitutes.** Harris and Vickers 1995 study an exporter whose customer invents a substitute. In Gerlagh and Liski 2011 a seller raises supply to compensate a buyer for waiting. We read only the abstracts. The restraint in our game has the same motive.
+
+## The closest mathematics
+
+| Work | Setting | Result | What it means for us |
 |---|---|---|---|
-| Question | How should a country use trade and innovation policy when it changes a rival's innovation? | Do feedback equilibria exist on an infinite horizon? | Do linear-quadratic equilibria survive nonlinear perturbation? |
-| State | Many countries and sectors | One dimension | One dimension |
-| Main result | Dynamic motive to influence foreign innovation, under commitment (Ramsey) and without it (Markov) | Existence, uniqueness in some cases, and an example with infinitely many equilibria | They survive small perturbations. Generically there is one or infinitely many |
-| Version read | [Working paper, September 2023](https://econ.la.psu.edu/wp-content/uploads/sites/5/2023/08/Technological-Rivalry-and-Optimal-Dynamic-Policy-in-an-Open-Economy.pdf) | [Preprint, 2005](https://arxiv.org/pdf/math/0505212) | [Preprint, 2016](https://tnguye13.math.ncsu.edu/ih-game52.pdf) |
+| Bressan and Priuli 2006 | One state, infinite horizon | Existence, uniqueness in some cases, a game with infinitely many equilibria | No claim about how many equilibria exist |
+| Bressan and Nguyen 2018 | One state, near linear-quadratic | Solutions survive small nonlinear changes. Generically there is one or infinitely many | Our Theorem 1 asks the same question with four states |
+| Priuli 2006 | One state, costs with a kink | One, none or infinitely many admissible solutions | Existence cannot be assumed, even in simple games |
+| Hamadène and Mannucci 2018 | Bounded controls, noise in every state, finite horizon | Regular values and Nash equilibria | Noise smooths the equations. We have none |
+| Rowat 2007 (abstract) | Linear-quadratic, controls bounded below | A linear solution and a condition for a continuum of others | Limits on actions can multiply equilibria |
+| Varga and others 2026 | Linear-quadratic with input limits | Approximate equilibria by predictive control. A bound on the distance between paths in the unconstrained case | They treat the exact constrained solution as intractable. Theorem 3 gives exact ones, for a few parameter sets |
 
-### What Bai, Jin and Lu already have
-
-- **Policy that shapes foreign technology.** This idea is theirs and not ours.
-- **Commitment against no commitment.** Only the Markov government subsidizes its own innovation when private innovation is efficient. We solve no commitment problem and cannot say how our result would change under one.
-- **Restraint and restriction.** With their preferences the dynamic motive raises or lowers the export tax depending on one parameter. A higher tax can discourage foreign innovation. In our game a restriction can build the target's capability. The two motives can therefore have opposite signs.
-
-What differs here: both sides restrict at once and react to the state, along the whole path. Their main analysis has a passive foreign government, and they treat Nash tariffs in an extension around the steady state. Their model has households, prices and welfare. Ours has none of these and takes payoffs as given, which is a weakness.
-
-### What the mathematics papers already have
-
-- **The question.** At zero response our game is linear-quadratic, and the response makes it nonlinear. Bressan and Nguyen ask exactly whether equilibria survive such a change, for one state.
-- **A warning.** A one-state linear-quadratic game can have infinitely many feedback equilibria. We have no reason to think four states are better behaved. We claim uniqueness only near each computed solution.
-
-What differs here: four states, responses of stated size (up to .7) instead of "small enough", and cases with a binding limit. The price is generality. Their theorems cover open sets of games. Each of our certificates covers one parameter point or a small box.
+**The price of Theorems 1 and 3 is generality.** Published theorems cover open sets of games. Each of our certificates covers one parameter point or a small box.
 
 ## Other work
 
@@ -32,31 +61,17 @@ What differs here: four states, responses of stated size (up to .7) instead of "
 |---|---|---|---|
 | Farrell and Newman 2019 (R01) | Abstract | Network position gives coercive power | We take the power as given and study how it decays |
 | Clayton, Maggiori and Schreger (R02), [NBER 33309](https://www.nber.org/papers/w33309) | Original, earlier in the project | Coercion and other countries' security policies fragment trade | Dependence falls through a law of motion that restriction speeds up |
-| Zou, Poncin and Bertinelli 2022 (R04) | Search summary of the abstract | U.S. and Chinese supply of rare earths from finite reserves, under open-loop and Markovian play. Payoffs are higher overall under open-loop play | There the choice is when and how much to extract. Here it is how much to restrict |
 | Liu, Rotemberg and Traiberman 2026 (R36) | Abstract | Sabotage of foreign productivity can be nonmonotone in trade policy | We separate falling leverage from falling payoff |
 | ["The Dynamics of Evasion"](https://ceepr.mit.edu/workingpaper/the-dynamics-of-evasion-the-price-cap-on-russian-oil-exports-and-the-amassing-of-the-shadow-fleet/) | Search summary | A target invests in evasion under a price cap | One restrictor and one target there |
 | Bressan and Shen 2004 | Abstract | Value equations can be ill-posed | We meet the same obstacle and work with analytic functions |
-| Priuli 2006, [non-smooth costs](https://arxiv.org/abs/math/0609729) | Introduction | One, none or infinitely many admissible solutions, depending on slopes | Our costs are smooth |
-| Varga and others 2026, [preprint](https://arxiv.org/pdf/2610.04614) | Abstract and introduction | Predictive control that approximates feedback equilibria, with a bound on the distance between paths | Bounds for an approximation. Ours prove an exact equilibrium near a computed one |
 | Anwar and others 2024 (R05), Hu and others 2024 (R06), Hayakawa and Yang 2026 (R07) | Abstracts | Mixed effects of export controls on research and patents | None measures qualified output |
-
-## What the paper adds, without a claim of priority
-
-1. Certified feedback equilibria for a coupled nonlinear game with four states. The interior cases have been checked by an AI referee. The cases with a binding limit have not.
-2. A closed form for how a target's response lowers leverage, with a separate part for restraint in advance.
-3. The direction of bias when policy reacts to capability, computed inside the model.
-
-## What is not new
-
-- That policy can be used to influence foreign technology, or that adaptation limits coercion.
-- That policy endogeneity biases a regression.
-- Computer-assisted proof by contraction near a numerical solution.
 
 ## What could not be read
 
 | Text | Why |
 |---|---|
-| Bai, Jin and Lu, July 2024 and journal versions | NBER and the journal site refuse automated access (403) |
-| Zou, Poncin and Bertinelli 2022, and the related [dissertation](https://orbilu.uni.lu/bitstream/10993/43749/1/Dissertation_Poncin_2020_13.pdf) | The repository's security certificate could not be verified here, and we did not bypass the check |
+| Bai, Jin and Lu, July 2024 and journal versions | NBER and the journal site refuse automated access (403). Our comparison rests on the September 2023 version |
+| Zou, Poncin and Bertinelli 2022 (R04), published version | The [repository](https://orbilu.uni.lu/handle/10993/50252) offers it only on request to the author. No one was contacted. We read the [2019 preprint](https://orbilu.uni.lu/handle/10993/39982) by the same authors and the [dissertation](https://orbilu.uni.lu/handle/10993/43749) instead |
+| Harris and Vickers 1995, Gerlagh and Liski 2011, Rowat 2007 | Only abstracts and bibliographic records were open to us |
 
-Versions, digests and retrieval times are in the [source record](../metadata/theory_literature_sources.json). The texts are copyrighted and are not in Git.
+An unread text supports no claim of novelty here. Versions, digests and retrieval times are in the [source record](../metadata/theory_literature_sources.json). The texts are copyrighted and are not in Git.

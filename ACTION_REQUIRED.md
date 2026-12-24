@@ -24,7 +24,7 @@ This would add a second interval for testing whether a model fit on 2023–24 tr
 
 ### AR-09 · Originals for two equipment peers
 
-The registered comparison is complete and needs nothing from you. KLA's ten filings are archived and match the supplied figures. Two gaps remain. The Applied Materials and Lam values have no archived originals, because both sites and the SEC refuse automated requests. Their quarters from April 2024 to January 2026 are also missing, which leaves two secondary contrasts without a classification. If convenient, save unchanged in a browser the earnings releases or filings for those quarters, plus the six documents already cited in the [source list](metadata/equipment_peer_sources.json). [Current result](docs/equipment_peer_panel_review.md)
+The registered comparison is complete and needs nothing from you. KLA's ten filings are archived and match the supplied figures. Two gaps remain. The Applied Materials and Lam values have no archived originals, because both sites and the SEC refuse automated requests. One more attempt on December 24, 2026 met the same refusals, and no further attempt is planned. Their quarters from April 2024 to January 2026 are also missing, which leaves two secondary contrasts without a classification. If convenient, save unchanged in a browser the earnings releases or filings for those quarters, plus the six documents already cited in the [source list](metadata/equipment_peer_sources.json). [Current result](docs/equipment_peer_panel_review.md)
 
 ### AR-10 · The omitted NBER paper
 
@@ -56,7 +56,7 @@ The filings establish some H200 and MI308 shipments and selected grants, revenue
 
 ### AR-12 · Two texts for the literature check
 
-The three closest papers have been read in earlier versions. Two texts are still unread: the journal version of Bai, Jin and Lu (2025), and Zou, Poncin and Bertinelli (2022). Both sites refuse or fail automated access, so a person must open them in a browser. [Comparison and access record](docs/literature_comparison.md)
+Two texts are still unread. Bai, Jin and Lu (July 2024 and the 2025 journal version) sit on sites that refuse automated access, so a person must open them in a browser. Zou, Poncin and Bertinelli (2022) is offered by its [repository](https://orbilu.uni.lu/handle/10993/50252) on request to the author. We read their 2019 preprint and the related dissertation instead. [Comparison and access record](docs/literature_comparison.md)
 
 ## Independent validation before publication
 
