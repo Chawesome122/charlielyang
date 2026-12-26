@@ -529,7 +529,7 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 
 ## Unresolved scientific requirements
 
-**No empirical China-free magnet-service series or2028/2031/2035probabilities; no population completion hazards; no causal semiconductor substitution effect; no coverage-valid historical SPOI; no identified national utility coefficients; feedback existence beyond responses of .7, and with binding actions beyond the certified cases, remain open. Feedback equilibrium is not unique in general, and no argument is known that selects among the continuum of Theorem S3.**
+**No empirical China-free magnet-service series or2028/2031/2035probabilities; no population completion hazards; no causal semiconductor substitution effect; no coverage-valid historical SPOI; no identified national utility coefficients; feedback existence beyond responses of .7, and with binding actions beyond the certified cases, remain open. Feedback equilibrium is not unique in general, and the only selection known among the continuum of Theorem S3, backward induction from a distant end, is fragile.**
 
 Full requirements:`audit/remaining_requirements.md`. The85-row acceptance ledger currently records:{counts}. A VERIFIED mathematical item is not empirical validation. The manuscript is **not publication-ready**.
 

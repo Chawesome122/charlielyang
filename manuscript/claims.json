@@ -924,6 +924,24 @@
     "sha256": "5217e58b861063e181b0d9150c821ac0e508097d70475e5acbec388b3e423786"
   },
   {
+    "claim": "With short decision periods and a last date after which nothing is earned, the static equilibrium is the only one at zero response. If only one target responds, its controller bears no pipeline damage and the response is small, there is one equilibrium, and as the end recedes and the periods shrink its long-run leverage tends to that of Theorem 4.",
+    "classification": "theoretical_written_proof_checked_by_ai_only",
+    "evidence": "outputs/scenario/weak_response/last_slope.csv",
+    "sha256": "e57c90f30f7a292b584ca00bcbc2cd8d1daaf557c4fd8204d361bb0a4df4709b"
+  },
+  {
+    "claim": "Solved backwards numerically with an end 40 years away, such games come within .0001 of the family of Theorem 4 in long-run log leverage, extrapolated to short periods, in four examples and at the baseline up to a response of .7, without pipeline damage to the controller.",
+    "classification": "numerical_continuation_at_hypothetical_parameters",
+    "evidence": "outputs/scenario/weak_response/last_date.csv",
+    "sha256": "e19547923072168b683f5f0c91d87b2b5f25152c9050d8a8297b3e3cbaf4fb65"
+  },
+  {
+    "claim": "That selection is fragile. To first order a kink of size one millionth, rounded over .03, in what is left at the end destroys concavity within 18 periods of a tenth in all four examples. At the baseline it dies out, but one rounded over .002 does not.",
+    "classification": "numerical_continuation_at_hypothetical_parameters",
+    "evidence": "outputs/scenario/weak_response/last_kink.csv",
+    "sha256": "86374f4e6f1c125d4f1e40a8df75b05beb8a1bdb05f736043f212c6dff1257a5"
+  },
+  {
     "claim": "If all twenty primitives move independently by up to 2.5 percent around the baseline and responses are at most .1125 in size, exact equilibria with one attracting rest state exist and a stronger target response lowers long-run leverage.",
     "classification": "theoretical_computer_assisted_robustness",
     "evidence": "outputs/scenario/independent_checks/analysis.json",

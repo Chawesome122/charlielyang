@@ -163,6 +163,30 @@ They rederived the formulas behind Theorem S2, reproduced its bounds with two so
 
 They rederived everything from the game, checked the reduction symbolically and solved for members of the continuum with their own program at responses 0 and .4. Of 18 simulated deviations by each country none paid.
 
+**A fourth mathematical reviewer** attacked a first version of Theorem S4, on games with a last date. It held. The text around it claimed too much, and the theorem claimed less than it could.
+
+| Finding | Answer |
+|---|---|
+| **"With a last date the continuum is gone" is false in continuous time.** The other equilibria survive even if nothing is left at the end | **Correct, and important.** What selects is the last date together with decision periods. Supplement S4 gives the counterexample, and the abstract, Section 6 and the limits say it |
+| **The selection is fragile in the examples.** A tiny kink at the end, or pipelines rounded to a fine grid, undoes it | **Correct.** The lead confirmed the kink with an exact recursion: a kink of size $10^{-6}$ suffices in all four examples. Every statement of the selection now calls it fragile. The grid result is the reviewer's own |
+| The bound on the response need not shrink as the horizon grows. They sketched why | **Correct.** The lead wrote the proof, and the theorem now covers every small response and not only the slope at zero |
+| **"The computation breaks down in Example 3" was a fault of our program.** Its polynomials did not reach far enough and magnified rounding errors | **Correct.** Fixed, with a test. Example 3 now agrees with our family at every response up to .7 |
+| "The end also matters" was misleading with periods of fixed length | Replaced |
+| Hypotheses and the order in which bounds are chosen were not spelled out | Added |
+
+They derived both recursions again, computed exact power series in the response without fitting, and found the same long-run leverage as our family in four examples and at the baseline. So the agreement does not come from smoothing by polynomials.
+
+**A fifth** attacked the new proof of Theorem S4 line by line. The theorem holds.
+
+| Finding | Answer |
+|---|---|
+| One inequality is false in the order in which the constants are chosen | **Correct.** Repaired by one factor, as they proposed |
+| "Forgotten if the power series converges beyond $\lvert S_1-u_1\rvert$" is false. The series must also cover all pipelines | **Correct.** Restated |
+| **The kink does not separate the examples from the baseline.** It dies out at the baseline because it is wide against $\lvert S_1-u_1\rvert$. A sharper one does not | **Correct.** The lead reproduced it: rounded over .002, a kink of $10^{-6}$ breaks the baseline after 14 periods. The text now says that the distance matters and not the sign |
+| "Smooth" is the wrong word, because the rounded kink is analytic. "Certified" was used for numerical solutions. The gap of .0001 holds after extrapolation only | **Correct.** All three reworded |
+
+They checked the step formula symbolically, both derivative bounds term by term, the limits, the construction in continuous time and the kink recursion.
+
 ## 5. What failed
 
 - A general sign rule for the interaction case at larger responses. None was found.
@@ -172,5 +196,5 @@ They rederived everything from the game, checked the reduction symbolically and 
 - The effect of a side's own response on the share it keeps. Open on part of the square.
 - A proof that play settles for other functions at responses of a stated size. Theorem 3 gives small responses only.
 - A certificate for Example 3 beyond a response of 1/4000. The method that covers ranges in the other three examples did not work there.
-- A selection argument among the equilibria of Theorem S3 at positive responses.
+- A robust selection among the equilibria of Theorem S3. Backward induction from a distant end selects ours (Theorem S4), but small irregularities can undo it and it fails in continuous time.
 - A foundation for the retaliation term. The wish for a stronger target needs only that the rival answers strongly. The reversal itself was worked out for one term.

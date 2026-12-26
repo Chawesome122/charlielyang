@@ -163,6 +163,7 @@ def main():
         ["scripts/run_weak_response.py"],
         ["scripts/run_larger_responses.py"],
         ["scripts/run_many_equilibria.py"],
+        ["scripts/run_last_date.py"],
         ["scripts/run_uncoupled.py"],
         ["scripts/run_rest_state.py"],
         ["scripts/run_parameter_directions.py"],

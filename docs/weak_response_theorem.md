@@ -138,7 +138,7 @@ $S_1^\circ$ is $S_1$ at the static equilibrium. This is a single controller who 
 - **(a) Isolated.** If $S_1>0$ at an empty pipeline and $S_1<1$ at a full one, no other equilibrium of this kind has a slope $\partial_{s_1}V_1$ close by.
 - **(b) A continuum.** $S_1<0$ at the zero-response rest state is exactly the condition of Corollary 1(a): the controller wants a stronger target. Then, under the conditions of Theorem 4, for every small $\beta_1\ge0$ infinitely many smooth equilibria lie around that of Theorem 4. Their long-run leverages fill an interval that does not shrink to a point as $\beta_1\to0$. The same holds if $S_1>1$, which needs $q_1q_2>0$ and is not a wish for a stronger target.
 
-**What follows.** With one responding target and $h_i=0$ every rise of leverage in Theorem 4 lies in case (b). So there the sign depends on which equilibria are compared. Theorem 4, the table above and Theorem S2 follow *one* analytic family through the static equilibrium at zero response. In it the single controller above would come to rest at the pipeline $S_1<0$, which never occurs. Analyticity alone does not single it out: for every number $c$ there is another analytic family through the same equilibrium whose slope of $\ln L_1$ at zero differs by $c$ times a fixed number. At zero response, without pipeline damage, pipelines affect no payoff, and strategies that ignore them are the natural choice. For positive responses we know no such argument.
+**What follows.** With one responding target and $h_i=0$ every rise of leverage in Theorem 4 lies in case (b). So there the sign depends on which equilibria are compared. Theorem 4, the table above and Theorem S2 follow *one* analytic family through the static equilibrium at zero response. In it the single controller above would come to rest at the pipeline $S_1<0$, which never occurs. Analyticity alone does not single it out: for every number $c$ there is another analytic family through the same equilibrium whose slope of $\ln L_1$ at zero differs by $c$ times a fixed number. At zero response, without pipeline damage, pipelines affect no payoff, and strategies that ignore them are the natural choice. For positive responses a [last date](#a-last-date-selects-this-family-theorem-s4) gives an argument, though a fragile one.
 
 **Why.** If both sides restrict less once the pipeline is fuller, a fuller pipeline is worth having to a controller whom its rival hurts much, and it restricts more to fill it. These are the equilibria with more leverage. If both restrict more once it is fuller, the controller keeps it low. Those have less leverage, and the controller is better off in them.
 
@@ -160,6 +160,35 @@ Change in $\ln L_1$ from the static equilibrium at zero response, without pipeli
 - **With the printed pipeline damage** ($h_1=.05$ in all four examples) the theorem does not apply. Other solutions still turn up in Example 1, with residuals below 1e−6: −.22 to +.21 at zero response and −.13 to +.49 at .4. [Values](../outputs/scenario/weak_response/printed_games.csv)
 - **At the baseline** $S_1=.35$ and $S_2=.36$. The theorem does not cover it, because both sides bear pipeline damage. The same program, started away from the certified equilibrium, returns to it at responses 0 and .7. In Examples 1 to 4 $S_1$ is −.53, −.91, −5.25 and −.30.
 - **Precedent.** For a linear-quadratic game Rowat (2007) reports in the abstract a continuum of nonlinear strategies that vanishes as the lower bounds on state and control are removed.
+
+## A last date selects this family (Theorem S4)
+
+Found by the lead on December 26, 2026. Two AI workers attacked it. The first showed that the text around it was false in continuous time and that its bound was too weak. The second derived the present proof again and found one constant chosen in the wrong order. [Code](../src/weaponized/game/last_date.py) · [Run](../scripts/run_last_date.py) · Proof in [Supplement S4](../manuscript/revised_supplement.pdf)
+
+**The game.** There are $N$ periods of length $\tau$. In each, both sides see the state and choose at the same time. Then the state moves, and after the last period nothing is earned. Such a game is solved backwards.
+
+- **At zero response** its only subgame-perfect equilibrium is the static one, with or without pipeline damage.
+- **For every small response,** if only one target responds and its controller bears no pipeline damage, there is again exactly one. One bound on the response serves every number of periods and all short enough periods. As the end recedes and periods shrink, the first rule and its long-run leverage tend to those of Theorem 4.
+- **At ordinary responses** there is no proof. Numerically, with an end 40 years away, the change in $\ln L_1$ is within .0001 of our family:
+
+| Game | Response | Last date, short periods | Family of Theorem 4 |
+|---|---:|---:|---:|
+| Baseline | .7 | −.3059 | −.3059 |
+| Example 1 | .7 | +.0637 | +.0638 |
+| Example 2 | .7 | +.0790 | +.0790 |
+| Example 3 | .1 | +.0129 | +.0129 |
+| Example 3 | .7 | −.1732 | −.1732 |
+| Example 4 | .7 | +.0966 | +.0966 |
+
+Without pipeline damage to country 1, extrapolated from periods of .1 and .05. Before extrapolation the gap is at most .0014. With the printed damage the four digits equal those of our solutions at the end of the certified ranges. [All cases](../outputs/scenario/weak_response/last_date.csv), [slopes at zero](../outputs/scenario/weak_response/last_slope.csv).
+
+**Where the argument is weak.**
+
+- **It needs periods.** In continuous time the other equilibria survive a last date, even if nothing is left at it. Supplement S4 shows how.
+- **It needs very regular values at the end.** Going back one period uses a derivative, so small irregularities near the rest state grow. A kink of size $10^{-6}$, rounded over .03, ends concavity within 18 periods of .1 in all four examples, to first order. At the baseline it dies out, but a sharper one, rounded over .002, does not. The further $S_1$ lies from $u_1$, the blunter the kinks that suffice. [Values](../outputs/scenario/weak_response/last_kink.csv). In an AI reviewer's computation, rounding pipelines to a grid of 6,001 points had the same effect in Examples 1 and 4.
+- **A rivalry between states may have no end.**
+
+**Precedent.** Cartigny and Michel (2003) and de Frutos and Martín-Herrán (2018) choose among equilibria of simpler games. We read their abstracts only.
 
 ### Two cases outside the conditions of (d)
 

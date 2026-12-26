@@ -218,7 +218,7 @@ def test_resume_refuses_changed_outputs():
 
 def test_literature_record_separates_read_from_unread():
     record = json.loads((ROOT / "metadata/theory_literature_sources.json").read_text())
-    assert len(record["read"]) == 9 and len(record["not_read"]) == 14 and not any(r["read"] for r in record["not_read"])
+    assert len(record["read"]) == 9 and len(record["not_read"]) == 16 and not any(r["read"] for r in record["not_read"])
     for r in record["read"]:
         assert re.fullmatch("[0-9a-f]{64}", r["sha256"]) and r["retrieved_utc"].startswith(("2026-12-23", "2026-12-24")) and r["archive_path"] is None and not r["original_at_vintage_bytes_certified"]
     page = (ROOT / "docs/literature_comparison.md").read_text()

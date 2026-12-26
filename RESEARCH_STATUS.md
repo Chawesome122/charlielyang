@@ -90,7 +90,7 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-26 (UTC). M
 - Reciprocal constant-commitment benchmark: **9 hypothetical scenarios / 27 starts** satisfy sufficient concavity/contraction bounds within the constant-path strategy class. Full original four-state payoff crosschecks: 54; maximum refined gradient KKT residual 5.74e-12. Not feedback or unrestricted open-loop equilibrium; ordinary numerical ODE integration is not interval certified.
 - Fixed-opponent dynamic audit: **8 unilateral discounted-control solves / 4 original archives**, all converged. Ordinary floating-point comparison bounds leave positive17/21 regret below 5.35e-10 and show explicit gains for failed negative17 policies, maximizing over model grid states, not empirical probabilities.
 - Safeguarded negative-response iteration: **12 registered attempts**, 3 accepted coarse candidates, 0 accepted fine candidates and 9 fine failures. Original gain/action/linear conditions preserved; source-hashed archives separately audited.
-- Current paper: **manuscript/revised_paper.pdf (26 pages)** with **manuscript/revised_supplement.pdf (16 pages)**. Full record, partly superseded: manuscript/main.pdf (99 pages). Bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
+- Current paper: **manuscript/revised_paper.pdf (27 pages)** with **manuscript/revised_supplement.pdf (18 pages)**. Full record, partly superseded: manuscript/main.pdf (99 pages). Bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
 - Suite of the last full pipeline run: **862 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
 
 ## Replication outcome
@@ -158,7 +158,7 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-26 (UTC). M
 
 ## Unresolved scientific requirements
 
-**No empirical China-free magnet-service series or 2028/2031/2035 probabilities; no population completion hazards; no causal semiconductor substitution effect; no coverage-valid historical SPOI; no identified national utility coefficients; feedback existence beyond responses of .7, and with binding actions beyond the certified cases, remain open. Feedback equilibrium is not unique in general, and no argument is known that selects among the continuum of Theorem S3.**
+**No empirical China-free magnet-service series or 2028/2031/2035 probabilities; no population completion hazards; no causal semiconductor substitution effect; no coverage-valid historical SPOI; no identified national utility coefficients; feedback existence beyond responses of .7, and with binding actions beyond the certified cases, remain open. Feedback equilibrium is not unique in general, and the only selection known among the continuum of Theorem S3, backward induction from a distant end, is fragile.**
 
 Full requirements:`audit/remaining_requirements.md`. The 85-row acceptance ledger currently records:{'PARTIAL': 60, 'VERIFIED': 20, 'BLOCKED': 4, 'NOT ATTEMPTED': 1}. A VERIFIED mathematical item is not empirical validation. The manuscript is **not publication-ready**.
 
