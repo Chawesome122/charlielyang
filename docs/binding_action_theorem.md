@@ -1,6 +1,6 @@
 # Exact equilibria when action limits bind
 
-Every parameter here is hypothetical. This is internal mathematics, checked by exact computation and by adversarial tests. An independent AI referee found a gap in the earlier global construction. The proof below replaces it. The referee has not seen the new version, and no differential-games specialist has reviewed it.
+Every parameter here is hypothetical. This is internal mathematics, checked by exact computation and by adversarial tests. This is the fourth version of the proof. On December 26, 2026 two AI reviewers inside the project attacked the third version separately. Both found the same defects and the same repair, given below. An earlier outside AI referee has not seen it, and no differential-games specialist has reviewed it. [Superseded version](superseded/binding_action_theorem_before_20261226.md)
 
 **Results.**
 
@@ -25,7 +25,7 @@ Because $0\le q_0q_1<1$, the two projections have one common fixed point for any
 
 ## Theorem
 
-Let $X$ be a product of capability intervals and $[0,1]^2$. Let $V^*$ be analytic near $X$ and solve the system **without** limits, with policies $u^*$ (which may exceed one). Write $D=\{x\in X:u_0^*\le1,\ u_1^*\le1\}$, $\psi=r_0+r_1$, $c_j=\partial_{s_j}\dot r_j$ and $\lambda_j=-\partial_{r_j}\dot r_j$.
+Let $X$ be a product of capability intervals and $[0,1]^2$. Let $k_i=1$, $q_i\ge0$ and $q_0q_1<1$. Let $V^*$ be analytic near $X$ and solve the system **without** limits, with policies $u^*$ (which may exceed one). Write $D=\{x\in X:u_0^*\le1,\ u_1^*\le1\}$, $\psi=r_0+r_1$, $c_j=\partial_{s_j}\dot r_j$ and $\lambda_j=-\partial_{r_j}\dot r_j$.
 
 **The closed system.** Outside $D$ give each player $j$ a pair $w_j=(\pi_j,\sigma_j)$, a *tentative action* $y_j$ and an action $\hat u_j$:
 $$y_j=a_j(1-r_j)+\kappa_j\pi_j+q_j,\qquad \hat u_j=\Pi_{[0,1]}(y_j),$$
@@ -35,21 +35,25 @@ with $w_j=w_j^*:=(\partial_{s_j}V_j^*,\partial_{r_j}V_j^*)$ where the path enter
 Two regions follow from the solution. They are not part of the construction:
 $$S_i=\{x\notin D:\ y_j<1\}\quad(\text{$i$ at the limit, $j$ free}),\qquad B=\{x\notin D:\ y_0\ge1,\ y_1\ge1\}.$$
 
-In $S_i$ the pair $w_j$ of the free player will be the true gradient. The pair $w_i$ of the limited player is only an *index* that tells whether $i$ is still at the limit. The true gradient of $V_i$ is another function there, because $j$'s action moves with the state.
+The pair $w_j$ of the free player will be the true gradient of $V_j$ in its own block. The pair $w_i$ of the limited player is only an *index* that tells whether $i$ is still at the limit. The true gradient of $V_i$ is another function, because $j$'s action moves with the state. That holds in $S_i$ **and in the part of $B$ behind it**. There the two solve the same linear equations from different values and never meet. At responses (.4, .4) they differ by up to 2e−4, and in $S_0$ the true multiplier is .046 where the index gives .119. The signs agree and the sizes do not.
+
+Write $\mu_i=a_i(1-r_i)+\kappa_i\partial_{s_i}V_i+q_i\hat u_j-1$ for the true multiplier.
 
 **Assumptions**, all checked by the verifier in exact arithmetic:
 
 - **(H1)** $X$ is forward invariant for all admissible actions.
 - **(H2)** $u^*>0$ on $X$. If $x\in D$ and $u_i^*(x)=1$, then $F(x,u^*)\cdot\nabla u_i^*<0$.
 - **(H3)** $\dot\psi\ge c_0>0$ on the closure of $X\setminus D$. This does not depend on actions, because $\dot r$ does not.
-- **(H4)** There are two products of closed intervals. The first, for $S_i$, holds the exit values of the first derivatives of $w_j$ and of $(w_j,\nabla V_i)$, computed at the points of $D$ with $u_i^*=1$. The second, for $B$, holds the first one's values of $w_j$ and $(\partial_{s_i},\partial_{r_i})V_i$ and the exit values of $w_i^*$. For each listed derivative, with $y'=\gamma y-f$, the verifier shows $\gamma>0$ and that $f/\gamma$ stays in the product as long as the arguments do and the region's defining inequalities hold.
-- **(H5)** With derivatives in these products: in $S_i$ the true multiplier $\mu_i=a_i(1-r_i)+\kappa_i\partial_{s_i}V_i+q_i\hat u_j-1$ falls along the flow wherever it is nonnegative, and $y_j>0$. Every tentative action falls along the flow wherever it is at least one, for all $w$ in the second product.
+- **(H4)** For each $S_i$ there is a product $Q_i$ of closed intervals for the pair $w_j$, its first derivatives and $\nabla V_i$. It holds their exit values where $u_i^*=1$. Write $y'=\gamma y-f$ along the flow for each number. At every state with $\mu_i\ge0$ and $0\le y_j\le1$, and all arguments in $Q_i$, $\gamma>0$ and $f/\gamma$ lies in $Q_i$. For each player $k$ there is a product $R_k$ for a pair. It holds $w_k^*$ where $u_k^*=1$, and the values that $Q_0,Q_1$ allow for $w_k$ and for $(\partial_{s_k},\partial_{r_k})V_k$. It has the same property for (C) at every state where the tentative action formed from the pair is at least one.
+- **(H5)** Where $Q_i$ was checked, $y_j>0$ and $\mu_i$ falls along the flow. Where $R_k$ was checked, the tentative action of $k$ falls along the flow.
+
+The condition $\mu_i\ge0$ in (H4) matters. Without it the bounds fail, by .042 at responses (.4, .4). The verifier has always used it. The earlier text did not say so.
 
 **Then** (C) has exactly one Lipschitz solution on $X$. The payoffs $V_i$ of $\hat u$ are $C^1$. $\hat u$ is the unique mutual best reply in the constrained Hamiltonians at $\nabla V$ everywhere on $X$, and it is a Nash equilibrium against every measurable unilateral deviation, from every start in $X$.
 
 ### Proof
 
-This is the third version. The second assumed in one step what it had to prove. An independent referee found that. [What changed](#what-the-reviews-changed).
+[What each review changed](#what-the-reviews-changed).
 
 **Step 0, the core.** $u^*$ is admissible on $D$. By (H2) a path cannot leave $D$, also not where both actions equal one, since each active $u_i^*$ falls. So $D$ is forward invariant and $V_i^*$ is the discounted payoff there. After entering $D$, a path has $u^*<1$ at all later times: a later time with $u_i^*=1$ would need $u_i^*>1$ just before it.
 
@@ -65,30 +69,29 @@ By (H2) and compactness there are $\eta,\nu>0$ with $F(x,u^*)\cdot\nabla u_k^*\l
 
 Both surfaces $\{u_k^*=1\}$ may be active at $x'$. They may cross, touch or coincide. Nothing was assumed about their normals.
 
-**Step 3, one step down.** *For every $M$ there is $\varepsilon(M)>0$ such that each solution on a $Y_c$ whose bounds and Lipschitz constants on $P_c$ are at most $M$ extends in exactly one way to a solution on $Y_{c-\varepsilon}$.*
+**Step 3, one step down.** *For every $M$ there is $\varepsilon(M)>0$ such that each solution on a $Y_c$ whose bound and Lipschitz constant on $P_c$ are at most $M$ extends in exactly one way to a solution on $Y_{c-\varepsilon}$.*
 
 (a) *The known data are Lipschitz on $Y_c\cap P_{c-\varepsilon}$*, which need not be convex. Take $x\in P_c\setminus D$ and $z\in D$ with $\psi(z)<c$, close to each other. Then $z$ is near $\partial D$, so by continuity of (H3) $\psi$ rises at rate at least $c_0/2$ along the flow in $D$ from $z$. That path reaches $P_c$ at some $z'\in D$ with $|z-z'|\le C|c-\psi(z)|\le C'|x-z|$. Now compare $x$ with $z'$ inside $P_c$, and $z'$ with $z$ inside $D$, where $w=w^*$ is smooth.
 
-(b) *The map.* Let $\mathcal G$ be the functions $w$ on $P_{c-\varepsilon}$ that equal the known data on $Y_c$, with bound and Lipschitz constant at most $M'$. For $w\in\mathcal G$ let $\hat u_w=\Pi(y(z,w))$ outside $D$ and $u^*$ on $D$. This is Lipschitz on the convex set $P_{c-\varepsilon}$, because the two formulas agree on $\partial D$. Follow its flow from $x$ to the first time $\theta(x)$ in $Y_c$. By (H3), $\theta\le\varepsilon/c_0$. Define
+(b) *The map.* Let $\mathcal G$ be the functions $w$ on $P_{c-\varepsilon}$ that equal the known data on $Y_c$, with $|w|\le M+1$ and Lipschitz constant at most $M'$. This class is not empty once $M'$ is above the constant of a Lipschitz extension of the data. The two constants are kept apart on purpose: $N$ is bounded on the class by a number that depends on $M$ only. For $w\in\mathcal G$ let $\hat u_w=\Pi(y(z,w))$ outside $D$ and $u^*$ on $D$. This is Lipschitz on the convex set $P_{c-\varepsilon}$, because the two formulas agree on $\partial D$. Follow its flow from $x$ to the first time $\theta(x)$ in $Y_c$. By (H3), $\theta\le\varepsilon/c_0$. Define
 $$(\mathcal Tw)(x)=w(\phi_\theta(x))-\int_0^{\theta(x)}N(\phi_t(x),w(\phi_t(x)))\,dt,$$
 where $N$ is the right-hand side of (C).
 
-(c) *$\mathcal T$ maps $\mathcal G$ into itself.* Take $x,y$ at distance $d$ with $\theta(x)\le\theta(y)$. At time $\theta(x)$ the two paths are at most $2d$ apart. The path from $y$ then needs at most $Cd$ more time: if $x$ arrived through $\{\psi=c\}$ this is (H3), and if it arrived through $\partial D$ it is Step 2. The constant $C$ does not depend on $M'$. (For $d>r_0$ the paths move by at most $C\varepsilon$, which is small against $r_0$.) So the Lipschitz constant of $\mathcal Tw$ is at most $C''(M)+C'''(M')\varepsilon$. Choose $M'=C''(M)+1$ and then $\varepsilon$ small.
+(c) *$\mathcal T$ maps $\mathcal G$ into itself.* Take $x,y$ at distance $d$ with $\theta(x)\le\theta(y)$. At time $\theta(x)$ the two paths are at most $2d$ apart. The path from $y$ then needs at most $Cd$ more time: if $x$ arrived through $\{\psi=c\}$ this is (H3), and if it arrived through $\partial D$ it is Step 2. The constant $C$ does not depend on $M'$. (For $d>r_0(M')$ the paths move by at most $C\varepsilon$, which is small against $r_0$.) So the Lipschitz constant of $\mathcal Tw$ is at most $C''(M)+C'''(M')\varepsilon$. The order of choices is $M$, then $M'$ above $C''(M)+1$ and the extension constant, then $r_0(M')$, then $\varepsilon$.
 
 (d) *Contraction.* If $w,\tilde w\in\mathcal G$ differ by at most $e$, their fields differ by $Ce$, their paths over time $\varepsilon/c_0$ by $C\varepsilon e$, their entry times by $C\varepsilon e$ (as in (c)), and so $\mathcal Tw$ and $\mathcal T\tilde w$ by $C\varepsilon e$. For small $\varepsilon$ this is at most $e/2$. The fixed point is the extension. Any other Lipschitz extension lies in such a class for a smaller step and so agrees. ∎
 
 Gaps, overlaps and inconsistent extensions cannot arise. The field is a function on $P_{c-\varepsilon}$ from the outset and not a union of swept sheets.
 
-**Step 4, the order of regions along a path.** Take a solution on $Y_c$ and a path from $x\in P_c\setminus D$. By (H3) it enters $D$, once, after at most $\tau_{\max}=(\max_X\psi-\min_X\psi)/c_0$. Follow it backward from its entry point $x'$. The pairs start at $w^*(x')$ and stay in the second product of (H4). By (H5) each $y_k$ grows backward as long as it is at least one.
+**A fact about boxes.** *Let $y'=\gamma y-f$ start in a closed product of intervals and be followed backward. Let $h\ge0$ at the start. Suppose that whenever $y$ is in the product and $h\ge0$, we have $\gamma>0$, $f/\gamma$ in the product, and $h$ falling forward. Then backward $y$ stays in the product and $h>0$.*
 
-- *$u_i^*(x')=1>u_j^*(x')$.* Then $y_i\ge1$ at $x'$ and stays above one. $y_j$ starts below one. The path is in $S_i$ until $y_j$ reaches one, if it ever does, and in $B$ before that.
-- *$u_0^*(x')=u_1^*(x')=1$.* Both tentative actions equal one at $x'$ and exceed one just before. The path is in $B$ up to its entry.
+Let $t^*$ be the last backward time up to which both hold, and $e$ the distance of $y$ from the product a little later. At $t^*$ the field does not point outward, so $e=o(t)$ with $t$ the time since $t^*$. $h$ grows backward at a positive rate, so $h\ge ct$ and also $h\ge ct-Le$ at the projection of $y$ onto the product. There the assumptions hold as long as $Le\le ct$, so $e'\le L'e$ with $e(0)=0$, and $e=0$. So $Le\le ct$ never fails and $t^*$ was not the last such time. ∎ Weak inclusions suffice.
 
-So $X\setminus D=S_0\cup S_1\cup B$, forward itineraries are $B\to S_i\to D$, $S_i\to D$ or $B\to D$, and there is no re-entry. At all but at most two times a path is in the interior of $D$, in $S_i$ or in $\{y_0>1,y_1>1\}$. These three sets are relatively open. The corner $u_0^*=u_1^*=1$ needs no separate treatment: which case applies is decided by the entry point alone.
+**Step 4, the limited player.** By (H3) each path from $x\in P_c\setminus D$ enters $D$, once, after at most $\tau_{\max}=(\max_X\psi-\min_X\psi)/c_0$. Let $x'$ be its entry point and $u_i^*(x')=1$. Then $w_i(x')=w_i^*(x')$ is in $R_i$ and $y_i(x')=1+q_i(1-u_j^*(x'))\ge1$. **This is where $q_i\ge0$ is needed.** While $y_i\ge1$, $\hat u_i=1$ and $(r_i,s_i,w_i)$ is a closed system that does not involve $j$. The fact above with $h=y_i-1$ gives $y_i>1$ at all earlier times. So player $i$ is at the limit on the whole path before $x'$.
 
-(In $S_i$ the pair $w_j$ lies in the first product, which the second contains.)
+**Step 5, the region $S_i$.** Let $O_i$ be the set of points whose path enters where $u_i^*=1>u_j^*$ and has $0<y_j<1$ until then. By Step 4, $\hat u=(1,y_j)$ there. By continuity of paths and entry points $O_i$ is relatively open.
 
-**Step 5, the field is $C^1$ in $S_i$.** Let $x_0\in S_i$. Its path runs in $S_i$ to a point of $\Gamma_i^\circ=\{u_i^*=1>u_j^*\}$, an analytic surface with normal $n=\nabla u_i^*$ and $F\cdot n<0$. Near this path $\hat u_i=1$, $0<\hat u_j=y_j<1$, and $(z,w_j)$ solves an analytic autonomous system in $\mathbb R^6$. Let $E(\xi,t)$ be its backward solution from $(\xi,w_j^*(\xi))$, $\xi\in\Gamma_i^\circ$. Because $F\cdot n\ne0$, $E$ is an immersion. Let $E_z$, $E_w$ be its parts. On $X$, $E_w=w_j\circ E_z$ with $w_j$ Lipschitz, so $|DE_wv|\le M|DE_zv|$ for every direction $v$, first at interior points of $X$ and then by continuity at its faces. If $DE_zv=0$, then $DE_wv=0$, so $DEv=0$ and $v=0$. So $DE_z$ is invertible, and $w_j=E_w\circ E_z^{-1}$ is analytic near $x_0$, up to and including the exit surface. **This is where the projection of characteristics is shown to be invertible.** It follows from the Lipschitz solution of Step 3 and is not assumed.
+*Smoothness.* Let $x_0\in O_i$. Its path runs to a point of $\Gamma_i^\circ=\{u_i^*=1>u_j^*\}$, an analytic surface with normal $n=\nabla u_i^*$ and $F\cdot n<0$. Near this path $(z,w_j)$ solves an analytic autonomous system in $\mathbb R^6$. Let $E(\xi,t)$ be its backward solution from $(\xi,w_j^*(\xi))$, $\xi\in\Gamma_i^\circ$. Because $F\cdot n\ne0$, $E$ is an immersion. Let $E_z$, $E_w$ be its parts. On $X$, $E_w=w_j\circ E_z$ with $w_j$ Lipschitz, so $|DE_wv|\le M|DE_zv|$ for every direction $v$. This holds first at interior points of $X$, whose paths stay interior until entry, and then by continuity at faces. If $DE_zv=0$, then $DE_wv=0$, so $DEv=0$ and $v=0$. So $DE_z$ is invertible, and $w_j=E_w\circ E_z^{-1}$ is analytic near $x_0$, up to and including the exit surface. **This is where the projection of characteristics is shown to be invertible.** It follows from the Lipschitz solution of Step 3 and is not assumed.
 
 *Exit values.* On the $S_i$ side of $\Gamma_i^\circ$, the derivatives of $\pi_j$ along the surface equal those of $\pi_j^*$, and the derivative along $F$ is given by (C). In $D$ the derivative along $F$ has the extra term $-(\partial_{s_j}u_i^*)G_j$ with $G_j=\partial_{u_i}\pi_j^{\rm flow}+\kappa_i\partial_{s_i}V_j^*$. So
 $$\nabla\pi_j^{S}=\nabla\pi_j^*+\frac{G_j}{F\cdot n}\,n_{s_j}\,n,\qquad \nabla\sigma_j^{S}=\nabla\sigma_j^*+\frac{G_j}{F\cdot n}\,n_{r_j}\,n .$$
@@ -96,19 +99,27 @@ This is the rank-one Hessian jump that the verifier uses. Here it is derived fro
 
 *Symmetry.* $\omega=\partial_{s_j}\sigma_j-\partial_{r_j}\pi_j$ is zero at the exit, since the two jumps agree. Differentiating (C) gives $\omega'=(\rho_j+\lambda_j+\kappa_j-\kappa_j^2\partial_{s_j}\pi_j)\,\omega$. So $\omega=0$ in $S_i$.
 
-**Step 6, values are $C^1$.** *Lemma. Let $f$ be Lipschitz on $Y_c$ and $C^1$ on a relatively open set $O$, and let each path of $\dot z=f$ from $Y_c$ lie in $O$ at all but finitely many times. Then its flow $\phi_t$ is $C^1$ in the start.* Difference quotients of $\phi_t$ are bounded by Gronwall. At each time with $\phi_t(x)\in O$ the integrand of the variational equation converges, so by dominated convergence every limit of the quotients solves $Y'=Df(\phi_t(x))Y$, $Y(0)=I$, whose solution is unique. The same argument with $x_k\to x$ gives continuity of the derivative. ∎
+*Values.* *Lemma. Let $f$ be Lipschitz on a forward invariant set and $C^1$ on a relatively open part $O$, and let each path of $\dot z=f$ lie in $O$ at all but finitely many times. Then its flow $\phi_t$ is $C^1$ in the start.* Difference quotients of $\phi_t$ are bounded by Gronwall. At each time with $\phi_t(x)\in O$ the integrand of the variational equation converges, so by dominated convergence every limit of the quotients solves $Y'=Df(\phi_t(x))Y$, $Y(0)=I$, whose solution is unique. The same argument with $x_k\to x$ gives continuity of the derivative. ∎
 
-By Steps 4 and 5 the lemma applies to $f=F(\cdot,\hat u)$. Fix $T>\tau_{\max}$, the same for all starts. Then $\phi_T(x)\in D$ and
-$$V_i(x)=\int_0^Te^{-\rho_it}\pi_i(\phi_t(x),\hat u)\,dt+e^{-\rho_iT}V_i^*(\phi_T(x)).$$
-By the same dominated convergence $V_i\in C^1$. **No derivative of an infinite-horizon integral occurs, and no hitting time is differentiated.** Differentiating $V_i(x)=\int_0^te^{-\rho_i\tau}\pi_i+e^{-\rho_it}V_i(\phi_t(x))$ gives $\rho_iV_i=\pi_i+F\cdot\nabla V_i$ on $Y_c$ and the equations of the components of $\nabla V_i$ along paths. In $S_i$ those of $V_j$ are (C), so $w_j=(\partial_{s_j},\partial_{r_j})V_j$ there. In the interior of $B$ those of both players are the linear equations of (C) with actions one.
+$D\cup O_i$ is forward invariant, and its paths meet the exit surface once. So the lemma applies to it. Fix $T>\tau_{\max}$, the same for all starts. Then $\phi_T(x)\in D$ and
+$$V_k(x)=\int_0^Te^{-\rho_kt}\pi_k(\phi_t(x),\hat u)\,dt+e^{-\rho_kT}V_k^*(\phi_T(x)),$$
+which is $C^1$. **No derivative of an infinite-horizon integral occurs, and no hitting time is differentiated.** Hence $\rho_kV_k=\pi_k+F\cdot\nabla V_k$ on $O_i$, and the components of $\nabla V_k$ solve the differentiated equations along paths.
 
-**Step 7, bounds and true multipliers.** Follow a path backward in $S_i$ from its exit, where $\mu_i=0$. As long as $\mu_i\ge0$ the state satisfies the inequalities under which (H4) was checked. A closed product of intervals on whose faces the backward field does not point outward cannot be left (Nagumo), so all listed derivatives stay in it, and weak inclusions suffice. Then (H5) makes $\mu_i$ fall forward, so it grows backward from zero and is positive. The set of times with these properties is closed and open, so it is the whole stay in $S_i$. In $B$ the true multipliers start at $\mu_i>0$, $\mu_j=0$ (behind $S_i$) or at zero for both (behind $D$). They solve the equations that (H5) was checked for, so both are positive before that.
+*The free player's pair is its gradient.* Let $e=(\partial_{s_j},\partial_{r_j})V_j-w_j$. Since $\hat u_j=y_j$, the marginal value of $j$'s action is $\kappa_je_1$, and
+$$e_1'=(\rho_j+\kappa_j-\kappa_j\partial_{s_j}\hat u_j)\,e_1-c_je_2,\qquad e_2'=(\rho_j+\lambda_j)\,e_2-\kappa_j(\partial_{r_j}\hat u_j)\,e_1 .$$
+This is linear and homogeneous with $e=0$ at the exit. So $e=0$, and $j$'s first-order condition holds.
 
-**Step 8, constants that do not depend on the level.** On $P_c$ the gradient of $\hat u$ is bounded on $D$, bounded in $S_i$ by the product of (H4), and zero almost everywhere in $B$, because a Lipschitz function has zero gradient almost everywhere on a set where it is constant. $\partial D$ lies in two analytic surfaces with nonzero normal and has measure zero. $\hat u$ is Lipschitz on the convex set $P_c$, so its Lipschitz constant is the essential supremum of its gradient, a number $\Lambda$ that depends only on the certified bounds. Along the flow $w$ solves a linear equation for time at most $\tau_{\max}$. With Gronwall and Step 2 its bound and Lipschitz constant are at most a number $M$ that depends only on $\Lambda$, $c_0$, $\nu$ and the game.
+*Bounds.* Go backward from the exit, where $\mu_i=u_i^*-1=0$. As long as the path is in $O_i$ we have $0<y_j<1$. The fact about boxes with $Q_i$ and $h=\mu_i$ shows that all listed numbers stay in $Q_i$ and that $\mu_i>0$. By (H5) $y_j$ stays above a positive number. So the path can leave $O_i$ backward only through $y_j=1$.
+
+**Step 6, the region $B$ and the order.** At such a point $w_j$ is in $R_j$ by (H4). With $h=y_j-1$ we get $y_j>1$ at all earlier times, and $y_i>1$ by Step 4. If both $u_k^*(x')=1$, Step 4 applies to both players and the path is in $B$ up to entry. So $S_i=O_i$ and $X\setminus D=S_0\cup S_1\cup B$. Forward itineraries are $B\to S_i\to D$, $S_i\to D$ or $B\to D$. There is no re-entry, and there are at most two switches. The corner $u_0^*=u_1^*=1$ needs no separate treatment: which case applies is decided by the entry point alone.
+
+**Step 7, values and multipliers everywhere.** At all but at most two times a path is in the interior of $D$, in $S_i$ or in $\{y_0>1,y_1>1\}$, and these sets are relatively open. The lemma now applies on all of $Y_c$. So $V_k\in C^1$ and $\rho_kV_k=\pi_k+F\cdot\nabla V_k$ there. In $B$ actions are constant, so $(\partial_{s_k},\partial_{r_k})V_k$ solves the linear equations of (C) with action one, for **both** players. The starts are these. Behind $S_i$: for $i$ a value that $Q_i$ allows, with $\mu_i>0$, and for $j$ the pair $w_j$, with $\mu_j=0$. Behind $D$: $w_k^*$, with $\mu_k=0$. By (H4) all of them lie in $R_k$. With $h=\mu_k$ both multipliers are positive at all earlier times.
+
+**Step 8, constants that do not depend on the level.** On $P_c$ the gradient of $\hat u$ is bounded on $D$, bounded in $S_i$ by the products $Q_i$, and zero almost everywhere in $B$, because a Lipschitz function has zero gradient almost everywhere on a set where it is constant. $\partial D$ lies in two analytic surfaces with nonzero normal and has measure zero. $\hat u$ is Lipschitz on the convex set $P_c$, so its Lipschitz constant is the essential supremum of its gradient, a number $\Lambda$ that depends only on the certified bounds. Along the flow $w$ solves a linear equation for time at most $\tau_{\max}$. With Gronwall and Step 2 its bound and Lipschitz constant are at most a number $M$ that depends only on $\Lambda$, $c_0$, $\nu$ and the game.
 
 So every step of Step 3 can use the same $\varepsilon(M)$. Finitely many steps lead from $c_1$ to $\min_X\psi$, and $Y_c=X$.
 
-**Step 9, optimality.** By Steps 4 and 7, $\hat u$ satisfies both players' first-order conditions with the right multiplier signs at every state, and the Hamiltonians are concave in the own action. Since $q_0q_1<1$, this mutual best reply is unique. Fix $i$ and the rival's policy. For any measurable $v:[0,\infty)\to[0,1]$ the path exists, is unique and stays in $X$. Because $V_i\in C^1(X)$ and the path is absolutely continuous, $\frac{d}{dt}(e^{-\rho_it}V_i)\le-e^{-\rho_it}\pi_i(z,v,\hat u_j)$ almost everywhere. Integrating, the payoff is at most $V_i(x)$, since $e^{-\rho_iT}V_i\to0$. The deviating path may visit the regions in any order. Equality holds for $v=\hat u_i$. ∎
+**Step 9, optimality.** By Steps 5 and 7, $\hat u$ satisfies both players' first-order conditions with the right multiplier signs at every state, and the Hamiltonians are concave in the own action. Since $q_0q_1<1$, this mutual best reply is unique. Fix $i$ and the rival's policy. For any measurable $v:[0,\infty)\to[0,1]$ the path exists, is unique and stays in $X$. Because $V_i\in C^1(X)$ and the path is absolutely continuous, $\frac{d}{dt}(e^{-\rho_it}V_i)\le-e^{-\rho_it}\pi_i(z,v,\hat u_j)$ almost everywhere. Integrating, the payoff is at most $V_i(x)$, since $e^{-\rho_iT}V_i\to0$. The deviating path may visit the regions in any order. Equality holds for $v=\hat u_i$. ∎
 
 ### Horizon
 
@@ -123,13 +134,18 @@ $\tau_{\max}$ is computed for each certificate on its own box. The smallest clim
 | $\partial_{s_j}\sigma=\partial_{r_j}\pi$ was used without proof | Own review | No | One-line equation for the difference |
 | The verifier took the least drive over two corners only | Own review | No certificate reached it | Sub-boxes, no corner argument |
 | **Regions were defined by hitting times of a field whose existence was being proved. Simultaneous switches were dismissed with "the angle does not matter"** | **Referee** | **The proof was incomplete. The result stands** | **The closed system (C). Its solution is constructed first, and regions are read off afterwards** |
+| **Steps 4 to 7 were circular. Step 4 placed $w_j$ in the first product. That was checked only for $\mu_i\ge0$, which Step 7 proved with the help of Step 4** | **Two reviewers inside the project, separately, December 26, 2026** | **The proof was incomplete. The result stands** | **$S_i$ is treated first and locally, then $B$. No new hypothesis** |
+| $q_i\ge0$ was not stated. Without it the claim is false: at $q_i=-1/5$ the action jumps by .126 on $\partial D$ | One of the two | No certificate has $q<0$, and the verifier refuses it | Added |
+| (H4) was printed without the condition $\mu_i\ge0$ that the verifier uses | One of the two | No | Stated |
+| The paper called $w_i$ the gradient of $V_i$ in $B$. Behind $S_i$ that is false | Both | No. Nothing used it | Corrected |
+| Step 3 used one constant for the bound and the slope of $w$ | Both | No | Two constants |
 | The interior symbol was stated for zero complementarity only | Referee | No | [Corrected below](#the-interior-symbol) |
 
 **Why (C) was available all along.** The check that both multipliers fall in $B$ uses exactly the equations of (C), on all states where a tentative action is at least one, and with intervals that contain the limited player's exit values. So it already covered the index of the limited player inside $S_i$. The verifier now asserts this inclusion. All 24 certificates pass unchanged.
 
 **A numerical cross-check by another route.** For six certificates, (C) was integrated backward from random points of $\partial D$ and compared with forward shooting, which chooses its region first. Regions, order and actions agree, and neighbouring points swept by different characteristics give nearby actions. [Counts](../outputs/scenario/binding_actions/field_crosscheck.csv). This is ordinary numerics and no part of the proof.
 
-**What the verifier checks and what it does not.** (H1)–(H5) and $\tau_{\max}$ are checked by exact arithmetic. Steps 0–9 are a written argument. No specialist has reviewed it, and the referee has not seen this version.
+**What the verifier checks and what it does not.** (H1)–(H5) and $\tau_{\max}$ are checked by exact arithmetic. Steps 0–9 are a written argument. The two reviewers of December 26 are AI agents that ran inside this project. That is not outside review. No specialist has read any version.
 
 ### The interior symbol
 

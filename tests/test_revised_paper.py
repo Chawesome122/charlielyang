@@ -10,7 +10,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 TEX = (ROOT / "manuscript/revised_paper.tex").read_text()
-DOCS = ["two_channels_review", "evidence_closure_table", "evidence_to_claims", "independent_review_packet", "literature_comparison", "publication_path_assessment", "schedule_risk_review",
+DOCS = ["theorem_map", "two_channels_review", "evidence_closure_table", "evidence_to_claims", "independent_review_packet", "literature_comparison", "publication_path_assessment", "schedule_risk_review",
         "equipment_trade_review", "weak_response_theorem", "response_design_theorem", "binding_action_theorem", "equilibrium_branch_review", "japan_exports_review", "japan_attribution_review", "japan_mechanism_review", "equipment_peer_panel_review",
         "identification_map_review", "leverage_erosion_theorem", "adaptation_signal_review", "lynas_heavy_supply_review", "feedback_certificates_review", "uncoupled_theorem", "magnet_assumption_ladder"]
 
@@ -73,7 +73,7 @@ def test_formula_and_table():
 
 
 def test_claims_stay_inside_the_evidence():
-    for phrase in ("We estimate no response", "All game parameters are hypothetical", "have had no review by a specialist", "Equilibrium uniqueness is open"):
+    for phrase in ("We estimate no response", "All game parameters are hypothetical", "No specialist has reviewed the proofs", "Equilibria are not unique in general", "That is not outside review"):
         assert phrase in TEX
     assert not re.search(r"\b(first to|we are the first|for the first time)\b", TEX, re.I)
 

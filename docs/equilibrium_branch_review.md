@@ -103,9 +103,17 @@ with the worst values on $B$. The verifier finds it at most $-.10$ on every cell
 | The ties form one increasing analytic curve | Where they exist | The two rows above and the implicit function theorem |
 | Existence above .5 | Not shown | At (.7, .7) China's lead is certified |
 
- Its slope is [.997 at zero](weak_response_theorem.md). The interval bounds on the slope elsewhere are too wide to be useful.
+Its slope is [.997 at zero](weak_response_theorem.md). The interval bounds on the slope elsewhere are too wide to be useful.
 
-**What is still open.** The last row: whether one's own adaptation lowers one's own long-run leverage. It does at zero (−.04), and the bounds do not settle it for 40% of the square.
+**A second program settles what these bounds left open.** [`verify_difference.py`](../certificates/verify_difference.py) was written by an AI worker inside the project on December 26, 2026. It shares no code with the first program but follows the same argument. It repeats existence, the rest state and all signs above on the 139 cells with tighter bounds. [Results](../outputs/scenario/independent_checks/second_verifier.csv)
+
+| Left open by the first program | Second program, whole square |
+|---|---|
+| The *same* side's response on its own long-run leverage, 60% certified | Lowers it, by .010 to .087 per unit |
+| The *ordinary* difference of the two shares. The first program signs their ratio, and its bounds leave the difference undecided on 4 cells | Falls by .036 to .230 in China's response, rises by .041 to .237 in the U.S. response |
+| Values at the start $z_*$ | Each side's value falls in its target's response, rises in its own, and rises when both rise together |
+
+*Not settled:* whether a side's own response lowers the share it keeps. That is undecided on 14 cells.
 
 **What this is not.** The rest state is unique *given the certified policy*. Another feedback equilibrium could have another policy.
 

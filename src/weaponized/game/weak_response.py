@@ -203,3 +203,31 @@ class Weak:
 
     def kept(self, i, j, start=(Q(1, 4), Q(1, 4), Q(0), Q(0))):
         return self.long_run(i, j) - self.action_slope(i, j, start) / at(self.u[i], start)
+
+    def existence_gap(self):
+        """k_1 k_2 - (q_1+chi_1)(q_2+chi_2). Positive: exact equilibria exist at small responses (docs/weak_response_theorem.md)."""
+        p = self.p
+        chi = [p["kappa"][1 - x] * p["h"][x] / (p["discount"][x] + 2 * p["kappa"][1 - x]) for x in range(2)]
+        return p["cost"][0] * p["cost"][1] - (p["q"][0] + chi[0]) * (p["q"][1] + chi[1])
+
+    def sign_rule(self, i):
+        """The exact condition for d ln L_i / d beta_i > 0, written with flows and as a threshold in the harm d_i.
+
+        `net_cost` N_x is what one more unit of the rival's restriction costs x at rest. `harm_flow` is u_j N_i and `gain_flow` is a_i L_i.
+        """
+        p, j = self.p, 1 - i
+        g, d, kap, rho, a, D, k, h, _, q = (p[x] for x in NAMES)
+        u, m, e = self.rest[2:], [1 - x for x in self.rest[:2]], g[i] + d[i]
+        G_i, G_j, _, _, loop = self.constants(i)
+        N = {i: -G_i, j: -G_j}
+        S = [rho[x] + kap[0] + kap[1] for x in range(2)]
+        amplify = loop / (1 - loop) * (rho[i] + e) / (rho[i] + kap[j] + e)
+        patience = kap[i] * e / ((rho[i] + kap[i]) * (rho[i] + e))
+        mixed = q[i] * a[j] * m[j] / (k[j] * a[i] * m[i])
+        passed = q[i] * q[j] * kap[i] * kap[j]**2 * h[i] * e / (self.det**2 * (rho[j] + kap[j]) * (rho[i] + kap[j] + e) * (rho[i] + 2 * kap[j]) * S[i] * (1 - loop))
+        total = -self.rest[i] * u[i] / (1 + mixed) * (2 + mixed + patience * (1 - (1 + amplify) * q[j] * N[i] / (self.det * u[i])) + passed * N[j] / u[i])
+        turning = None
+        if q[j]:
+            need = self.det * (u[i] + ((2 + mixed) * u[i] + passed * N[j]) / patience) / (q[j] * (1 + amplify))
+            turning = (need + q[i] * u[i] - h[i] * kap[j] * u[j] / (rho[i] + kap[j])) / m[j]
+        return dict(total=total, turning_damage=turning, amplify=amplify, patience=patience, net_cost_to_rival=N[j], harm_flow=u[j] * N[i], gain_flow=a[i] * u[i] * m[i])

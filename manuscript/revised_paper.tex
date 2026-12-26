@@ -10,6 +10,7 @@
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}{Corollary}
 \newtheorem{general}{Theorem}\renewcommand{\thegeneral}{\Alph{general}} % lettered: proved by hand for ranges of parameters
 \newcommand{\R}{\mathbb{R}}
 \renewcommand{\labelitemi}{$\bullet$} % text bullet and dollar sign would need a bitmap font
@@ -21,11 +22,11 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-When can using a chokepoint create incentives that erode the controller's own future leverage? We study a dynamic game in which two countries restrict each other and a restriction may speed up its target's capability. Suppose first that neither country's restriction changes the other's marginal gain. Then, wherever play settles, a stronger positive response lowers long-run leverage against the target, whatever the other parameters. If the controller starts below its upper limit, more than half of the loss, in logs, is its own withdrawal. If it stays at the limit, none is. When the restrictions interact, deterrence can work the other way. At our hypothetical baseline it does not: computer-assisted proofs give an equilibrium for every pair of responses in a square around zero, with the same sign throughout. We also construct equilibria in which a restriction sits at its upper limit. Withdrawal makes adaptation hard to see. When policy reacts to capability, the data trace the controller's own rule and are biased against finding adaptation. Two active cases show how far public records fall short of a test. China's share of U.S. sintered magnet imports fell in late 2025, and so did the U.S. share of China's imports of chip-making machines. Either fall would vanish if about two thirds of the rise under one other origin label came from producers under the original control, and both records fit every response we study. The cases establish that the question matters and what is missing. They do not test or calibrate the theory. We state which evidence would.
+When can using a chokepoint create incentives that erode the controller's own future leverage? We study a dynamic game in which two countries restrict each other and a restriction may speed up its target's capability. Suppose first that neither country's restriction changes the other's marginal gain. Then, wherever play settles, a stronger positive response lowers long-run leverage against the target, whatever the other parameters, and for responses up to a stated size play always settles. If the controller starts below its upper limit, more than half of the loss, in logs, is its own withdrawal. If it stays at the limit, none is. When the restrictions interact, the sign can turn, because a controller that suffers from its rival's answer can gain from a more capable target. At small responses this requires that the controller lose more than twice as much to its rival's restriction as it gains from its own, given a rival that is hurt in turn. We certify exact equilibria on both sides of the line. At our hypothetical baseline erosion prevails for every pair of responses in a square around zero. We also construct equilibria in which a restriction sits at its upper limit. Withdrawal makes adaptation hard to see. When policy reacts to capability, the data trace the controller's own rule and are biased against finding adaptation. Two active cases show how far public records fall short of a test. China's share of U.S. sintered magnet imports fell in late 2025, and so did the U.S. share of China's imports of chip-making machines. Over the periods we compare, either fall would vanish if about two thirds of the rise under one other origin label came from producers under the original control, and both records fit every response we study. The cases establish that the question matters and what is missing. They do not test or calibrate the theory. We state which evidence would.
 \end{abstract}
 \textbf{Keywords:} economic coercion; weaponized interdependence; export controls; dynamic games; partial identification; rare earths; semiconductor equipment.
 
-\textbf{Status.} All game parameters are hypothetical. The proofs have had no review by a specialist. An independent AI referee found errors in an earlier version. They are corrected here, and the corrections have not been reviewed. A longer research record holds the full evidence and all negative results.
+\textbf{Status.} All game parameters are hypothetical. No specialist has reviewed the proofs. An independent AI referee found errors in an earlier version. They are corrected here. AI workers inside the project then derived or attacked each theorem separately and found further errors, also corrected (Table~\ref{tab:claims}). That is not outside review. A longer research record holds the full evidence and all negative results.
 
 \section{Introduction}
 A chokepoint is valuable while others depend on it. Using it gives them a reason to stop depending. In October 2022 the United States restricted chip-making equipment and advanced computing for China \citep{BIS2022}. In April 2025 China put licences on exports of seven rare-earth element families \citep{MOFCOMREE18}. Each side now holds a chokepoint against the other. This paper asks one question: \emph{when can use of a chokepoint create incentives that erode the controller's future leverage?}
@@ -34,27 +35,27 @@ A chokepoint is valuable while others depend on it. Using it gives them a reason
 
 \textbf{Answers.}
 \begin{enumerate}
-\item \emph{Erosion is general when the two restrictions do not interact.} Wherever play settles, it then needs only a positive response. More than half of the loss is the controller's own withdrawal if its restriction starts below the upper limit, and none is while the restriction stays at the limit (Theorem~\ref{thm:erosion}). If they interact, a strong enough wish to deter the rival can reverse the sign. At our baseline it does not (Theorem~\ref{thm:signs}).
+\item \emph{Erosion is general when the two restrictions do not interact.} Wherever play settles, it needs only a positive response. More than half of the loss is the controller's own withdrawal if its restriction starts below the upper limit, and none is while the restriction stays at the limit (Theorem~\ref{thm:erosion}). If the restrictions interact, the comparison of two flows decides: what the controller gains from its own restriction and what it loses to its rival's. Erosion is safe at small responses while the loss is no more than about twice the gain, and can turn beyond that (Corollary~\ref{cor:turn}). At our baseline erosion prevails (Theorem~\ref{thm:signs}).
 \item \emph{Observed leverage or trade does not reveal it.} Capability would have grown anyway, and policy reacts to capability, so the raw relation can have the wrong sign (Section~\ref{sec:identify}).
 \item \emph{The records of both chokepoints show changed origin labels. They do not show changed control or adaptation.} We measure how much relabelling, or how much movement in demand, would hide the truth in each case (Section~\ref{sec:data}).
 \end{enumerate}
 
 \begin{table}[H]\centering\small
-\caption{What is claimed and on what basis. Lettered theorems cover ranges of parameters. The AI referee read an earlier version.}\label{tab:claims}
-\begin{tabular}{>{\raggedright\arraybackslash}p{.22\textwidth}>{\raggedright\arraybackslash}p{.25\textwidth}>{\raggedright\arraybackslash}p{.24\textwidth}>{\raggedright\arraybackslash}p{.15\textwidth}}\toprule
+\caption{What is claimed and on what basis. Lettered theorems cover ranges of parameters. ``Workers'' are AI agents inside this project that derived the result again or attacked it on December 26, 2026. The AI referee is outside the project and read an earlier version. No human specialist has checked anything.}\label{tab:claims}
+\begin{tabular}{>{\raggedright\arraybackslash}p{.21\textwidth}>{\raggedright\arraybackslash}p{.26\textwidth}>{\raggedright\arraybackslash}p{.23\textwidth}>{\raggedright\arraybackslash}p{.17\textwidth}}\toprule
 Claim & Holds when & Kind of result & Checked by\\\midrule
-Equilibrium, erosion (\ref{thm:separate}, \ref{thm:erosion}) & Restrictions do not interact. \ref{thm:separate} needs a printed bound, \ref{thm:erosion} only positive parameters & New statements, standard tools, short proofs & Author\\
-Interior equilibria (\ref{thm:interior}) & Table~\ref{tab:base}, responses up to .7 & Known method adapted, computer-assisted & Author, AI referee\\
-Rest state and signs (\ref{thm:rest}, \ref{thm:signs}) & Same & Computer-assisted application & Author\\
-Binding limits (\ref{thm:binding}) & Stronger interaction, listed responses & New proof and program & Author. Review under way\\
-First-order parts (\ref{thm:weak}) & Responses near zero & New calculation & Author, AI referee\\
+Equilibrium, erosion (\ref{thm:separate}, \ref{thm:erosion}) & Restrictions do not interact, all other parameters positive. Settling is proved for responses up to $k_i/a_i$ & New statements, standard tools, proved by hand & Author, workers\\
+Interior equilibria (\ref{thm:interior}) & Table~\ref{tab:base}, responses up to .7 & Known method adapted, computer-assisted & Author, AI referee, workers with a second program\\
+Rest state and signs (\ref{thm:rest}, \ref{thm:signs}) & Same & Computer-assisted application & Author, workers with a second program\\
+Small responses, sign rule (\ref{thm:weak}, Corollary~\ref{cor:turn}) & Responses near zero, moderate interaction & New calculation & Author, workers. An earlier formula was wrong\\
+Binding limits (\ref{thm:binding}) & Stronger interaction, listed responses & New proof and program & Author, workers. An earlier proof had gaps\\
 What data reveal (\ref{thm:drift}--\ref{thm:endogenous}) & Capability is observed & Known arguments applied & Author, AI referee\\
 Labels and flows (\ref{prop:label}, \ref{prop:flow}) & Any parameters & Accounting & Author, AI referee\\
 The two cases & Public records by the cutoff & Measured or bounded & Archived files\\\bottomrule
 \end{tabular}
 \end{table}
 
-\textbf{How theory and evidence are joined.} The cases supply the problem, the timing and the size of the visible shifts. The theory supplies the quantity that matters and the reasons it cannot be read from those shifts. No parameter is taken from the data and no equilibrium is tested against them. We estimate no response, welfare ranking or national forecast. Equilibrium uniqueness is open.
+\textbf{How theory and evidence are joined.} The cases supply the problem, the timing and the size of the visible shifts. The theory supplies the quantity that matters and the reasons it cannot be read from those shifts. No parameter is taken from the data and no equilibrium is tested against them. We estimate no response, welfare ranking or national forecast. Equilibria are not unique in general (Section~\ref{sec:equilibrium}). Nothing in the paper rests on Theorem~\ref{thm:binding}, the result with the longest proof, except the statements about binding limits themselves.
 
 \section{Two chokepoints}\label{sec:cases}
 \textbf{Chips.} The U.S. rules of October 2022 on chip-making equipment took effect on October 7, before their publication on October 13 \citep{BIS2022}. Rules since then have added products, firms and exceptions \citep{BIS2024HBM,BIS2026}. Three origins, the United States, Japan and the Netherlands, supplied 67\% of China's imports of chip-making machines by value in 2024.
@@ -119,9 +120,15 @@ Pipeline damage $h_i$ & .05 & .05 & Own capability $b_i$ & .2 & .2\\\bottomrule
 \subsection{Without complementarity}
 If $q_1=q_2=0$, country $i$'s payoff splits into a part that only $i$ moves, $a_iu_i(1-r_i)-\frac{k_i}2u_i^2$, and a part that only $j$ moves. Call a strategy \emph{own-target} if it uses only the state $(r_i,s_i)$ of the country's own target.
 \begin{general}[Equilibrium without complementarity]\label{thm:separate}
-Let $q_1=q_2=0$. If the constant $\Lambda_i$ in \eqref{eq:lambda} is below one for both countries, there is exactly one equilibrium in own-target strategies. Each strategy is a Lipschitz feedback and a best response among all measurable deviations, from every state with $r\in[0,1]^2$ and $s\in[0,\bar u_1]\times[0,\bar u_2]$. Every path converges to one rest state. With the other values of Table~\ref{tab:base}, $\Lambda_i\le.87$ at every response in $[-.7,.7]$.
+Let $q_1=q_2=0$ and let all other parameters be positive.
+\begin{enumerate}
+\item[(a)] If $0\le\beta_i\le k_i/a_i$ for both countries, there is an equilibrium in continuous own-target strategies on the box $r_i\ge g_i/(g_i+\delta_i)$, $s_i\le\min\{1,a_i\delta_i/(k_i(g_i+\delta_i))\}$, and only one. It is a best response among all measurable deviations.
+\item[(b)] Under the same condition every own-target equilibrium path, from every state in $[0,1]^4$, enters every neighbourhood of that box and converges to one rest state.
+\item[(c)] Responses of either sign: if the constant $\Lambda_i$ in \eqref{eq:lambda} is below one for both countries, (a) and (b) hold on all of $[0,1]^4$. With the other values of Table~\ref{tab:base}, $\Lambda_i\le.97$ at every response in $[-.7,.7]$.
+\item[(d)] Some bound on the response is needed. If $\kappa_i\ln\frac{\rho_i+\kappa_i}{2g_i}<3\rho_i+2\delta_i+\kappa_i$, as in Table~\ref{tab:base}, then for every large enough $\beta_i$ no optimal path of country $i$ settles.
+\end{enumerate}
 \end{general}
-The theorem says nothing about strategies that condition on the rival's block, and so on threats.
+\textbf{Not unique among all strategies.} Put $q_i=\beta_i=0$ in Table~\ref{tab:base} and start with empty pipelines. There is a second equilibrium: both refrain while both pipelines are empty, and play the strategies of the theorem once either has restricted. A pipeline that has been used is never empty again, so the first restriction ends restraint for good. Refraining is worth more to both, at the start and at every later date (Appendix~\ref{app:separate}). The strategies are Markov but jump at empty pipelines. By numerical solution the same holds at responses of .7 and fails at 1. So uniqueness in (a) is a statement about continuous strategies that use the own target only. Whether other continuous strategies are equilibria is open.
 
 \subsection{With complementarity}
 Let $V_i$ be $i$'s value and $\Delta=k_1k_2-q_1q_2>0$. The best response to $u_j$ is
@@ -166,26 +173,38 @@ Write $x_i=\beta_iu_i$ and $G_i=g_ie^{x_i}$. At rest the target lacks $m_i=\delt
 \]
 the part of a unit of response that a controller with discount rate $\rho_i$ takes into account.
 \begin{general}[Erosion]\label{thm:erosion}
-Let $q_1=q_2=0$, let all other parameters be positive, and consider own-target equilibria whose paths settle.
+Let $q_1=q_2=0$, let all other parameters be positive, and consider own-target equilibria whose paths settle. (By Theorem~\ref{thm:separate}(b) all do if $0\le\beta_i\le k_i/a_i$.)
 \begin{enumerate}
 \item[(a)] For $\beta_i\ge0$ the only possible rest state solves $u_i=\min\{1,\frac{a_i}{k_i}m_i(1-x_in_i)\}$, which has one solution.
-\item[(b)] On $\beta_i\ge0$ a stronger response strictly lowers long-run leverage $L_i=u_im_i$ and never raises $u_i$. As $\beta_i\to\infty$, $L_i\to0$.
-\item[(c)] Compare two responses $0\le\beta<\beta'$. If $u_i<1$ at $\beta$, more than half of the fall in $\ln L_i$ is the fall in $\ln u_i$. If $u_i=1$ at both, none of it is. An action below one never rises to one. At the margin at $\beta_i=0$ with $u_i<1$ the share is between one half and two thirds.
+\item[(b)] On $\beta_i\ge0$ a stronger response strictly lowers long-run leverage $L_i=u_im_i$ and never raises $u_i$.
+\item[(c)] Compare two responses $0\le\beta<\beta'$. If $u_i<1$ at $\beta$, more than half of the fall in $\ln L_i$ is the fall in $\ln u_i$. If $u_i=1$ at both, none of it is. If the action leaves the limit in between, more than half of what is lost after that point is, and the overall share can be any small positive number. An action below one never rises to one.
 \item[(d)] For $\beta_i>0$ and $u_i<1$ a more patient controller settles at a lower restriction.
 \item[(e)] $L_i$ also falls strictly in $\beta_i$ on any $[-c,c]$, $c\le3$, on which $\Lambda_i<1$.
 \end{enumerate}
+Whether or not play settles, (f) the most that country $i$ can earn from its own chokepoint, $\max_u\int_0^\infty e^{-\rho_it}(a_iu_im_i-\frac{k_i}2u_i^2)\,dt$, falls strictly in $\beta_i\ge0$ from every start.
 \end{general}
-The reason for (c) is short. The gain from restricting is proportional to what the target lacks. So each percent by which the target catches up also takes a percent off the restriction. This doubles the loss, and restraint in advance adds to it. The theorem compares long-run states. It does not claim that every path settles: some random draws with responses of 1.8 or more had a rest state that repels.
+The reason for (c) is short. The gain from restricting is proportional to what the target lacks. So each percent by which the target catches up also takes a percent off the restriction. This doubles the loss, and restraint in advance adds to it. At the margin at $\beta_i=0$ the share is between one half and two thirds. At an upper limit the controller would like to restrict more than it can, so a small loss of motive changes nothing. (``Withdrawal'' in \eqref{eq:split} is measured over time from the start. In (c) it is measured between two responses.)
+
+\textbf{When play settles.} Theorem~\ref{thm:separate} guarantees it for responses up to $k_i/a_i$, which is 1.25 in Table~\ref{tab:base}. Far beyond that it fails. With $a/k=50$, $g=\kappa=1$, $\delta=.5$, $\rho=.05$ and $\beta=1.5$, a growing oscillation around the rest state pays more than staying there, by numerical integration. Then no optimal path settles, and (a) to (d) are silent. Part (f) still holds. With the other baseline values the rest state keeps its stability up to responses of about 140, by a numerical search.
 
 \subsection{Three parts at small responses, and when the sign can turn}
 \begin{theorem}[First-order cost of adaptation]\label{thm:weak}
-Suppose zero-response actions are interior and an analytic equilibrium family with the first-order term of Appendix~\ref{app:short} passes through $\beta=0$. Let $r_i=g_i/(g_i+\delta_i)$, $m_i=1-r_i$, $u_i=(k_ja_im_i+q_ia_jm_j)/\Delta$, $x_i=k_ja_im_i/(\Delta u_i)$ and $G_i=q_iu_i-d_im_j-\kappa_jh_iu_j/(\rho_i+\kappa_j)$. Then
+Let $q_i\ge0$ and $\chi_i=\kappa_jh_i/(\rho_i+2\kappa_j)$. Let $r_i=g_i/(g_i+\delta_i)$, $m_i=1-r_i$ and $u_i=(k_ja_im_i+q_ia_jm_j)/\Delta$ be the zero-response rest state, with $u_i<1$. If $(q_1+\chi_1)(q_2+\chi_2)<k_1k_2$, then for all small enough responses there is an exact feedback equilibrium with interior actions on a box around that state with all pipelines in $[0,1]$. These equilibria form one real-analytic family, and every path in the box converges to one rest state. With $x_i=k_ja_im_i/(\Delta u_i)$ and $G_i=q_iu_i-d_im_j-\kappa_jh_iu_j/(\rho_i+\kappa_j)$,
 \begin{equation}\label{eq:weak}
  \frac{\partial\ln L_i}{\partial\beta_i}\Big|_{0}=\underbrace{-r_iu_i}_{\text{direct}}\;\underbrace{-\,x_ir_iu_i}_{\text{reaction}}\;\underbrace{-\,\frac{\kappa_ig_im_ik_ja_i\,(u_i+q_jG_i/\Delta)}{(\rho_i+\kappa_i)(\rho_i+g_i+\delta_i)\,\Delta\,u_i}+R_i}_{\text{restraint in advance}} .
 \end{equation}
 The term $R_i$, given in \eqref{eq:reply}, is the rival's reply to the controller's pipeline. It is proportional to $q_jh_i$ and vanishes if either is zero.
 \end{theorem}
-The first two parts are always negative. The third turns positive when $q_jG_i+\Delta u_i<0$: a controller that suffers much from its rival's restriction starts tougher, because slowing the target also softens the rival. This is deterrence, and only complementarity creates it. It has to be strong to change the total. With the other values of Table~\ref{tab:base}, long-run U.S. leverage would rise with the response, to first order, once the harm $d_1$ exceeds 53 times the gain $a_1$, or 27 times at complementarity .4. No equilibrium is certified at such values.
+The first two parts are always negative. The sign of the total can turn only through the third, and the reason is retaliation. With $q_j>0$ the rival restricts more when $i$ does. A controller that suffers much from its rival's restriction then gains from a \emph{more capable} target: it will restrict less itself, and the rival will answer less. With a positive response the way to get there is to restrict more now. This \emph{calming motive} works against erosion. Without complementarity it is absent.
+
+How strong must it be? The answer is a comparison of two flows at rest, what the controller gains from its own restriction, $a_iL_i$, and what it loses to its rival's, $d_iL_j$.
+\begin{corollary}[When the sign can turn]\label{cor:turn}
+In Theorem~\ref{thm:weak}, (a) leverage falls in the response if $q_j=0$. (b) Suppose more restriction by $i$ hurts $j$ at the margin, $G_j\le0$. Then leverage falls whenever $d_iL_j+h_iu_j^2\le\frac94a_iL_i$. (c) No condition on $d_i/a_i$ alone is enough. With $q_i=h_i=0$ and $q_j>0$ leverage \emph{rises} exactly if
+\[
+ \frac{d_i}{a_i}>\frac{m_ik_j}{m_jq_j}\Bigl(1+\frac2{\Phi_i}\Bigr),\qquad \Phi_i=\frac{\kappa_i(g_i+\delta_i)}{(\rho_i+\kappa_i)(\rho_i+g_i+\delta_i)}<1 .
+\]
+\end{corollary}
+At the baseline the left side of (b) is .72 and .65 times $a_iL_i$ for the U.S. and China, well inside the bound. The U.S. sign turns there only when the harm $d_1$ exceeds 53 times the gain $a_1$, or 27 times at complementarity .4. \textbf{That is a property of the baseline and not of the model.} Take $a=(.5,.5)$, $d=(1,.5)$, $q=(.05,.8)$, $g=(.3,.05)$, $\delta=(.06,.15)$, $\kappa_i=1$, $\rho=(.05,.2)$ and $k$, $h$, $b$ as in the table. The harm is twice the gain, and the sign turns at 1.2 times. A stronger response \emph{raises} long-run leverage at the rate $+.142$. This is not only a formula. For every $\beta_1\in(0,.005]$ and $\beta_2=0$ a program in exact arithmetic certifies an exact equilibrium with interior actions and leverage higher by at least $.074\,\beta_1$ in logs. Two more cases are certified, one of them the baseline with $q_i=.4$ and $d_1=30$. In such cases the target is already nearly independent, the controller itself is not, and the rival answers strongly.
 
 \begin{table}[H]\centering
 \caption{Effect of the target's response on long-run leverage, log points per unit. The first four rows are exact at zero response. The last is a certified range over $[-.7,.7]^2$.}\label{tab:parts}
@@ -203,9 +222,9 @@ Restraint in advance & $-.066$ & $-.061$\\
 Under Table~\ref{tab:base} and for every $(\beta_1,\beta_2)\in[-.7,.7]^2$, a stronger response by the target strictly lowers (a) long-run leverage against it and (b) the share of starting leverage kept. (c) The gap between the shares that the two sides keep is strictly monotone in each response, with opposite signs. So at most one $\beta_2$ gives equal shares for each $\beta_1$, and these ties form one increasing curve.
 \end{theorem}
 
-\textbf{Other primitives.} In 52 numerical equilibria with other costs, harms, complementarity, discounting, speeds and depreciation, chosen in advance, a stronger response lowered long-run leverage each time. That is a check and not a proof.
+\textbf{Other primitives.} In 52 numerical equilibria with other costs, harms, complementarity, discounting, speeds and depreciation, chosen in advance, a stronger response lowered long-run leverage each time. That is a check and not a proof. Near zero response there is one: if all twenty primitives of Table~\ref{tab:base} move independently by up to 2.5\%, or gains, harms, costs, complementarity and discounting by up to 5\%, then for all responses up to .11 in size an exact equilibrium exists, has one attracting rest state and shows erosion for both sides. One program shows this, and it has not been repeated.
 
-\textbf{Lower leverage is not lower welfare.} Raising both responses from 0 to .7 lowers the share kept from .286 to .220 for the U.S. and from .300 to .231 for China. Both sides' values rise. Each restricts less, suffers less and gains capability.
+\textbf{Lower leverage is not lower welfare.} Raising both responses from 0 to .7 lowers the share kept from .286 to .220 for the U.S. and from .300 to .231 for China. Yet both sides' values at $z_*$ rise. Each restricts less, suffers less and gains capability. The same holds at every point of the square: there each side's value falls in its target's response, rises in its own, and rises when both responses rise together (certified, Appendix~\ref{app:rest}).
 
 \subsection{Self-eroding is not backfiring}
 \begin{proposition}\label{prop:backfire}
@@ -216,7 +235,7 @@ At $x=.7$ these shares are at most 53\% and 32\%. A tougher permanent restrictio
 At an upper limit there is no marginal choice. Reaction and restraint vanish and leverage falls only through capability. From capability .05 at complementarity .4 and responses of .3, that phase lasts about 1.6 years.
 
 \section{What data could reveal it?}\label{sec:identify}
-Unless a restriction sits at its limit, the controller's withdrawal is most of the loss, and it is also what an observer sees first. This section asks when the response itself can be learned, first with capability in hand. Section~\ref{sec:data} turns to trade records, which are further from the model.
+Below its limit the controller's withdrawal is a large part of the loss, and it is also what an observer sees first. This section asks when the response itself can be learned, first with capability in hand. Section~\ref{sec:data} turns to trade records, which are further from the model.
 
 Consider one target and drop the index. Let growth $g(t)$ vary over time and define
 \[
@@ -358,6 +377,7 @@ These statements follow from the model under its assumptions. The cases illustra
 \begin{itemize}
 \item \textbf{A controller's restraint is not evidence of failure.} Easing is part of equilibrium, as a reaction to a stronger target and in advance of one.
 \item \textbf{Erosion is a cost to weigh, not a reason never to restrict.} Within the range studied a tougher permanent restriction still leaves more leverage. Backfiring needs a response well outside it.
+\item \textbf{Retaliation can change the incentive.} A controller that is itself dependent and faces a rival that answers strongly may prefer a more capable target. Whether that applies turns on the two flows in Corollary~\ref{cor:turn}, which no public record measures.
 \item \textbf{Much of the loss would come anyway.} Where the target starts far below its own rest point, crediting all its progress to the restriction overstates the effect.
 \item \textbf{Rules of origin and rules of control answer different questions.} A diversification target written in customs origin can be met while control stays where it was.
 \item \textbf{The two sides cannot yet be ranked.} Neither response is known, so public evidence does not say whose leverage erodes faster.
@@ -365,9 +385,9 @@ These statements follow from the model under its assumptions. The cases illustra
 
 \section{Limits}
 \begin{itemize}
-\item \textbf{The general result needs restrictions that do not interact.} With complementarity the signs are proved for Table~\ref{tab:base} and near zero response only, and a deterrence motive can reverse them.
-\item \textbf{Parameters are hypothetical.} Theorem~\ref{thm:erosion} does not depend on their values. The sizes do.
-\item \textbf{Other equilibria may exist,} including ones with other policies, kinks or threats.
+\item \textbf{The general result needs restrictions that do not interact.} With complementarity the signs are proved for Table~\ref{tab:base} and near zero response only. Where the rival's restriction hurts much more than the own one gains, the sign can be reversed.
+\item \textbf{Parameters are hypothetical.} The sign in Theorem~\ref{thm:erosion} does not depend on them. Whether play settles does for large responses, and so do all sizes.
+\item \textbf{Other equilibria exist.} Without complementarity we give one that rests on a threat. All signs are for the equilibria we construct.
 \item \textbf{The law of motion is assumed.} The response is exponential, capability is one number and there is no uncertainty.
 \item \textbf{The proofs need outside review.} The programs check inequalities. The written argument links them to equilibrium.
 \item \textbf{The cases do not test the theory.} They share its question and not its parameters. Trade in machines is access to an input of chip capability and not the capability itself.
@@ -376,9 +396,9 @@ These statements follow from the model under its assumptions. The cases illustra
 \end{itemize}
 
 \section{Conclusion}
-When can using a chokepoint erode the controller's future leverage? In the model, whenever the target's capability responds to restriction, the two sides' restrictions do not interact and play settles. The parameter values change the size and not the sign. If they interact, only a strong wish to deter the rival can undo it. Below the upper limit more than half of the loss is the controller's own withdrawal, because the gain from restricting shrinks with what the target still lacks. At the limit the loss comes from the target alone.
+When can using a chokepoint erode the controller's future leverage? In the model, whenever the target's capability responds to restriction, the two sides' restrictions do not interact and play settles. The parameter values then change the size and not the sign. If the restrictions interact, the sign depends on whether the controller loses much more to its rival's restriction than it gains from its own. Then it can gain from a more capable target. Below the upper limit, without interaction, more than half of the loss is the controller's own withdrawal, because the gain from restricting shrinks with what the target still lacks. At the limit the loss comes from the target alone.
 
-The same mechanism hides itself. The data record a controller who eases off as its target catches up, which happens with or without adaptation. The two active cases show this gap in practice. In both, the restrictor's recorded share has fallen and one other origin has risen. In both, the fall vanishes if about two thirds of that rise stayed under the original control, and the record fits every response we study. So the evidence supports a measured shift in labels, a bound on what it can mean and a list of what is missing.
+The same mechanism hides itself. The data record a controller who eases off as its target catches up, which happens with or without adaptation. The two active cases show this gap in practice. In both, the restrictor's recorded share has fallen and one other origin has risen. In both, over the periods compared, the fall vanishes if about two thirds of that rise stayed under the original control, and the record fits every response we study. So the evidence supports a measured shift in labels, a bound on what it can mean and a list of what is missing.
 
 The most useful next evidence is not another trade series. For the label, it is a customs record of maker and dispatch. For the response, it is capability in physical terms around a restriction that changed for outside reasons, next to a target that it did not touch.
 
@@ -388,7 +408,7 @@ The most useful next evidence is not another trade series. For the label, it is 
 
 \clearpage\appendix
 \section{Proofs of Theorems~\ref{thm:separate} and \ref{thm:erosion}}\label{app:separate}
-Drop the index of the controller and write $m=1-r$, so $\dot m=\delta-(\delta+ge^{\beta s})m$. Put $\bar u=\min(1,a/k)$ and $E=e^{\beta\bar u}$ if $\beta\ge0$, and $\bar u=E=1$ if $\beta<0$. With $\tilde g=gE$, $D=\rho+\delta+g\min(1,e^\beta)$ and $\theta(y)=\tilde g/(y+\tilde g)$ let
+Drop the index of the controller and write $m=1-r$, so $\dot m=\delta-(\delta+ge^{\beta s})m$. Put $\bar u=\min(1,a/k)$ if $\beta\ge0$ and $\bar u=1$ if $\beta<0$, and $E=\max(1,e^\beta)$. With $\tilde g=gE$, $D=\rho+\delta+g\min(1,e^\beta)$ and $\theta(y)=\tilde g/(y+\tilde g)$ let
 \begin{equation}\label{eq:lambda}
  \Lambda=\frac{a|\beta|}k\Bigl[\theta(\delta)+\frac{\kappa\tilde g}{(\rho+\kappa)D}\bigl(1+\bar u|\beta|[\theta(\rho+\delta)+\theta(\delta)+1]\bigr)\Bigr].
 \end{equation}
@@ -403,13 +423,42 @@ Drop the index of the controller and write $m=1-r$, so $\dot m=\delta-(\delta+ge
 \]
 A variation toward an admissible $v$ gives $dJ=\int_0^\infty e^{-\rho t}(am-ku-\kappa w)(v-u)\,dt$. At an optimum this is never positive, so $u=T(u):=\Pi_{[0,1]}[(am-\kappa w)/k]$ almost everywhere.
 
-\emph{Contraction.} $T$ maps into $[0,\bar u]$. Take two controls there with the same start and $\epsilon=\sup|u_1-u_2|$. Then $|s_1-s_2|\le\epsilon$ and $|e^{\beta s_1}-e^{\beta s_2}|\le|\beta|\max_ke^{\beta s_k}\epsilon$. Write each difference equation with the larger of the two decay rates. This gives $|m_1-m_2|\le|\beta|\theta(\delta)\epsilon$, $p\le a\bar u/D$ and $|p_1-p_2|\le\frac aD[1+\bar u|\beta|\theta(\rho+\delta)]\epsilon$. Splitting the integrand of $w$ into the changes of $p$, $m$ and $e^{\beta s}$ gives $|T(u_1)-T(u_2)|\le\Lambda\epsilon$. For $\Lambda<1$ the fixed point is unique and hence the optimum. Its tail is the fixed point of the later state, so it is a feedback, and the same bounds with different starts make it Lipschitz. Controls with a limit at infinity form a closed set that $T$ maps into itself, so $u$ converges, and then so do $s$ and $m$. The limit solves the equation in Theorem~\ref{thm:erosion}(a) and its analogue for $\beta<0$, uniquely by the same contraction for constant controls. \hfill$\square$
+\emph{(a) One optimum for $0\le\beta\le k/a$.} Put $\chi=a\beta/k\le1$, $\xi=\delta/(\delta+g)$ and $\hat u=\min(1,a\xi/k)$, and start with $m\le\xi$, $s\le\hat u$. Then $m\le\xi$ for every control, and the first-order condition gives $u\le am/k\le\hat u$. On the convex set of controls with $0\le u\le\hat u$ consider a direction $v$, with $\sigma=ds$ and $\mu=-dm$:
+\[
+ \dot\sigma=\kappa(v-\sigma),\quad\dot\mu=-(\delta+G)\mu+\beta Gm\sigma,\quad
+ d^2J=\int_0^\infty e^{-\rho t}\bigl[-kv^2-2av\mu+pGm(2\beta\sigma z-\beta^2\sigma^2)\bigr]dt,
+\]
+where $G=ge^{\beta s}$ and $z=\mu/m$. The last bracket is at most $z^2$. Write $\|f\|^2=\int e^{-\rho t}f^2dt$ and $\zeta=(1-\xi)e^{\chi\xi}$, so that $G\le(\delta+g)\zeta$. Multiplying $\dot\sigma$ by $\sigma$ gives $\|\sigma\|\le\|v\|$. Since $\dot z=\beta G\sigma-(\delta/m)z$ and $\delta/m\ge\delta+g$, the same step gives $\|z\|\le\beta\zeta\|\sigma\|$. The kernel that maps $\sigma$ to $\mu$ has row sums at most $\beta\xi\zeta/(\xi+\zeta)$ and column sums at most $\beta\xi\zeta$, so by Schur's test $\|\mu\|\le\beta\xi\zeta(\xi+\zeta)^{-1/2}\|\sigma\|$. With $p\le a\hat u/(\rho+\delta+g)$ this gives
+\[
+ d^2J\le-k(1-H)\|v\|^2,\qquad H=\frac{2\chi\xi\zeta}{\sqrt{\xi+\zeta}}+\chi^2\xi^2\zeta^3 .
+\]
+$H$ rises in $\chi$. At $\chi=1$ we have $\zeta\le1$ and $\sqrt{\xi+\zeta}\ge\sqrt2(\xi\zeta)^{1/4}$, so $H\le\sqrt2\,\omega^{3/4}+\omega^2$ with $\omega=\xi(1-\xi)e^\xi<.44$, and $H<.97$. So $J$ is strictly concave and the optimum is unique. Its tail is the optimum of the later state, so it is a feedback. By strong concavity, and because $am-\kappa w$ is Lipschitz in the start for a fixed control, the feedback is Lipschitz. A continuous own-target strategy that is optimal from every state has the same action at almost every time along its paths, and by continuity at every state.
 
-\textbf{Theorem~\ref{thm:erosion}.} (a) If $u(t)\to u$, then $\kappa w\to am\,xn$, which gives the equation. On $\beta\ge0$, $m$ falls and $xn$ does not fall in $u$, so the right side is non-increasing where it is positive and meets $u$ once. (b) At $u=1$ only $m$ moves, and it falls. For $u<1$ use $x$ as parameter: $u(x)=\frac akm(x)(1-xn(x))$ falls strictly and $\beta(x)=x/u(x)$ rises strictly, so $L=um$ falls in $\beta$. Since $xn<1$ keeps $x$ bounded, $u=x/\beta\to0$. (c) With $r=1-m$ and $\nu=(\rho+\delta)/(\rho+\delta+G)$,
+\emph{(b) Paths settle for $0\le\beta\le k/a$.} For $\beta=0$ this is clear. Let $\beta u$ have lower and upper limits $\ell\le h$ on an optimal path from any state, let $D=h-\ell$, $G_-=ge^\ell$, $G_+=ge^h$ and $t=\delta/(\delta+G_-)$. The pipeline and $m$ average the past, $p$ and $w$ average the future. So $m$ has limits between $\delta/(\delta+G_+)$ and $t$, and $\beta\kappa w/k$ has limits between $\chi\psi_-$ and $\chi\psi_+$ times $\kappa/(\rho+\kappa)<1$, with
+\[
+ \psi_+=\frac{h\,G_+\,\delta}{(\delta+G_-)(\rho+\delta+G_-)},\qquad\psi_-=\frac{\ell\,G_-\,\delta}{(\delta+G_+)(\rho+\delta+G_+)} .
+\]
+The first-order condition gives $h\le\chi t\le t$ and $D\le t-\delta/(\delta+G_+)+\psi_+-\psi_-$. The first difference is at most $D/4$, the largest slope of the logistic function times $D$. For the second put $\psi(y)=(\ell+y)G_-e^y\delta/[(\delta+G')(\rho+\delta+G')]$ with $G'=G_-e^{D-y}$, which leads from $\psi_-$ to $\psi_+$ and has $\psi'(y)\le t(1-t)e^y[1+3(\ell+y)]$. As $\ell\le t-D$,
+\[
+ D\le D\Bigl[\tfrac14+t(1-t)\int_0^1e^{Dy}\bigl(1+3t-3D(1-y)\bigr)dy\Bigr],\qquad0\le D\le t\le1 .
+\]
+The bracket is below $.95$, so $D=0$. Then $u$ converges, and with it $s$, $m$, $p$ and $w$. The limit solves the equation in Theorem~\ref{thm:erosion}(a), which has one solution. A program checks the two numbers $.97$ and $.95$ in rational arithmetic.
+
+\emph{(c) Contraction.} $T$ maps into $[0,\bar u]$. Take two controls there with the same start and $\epsilon=\sup|u_1-u_2|$. Then $|s_1-s_2|\le\epsilon$ and $|e^{\beta s_1}-e^{\beta s_2}|\le|\beta|\max_ke^{\beta s_k}\epsilon$. Write each difference equation with the larger of the two decay rates. This gives $|m_1-m_2|\le|\beta|\theta(\delta)\epsilon$, $p\le a\bar u/D$ and $|p_1-p_2|\le\frac aD[1+\bar u|\beta|\theta(\rho+\delta)]\epsilon$. Splitting the integrand of $w$ into the changes of $p$, $m$ and $e^{\beta s}$ gives $|T(u_1)-T(u_2)|\le\Lambda\epsilon$. For $\Lambda<1$ the fixed point is unique and hence the optimum. For starts that differ by $\eta$ in $m$ and $\varsigma$ in $s$ the same bounds give $\epsilon\le\Lambda(\epsilon+\varsigma)+C\eta$, so the feedback is Lipschitz. Controls with a limit at infinity form a closed set that $T$ maps into itself, so $u$ converges. The limit is unique by the same contraction for constant controls.
+
+\emph{(d) Large responses.} Suppose a path settles. For large $\beta$ its limit is the interior rest state of Theorem~\ref{thm:erosion}(a). There the linearized equations for $(m,s)$ and their shadow values have the characteristic equation $P(X)=X^2+KX+D_0=0$ in $X=\lambda^2-\rho\lambda$, where
+\[
+ K=2\chi\kappa Gm-\frac{\kappa^2\beta^2Gmp}k-(\delta+G)(\rho+\delta+G)-\kappa(\rho+\kappa)
+\]
+and $D_0>0$ because the two sides of the rest equation cross once. As $\beta\to\infty$, $x=\beta u$ tends to the root $\bar x$ of $xn(x)=1$. With $b=1-xn\to0$ and $\bar G=ge^{\bar x}$, $bK\to\kappa\bar x[2\bar G-(\rho+\kappa)]$ and $bD_0$ has a positive limit. The inequality in (d) says exactly that $2\bar G>\rho+\kappa$. So $K\to\infty$ and $K^2/D_0\to\infty$. Both roots $X$ are negative, one tends to $-\infty$, and all four eigenvalues have positive real parts. A path that converges to such a point sits on it from some date on, so staying there would be optimal. It is not. The second variation in the direction $e^{\rho t/2}\cos\omega t$ over $N$ periods is $-P(-\frac{\rho^2}4-\omega^2)$ times a positive multiple of $N$, up to a bounded term. For some $\omega$ this is positive for large $N$.
+
+\emph{The second equilibrium.} From any date on, mutual restraint gives $i$ the integral of $b_ir_j$. With $\beta=0$ the strategies of the theorem give it that plus $\frac{a_i^2}{2k_i}m_i^2-\frac{d_ia_j}{k_j}m_j^2$ per year, less pipeline damage. So restraint is worth more if $\frac{d_ia_j}{k_j}\int e^{-\rho t}m_j^2dt>\frac{a_i^2}{2k_i}\int e^{-\rho t}m_i^2dt$. From capability .25 this holds at every date, by at least .083 for the United States and .041 for China. A country that deviates earns the restraint payoff up to its first restriction and at most the value in the theorem from then on. At empty pipelines where restraint is not worth more, both play the strategies of the theorem. Outcomes are those of play with short decision periods, since the rule jumps there. \hfill$\square$
+
+\textbf{Theorem~\ref{thm:erosion}.} (a) If $u(t)\to u$, then $\kappa w\to am\,xn$, which gives the equation. On $\beta\ge0$, $m$ falls and $xn$ does not fall in $u$, so the right side is non-increasing where it is positive and meets $u$ once. (b) At $u=1$ only $m$ moves, and it falls. For $u<1$ use $x$ as parameter: $u(x)=\frac akm(x)(1-xn(x))$ falls strictly and $\beta(x)=x/u(x)$ rises strictly, so $L=um$ falls in $\beta$. (c) With $r=1-m$ and $\nu=(\rho+\delta)/(\rho+\delta+G)$,
 \[
  -\frac{d\ln m}{dx}=r,\qquad-\frac{d\ln u}{dx}=r+c,\qquad c=\frac{n(1+x\nu)}{1-xn}>0 .
 \]
-The withdrawal share $(r+c)/(2r+c)$ exceeds one half, and at $x=0$ we have $c=n<r$. (d) $n$ falls in $\rho$, so the right side in (a) rises. (e) For $x<0$, $-c=n(|x|\nu-1)/(1+|x|n)$, which is at most $2n<2r$ for $|x|\le3$. So $L$ falls in $x$. Each $\beta$ has one rest state, so $x$ is a one-to-one continuous function of $\beta$ and increasing. Where $u=1$, $L=m$ falls directly. \hfill$\square$
+The withdrawal share $(r+c)/(2r+c)$ exceeds one half, and at $x=0$ we have $c=n<r$, so it is below two thirds. By (b) the action equals one up to some response and is below one after it. Before that point only $m$ moves. Just after it the share tends to zero with the distance to it. (d) $n$ falls in $\rho$, so the right side in (a) rises. (e) For $x<0$, $-c=n(|x|\nu-1)/(1+|x|n)$, which is at most $2n<2r$ for $|x|\le3$. So $L$ falls in $x$. Each $\beta$ has one rest state, so $x$ is a one-to-one continuous function of $\beta$ and increasing. Where $u=1$, $L=m$ falls directly. (f) Let $\beta<\beta'$ and let $u'$ be optimal at $\beta'$ from a given start. It is not zero almost everywhere, because a small constant action has a positive payoff. For the same control $r$ is nowhere lower at $\beta'$ than at $\beta$ and strictly higher once the pipeline has been positive. So $\int e^{-\rho t}u'm\,dt$ is strictly larger at $\beta$, and the maximum there is at least the payoff of $u'$. \hfill$\square$
 
 \section{Proof of Theorem~\ref{thm:interior}}\label{app:interior}
 Center states at a rational $\bar z$ and fix radii $R\in\R_{>0}^4$. For pairs of power series in $y=z-\bar z$ let $\|w\|=\sum_{i,e}|w_{i,e}|R^e$. Take a polynomial pair $P$ with stage actions $u_P$ and residual $E_i=\rho_iP_i-\pi_i-F\cdot\nabla P_i$. Payoffs are quadratic and drift affine in actions. So $V=P+w$ solves the system without limits exactly when
@@ -435,10 +484,10 @@ On a cell the policy is $u=p+d$ with $p$ a known polynomial and $d$ analytic wit
 
 \emph{Contraction.} On $B$ the closed-loop Jacobian has logarithmic norm below $-.10$ in $\max(|r_i|,|s_i|/w)$ for a suitable $w$. Two paths in $B$ therefore converge to each other. Brouwer's theorem gives a rest state in the invariant box. It is unique and attracts every path.
 
-\emph{Signs.} At rest $s_i=u_i$ and $r_i/(1-r_i)=(g_i/\delta_i)e^{\beta_iu_i}$. Differentiating these equations and $u=u(z,\beta)$ gives linear equations for the derivatives of the rest state, with coefficients enclosed on $B$. The verifier solves them in rational intervals and obtains the stated signs on all 139 cells. Theorem~\ref{thm:signs}(c) follows from strict monotonicity and the implicit function theorem. \hfill$\square$
+\emph{Signs.} At rest $s_i=u_i$ and $r_i/(1-r_i)=(g_i/\delta_i)e^{\beta_iu_i}$. Differentiating these equations and $u=u(z,\beta)$ gives linear equations for the derivatives of the rest state, with coefficients enclosed on $B$. The verifier solves them in rational intervals and obtains the signs of (a), (b) and of the \emph{ratio} of the two shares on all 139 cells. A second program, written separately by a worker, repeats the whole computation for Theorems~\ref{thm:interior} to \ref{thm:signs} in double precision with a bound on every rounding error. It also shows that a country's own response lowers its own long-run leverage on the whole square, by at most .09 per unit. And it gives the \emph{difference} of the two shares, which the saved bounds of the first program leave undecided on four cells: it falls by at least .036 per unit of $\beta_1$ and rises by at least .041 per unit of $\beta_2$. Theorem~\ref{thm:signs}(c) follows from strict monotonicity and the implicit function theorem. The second program also gives the signs of the values at $z_*$ quoted in Section~\ref{sec:erode}. \hfill$\square$
 
 \section{Proof of Theorem~\ref{thm:binding}}\label{app:binding}
-Let $X$ be a product of capability intervals and $[0,1]^2$, and $k_i=1$. Let $V^*$ be analytic near $X$ and solve the system \emph{without} limits, with policies $u^*$. Put $D=\{x\in X:u_1^*\le1,\,u_2^*\le1\}$, $\psi=r_1+r_2$, $c_j=\partial_{s_j}\dot r_j$ and $\lambda_j=-\partial_{r_j}\dot r_j$.
+Let $X$ be a product of capability intervals and $[0,1]^2$, and let $k_i=1$, $q_i\ge0$ and $q_1q_2<1$. Let $V^*$ be analytic near $X$ and solve the system \emph{without} limits, with policies $u^*$. Put $D=\{x\in X:u_1^*\le1,\,u_2^*\le1\}$, $\psi=r_1+r_2$, $c_j=\partial_{s_j}\dot r_j$ and $\lambda_j=-\partial_{r_j}\dot r_j$.
 
 \textbf{A closed system.} Outside $D$ give each player a pair $w_j=(\pi_j,\sigma_j)$, a \emph{tentative action} $y_j=a_j(1-r_j)+\kappa_j\pi_j+q_j$ and the action $\hat u_j=\Pi_{[0,1]}(y_j)$, with
 \begin{equation}\label{eq:closed}
@@ -448,15 +497,15 @@ and $w_j=w_j^*=(\partial_{s_j}V_j^*,\partial_{r_j}V_j^*)$ where a path enters $D
 \[
  S_i=\{x\notin D:y_j<1\}\ (i\text{ at the limit, }j\text{ free}),\qquad B=\{x\notin D:y_1\ge1,\,y_2\ge1\}.
 \]
-In $S_i$ the pair $w_i$ of the limited player only indicates whether $i$ is at the limit. It is not the gradient of $V_i$ there.
+The pair $w_j$ of the free player will turn out to be the gradient of $V_j$ in its own block. The pair $w_i$ of the limited player is only an \emph{index}: it drops the reaction of $j$ and is not the gradient of $V_i$, neither in $S_i$ nor in the part of $B$ behind $S_i$. Let $\mu_i=a_i(1-r_i)+\kappa_i\partial_{s_i}V_i+q_i\hat u_j-1$ be the true multiplier.
 
 \textbf{Assumptions}, each checked by the verifier in exact arithmetic:
 \begin{enumerate}
 \item[(H1)] $X$ is forward invariant for all admissible actions.
 \item[(H2)] $u^*>0$ on $X$. If $x\in D$ and $u_i^*(x)=1$, then $F(x,u^*)\cdot\nabla u_i^*<0$.
 \item[(H3)] $\dot\psi\ge c_0>0$ on the closure of $X\setminus D$. Capability drift does not depend on current actions.
-\item[(H4)] There are two closed boxes of derivative values, the first for $S_i$ and the second for $B$. They contain the exit values, the second contains the relevant part of the first, and for each derivative $y'=\gamma y-f$ one has $\gamma>0$ and $f/\gamma$ in the box whenever the arguments are.
-\item[(H5)] For derivatives in these boxes, the multiplier $\mu_i=a_i(1-r_i)+\kappa_i\partial_{s_i}V_i+q_i\hat u_j-1$ falls along the flow in $S_i$ wherever it is nonnegative, and $y_j>0$ there. Each tentative action falls along the flow wherever it is at least one.
+\item[(H4)] For each $S_i$ there is a closed box $Q_i$ for the pair $w_j$, its first derivatives and $\nabla V_i$. It contains their exit values where $u_i^*=1$. Write $y'=\gamma y-f$ along the flow for each of these numbers. At all states with $\mu_i\ge0$ and $0\le y_j\le1$ and all arguments in $Q_i$, $\gamma>0$ and $f/\gamma$ lies in $Q_i$. For each player $k$ there is a closed box $R_k$ for a pair. It contains $w_k^*$ where $u_k^*=1$, and the values that the boxes $Q$ allow for $w_k$ and for $(\partial_{s_k},\partial_{r_k})V_k$. It has the same property for \eqref{eq:closed} at all states where the tentative action formed from the pair is at least one.
+\item[(H5)] Where $Q_i$ was checked, $y_j>0$ and $\mu_i$ falls along the flow. Where $R_k$ was checked, the tentative action of $k$ falls along the flow.
 \end{enumerate}
 \emph{Claim. \eqref{eq:closed} has exactly one Lipschitz solution on $X$. The payoffs of $\hat u$ are $C^1$, and $\hat u$ is an equilibrium against every measurable deviation, from every start in $X$.}
 
@@ -466,32 +515,40 @@ In $S_i$ the pair $w_i$ of the limited player only indicates whether $i$ is at t
 
 \emph{Step 2. Entry times.} Let $\hat u$ be a given Lipschitz field with constant $\Lambda$ that equals $u^*$ on $D$. By (H2) and compactness, close to $x'\in\partial D$ each $u_k^*$ that is at least one falls at a rate of at least some $\nu>0$. So a path from $y'$ enters $D$ within time $C_1|x'-y'|$ if $|x'-y'|\le r_0(\Lambda)$, with $C_1$ independent of $\Lambda$. The surfaces $\{u_k^*=1\}$ may cross, touch or coincide.
 
-\emph{Step 3. One step down.} For every $M$ there is $\varepsilon(M)>0$ such that a solution on $Y_c$ with bounds and Lipschitz constants at most $M$ extends in exactly one way to $Y_{c-\varepsilon}$. Take Lipschitz functions $w$ on $P_{c-\varepsilon}$ that equal the known data on $Y_c$, with constant at most $M'$. Follow the field of $w$ to the first time $\theta\le\varepsilon/c_0$ in $Y_c$ and set
+\emph{Step 3. One step down.} Suppose a solution on $Y_c$ has $|w|\le M$ and Lipschitz constant at most $M$ on $P_c$. There is $\varepsilon(M)>0$ such that it extends in exactly one way to $Y_{c-\varepsilon}$. By (H3) the known data are Lipschitz on $P_{c-\varepsilon}\cap Y_c$ with a constant that depends on $M$ only. Take functions $w$ on $P_{c-\varepsilon}$ that equal these data on $Y_c$, with $|w|\le M+1$ and Lipschitz constant at most $M'$. Follow the field of $w$ to the first time $\theta\le\varepsilon/c_0$ in $Y_c$ and set
 \[
  (\mathcal Tw)(x)=w(\phi_\theta(x))-\int_0^\theta N(\phi_t(x),w(\phi_t(x)))\,dt,
 \]
-with $N$ the right side of \eqref{eq:closed}. Two starts at distance $d$ arrive within $Cd$ of each other in time, by (H3) at the level and by Step 2 at $\partial D$. So $\mathcal Tw$ has constant at most $C_2(M)+C_3(M')\varepsilon$. Two fields that differ by $e$ give results that differ by $O(\varepsilon e)$. With $M'=C_2+1$ and $\varepsilon$ small, $\mathcal T$ is a contraction. The field is one function from the start and not a union of swept sheets, so gaps and overlaps cannot arise.
+with $N$ the right side of \eqref{eq:closed}, which on this class has a bound that depends on $M$ only. Two starts at distance $d$ arrive within $Cd$ of each other in time, by (H3) at the level and by Step 2 at $\partial D$. So $\mathcal Tw$ has constant at most $C_2(M)+C_3(M')\varepsilon$. Two fields that differ by $e$ give results that differ by at most $C_4(M')\varepsilon e$. Choose first $M'$ above $C_2+1$ and above the constant of a Lipschitz extension of the data, then $\varepsilon$. Then $\mathcal T$ is a contraction of a nonempty class. The field is one function from the start and not a union of swept sheets, so gaps and overlaps cannot arise.
 
-\emph{Step 4. Order of regions.} By (H3) each path enters $D$, once, after at most $\tau_{\max}=(\max_X\psi-\min_X\psi)/c_0$. Follow it backward from its entry point $x'$. By (H4) the pairs stay in the second box, and by (H5) each $y_k$ grows backward once it is at least one. If $u_i^*(x')=1>u_j^*(x')$, the path lies in $S_i$ until $y_j$ reaches one, if ever, and in $B$ before that. If both equal one, it lies in $B$ up to entry. So paths run $B\to S_i\to D$, $S_i\to D$ or $B\to D$.
+\emph{Boxes.} Steps 4 to 7 use one fact. Let $y'=\gamma y-f$ start in a closed box backward in time, let $h$ be a function with $h\ge0$ at the start, and suppose that $\gamma>0$, $f/\gamma$ lies in the box and $h$ falls forward whenever $y$ is in the box and $h\ge0$. Then, backward, $y$ stays in the box and $h>0$. To see this, let $e$ be the distance of $y$ from the box after a time at which both still hold. Backward $h$ grows at a positive rate, so $h\ge0$ also at the projection of $y$ on the box as long as $e$ is small against the elapsed time, and there the field does not point outward up to $O(e)$. So $e'\le Le$ with $e=0$ at the start, and $e=0$.
 
-\emph{Step 5. Smoothness in $S_i$.} Near a path in $S_i$ the pair $(z,w_j)$ solves an analytic system. Let $E=(E_z,E_w)$ be its backward solution from $\Gamma_i=\{u_i^*=1>u_j^*\}$. Since $F$ crosses $\Gamma_i$, $E$ is an immersion. By Step 3, $E_w=w_j\circ E_z$ with $w_j$ Lipschitz, so $|DE_wv|\le M|DE_zv|$. If $DE_zv=0$, then $DEv=0$ and $v=0$. Hence the projection $E_z$ is locally invertible and $w_j$ is analytic, up to the exit surface. Comparing \eqref{eq:closed} with the equations in $D$ gives the exit values: the Hessian of $V_j$ jumps by $G_jnn^\top/(F\cdot n)$ with $n=\nabla u_i^*$ and $G_j=\partial_{u_i}\pi_j^{\text{flow}}+\kappa_i\partial_{s_i}V_j^*$. The difference $\partial_{s_j}\sigma_j-\partial_{r_j}\pi_j$ solves a linear homogeneous equation and starts at zero, so $w_j$ is a gradient.
+\emph{Step 4. The limited player.} By (H3) each path outside $D$ enters $D$, once, after at most $\tau_{\max}=(\max_X\psi-\min_X\psi)/c_0$. Let $x'$ be the entry point and $u_i^*(x')=1$. Then $w_i(x')=w_i^*(x')\in R_i$ and $y_i(x')=1+q_i(1-u_j^*)\ge1$. While $y_i\ge1$ the pair $w_i$ solves \eqref{eq:closed} with $\hat u_i=1$, which does not involve $j$. With $h=y_i-1$ we get $y_i>1$ at all earlier times. So \emph{$i$ is at the limit on the whole path before $x'$.}
 
-\emph{Step 6. Values are $C^1$.} The field is Lipschitz, and $C^1$ except at the at most two switching times of each path. Difference quotients of the flow are bounded on finite horizons, and by dominated convergence their limit solves the variational equation, which has one solution. So the flow map is $C^1$. For one fixed $T>\tau_{\max}$,
+\emph{Step 5. The region $S_i$.} Let $O_i$ be the set of points whose path enters where $u_i^*=1>u_j^*$ and has $0<y_j<1$ until then. By Step 4 $\hat u=(1,y_j)$ on it, and it is relatively open. \emph{Smoothness.} On $O_i$ the pair $(z,w_j)$ solves an analytic system. Let $E=(E_z,E_w)$ be its backward solution from $\Gamma_i=\{u_i^*=1>u_j^*\}$. Since $F$ crosses $\Gamma_i$, $E$ is an immersion. By Step 3 $E_w=w_j\circ E_z$ with $w_j$ Lipschitz, so $|DE_wv|\le M|DE_zv|$. If $DE_zv=0$, then $DEv=0$ and $v=0$. Hence $E_z$ is locally invertible and $w_j$ is analytic, up to the exit surface. Comparing \eqref{eq:closed} with the equations in $D$ gives the exit values: the Hessian of $V_j$ jumps by $G_jnn^\top/(F\cdot n)$ with $n=\nabla u_i^*$ and $G_j=\partial_{u_i}\pi_j^{\text{flow}}+\kappa_i\partial_{s_i}V_j^*$. \emph{Values.} Paths from $D\cup O_i$ stay in it and meet the exit surface once. Difference quotients of the flow are bounded on finite horizons, and by dominated convergence their limit solves the variational equation, which has one solution. So the flow map is $C^1$, and so is, for one fixed $T>\tau_{\max}$,
 \[
- V_i(x)=\int_0^Te^{-\rho_it}\pi_i\,dt+e^{-\rho_iT}V_i^*(\phi_T(x)),
+ V_k(x)=\int_0^Te^{-\rho_kt}\pi_k\,dt+e^{-\rho_kT}V_k^*(\phi_T(x)).
 \]
-so $V_i\in C^1(X)$ and $\rho_iV_i=\pi_i+F\cdot\nabla V_i$. No infinite-horizon integral and no switching time is differentiated. In $S_i$, and for both players in $B$, the pairs $w$ are the true derivatives.
+Hence $\rho_kV_k=\pi_k+F\cdot\nabla V_k$ on $O_i$. Differentiate it for $k=j$ in $s_j$ and $r_j$. The difference between $(\partial_{s_j},\partial_{r_j})V_j$ and $w_j$ solves a homogeneous linear equation and is zero at the exit. So $w_j$ is the gradient, and the first-order condition of $j$ holds. \emph{Bounds.} Start at the exit, where $\mu_i=0$, and use the fact above with $Q_i$ and $h=\mu_i$, as long as the path is in $O_i$. All listed numbers stay in $Q_i$ and $\mu_i>0$. By (H5) $y_j$ stays above a positive number, so the path can leave $O_i$ backward only through $y_j=1$.
 
-\emph{Step 7. Multipliers.} Backward from $\Gamma_i$ the listed derivatives cannot leave the first box while $\mu_i\ge0$, and by (H5) $\mu_i$ then grows from zero. The set of times at which both hold is open and closed in the stay in $S_i$. In $B$ the same argument applies to both multipliers.
+\emph{Step 6. The region $B$ and the order.} At such a point $w_j\in R_j$ by (H4). With $h=y_j-1$ we get $y_j>1$ at all earlier times, and $y_i>1$ by Step 4. If both $u_k^*(x')=1$, Step 4 applies to both players. So $S_i=O_i$, and paths run $B\to S_i\to D$, $S_i\to D$ or $B\to D$, with at most two switches.
 
-\emph{Step 8. One step size.} The gradient of $\hat u$ is bounded in $D$ and, by (H4), in $S_i$. It is zero almost everywhere in $B$. $P_c$ is convex, so $\hat u$ has a Lipschitz constant that does not depend on $c$. By Gronwall and Step 2 the same holds for $w$. So one $\varepsilon$ serves every level, and finitely many steps reach $\min_X\psi$.
+\emph{Step 7. Values and multipliers everywhere.} The argument of Step 5 now gives $V_k\in C^1(X)$ and $\rho_kV_k=\pi_k+F\cdot\nabla V_k$. No infinite-horizon integral and no switching time is differentiated. In $B$ actions are constant, so $(\partial_{s_k},\partial_{r_k})V_k$ solves \eqref{eq:closed} with $\hat u_k=1$. Behind $S_i$ it starts for $i$ at a value that $Q_i$ allows, with $\mu_i>0$, and for $j$ at $w_j$, with $\mu_j=0$. Behind $D$ it starts at $w_k^*$ with $\mu_k=0$. By (H4) all these starts lie in $R_k$, and with $h=\mu_k$ both multipliers are positive at all earlier times.
+
+\emph{Step 8. One step size.} The gradient of $\hat u$ is bounded in $D$ and, by $Q_i$, in $S_i$. It is zero almost everywhere in $B$. $P_c$ is convex, so $\hat u$ has a Lipschitz constant that does not depend on $c$. By Gronwall and Step 2 the same holds for $w$. So one $\varepsilon$ serves every level, and finitely many steps reach $\min_X\psi$.
 
 \emph{Step 9. Optimality.} Both players' first-order conditions hold with the right multiplier signs, and Hamiltonians are concave in the own action. For a measurable deviation $v$ of player $i$ the path stays in $X$ and $\frac{d}{dt}(e^{-\rho_it}V_i)\le-e^{-\rho_it}\pi_i(z,v,\hat u_j)$ almost everywhere, whatever regions it visits. Integrating gives a payoff of at most $V_i(x)$, with equality at the policy. \hfill$\square$
 
-The verifier checks (H1)--(H5), $\tau_{\max}$ (11 to 149 model years) and the analytic core in exact arithmetic for the 24 certificates behind Theorem~\ref{thm:binding}. Steps 0 to 9 are a written argument, and no program tests them. For responses of .4 and .5 the core uses a weighted coefficient norm. The method fails at (.7,.7) from low capability because transport alone expands the coefficient norm there by a factor of 1.2.
+The verifier checks (H1)--(H5), $\tau_{\max}$ (11 to 149 model years) and the analytic core in exact arithmetic for the 24 certificates behind Theorem~\ref{thm:binding}. Steps 0 to 9 are a written argument, and no program tests them. Two AI reviewers inside this project attacked it separately on December 26, 2026. Both found that an earlier order of Steps 4 to 7 was circular, that the bound and the Lipschitz constant in Step 3 had to be kept apart, and that one sentence called the index a gradient in $B$, which is false. Both arrived at the order printed here. One added the condition $q_i\ge0$, without which the statement is false. No certificate changed. This is not outside review. For responses of .4 and .5 the core uses a weighted coefficient norm. The method fails at (.7,.7) from low capability because transport alone expands the coefficient norm there by a factor of 1.2.
 
 \section{Proofs for Sections~\ref{sec:erode} to \ref{sec:data}}\label{app:short}
-\textbf{Theorem~\ref{thm:weak}.} At $\beta=0$ capabilities do not depend on actions. Policies are the stage equilibrium, linear in $m$, and $V_i^0$ is quadratic in $(m,s_j)$ and free of $s_i$. The first derivative in $\beta_i$ changes both policies. With $P=\partial_{\beta_i}\partial_{s_i}V_i$ and $Q=\partial_{\beta_i}\partial_{s_j}V_j$ the changes are
+\textbf{Theorem~\ref{thm:weak}, existence.} Use the notation of Appendix~\ref{app:interior} with $P=V^0$, centered at the zero-response rest state, and radii $R$ for capabilities and $Y\ge1$ for pipelines. $V^0$ is exact at $\beta=0$. The operator $T$ there consists of the term $c_i\delta u_j$, where $c_i=\mathcal G_i$ is linear in the state, and of the term by which capabilities feed the pipelines, which is of order $R/Y$. As $Y\to\infty$ with $R$ fixed, the norm of $c_i$ divided by $Y$ tends to $\chi_i$, and the bounds on $T$ between the two players tend to
+\[
+ N=\frac1\Delta\begin{pmatrix}\chi_1q_2&\chi_1k_1\\\chi_2k_2&\chi_2q_1\end{pmatrix}.
+\]
+$N\ge0$ has a determinant $\le0$, so its largest eigenvalue is below one exactly if $1-\operatorname{tr}N+\det N>0$, that is, if $(q_1+\chi_1)(q_2+\chi_2)<k_1k_2$. So $T$ has norm below one for a large $Y$ and suitable weights on the players. The remaining terms vanish at $\beta=0$ or are quadratic, and all are analytic. The implicit function theorem gives one small solution for each small $\beta$, analytic in $\beta$. Its first derivative is the only solution of the linearized equations in this space, and $T$ preserves polynomials of degree three, so it is the polynomial solution below. Actions are interior, capability drift points inward on a small box around $m$, and the closed loop is a small $C^1$ change of a contraction. The rest is as in Appendix~\ref{app:interior}.
+
+\textbf{Theorem~\ref{thm:weak}, derivative.} At $\beta=0$ capabilities do not depend on actions. Policies are the stage equilibrium, linear in $m$, and $V_i^0$ is quadratic in $(m,s_j)$ and free of $s_i$. The first derivative in $\beta_i$ changes both policies. With $P=\partial_{\beta_i}\partial_{s_i}V_i$ and $Q=\partial_{\beta_i}\partial_{s_j}V_j$ the changes are
 \[
  \dot u_i=\frac{k_j\kappa_iP+q_i\kappa_jQ}\Delta,\qquad\dot u_j=\frac{k_i\kappa_jQ+q_j\kappa_iP}\Delta .
 \]
@@ -500,7 +557,7 @@ Let $\mathcal G_i=q_iu_i-d_im_j+\kappa_j\partial_{s_j}V_i^0$ be the effect of th
  (\rho_i+\kappa_i)P=F\cdot\nabla P+g_im_i\partial_{r_i}V_i^0+\mathcal G_i\,\partial_{s_i}\dot u_j,\qquad
  (\rho_j+\kappa_j)Q=F\cdot\nabla Q+\mathcal G_j\,\partial_{s_j}\dot u_i .
 \]
-There is a solution with $P$ quadratic in $(m,s_j)$ and $Q$ quadratic in $(m,s_i)$, and it is the one meant in the theorem. At rest $F=0$ and $\mathcal G_i=G_i$. Put $\eta_i=h_i/(\rho_i+2\kappa_j)$, so that $\partial_{s_j}^2V_i^0=-\eta_i$, and $\sigma_i=\rho_i+\kappa_i+\kappa_j$. Then $A=\partial_{s_j}P$ and $B=\partial_{s_i}Q$ are at rest
+There is a solution with $P$ quadratic in $(m,s_j)$ and $Q$ quadratic in $(m,s_i)$. At rest $F=0$ and $\mathcal G_i=G_i$. Put $\eta_i=h_i/(\rho_i+2\kappa_j)$, so that $\partial_{s_j}^2V_i^0=-\eta_i$, and $\sigma_i=\rho_i+\kappa_i+\kappa_j$. Then $A=\partial_{s_j}P$ and $B=\partial_{s_i}Q$ are at rest
 \[
  A=\frac{g_im_i}{\sigma_i(1-\varphi_i\varphi_j)}\cdot\frac{\kappa_j\eta_iq_ja_i}{\Delta(\rho_i+\kappa_j+g_i+\delta_i)},\qquad B=-\varphi_jA,\qquad
  \varphi_i=\frac{\kappa_j^2\eta_ik_i}{\Delta\sigma_i},\quad\varphi_j=\frac{\kappa_i^2\eta_jk_j}{\Delta\sigma_j},
@@ -508,11 +565,17 @@ There is a solution with $P$ quadratic in $(m,s_j)$ and $Q$ quadratic in $(m,s_i
 \begin{equation}\label{eq:reply}
  R_i=\frac{k_j\kappa_i\kappa_j}{\Delta^2u_i}\Bigl[\frac{k_iG_iB}{\rho_i+\kappa_i}+\frac{q_iG_jA}{\rho_j+\kappa_j}\Bigr].
 \end{equation}
-The rest follows from
+The slopes of $V_i^0$ at rest are
 \[
  (\rho_i+g_i+\delta_i)\partial_{r_i}V_i^0=-a_iu_i-\frac{q_ja_i}{\Delta}G_i,\qquad(\rho_i+\kappa_j)\partial_{s_j}V_i^0=-h_iu_j,\qquad\partial_{\beta_i}r_i=r_im_iu_i
 \]
-at rest, collecting terms in $\ln L_i$. An earlier version dropped $R_i$. It claimed that the change in the rival's policy is free of $s_i$, which is false when $q_jh_i>0$. At the baseline $R_i$ is $-.000002$. \hfill$\square$
+and collecting terms in $\ln L_i$ gives \eqref{eq:weak}. An earlier version dropped $R_i$. It claimed that the change in the rival's policy is free of $s_i$, which is false when $q_jh_i>0$. At the baseline $R_i$ is $-.000002$.
+
+\textbf{Corollary~\ref{cor:turn}.} Put $N_i=-G_i$, $\Phi_i$ as in (c), $z_i=q_ia_jm_j/(k_ja_im_i)$ and $\epsilon_i=\frac{\varphi_i\varphi_j}{1-\varphi_i\varphi_j}\cdot\frac{\rho_i+g_i+\delta_i}{\rho_i+\kappa_j+g_i+\delta_i}$. Then \eqref{eq:weak} is the same as
+\[
+ \frac{\partial\ln L_i}{\partial\beta_i}\Big|_0=-\frac{r_iu_i}{1+z_i}\Bigl\{2+z_i+\Phi_i\Bigl[1-(1+\epsilon_i)\frac{q_jN_i}{\Delta u_i}\Bigr]+\frac{e_iN_j}{u_i}\Bigr\},
+\]
+with $e_i\ge0$, and $e_i=0$ if $q_iq_jh_i=0$. (a) is immediate. (b) If the sign turns and $N_j\ge0$, then $(1+\epsilon_i)q_jN_i>\Delta u_i(1+\frac{2+z_i}{\Phi_i})>3\Delta u_i\ge3k_ja_im_i$. Multiply by $u_i$ and use $q_ju_i\le k_ju_j$: $(1+\epsilon_i)u_jN_i>3a_iL_i$. Here $u_jN_i\le d_iL_j+h_iu_j^2$. The condition of the theorem gives $\chi_1\chi_2k_1k_2<\Delta^2$, so $\varphi_i\varphi_j<\frac14$ and $\epsilon_i<\frac13$. (c) $\epsilon_i=z_i=e_i=0$, $N_i=d_im_j$ and $u_i=a_im_i/k_i$. The printed formulas and the sign rule agree in rational arithmetic with a direct solution of the linearized equations. The three certified cases use the argument for existence with explicit constants. \hfill$\square$
 
 \textbf{Proposition~\ref{prop:backfire}.} The first share follows from $L_\infty=u\delta/(\delta+ge^{\beta u})$. For the second let $m=1-r$, $C(u)=\int_0^\infty e^{-\rho t}um\,dt$ and $\lambda=\delta+ge^{\beta s}$. Then $y=\partial r/\partial u$ solves $y'=-\lambda y+\beta gme^{\beta s}\partial_us$ with $0\le\partial_us\le1$. Exchanging the order of integration,
 \[
@@ -556,5 +619,5 @@ China's share, 2026H1 & 15.9--17.0 & 27.0 & 29.6 & 25.3 & 28.6\\\bottomrule
 \textbf{Left out.} The longer record also contains an index of policy opacity without admitted observations, forecasts of producer output, and grid approximations of the game. None is needed for the claims here. Its twelve planned national forecasts remain empty, because the inputs in Table~\ref{tab:map} are missing.
 
 \section{Checking the results}\label{app:check}
-Theorems~\ref{thm:separate} and \ref{thm:erosion} need no program. Every numbered theorem that uses the baseline has a certificate file and a standalone program in the \texttt{certificates} folder. The programs use integers and outward-rounded rationals. They do not import the search code. Trade files are archived with their address, retrieval time, release date and SHA256 digest. The rules for the machine data and the parameter directions were written before the files were requested and the cases were computed. The repository records them in the same commits as the results, so outsiders cannot verify that order. An earlier version searched for rest states with a system of 32 equations. The system left out the curvature of policies and is withdrawn, with every statement on stability or number of rest states drawn from it. Nothing here uses it.
+Theorems~\ref{thm:separate} and \ref{thm:erosion} are proved by hand. A small program checks the two constants in the first proof, the three withdrawal shares in the second and the second equilibrium. Every numbered theorem that uses the baseline has a certificate file and a standalone program in the \texttt{certificates} folder. They use integers and outward-rounded rationals, except the second program of Appendix~\ref{app:rest}. None imports the search code. One command runs the new checks and records the digest of each program and input. Each check comes with false claims that it must refuse. All programs were written by AI agents inside the project. Trade files are archived with their address, retrieval time, release date and SHA256 digest. The rules for the machine data and the parameter directions were written before the files were requested and the cases were computed. The repository records them in the same commits as the results, so outsiders cannot verify that order. An earlier version searched for rest states with a system of 32 equations. The system left out the curvature of policies and is withdrawn, with every statement on stability or number of rest states drawn from it. Nothing here uses it.
 \end{document}

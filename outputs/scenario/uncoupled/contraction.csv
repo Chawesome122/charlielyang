@@ -1,5 +1,5 @@
-actor,response,contraction_constant_upper_bound
-us,-0.7,0.6653380904
-us,0.7,0.8689169227
-china,-0.7,0.6173382458
-china,0.7,0.8126953881
+actor,response,contraction_constant_upper_bound,with_every_pipeline_in_unit_interval
+us,-0.7,0.6653380904,0.6653380904
+us,0.7,0.8689169227,0.9620473772
+china,-0.7,0.6173382458,0.6173382458
+china,0.7,0.8126953881,0.8977163551

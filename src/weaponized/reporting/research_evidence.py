@@ -106,8 +106,9 @@ ADDITIONAL_ANALYSIS_PATHS = {
     "outputs/scenario/erosion_theorem": (
         "analysis.json", "decomposition.csv", "tie_formula.csv", "observation_design.csv", "odds_design.csv", "decomposition.pdf",
     ),
-    "outputs/scenario/weak_response": ("analysis.json", "decomposition.csv", "backfire.csv"),
-    "outputs/scenario/uncoupled": ("analysis.json", "rest_states.csv", "contraction.csv", "numerical_checks.csv"),
+    "outputs/scenario/weak_response": ("analysis.json", "decomposition.csv", "backfire.csv", "turning.csv"),
+    "outputs/scenario/uncoupled": ("analysis.json", "rest_states.csv", "contraction.csv", "numerical_checks.csv", "comparisons.csv", "unsettled.csv", "second_equilibrium.csv"),
+    "outputs/scenario/independent_checks": ("analysis.json", "second_verifier.csv"),
     "outputs/scenario/rest_state": ("analysis.json", "signs.csv", "tiles.json"),
     "outputs/scenario/parameter_directions": ("analysis.json", "cases.csv"),
     "outputs/scenario/response_design": ("analysis.json", "designs.csv", "drift_sets.csv", "endogenous_bias.csv", "interval_intensity.csv", "designs.pdf"),
@@ -197,7 +198,7 @@ CONTINUATION_DIAGNOSTICS = {
     "import_mass_allocation": "outputs/conditional/rare_earths/import_mass_allocation/analysis.json",
     **{module: f"outputs/scenario/{module}/analysis.json" for module in
        ("feedback_best_response", "stage_feedback_stability", "strategic_regimes", "joint_feedback_correction", "relative_leverage", "response_continuation",
-        "feedback_certificates", "adaptation_signal", "binding_actions", "erosion_theorem", "weak_response", "uncoupled", "rest_state", "parameter_directions", "response_design", "flow_equivalence")},
+        "feedback_certificates", "adaptation_signal", "binding_actions", "erosion_theorem", "weak_response", "uncoupled", "rest_state", "parameter_directions", "response_design", "flow_equivalence", "independent_checks")},
 }
 
 CONTINUATION_SOURCE_REGISTRIES = (

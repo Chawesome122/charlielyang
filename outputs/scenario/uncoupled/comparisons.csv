@@ -1,0 +1,6 @@
+example,gain_over_cost,response_low,response_high,case,action_low,action_high,leverage_low,leverage_high,log_fall,withdrawal_share,contraction_bound_at_high
+supervisor's example,3,0.05,0.1,limit at both,1,1,0.4875026035,0.4750208125,0.02593701206,0,0.2231458393
+just past the limit,3,0.05,0.5149168524,leaves the limit,1,0.9936245596,0.4875026035,0.3724209665,0.2692707862,0.02375248499,1.859601919
+far past the limit,3,0.05,3,leaves the limit,1,0.4117942932,0.4875026035,0.09275282858,1.659357433,0.5346836824,297.3846504
+U.S. baseline without complementarity,0.8,0,0.7,below the limit at both,0.32,0.2711790299,0.128,0.09638296795,0.283700759,0.5835083655,0.8689169227
+China baseline without complementarity,0.8,0,0.7,below the limit at both,0.3294117647,0.2795652319,0.1356401384,0.1021292568,0.2837661035,0.5781975981,0.8126953881

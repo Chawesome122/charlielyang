@@ -7,9 +7,11 @@
  "proof": "docs/uncoupled_theorem.md",
  "specialist_review": false,
  "registered_complementarity": 0.15,
+ "equilibrium_unique_among_all_strategies": false,
  "not_claimed": [
-  "uniqueness among strategies that condition on the rival's block",
+  "uniqueness among continuous strategies that condition on the rival's block",
   "convergence at every positive parameter value",
+  "that the rest state is optimal where paths do not settle",
   "any estimate of a response"
  ]
 }

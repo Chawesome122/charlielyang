@@ -131,3 +131,53 @@ def test_registered_directions_are_all_reported():
     rows = list(csv.DictReader((OUT / "parameter_directions/cases.csv").open()))
     assert len(rows) == 52 and max(float(r["residual"]) for r in rows) < 1e-8
     assert all(c["cases"] == 52 and c["holds"] + len(c["fails"]) == 52 for c in a["claims"].values())
+
+
+def random_game(rng):
+    f = lambda lo, hi: Q(int(rng.integers(1, 61)), 60) * (Q(hi) - Q(lo)) + Q(lo)
+    return baseline(a=(f(0, 2), f(0, 2)), damage=(f(0, 12), f(0, 6)), cost=(f("1/2", 2), f("1/2", 2)), q=(f(0, 1), f(0, 1)), h=(f(0, 2), f(0, 2)), growth=(f(0, 1), f(0, 1)),
+                    delta=(f(0, 1), f(0, 1)), kappa=(f(0, 2), f(0, 2)), discount=(f(0, 1), f(0, 1)))
+
+
+def test_sign_rule_is_exact_and_a_turn_needs_harm_beyond_three_times_the_gain():
+    rng, turned, seen = np.random.default_rng(5), 0, 0
+    while seen < 250:
+        p = random_game(rng)
+        if p["cost"][0] * p["cost"][1] <= p["q"][0] * p["q"][1]:
+            continue
+        w = Weak(p)
+        if w.existence_gap() <= 0:
+            continue
+        seen += 1
+        rule = w.sign_rule(0)
+        assert rule["total"] == sum(w.parts(0))                                                   # rational equality
+        assert (rule["total"] > 0) == (p["damage"][0] > rule["turning_damage"]) and 0 <= rule["amplify"] < Q(1, 3) and rule["patience"] < 1
+        u, m = w.rest[2:], [1 - x for x in w.rest[:2]]
+        simple = p["damage"][0] * u[1] * m[1] + p["h"][0] * u[1]**2
+        if rule["total"] > 0 and rule["net_cost_to_rival"] >= 0:
+            turned += 1
+            assert (1 + rule["amplify"]) * rule["harm_flow"] > 3 * rule["gain_flow"] and simple > Q(9, 4) * rule["gain_flow"]
+    assert turned > 10
+
+
+def test_turning_point_without_the_rivals_interaction_has_the_printed_form():
+    p = baseline(q=("0", "4/5"), h=("0", "1/20"), growth=("3/10", "1/20"), delta=("3/50", "3/20"), damage=("1", "1/2"))
+    w = Weak(p)
+    m, rule = [1 - x for x in w.rest[:2]], w.sign_rule(0)
+    assert rule["turning_damage"] / p["a"][0] == m[0] / m[1] * p["cost"][1] / p["q"][1] * (1 + 2 / rule["patience"])
+
+
+def test_turning_table_and_paper_agree():
+    table = {r["case"]: r for r in csv.DictReader((OUT / "weak_response/turning.csv").open())}
+    tex = (ROOT / "manuscript/revised_paper.tex").read_text()
+    value = lambda name, key: float(table[name][key])
+    assert round(value("baseline", "turning_harm_over_gain")) == 53 and round(value("complementarity .4", "turning_harm_over_gain")) == 27
+    assert "exceeds 53 times the gain $a_1$, or 27 times at complementarity .4" in tex
+    name = "harm twice the gain"
+    assert value(name, "harm") == 2 * value(name, "gain") and round(value(name, "turning_harm_over_gain"), 1) == 1.2 and f"$+{value(name, 'effect_on_own_leverage'):.3f}$".replace("0.", ".") in tex
+    assert value(name, "certified_rise_per_unit_at_least") >= .074 and "$.074\\,\\beta_1$" in tex and value(name, "certified_up_to_response") == .005
+    w = Weak(baseline())
+    for i, printed in enumerate((".72", ".65")):
+        u, m = w.rest[2:], [1 - x for x in w.rest[:2]]
+        assert f"{float((w.p['damage'][i] * u[1-i] * m[1-i] + w.p['h'][i] * u[1-i]**2) / (w.p['a'][i] * u[i] * m[i])):.2f}"[1:] == printed
+    assert "is .72 and .65 times" in tex

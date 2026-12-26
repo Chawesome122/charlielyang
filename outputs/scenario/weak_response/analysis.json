@@ -23,5 +23,10 @@
    "china"
   ]
  ],
+ "exact_equilibria_in_which_a_stronger_response_raises_leverage": [
+  "harm twice the gain",
+  "baseline pipeline speeds",
+  "baseline with complementarity .4 and harm 30"
+ ],
  "parameters_empirical": false
 }

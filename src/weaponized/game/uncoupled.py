@@ -54,13 +54,60 @@ def rest_state(p: Side) -> dict[str, float]:
                 foresight=foresight, response_times_action=x)
 
 
-def contraction_constant(p: Side):
-    """Interval enclosure of the Lipschitz constant of the optimality map in the supremum norm."""
+def comparison(p: Side, low: float, high: float) -> dict:
+    """Withdrawal's part of the fall in log leverage between two rest states at responses 0 <= low < high."""
+    a, b = (rest_state(p.at(v)) for v in (low, high))
+    case = ("limit at both" if b["at_upper_limit"] else "leaves the limit") if a["at_upper_limit"] else "below the limit at both"
+    fall, drawn = np.log(a["leverage"]/b["leverage"]), np.log(a["action"]/b["action"])
+    return dict(case=case, action_low=a["action"], action_high=b["action"], leverage_low=a["leverage"], leverage_high=b["leverage"], log_fall=float(fall), withdrawal_share=float(drawn/fall))
+
+
+def leaving_response(p: Side, top: float = 200.0) -> float:
+    """Response at which the action leaves its upper limit. Zero if it is below the limit without a response."""
+    if not rest_state(p.at(0.0))["at_upper_limit"]:
+        return 0.0
+    gap = lambda b: p.gain/p.cost*(1 - _r(p, b))*(1 - b*_n(p, b)) - 1
+    return brentq(gap, 0.0, top, xtol=1e-14)
+
+
+def _r(p, x):
+    inflow = p.growth*np.exp(x)
+    return inflow/(p.depreciation + inflow)
+
+
+def _n(p, x):
+    inflow = p.growth*np.exp(x)
+    return p.pipeline/(p.discount + p.pipeline)*inflow/(p.discount + p.depreciation + inflow)
+
+
+def payoff(p: Side, control, periods: int, length: float, steps: int = 200, start=None):
+    """Discounted own payoff of an open-loop control over periods*length years, Runge-Kutta, then of the rest action for ever."""
+    rest = rest_state(p)
+    m, s, total, t, h = *(start or (1 - rest["capability"], rest["action"])), 0.0, 0.0, length/steps
+
+    def slope(t, m, s):
+        u = control(t)
+        return p.depreciation - (p.depreciation + p.growth*np.exp(p.response*s))*m, p.pipeline*(u - s), np.exp(-p.discount*t)*(p.gain*u*m - p.cost*u*u/2)
+    for _ in range(periods*steps):
+        k1 = slope(t, m, s)
+        k2 = slope(t + h/2, m + h/2*k1[0], s + h/2*k1[1])
+        k3 = slope(t + h/2, m + h/2*k2[0], s + h/2*k2[1])
+        k4 = slope(t + h*(1 - 1e-12), m + h*k3[0], s + h*k3[1])
+        m, s, total = (v + h/6*(a + 2*b + 2*c + d) for v, a, b, c, d in zip((m, s, total), k1, k2, k3, k4))
+        t += h
+    return total
+
+
+def contraction_constant(p: Side, whole_box: bool = False):
+    """Interval enclosure of the Lipschitz constant of the optimality map in the supremum norm.
+
+    Pipelines run up to the largest optimal action, or up to one if whole_box.
+    """
     iv = mp.iv
     a, k, g, d, kap, rho, b = (iv.mpf(str(v)) for v in (p.gain, p.cost, p.growth, p.depreciation, p.pipeline, p.discount, p.response))
     size, one = abs(b), iv.mpf(1)
     top = one if p.response < 0 or p.gain >= p.cost else a/k
-    largest = iv.exp(b*top) if p.response >= 0 else one
+    largest = iv.exp(b*(one if whole_box else top)) if p.response >= 0 else one
     smallest = one if p.response >= 0 else iv.exp(b)
     inflow = g*largest
     decay = rho + d + g*smallest

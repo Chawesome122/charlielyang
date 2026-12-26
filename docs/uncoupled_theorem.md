@@ -1,6 +1,6 @@
 # When does use of a chokepoint erode it? A theorem without complementarity
 
-Every parameter is hypothetical. This proof uses no computer search. The author checked it. Nobody else has.
+Every parameter is hypothetical. This proof uses no computer search. On December 26, 2026 an AI reviewer inside the project attacked every line and another derived the results again from the model. Their corrections are in [What the review changed](#what-the-review-changed). No specialist has read it. [Superseded version](superseded/uncoupled_theorem_before_20261226.md)
 
 [Code](../src/weaponized/game/uncoupled.py) · [Run](../scripts/run_uncoupled.py) · [Outputs](../outputs/scenario/uncoupled) · [Tests](../tests/test_uncoupled.py)
 
@@ -22,14 +22,29 @@ $n$ is the part of each unit of response that a restrictor with discount rate $\
 
 ## Theorem A: equilibrium
 
-Let $\bar u=\min(1,a/k)$ and $E=e^{\beta\bar u}$ if $\beta\ge0$, and $\bar u=E=1$ if $\beta<0$. Put $\tilde g=gE$, $D=\rho+\delta+g\min(1,e^{\beta})$, $\theta(y)=\tilde g/(y+\tilde g)$ and
+Let $q_1=q_2=0$ and let all other parameters be positive. Write $\xi=\delta/(\delta+g)$ for what the target lacks at rest without a response.
+
+1. **Moderate responses.** If $0\le\beta\le k/a$ for both countries, there is exactly one equilibrium in *continuous* own-target strategies on the box $m\le\xi$, $s\le\min(1,a\xi/k)$. Each strategy is a Lipschitz feedback, and it is a best response to the other among *all* measurable action paths.
+2. **Settling.** Under the same condition every own-target equilibrium path, from every state in $[0,1]^4$, enters every neighbourhood of that box and converges to one rest state.
+3. **Either sign.** Let $\bar u=\min(1,a/k)$ if $\beta\ge0$ and $\bar u=1$ if $\beta<0$. Put $\tilde g=g\max(1,e^\beta)$, $D=\rho+\delta+g\min(1,e^{\beta})$, $\theta(y)=\tilde g/(y+\tilde g)$ and
 $$\Lambda=\frac ak\Bigl[|\beta|\theta(\delta)+\frac{\kappa|\beta|\tilde g}{(\rho+\kappa)D}\Bigl(1+\bar u|\beta|\theta(\rho+\delta)+\bar u|\beta|\theta(\delta)+\bar u|\beta|\Bigr)\Bigr].$$
-If $\Lambda<1$ for both countries, then on all capabilities in $[0,1]$ and pipelines in $[0,\bar u]$:
+If $\Lambda<1$ for both countries, 1 and 2 hold on all of $[0,1]^4$.
+4. **Some bound is needed.** If $\kappa\ln\frac{\rho+\kappa}{2g}<3\rho+2\delta+\kappa$, then for every large enough $\beta$ no optimal path settles.
 
-1. There is exactly one equilibrium in own-target strategies. Each strategy is a Lipschitz feedback, and it is a best response to the other among *all* measurable action paths, from every state.
-2. Along it each target's state converges to one rest state, the same from every start.
+**At the baseline with $q=0$** part 1 covers responses from 0 to 1.25. $\Lambda\le.97$ for the U.S. and $.90$ for China at every response in $[-.7,.7]$. Each term rises with the size of the response, so the two ends suffice. If pipelines start at or below $\bar u$, the bounds are .87 and .82. [Bounds](../outputs/scenario/uncoupled/contraction.csv) The inequality in 4 holds for both countries.
 
-**At the baseline with $q=0$**, $\Lambda\le.87$ for the U.S. and $.82$ for China at every response in $[-.7,.7]$. Each term rises with the size of the response, so the two ends suffice. [Bounds](../outputs/scenario/uncoupled/contraction.csv)
+### Not unique among all strategies
+
+Put $\beta=0$ and $q=0$ at the baseline. Start at capability .25 with empty pipelines. This is a second equilibrium:
+
+> Refrain while both pipelines are empty and refraining is worth more to both from here on. Otherwise play the strategy of Theorem A.
+
+- **Why nobody deviates.** A pipeline that has been used is never empty again, because $s(t)\ge e^{-\kappa t}s(0)$. So the first restriction ends restraint for good. From then on the deviator gets at most its value in Theorem A.
+- **Why restraint pays.** Without a response, restricting does not change capabilities. Theorem A's strategies then give $i$ an extra $\frac{a_i^2}{2k_i}m_i^2-\frac{d_ia_j}{k_j}m_j^2$ per year, less pipeline damage. The discounted integral is negative for both at every date along the path. The margins are at least .083 for the U.S. and .041 for China. [Rational check](../certificates/verify_benchmark.py)
+- **At other responses.** By numerical solution the margins stay positive at .35 and .7 (smallest .0071) and fail for China at 1. [Table](../outputs/scenario/uncoupled/second_equilibrium.csv)
+- **What it means.** The state records whether restriction has ever begun, so a Markov strategy can carry a threat. It must jump at empty pipelines. The differential equation then has a second solution that starts to restrict at once. Outcomes are therefore those of play with short decision periods.
+
+So uniqueness holds among continuous strategies that use the own target only. Whether other *continuous* strategies are equilibria is open.
 
 ### Proof
 
@@ -44,7 +59,24 @@ $$dJ=\int_0^\infty e^{-\rho t}\,(am-ku-\kappa w)(v-u)\,dt .$$
 At an optimum this is $\le0$ for every $v$, so for almost every $t$
 $$u=T(u):=\Pi_{[0,1]}\bigl[(am-\kappa w)/k\bigr].$$
 
-**$T$ is a contraction.** $T$ maps into $[0,\bar u]$, because $m\le1$ and $w\ge0$ when $\beta\ge0$. Compare two controls with values in $[0,\bar u]$ and the same start. Write $\epsilon=\sup|u_1-u_2|$. Three facts are used.
+**1. The payoff is strictly concave for moderate responses.** Let $\chi=a\beta/k\le1$ and $\hat u=\min(1,a\xi/k)$, and start with $m\le\xi$, $s\le\hat u$. Every control keeps $m\le\xi$, because growth is at least $g$. So the first-order condition gives $u\le am/k\le\hat u$ at an optimum. Take the convex set of controls with $0\le u\le\hat u$ and a direction $v$. With $\sigma=ds$, $\mu=-dm$, $G=ge^{\beta s}$ and $z=\mu/m$,
+$$\dot\sigma=\kappa(v-\sigma),\qquad\dot\mu=-(\delta+G)\mu+\beta Gm\sigma,\qquad\dot z=\beta G\sigma-\tfrac\delta mz,$$
+$$d^2J=\int_0^\infty e^{-\rho t}\bigl[-kv^2-2av\mu+pGm\,(2\beta\sigma z-\beta^2\sigma^2)\bigr]dt,\qquad2\beta\sigma z-\beta^2\sigma^2\le z^2 .$$
+Write $\|f\|^2=\int e^{-\rho t}f^2$ and $\zeta=(1-\xi)e^{\chi\xi}$. On these paths $\beta s\le\chi\xi$, so $G\le(\delta+g)\zeta$, and $\delta/m\ge\delta+g$.
+
+- Multiply $\dot\sigma$ by $\sigma$ and integrate: $\|\sigma\|\le\|v\|$. The same step for $z$ gives $\|z\|\le\beta\zeta\|\sigma\|$.
+- $\mu(t)=\beta\int_0^te^{-\int_\tau^t(\delta+G)}Gm\sigma\,d\tau$. The kernel has row sums at most $\sup\frac{Gm}{\delta+G}\le\frac{\xi\zeta}{\xi+\zeta}$ and column sums at most $\frac{\sup Gm}{\delta+g}\le\xi\zeta$. Schur's test gives $\|\mu\|\le\beta\xi\zeta(\xi+\zeta)^{-1/2}\|\sigma\|$.
+- $p\le a\hat u/(\rho+\delta+g)$, so $pGm\le a\hat u\xi\zeta$.
+
+Together $d^2J\le-k(1-H)\|v\|^2$ with $H=\frac{2\chi\xi\zeta}{\sqrt{\xi+\zeta}}+\chi^2\xi^2\zeta^3$. $H$ rises in $\chi$. At $\chi=1$ we have $\zeta\le1$ and $\sqrt{\xi+\zeta}\ge\sqrt2(\xi\zeta)^{1/4}$. So $H\le\sqrt2\,\omega^{3/4}+\omega^2$ with $\omega=\xi(1-\xi)e^\xi\le.438$, and $H<.97$. The optimum is unique. The tail argument below makes it a feedback. It is Lipschitz, because $am-\kappa w$ is Lipschitz in the start for a fixed control and $J$ is strongly concave.
+
+**2. Every optimal path settles for moderate responses.** At $\beta=0$ this is clear. Let $\beta u$ have lower and upper limits $\ell\le h$ along an optimal path, $D=h-\ell$, $G_\pm=ge^{h},ge^{\ell}$ and $t=\delta/(\delta+G_-)$. The pipeline and $m$ average the past, and $p$ and $w$ average the future. So in the limit $m$ lies between $\delta/(\delta+G_+)$ and $t$, and $\beta\kappa w/k$ between $\frac{\kappa}{\rho+\kappa}\chi\psi_-$ and $\frac{\kappa}{\rho+\kappa}\chi\psi_+$, where
+$$\psi_+=\frac{hG_+\delta}{(\delta+G_-)(\rho+\delta+G_-)},\qquad\psi_-=\frac{\ell G_-\delta}{(\delta+G_+)(\rho+\delta+G_+)} .$$
+The first-order condition gives $h\le\chi t\le t$ and $D\le[t-\frac{\delta}{\delta+G_+}]+[\psi_+-\psi_-]$. The first bracket is at most $D/4$, since the logistic function has slope at most $\frac14$. For the second take $\psi(y)=\frac{(\ell+y)G_-e^y\delta}{(\delta+G')(\rho+\delta+G')}$, $G'=G_-e^{D-y}$, which runs from $\psi_-$ to $\psi_+$. Its slope is at most $t(1-t)e^y[1+3(\ell+y)]$. With $\ell\le t-D$,
+$$D\le D\Bigl[\tfrac14+t(1-t)\int_0^1e^{Dy}\bigl(1+3t-3D(1-y)\bigr)dy\Bigr],\qquad0\le D\le t\le1 .$$
+The bracket is below $.95$, so $D=0$ and $u$ converges, and then so do $s$, $m$, $p$ and $w$. The limit solves the rest equation of Theorem B, which has one solution. [Rational check of .97 and .95](../certificates/verify_benchmark.py) ∎
+
+**3. $T$ is a contraction.** $T$ maps into $[0,\bar u]$, because $m\le1$ and $w\ge0$ when $\beta\ge0$. Compare two controls with values in $[0,\bar u]$ and the same start. Write $\epsilon=\sup|u_1-u_2|$. Three facts are used.
 
 - $|s_1-s_2|\le\epsilon$, so $|e^{\beta s_1}-e^{\beta s_2}|\le|\beta|e_+\epsilon$ with $e_+=\max(e^{\beta s_1},e^{\beta s_2})\le E$.
 - If $y'=-c(t)y+f(t)$, $|f|\le Cc$ and $|y(0)|\le C$, then $|y|\le C$. The same holds backward in time for bounded $y$.
@@ -56,21 +88,39 @@ Split the integrand of $w$ into the changes in $p$, $m$ and $e^{\beta s}$, with 
 $$|w_1-w_2|\le\frac{|\beta|\tilde g}{\rho+\kappa}\cdot\frac aD\bigl[1+\bar u|\beta|\theta(\rho+\delta)+\bar u|\beta|\theta(\delta)+\bar u|\beta|\bigr]\epsilon .$$
 A projection does not increase distances, so $|T(u_1)-T(u_2)|\le\Lambda\epsilon$. With $\Lambda<1$ there is one fixed point. An optimum exists and must be a fixed point, so the fixed point is the optimum.
 
-**Feedback.** The tail of the fixed point from a later state is the fixed point from that state. So the action is a function of the state. The bounds above, with an extra term for a change in the start, show that this function is Lipschitz.
+**Feedback.** The tail of the fixed point from a later state is the fixed point from that state. So the action is a function of the state. It is Lipschitz: for starts that differ by $\eta$ in $m$ and $\varsigma$ in $s$ the bounds above give $\epsilon\le\Lambda(\epsilon+\varsigma)+C\eta$ with $C=\frac ak\bigl[1+\frac{\kappa|\beta|\tilde g\bar u}{(\rho+\kappa)D}\bigr]$.
 
-**Convergence.** If $u(t)$ has a limit, then so do $s$, $m$, $p$ and $w$ in turn, and so does $T(u)$. Controls with a limit form a closed set that $T$ maps into itself. The fixed point is in it. ∎
+**Uniqueness.** Let another continuous own-target strategy be optimal from every state. Along its paths it takes the optimal action at almost every time. By continuity it equals the optimal feedback at every state. Without continuity this fails: change the feedback at one state that is not the rest state, and every path stays the same.
+
+**Convergence.** If $u(t)$ has a limit, then so do $s$, $m$, $p$ and $w$ in turn, and so does $T(u)$. Controls with a limit form a closed set that $T$ maps into itself. The fixed point is in it. The limit solves the fixed-point equation for constant actions, which has one solution by the same contraction. ∎
+
+**4. Large responses.** Suppose a path settles. Its limit is the rest state of Theorem B, and for large $\beta$ it is interior. Linearize the equations of $m$, $s$ and their shadow values there. With $X=\lambda^2-\rho\lambda$ the characteristic equation is $P(X)=X^2+KX+D_0=0$,
+$$K=2\chi\kappa Gm-\frac{\kappa^2\beta^2Gmp}{k}-(\delta+G)(\rho+\delta+G)-\kappa(\rho+\kappa),\qquad D_0>0 .$$
+As $\beta\to\infty$, $x=\beta u$ tends to the root $\bar x$ of $xn(x)=1$. Put $b=1-xn\to0$ and $\bar G=ge^{\bar x}$. The rest equation gives $\chi m=x/b$, so $bK\to\kappa\bar x[2\bar G-(\rho+\kappa)]$, and $bD_0$ has a positive limit. The inequality in 4 says exactly that $2\bar G>\rho+\kappa$. So $K\to\infty$ and $K^2/D_0\to\infty$. Both roots $X$ are negative and one tends to $-\infty$. All four eigenvalues $\lambda$ then have positive real parts. A path that converges to such a point must sit on it from some date on, so staying there would be optimal. It is not: the second variation in the direction $e^{\rho t/2}\cos\omega t$ over $N$ periods is $-P(-\frac{\rho^2}4-\omega^2)$ times a positive multiple of $N$, up to a bounded term, and for some $\omega$ it is positive. ∎
 
 ## Theorem B: the rest state and what the response does to it
 
-Let $q=0$. No bound on $\Lambda$ is used here. Suppose only that an own-target equilibrium path settles.
+Let $q=0$. Suppose only that an own-target equilibrium path settles. By Theorem A every one does if $0\le\beta\le k/a$.
 
 1. **Where it settles.** For $\beta\ge0$ there is exactly one possible rest state, the unique solution of
 $$u=\min\Bigl\{1,\;\frac{a}{k}\,m\,(1-xn)\Bigr\}.$$
-2. **Erosion.** For $\beta\ge0$ and *all* positive parameters, a stronger response strictly lowers long-run leverage $L=um$. It never raises the action.
-3. **Withdrawal.** Let $u<1$. For any rise in the response from $\beta\ge0$, *more than half* of the fall in $\ln L$ is the restrictor's own withdrawal, the fall in $\ln u$. At $\beta=0$ the share is between one half and two thirds, whatever the parameters.
-4. **Patience.** For $\beta>0$ and $u<1$, a more patient restrictor settles at a lower action. Its long-run leverage is lower too if $xr<1$, that is, if a tougher permanent restriction would still leave more leverage. At the baseline $xr<.18$.
-5. **Limits.** As $\beta\to\infty$, long-run leverage tends to zero.
-6. **Negative responses.** On any interval $[-c,c]$ with $c\le3$ on which $\Lambda<1$, long-run leverage is strictly decreasing in the response.
+2. **Erosion.** For $\beta\ge0$ a stronger response strictly lowers long-run leverage $L=um$. It never raises the action.
+3. **Withdrawal.** Compare two responses $0\le\beta<\beta'$. The *withdrawal share* is the fall in $\ln u$ divided by the fall in $\ln L$.
+
+| Action at $\beta$ | Action at $\beta'$ | Withdrawal share |
+|---|---|---|
+| below one | below one | **more than one half** |
+| at one | at one | **zero** |
+| at one | below one | positive, and as small as one likes. More than one half of what is lost after the action leaves the limit |
+| below one | at one | impossible |
+
+At the margin at $\beta=0$ with $u<1$ the share is between one half and two thirds.
+
+4. **Patience.** For $\beta>0$ and $u<1$, a more patient restrictor settles at a lower action. Its long-run leverage is lower too if $xr<1$ at the rest state of the *less* patient one. At the baseline $xr<.18$.
+5. **Negative responses.** On any interval $[-c,c]$ with $c\le3$ on which $\Lambda<1$, long-run leverage is strictly decreasing in the response.
+6. **Without settling.** For *all* positive parameters and from every start, the most that the restrictor can earn from its own chokepoint, $\max_uJ$, falls strictly in $\beta\ge0$.
+
+**Example with zero share.** $a/k=3$ and $g=\delta=\rho=\kappa=1$. At responses .05 and .10 the action is one, and leverage falls from .4875 to .4750. $\Lambda\le.23$, so Theorem A applies and paths do settle. The supervisor found this case. [Comparisons](../outputs/scenario/uncoupled/comparisons.csv)
 
 ### Proof
 
@@ -82,44 +132,52 @@ On $x\ge0$ with $xn<1$, $u$ falls and $\beta$ rises strictly. So $x$ rises with 
 
 **3.** From $m'=-mr$ and $n'=n\nu$ with $\nu=(\rho+\delta)/(\rho+\delta+G)$,
 $$-\frac{d\ln m}{dx}=r,\qquad -\frac{d\ln u}{dx}=r+c,\qquad c=\frac{n(1+x\nu)}{1-xn}>0 .$$
-The withdrawal share of a small change is $(r+c)/(2r+c)>\tfrac12$, and integrating keeps the inequality. At $x=0$, $c=n<r$, so the share is below $\tfrac23$.
+The withdrawal share of a small change is $(r+c)/(2r+c)>\tfrac12$, and integrating keeps the inequality. At $x=0$, $c=n<r$, so the share is below $\tfrac23$. By 2 the action never rises with $\beta$. So it equals one up to some response $\beta_c$ and is below one after it. Below $\beta_c$ only $m$ moves. Just after $\beta_c$ the fall in $\ln u$ is small while the fall since $\beta$ is not.
 
 **4.** $n$ falls in $\rho$. For $\beta>0$ the right side in 1 rises in $\rho$, so $u$ rises. Leverage as a function of a constant action has $d(u\,m(\beta u))/du=m(1-xr)$.
 
-**5.** $xn<1$ keeps $x$ below the root $\bar x$ of $\bar xn(\bar x)=1$, so $u=x/\beta<\bar x/\beta\to0$.
-
-**6.** For $x<0$,
+**5.** For $x<0$,
 $$\frac{d\ln L}{dx}=-2r-c,\qquad -c=\frac{n(|x|\nu-1)}{1+|x|n}\le n\,(|x|-1)\le2n<2r\quad(1\le|x|\le3),$$
-and $-c\le0$ for $|x|\nu\le1$. So $L$ falls in $x$. By Theorem A each $\beta\in[-c,c]$ has one rest state, so $\beta\mapsto x$ is one-to-one and continuous there, hence increasing. Where the action is at its limit, $L=m$ falls in $\beta$ directly. ∎
+and $-c\le0$ for $|x|\nu\le1$. So $L$ falls in $x$. By Theorem A each $\beta\in[-c,c]$ has one rest state, so $\beta\mapsto x$ is one-to-one and continuous there, hence increasing. Where the action is at its limit, $L=m$ falls in $\beta$ directly. The bound $c\le3$ cannot be raised: at $a/k=.1$, $g=.001$, $\delta=1$, $\kappa=100$, $\rho=.001$ leverage is .10000099 at $\beta=-60$ and .10000366 at $\beta=-40$.
 
-**Relation to backfiring.** At rest $xn<1$, and $n\to r$ as $\rho\to0$. So a patient restrictor never settles where a weaker permanent restriction would leave more long-run leverage ($xr>1$). An impatient one can.
+**6.** Let $0\le\beta<\beta'$ and let $u'$ be optimal at $\beta'$ from a given start. It is not zero almost everywhere, because a small constant action has a positive payoff. For the same control, capability is nowhere lower at $\beta'$ than at $\beta$, and strictly higher once the pipeline has been positive. So $\int e^{-\rho t}u'm\,dt$ is strictly larger at $\beta$, and $\max J$ at $\beta$ is at least the payoff of $u'$ there. ∎
+
+**Relation to backfiring.** At rest $xn<1$, and $n\to r$ as $\rho\to0$. So with all other parameters fixed, a restrictor that is patient enough does not settle where a weaker permanent restriction would leave more long-run leverage ($xr>1$). How patient is enough depends on the other parameters.
 
 ## What is not claimed
 
-- **Global convergence at every parameter.** The rest state can lose stability. In 172,824 random parameter draws with an interior rest state, 2,234 had one that does not attract nearby optimal paths. The smallest response among them was 1.8. Theorem A excludes this under its condition.
+- **Global convergence at every parameter.** The rest state can lose stability, and then more is wrong than convergence. Take $a/k=50$, $g=\kappa=1$, $\delta=.5$, $\rho=.05$, $\beta=1.5$. An oscillation around the rest action that grows at rate $\rho/2$ pays .016 more than staying, *starting from the rest state itself*. So no optimal path settles there, and 1 to 4 say nothing about play. Part 6 still holds. This is numerical integration at two step sizes and not a proof. [Case](../outputs/scenario/uncoupled/unsettled.csv)
+- **Where that happens.** Two numerical searches agree that it needs a large product $\beta a/k$, about 28 or more. With the other baseline values it needs responses above 100. These are search results and not bounds.
 - **Uniqueness among all strategies.** A country could condition on the rival's block and so create threats. Theorem A does not speak to those.
 - **The baseline itself.** It has $q=.15$. There the [certificates](feedback_certificates_review.md) and [signs](../outputs/scenario/rest_state/signs.csv) apply.
 
 ## With complementarity the answer can reverse
 
-The [first-order formula](weak_response_theorem.md) has a third motive when $q_j>0$: restricting *more*, to slow the target's build-up and so soften the rival's own restriction. It grows with the harm $d_i$ that the rival does. With the other baseline values, U.S. long-run leverage would *rise* with its target's response, to first order, once harm exceeds
-
-| Complementarity | Harm needed | Relative to the gain of .8 |
-|---:|---:|---:|
-| 0 | never | |
-| .15 | 42.2 | 53 times |
-| .4 | 21.7 | 27 times |
-
-These rows assume that the analytic family exists at those parameters. No certificate covers them. The lesson is qualitative: *erosion is general without complementarity, and only a very strong deterrence motive could undo it.*
+With $q>0$ the actor may gain from a more capable target, because it then restricts less later and the rival answers less. If the rival's restriction costs it much more than its own restriction earns, leverage *rises* in the response. This happens in exact equilibria at parameters of ordinary size. The rule and the certified cases are in the [note on small responses](weak_response_theorem.md#the-total-can-turn-as-well).
 
 ## Checks
 
 | | |
 |---|---|
+| The two constants in the proof of Theorem A, the three withdrawal shares and the margins of restraint, in rational arithmetic by a [standalone program](../certificates/verify_benchmark.py) | .960 and .943; 0, .039 and .584; .083 and .041 |
 | Closed form against the fixed-point path after 120 model years | gap below 1e−11 |
 | Fixed-point path against direct maximization of the payoff, first ten years, without shadow costs | gap below .002 |
 | Closed-form share at $\beta=0$ against the [exact first-order program](../outputs/scenario/weak_response/decomposition.csv) | 57.6% and 57.0%, equal |
 
 ## How it relates to earlier work
 
-The separation, the contraction argument and the first-order condition are standard tools. What we have not found in the [works we read](literature_comparison.md) is the statement itself: the sign for all parameters and the bound of one half on the restrictor's own share. That is a report of what we read and not a claim of priority.
+The separation, the contraction argument and the first-order condition are standard tools. What we have not found in the [works we read](literature_comparison.md) is the statement itself: the sign wherever play settles, and the bound of one half on the restrictor's own share below its limit. That is a report of what we read and not a claim of priority.
+
+## What the review changed
+
+| Earlier statement | Problem | Now |
+|---|---|---|
+| More than half of the loss is the restrictor's own withdrawal | False if the action stays at its upper limit | Four cases, above |
+| Exactly one equilibrium in own-target strategies | A strategy can be changed at one state without changing play | One in *continuous* strategies |
+| Erosion at all positive parameters | At some parameters no path settles at the rest state | "Wherever play settles", and part 6 for all parameters |
+| Leverage tends to zero as the response grows | True of the formula. At the baseline the rest state loses stability on the way | Removed |
+| 2,234 of 172,824 random draws did not attract, smallest response 1.8 | No script, ranges or seed were kept, and the count depends on the ranges | Withdrawn |
+| A patient restrictor never settles where a weaker restriction leaves more | False for every fixed discount rate | Restated |
+| Equilibrium uniqueness is open | A second equilibrium exists in discontinuous strategies | Shown above |
+| Settling needs a bound on $\Lambda$ | True as a method, but not needed for $0\le\beta\le k/a$ | Theorem A, 1 and 2 |
+| Patience lowers leverage if $xr<1$ | At whose rest state was not said, and it matters | The less patient one's |

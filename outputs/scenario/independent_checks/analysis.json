@@ -1,0 +1,385 @@
+{
+ "classification": "independent_recalculation",
+ "passed": true,
+ "external_specialist_review": false,
+ "reviewed_outside_the_project": false,
+ "parameters_empirical": false,
+ "meaning": "separate code by AI agents inside this project; written proofs are not checked by any program",
+ "checks": [
+  {
+   "name": "benchmark",
+   "program": "certificates/verify_benchmark.py",
+   "inputs": [],
+   "arithmetic": "rational, standard library",
+   "claims": "Theorem A(a), (b): the two constants in the proofs. Theorem B(c): shares at, across and below the limit. The second equilibrium: restraint pays at every date.",
+   "assumptions": "q = 0. The written proof turns the constants into the theorem.",
+   "expected": "both constants below one; shares 0, below .05 and above .5; both margins positive",
+   "negative_tests": "tests/test_standalone_theory_checks.py: larger responses, less harm",
+   "program_sha256": "b027336a20103beaabe419845ac7edd81753ef32e6571a88a2ca41f756a302ee",
+   "passed": true,
+   "found": {
+    "concavity_bound": 0.9595441245709023,
+    "convergence_bound": 0.9422297952209712,
+    "limit_to_limit": {
+     "withdrawal_share": [
+      0.0,
+      0.0
+     ],
+     "fall_in_log_leverage": [
+      0.0259370120593303,
+      0.02593701206114929
+     ]
+    },
+    "across_the_limit": {
+     "withdrawal_share": [
+      0.03871651368452063,
+      0.03871651369183513
+     ],
+     "fall_in_log_leverage": [
+      0.24868263627740816,
+      0.24868263628104614
+     ]
+    },
+    "below_the_limit": {
+     "withdrawal_share": [
+      0.5835083655372011,
+      0.5835083655548298
+     ],
+     "fall_in_log_leverage": [
+      0.2837007589523637,
+      0.2837007589632776
+     ]
+    },
+    "least_gain_from_mutual_restraint": [
+     0.08310034602076125,
+     0.041580646212213586
+    ]
+   }
+  },
+  {
+   "name": "reversal",
+   "program": "certificates/verify_reversal.py",
+   "inputs": [
+    {
+     "path": "certificates/reversal.json",
+     "sha256": "6089a6bf8aa2601340d54e14dec4057613a6a4f038f6445eb660a433c4b7830b"
+    }
+   ],
+   "arithmetic": "rational, standard library",
+   "claims": "Theorem 4 and Corollary 1: exact equilibria in which a stronger response raises long-run leverage.",
+   "assumptions": "The argument in the program's header. One response varies, the other is zero.",
+   "expected": "three cases certified with a positive slope",
+   "negative_tests": "tests/test_standalone_theory_checks.py: seven altered cases are refused",
+   "program_sha256": "e6530a890fdc75327f69ab39fd9874e873e01f7a8e31345f95c229bf99204fa9",
+   "passed": true,
+   "found": {
+    "cases": [
+     {
+      "name": "harm twice the gain",
+      "top_response": "1/200",
+      "harm_over_gain": 2.0,
+      "first_order_slope": 0.1419995089618558,
+      "slope_at_least": 0.07479693833913927,
+      "theta": 0.3833419821470341,
+      "ball": 0.001688291418,
+      "rest_actions": [
+       0.10633680555555555,
+       0.4600694444444444
+      ],
+      "rest_lack": [
+       0.16666666666666666,
+       0.75
+      ],
+      "least_action": 0.1002044189918763,
+      "largest_action": 0.47006180787197527
+     },
+     {
+      "name": "baseline pipeline speeds",
+      "top_response": "1/200",
+      "harm_over_gain": 3.3333333333333335,
+      "first_order_slope": 0.19765000661181795,
+      "slope_at_least": 0.04842799201410551,
+      "theta": 0.3587701489892315,
+      "ball": 0.005340461872,
+      "rest_actions": [
+       0.13852813852813853,
+       0.37056277056277054
+      ],
+      "rest_lack": [
+       0.2,
+       0.6666666666666666
+      ],
+      "least_action": 0.13075439957876137,
+      "largest_action": 0.38053669422671627
+     },
+     {
+      "name": "baseline with complementarity .4 and harm 30",
+      "top_response": "1/4000",
+      "harm_over_gain": 37.5,
+      "first_order_slope": 0.24586209891890734,
+      "slope_at_least": 0.18671659174773092,
+      "theta": 0.3899415114081138,
+      "ball": 0.008295092232,
+      "rest_actions": [
+       0.5378151260504201,
+       0.5445378151260504
+      ],
+      "rest_lack": [
+       0.4,
+       0.4117647058823529
+      ],
+      "least_action": 0.5239597144828811,
+      "largest_action": 0.5580960284442629
+     }
+    ]
+   }
+  },
+  {
+   "name": "second verifier of the square",
+   "program": "certificates/verify_difference.py",
+   "inputs": [
+    {
+     "path": "certificates/response_square.json.gz",
+     "sha256": "b640f383386b64e2ce510da562f4e92809edda20bfdb110ae709593aec4122da"
+    }
+   ],
+   "arithmetic": "double precision with rounding bounds added to every error term, NumPy",
+   "claims": "Theorems 1, 2 and 5 on all 139 cells, with the ordinary difference of the two retained shares, which the project's own program leaves undecided on four cells.",
+   "assumptions": "Table 1 values. The candidate polynomials come from the certificate file; everything else is recomputed. Written argument in Appendices B and C.",
+   "expected": "all cells accepted without subdivision",
+   "negative_tests": "tests/test_second_verifier.py: altered polynomials and parameters are refused",
+   "program_sha256": "b007880be9449afbd45245d17687474b767c2afd20e03c10ea70bcb32e4257f0",
+   "passed": true,
+   "found": {
+    "cells": 139,
+    "parts": 139,
+    "slowest_contraction_rate": 0.107,
+    "largest_existence_number": 0.282,
+    "smallest_action_margin": 0.211
+   }
+  },
+  {
+   "name": "region of primitives",
+   "program": "certificates/verify_region.py",
+   "inputs": [
+    {
+     "path": "certificates/verify_difference.py",
+     "sha256": "b007880be9449afbd45245d17687474b767c2afd20e03c10ea70bcb32e4257f0"
+    }
+   ],
+   "arithmetic": "double precision with rounding bounds added to every error term, NumPy",
+   "claims": "Near zero response exact equilibria, one attracting rest state each and erosion for both sides hold on a box of primitives around Table 1, not only at Table 1.",
+   "assumptions": "Responses up to .1125 in size. The proof of Theorem 1 with primitives as extra variables. One program, no second one.",
+   "expected": "all twenty primitives by 2.5 percent, and ten of them by 5 percent",
+   "negative_tests": "tests/test_second_verifier.py: a box that is too wide is refused",
+   "program_sha256": "c8d306bd096659326dbcceb6bf816e06a5b1e4fee6d3a0b65ad35144122e8649",
+   "passed": true,
+   "found": {
+    "regions": [
+     {
+      "name": "all twenty primitives, 2.5 percent",
+      "primitives": 20,
+      "relative_move": 0.025,
+      "largest_response": 0.1125,
+      "contraction": 0.274,
+      "action_margin": 0.226,
+      "contraction_rate": 0.152,
+      "erosion": {
+       "dlnL_0_0": [
+        -1.23,
+        -0.0366
+       ],
+       "dlnL_1_1": [
+        -1.21,
+        -0.0369
+       ]
+      }
+     },
+     {
+      "name": "gains, harms, costs, complementarity and discounting, 5 percent",
+      "primitives": 10,
+      "relative_move": 0.05,
+      "largest_response": 0.1125,
+      "contraction": 0.211,
+      "action_margin": 0.182,
+      "contraction_rate": 0.156,
+      "erosion": {
+       "dlnL_0_0": [
+        -1.03,
+        -0.175
+       ],
+       "dlnL_1_1": [
+        -1.03,
+        -0.173
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "attribution",
+   "program": "certificates/verify_attribution.py",
+   "inputs": [
+    {
+     "path": "data/processed/monthly_magnet_trade/country_month.csv",
+     "sha256": "606fe0e62b7e7790af7c06ca5854d4173ff050a24d0fcb5bfe2e39cd4b77a759"
+    },
+    {
+     "path": "outputs/empirical/japan_exports/monthly.csv",
+     "sha256": "bc84c87e6b1a2e070d998495dcb114873d9228b9ea7f2dfe5513615a29ecd402"
+    },
+    {
+     "path": "outputs/empirical/equipment_trade/concentration.csv",
+     "sha256": "2937ea43d14d11f159ebe9f151b7548ee8692dd01713dd1238dfc2b82f7a4bb2"
+    },
+    {
+     "path": "outputs/empirical/equipment_trade/china_imports_by_origin.csv",
+     "sha256": "ea40ae10d5f4c09bb644f1a1d37ba61fab5447510eddc651470a7022ccc6729e"
+    }
+   ],
+   "arithmetic": "rational, standard library",
+   "claims": "Proposition 10 in every printed window, the largest sintered part of Japan's direct exports, and the least part of arrivals that did not come directly.",
+   "assumptions": "The tables are right. Labels are read as printed.",
+   "expected": "every saved number reproduced to six digits",
+   "negative_tests": "tests/test_second_verifier.py: a changed table is refused",
+   "program_sha256": "f0962d33143e5fac4087cbc462860b329247457e68c1dcfa758dfa219764043e",
+   "passed": true,
+   "found": {
+    "windows": [
+     [
+      "magnets to the United States, August to December 2024/2025, mass_kg, Japan",
+      0.6367163182245109
+     ],
+     [
+      "magnets to the United States, August to December 2024/2025, customs_value_usd, Japan",
+      0.1713652130937628
+     ],
+     [
+      "magnets to the United States, January to July 2024/2026, mass_kg, Japan",
+      0.7075108780617584
+     ],
+     [
+      "magnets to the United States, January to July 2024/2026, mass_kg, Japan",
+      1.4624965586890728
+     ],
+     [
+      "magnets to the United States, January to July 2024/2026, customs_value_usd, Japan",
+      2.3640757149802507
+     ],
+     [
+      "magnets to the United States, January to July 2024/2026, customs_value_usd, Japan",
+      2.4498361465654033
+     ],
+     [
+      "magnets to the United States, January to July 2025/2026, mass_kg, Japan",
+      1.3993347911742993
+     ],
+     [
+      "magnets to the United States, January to July 2025/2026, customs_value_usd, Japan",
+      1.4445691323369079
+     ],
+     [
+      "magnets to the United States, January to December 2024/2025, mass_kg, Japan",
+      -0.6451856973899887
+     ],
+     [
+      "magnets to the United States, January to December 2024/2025, mass_kg, Japan",
+      0.9817387940294043
+     ],
+     [
+      "magnets to the United States, January to December 2024/2025, customs_value_usd, Japan",
+      1.7051811606444593
+     ],
+     [
+      "magnets to the United States, January to December 2024/2025, customs_value_usd, Japan",
+      1.8767117684062646
+     ],
+     [
+      "machines to China, January to December 2019/2025, usd_million, Malaysia",
+      1.6682065257402028
+     ],
+     [
+      "machines to China, January to December 2019/2025, usd_million, Malaysia and Singapore",
+      0.6843728297249981
+     ],
+     [
+      "machines to China, January to December 2020/2025, usd_million, Malaysia",
+      1.258378674414546
+     ],
+     [
+      "machines to China, January to December 2020/2025, usd_million, Malaysia and Singapore",
+      0.5495600577283742
+     ],
+     [
+      "machines to China, January to December 2021/2025, usd_million, Malaysia",
+      1.3047337833747965
+     ],
+     [
+      "machines to China, January to December 2021/2025, usd_million, Malaysia and Singapore",
+      0.6388478639598377
+     ],
+     [
+      "machines to China, January to December 2022/2025, usd_million, Malaysia",
+      1.440687027057387
+     ],
+     [
+      "machines to China, January to December 2022/2025, usd_million, Malaysia and Singapore",
+      0.610021778697461
+     ],
+     [
+      "machines to China, January to December 2023/2025, usd_million, Malaysia",
+      0.8397257950655508
+     ],
+     [
+      "machines to China, January to December 2023/2025, usd_million, Malaysia and Singapore",
+      0.46255915776145473
+     ],
+     [
+      "machines to China, January to December 2024/2025, usd_million, Malaysia",
+      0.6682272329186799
+     ],
+     [
+      "machines to China, January to December 2024/2025, usd_million, Malaysia and Singapore",
+      0.4593348773854592
+     ]
+    ],
+    "not_direct_at_least_percent": [
+     [
+      "August to December 2025",
+      "no limit on the product mix",
+      0.0
+     ],
+     [
+      "August to December 2025",
+      "mix no higher than June to November 2024 allows",
+      46.19235737731618
+     ],
+     [
+      "August to December 2025",
+      "mix no higher than any six months before the step allow",
+      35.211593762634855
+     ],
+     [
+      "August 2025 to January 2026",
+      "no limit on the product mix",
+      1.4079685211346953
+     ],
+     [
+      "August 2025 to January 2026",
+      "mix no higher than June to November 2024 allows",
+      49.58622482572379
+     ],
+     [
+      "August 2025 to January 2026",
+      "mix no higher than any six months before the step allow",
+      39.29806275190267
+     ]
+    ],
+    "not_recomputed": [
+     "the value-gap bound, which needs a linear program"
+    ]
+   }
+  }
+ ]
+}

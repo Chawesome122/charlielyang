@@ -12,7 +12,7 @@ from scipy.optimize import minimize
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from weaponized.game.uncoupled import contraction_constant, rest_state, side, solve_path  # noqa: E402
+from weaponized.game.uncoupled import Side, comparison, contraction_constant, leaving_response, payoff, rest_state, side, solve_path  # noqa: E402
 
 OUT = ROOT / "outputs/scenario/uncoupled"
 GAME = [dict(a=.8, k=1., g=.12, delta=.08, kappa=.5, rho=.2), dict(a=.8, k=1., g=.10, delta=.07, kappa=.5, rho=.2)]
@@ -42,6 +42,33 @@ def direct_optimum(p, seed, horizon=40.0, dt=0.5, capability=0.25):
     return found.x
 
 
+def restraint(response, dates=np.arange(0., 61., 3.)):
+    """Is refraining for ever worth more than the own-target equilibrium, at every date on the path without restrictions?
+
+    Start: capability .25 on both sides and empty pipelines. Then "refrain while both pipelines are empty, else play the
+    own-target strategy" is a second equilibrium, because an emptied pipeline cannot be reached again.
+    """
+    dt, rows = .05, []
+    for date in dates:
+        paths = []
+        for i in range(2):
+            p = side(GAME, i, response)
+            top = p.growth/(p.growth + p.depreciation)
+            r0 = top + (.25 - top)*np.exp(-(p.growth + p.depreciation)*date)
+            path = solve_path(p, capability=r0, dt=dt)
+            t = dt*np.arange(len(path["action"]))
+            w = np.exp(-p.discount*t)*dt
+            w[0] /= 2
+            idle = 1 - (top + (r0 - top)*np.exp(-(p.growth + p.depreciation)*t))
+            paths.append(dict(w=w, u=path["action"], m=path["lack"], s=path["pipeline"], idle=idle, p=p))
+        for i, actor in enumerate(ACTORS):
+            own, other = paths[i], paths[1 - i]
+            p = own["p"]
+            play = own["w"] @ (p.gain*own["u"]*own["m"] - p.cost*own["u"]**2/2) + other["w"] @ (.2*(1 - other["m"]) - .5*other["u"]*other["m"] - .05*other["s"]**2/2)
+            rows.append((actor, float(date), float(other["w"] @ (.2*(1 - other["idle"])) - play)))
+    return [dict(response=response, actor=a, least_gain_from_mutual_restraint=min(g for x, _, g in rows if x == a), at_date=min((g, d) for x, d, g in rows if x == a)[1], gain_at_start=next(g for x, d, g in rows if x == a and d == 0)) for a in ACTORS]
+
+
 def write(name, rows):
     with (OUT / f"{name}.csv").open("w", newline="") as f:
         w = csv.DictWriter(f, rows[0], lineterminator="\n")
@@ -58,7 +85,8 @@ def main():
     rows, constants, checks = [], [], []
     for i, actor in enumerate(ACTORS):
         for b in (-.7, .7):   # the constant rises with the size of the response on each side of zero
-            constants.append(dict(actor=actor, response=b, contraction_constant_upper_bound=float(contraction_constant(side(GAME, i, b)).b)))
+            constants.append(dict(actor=actor, response=b, contraction_constant_upper_bound=float(contraction_constant(side(GAME, i, b)).b),
+                                  with_every_pipeline_in_unit_interval=float(contraction_constant(side(GAME, i, b), whole_box=True).b)))
         for b in (0., .1, .35, .7, 1.5, 3.):
             r = rest_state(side(GAME, i, b))
             rows.append(dict(actor=actor, response=b, action=float(r["action"]), capability=float(r["capability"]), leverage=float(r["leverage"]),
@@ -70,18 +98,35 @@ def main():
         grid = np.array([path["action"][round((t + .5)*.5/.05)] for t in range(20)])   # first ten model years
         checks.append(dict(actor=actor, response=.7, path_converged=path["converged"], end_gap_to_closed_form=float(abs(path["action"][-1] - exact["action"])),
                            largest_gap_to_direct_optimum_first_ten_years=float(np.max(np.abs(optimum[:20] - grid)))))
+    limit = Side(gain=3., cost=1., growth=1., depreciation=1., pipeline=1., discount=1.)
+    leaves = leaving_response(limit)
+    pairs = [("supervisor's example", limit, .05, .10), ("just past the limit", limit, .05, leaves + .01), ("far past the limit", limit, .05, 3.),
+             ("U.S. baseline without complementarity", side(GAME, 0), 0., .7), ("China baseline without complementarity", side(GAME, 1), 0., .7)]
+    compared = [dict(example=name, gain_over_cost=p.gain/p.cost, response_low=low, response_high=high) | comparison(p, low, high) | dict(contraction_bound_at_high=float(contraction_constant(p.at(high)).b)) for name, p, low, high in pairs]
+    write("comparisons", compared)
+    # A rest state that is not optimal even from itself: a slowly growing oscillation around it pays more.
+    wild = Side(gain=50., cost=1., growth=1., depreciation=.5, pipeline=1., discount=.05, response=1.5)
+    at, period = rest_state(wild), 2*np.pi/3
+    swing = lambda t: at["action"] + (.1*np.exp(wild.discount*t/2)*np.cos(3*t) if t < 6*period else 0.)
+    unsettled = []
+    for steps in (200, 400):
+        stay, move = (payoff(wild, c, 60, period, steps) for c in (lambda t: at["action"], swing))
+        unsettled.append(dict(steps_per_cycle=steps, rest_action=float(at["action"]), largest_action=float(at["action"] + .1*np.exp(wild.discount*3*period)), payoff_of_staying_to_horizon=float(stay), gain_from_oscillating=float(move - stay)))
+    write("unsettled", unsettled)
+    second = [row for b in (0., .35, .7, 1.) for row in restraint(b)]
+    write("second_equilibrium", second)
     write("rest_states", rows)
     write("contraction", constants)
     write("numerical_checks", checks)
     ordered = all(x["leverage"] > y["leverage"] for x, y in zip(rows, rows[1:]) if x["actor"] == y["actor"])
     result = dict(classification="hypothetical_scenario", parameters_empirical=False, complementarity=0.0, computer_assisted_existence=False,
-                  passed=ordered and all(r["contraction_constant_upper_bound"] < 1 for r in constants)
+                  passed=ordered and compared[0]["withdrawal_share"] == 0 and compared[0]["log_fall"] > 0 and compared[1]["withdrawal_share"] < .5 and min(r["withdrawal_share"] for r in compared[3:]) > .5 and min(r["gain_from_oscillating"] for r in unsettled) > .01 and min(r["least_gain_from_mutual_restraint"] for r in second[:6]) > 0 and all(r["contraction_constant_upper_bound"] < 1 for r in constants)
                   and all(c["path_converged"] and c["end_gap_to_closed_form"] < 1e-6 and c["largest_gap_to_direct_optimum_first_ten_years"] < .01 for c in checks),
                   proof="docs/uncoupled_theorem.md", specialist_review=False, registered_complementarity=.15,
-                  not_claimed=["uniqueness among strategies that condition on the rival's block", "convergence at every positive parameter value", "any estimate of a response"])
+                  equilibrium_unique_among_all_strategies=False, not_claimed=["uniqueness among continuous strategies that condition on the rival's block", "convergence at every positive parameter value", "that the rest state is optimal where paths do not settle", "any estimate of a response"])
     (OUT / "analysis.json").write_text(json.dumps(result, indent=1) + "\n")
     print(json.dumps(result, indent=1))
-    for r in rows + constants + checks:
+    for r in rows + constants + checks + compared + unsettled + second:
         print(r)
     return 0 if result["passed"] else 1
 

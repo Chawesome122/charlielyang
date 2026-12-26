@@ -1,0 +1,15 @@
+derivative_of,sign,lowest,highest,cells
+"U.S. long-run leverage, China's response",falls,-0.687,-0.349,139
+"Chinese long-run leverage, U.S. response",falls,-0.683,-0.348,139
+"U.S. long-run leverage, U.S. response",falls,-0.0865,-0.0107,139
+"Chinese long-run leverage, China's response",falls,-0.0841,-0.0105,139
+"U.S. share kept (log), China's response",falls,-0.611,-0.258,139
+"Chinese share kept (log), U.S. response",falls,-0.612,-0.261,139
+"Difference of shares kept, China's response",falls,-0.23,-0.0367,139
+"Difference of shares kept, U.S. response",rises,0.0419,0.237,139
+"U.S. value at the start, China's response",falls,-0.152,-0.0602,139
+"Chinese value at the start, U.S. response",falls,-0.15,-0.0615,139
+"U.S. value at the start, U.S. response",rises,0.164,0.293,139
+"Chinese value at the start, China's response",rises,0.162,0.304,139
+"U.S. value at the start, both responses",rises,0.0187,0.227,139
+"Chinese value at the start, both responses",rises,0.019,0.236,139

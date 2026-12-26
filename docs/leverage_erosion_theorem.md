@@ -55,7 +55,7 @@ Compare both responses at 0 with both at .7. The certified intervals do not over
 | U.S., 0 → .7 | .286 → .220 | .2946 → .3774 |
 | China, 0 → .7 | .300 → .231 | .3951 → .4753 |
 
-Both sides keep less leverage and both are better off in their own units. Each restricts less, bears less harm and benefits as its own capability grows. "Self-eroding leverage" is therefore not a statement about welfare. The two values are in different units and are not compared with each other.
+Values are measured at the start $z_*$. The same directions are [certified](../outputs/scenario/independent_checks/second_verifier.csv) at every point of the square when both responses rise together. Both sides keep less leverage and both are better off in their own units. Each restricts less, bears less harm and benefits as its own capability grows. "Self-eroding leverage" is therefore not a statement about welfare. The two values are in different units and are not compared with each other.
 
 ## What would reveal the sign of the response
 

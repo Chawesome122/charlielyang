@@ -1,6 +1,6 @@
 # How adaptation lowers leverage in equilibrium: an exact formula
 
-Every parameter is hypothetical. The theorem holds for all parameters with interior actions. It was checked in rational arithmetic and against the certified cells. A differential-games specialist has not reviewed it.
+Every parameter is hypothetical. **Corrected on December 26, 2026.** The formula published before dropped one term. Five derivations now agree on the version below: one by an outside AI referee, one by the author, and by two AI workers inside the project one symbolic, one by hand and one from the full nonlinear equations. A differential-games specialist has not reviewed it. [Superseded version](superseded/weak_response_theorem_before_20261226.md)
 
 [Code](../src/weaponized/game/weak_response.py) · [Run](../scripts/run_weak_response.py) · [Outputs](../outputs/scenario/weak_response)
 
@@ -17,16 +17,21 @@ $$G_i=q_iu_i-d_im_j-\frac{\kappa_jh_iu_j}{\rho_i+\kappa_j}.$$
 
 ## Theorem
 
-Suppose the zero-response actions are interior on the state box. Along the analytic equilibrium branch through $\beta=0$, the derivative of long-run leverage in the target's own response is
-$$\boxed{\;\frac{\partial\ln L_i}{\partial\beta_i}\Big|_{\beta=0}=\underbrace{-r_iu_i}_{\text{direct}}\;\underbrace{-\,x_ir_iu_i}_{\text{reaction}}\;\underbrace{-\,\frac{\kappa_i\,g_i\,m_i\,k_ja_i\,(u_i+q_jG_i/\Delta)}{(\rho_i+\kappa_i)(\rho_i+g_i+\delta_i)\,\Delta\,u_i}}_{\text{restraint in advance}}\;}$$
+Let $q_i\ge0$ and $\chi_i=\kappa_jh_i/(\rho_i+2\kappa_j)$. Suppose $u_i<1$ at the zero-response rest state for both countries and
+$$(q_i+\chi_i)(q_j+\chi_j)<k_ik_j .$$
+Then for all small enough responses there is an **exact feedback equilibrium** with interior actions on a box around that state with all pipelines in $[0,1]$. These equilibria form one real-analytic family, and every path in the box converges to one rest state. The derivative of long-run leverage in the target's own response is
+$$\boxed{\;\frac{\partial\ln L_i}{\partial\beta_i}\Big|_{\beta=0}=\underbrace{-r_iu_i}_{\text{direct}}\;\underbrace{-\,x_ir_iu_i}_{\text{reaction}}\;\underbrace{-\,\frac{\kappa_i\,g_i\,m_i\,k_ja_i\,(u_i+q_jG_i/\Delta)}{(\rho_i+\kappa_i)(\rho_i+g_i+\delta_i)\,\Delta\,u_i}+R_i}_{\text{restraint in advance}}\;}$$
+$$R_i=\frac{k_j\kappa_i\kappa_j}{\Delta^2u_i}\Bigl[\frac{k_iG_iB}{\rho_i+\kappa_i}+\frac{q_iG_jA}{\rho_j+\kappa_j}\Bigr],\qquad A=\frac{g_im_i}{\sigma_i(1-\varphi_i\varphi_j)}\cdot\frac{\kappa_j\eta_iq_ja_i}{\Delta(\rho_i+\kappa_j+g_i+\delta_i)},\qquad B=-\varphi_jA,$$
+with $\eta_i=h_i/(\rho_i+2\kappa_j)$, $\sigma_i=\rho_i+\kappa_i+\kappa_j$, $\varphi_i=\kappa_j^2\eta_ik_i/(\Delta\sigma_i)$ and $\varphi_j=\kappa_i^2\eta_jk_j/(\Delta\sigma_j)$. The condition of the theorem gives $\varphi_i\varphi_j<\frac14$.
 
 - **Direct:** the target ends up more capable at a given restriction.
 - **Reaction:** the actor restricts less because the target lacks less.
 - **Restraint in advance:** the actor restricts less because it foresees that restriction builds the capability.
+- **$R_i$, the rival's reply to the pipeline:** the rival's policy changes too, and in a way that depends on $i$'s pipeline. It is proportional to $q_jh_i$ and vanishes if either is zero. At the baseline it is −.0000025 for the U.S. It is not small everywhere. With pipeline damage of order one the old formula can have the wrong sign.
 
-**Sign.** The first two parts are always negative. The third is negative exactly when
-$$q_jG_i+\Delta u_i>0 .$$
-This holds whenever $q_j=0$. A sufficient condition is $q_j\,\big(d_im_j+\kappa_jh_iu_j/(\rho_i+\kappa_j)\big)<k_ik_ju_i$. If complementarity and harm are both large it can fail. The actor then restricts *more*, in order to slow the rival's retaliation.
+**Sign.** The first two parts are always negative. The third can be positive when $q_j>0$ and $G_i$ is strongly negative.
+
+**The reason given here before was wrong.** It said that the actor restricts more to *slow* its target. With a positive response, restriction speeds the target up. The motive is this. A more capable target makes the actor restrict less later, and the rival answers with less restriction of its own. An actor that suffers much from its rival's restriction gains from that. With a positive response the way to get there is to restrict more now. Call it the *calming motive*.
 
 **Without complementarity** ($q=0$) the formula reduces to
 $$\frac{\partial\ln L_i}{\partial\beta_i}=-\frac{a_im_i}{k_i}\Big[2r_i+\frac{\kappa_ig_i}{(\rho_i+\kappa_i)(\rho_i+g_i+\delta_i)}\Big].$$
@@ -36,13 +41,31 @@ $$\frac{\partial\ln L_i}{\partial\beta_i}=-\frac{a_im_i}{k_i}\Big[2r_i+\frac{\ka
 - **Patience.** Discounting affects restraint in advance only. A more patient actor holds back more.
 - **Persistence.** Slower depreciation raises $r_i$, lowers $m_i$ and lengthens the horizon over which restriction builds capability.
 
-*Proof.* At $\beta=0$ the drift of $r$ is $g_i-(g_i+\delta_i)r_i$ and does not involve actions. Policies are the stage equilibrium, which is linear in $m$. So $V_i^0$ is quadratic in $(m,s_j)$ and does not depend on $s_i$. Differentiate player $i$'s equation in $\beta_i$ and then in $s_i$. The response term contributes $g_im_i\partial_{r_i}V_i^0$. The change in the rival's policy enters through a factor that does not depend on $s_i$, so it drops out. With $P_i=\partial_{\beta_i}\partial_{s_i}V_i$,
-$$(\rho_i+\kappa_i)P_i=F\cdot\nabla P_i+g_im_i\,\partial_{r_i}V_i^0 ,\qquad \partial_{\beta_i}u_i=\frac{k_j\kappa_iP_i}{\Delta},\qquad \partial_{\beta_i}u_j=\frac{q_j\kappa_iP_i}{\Delta}.$$
+### Proof of existence
+
+At $\beta=0$ capabilities do not depend on actions, the stage equilibrium $u^0$ is linear in $m$, and $V^0$ is a quadratic polynomial that solves the game exactly. Write states as deviations $(\mu,\sigma)$ from the rest state. For power series in $(\mu,\sigma)$ let $\|f\|$ be the sum of the absolute coefficients times $R^{\cdot}Y^{\cdot}$, with radii $R_l$ for capabilities and $Y\ge1$ for pipelines. This is a Banach algebra.
+
+1. **Equation.** Put $V=V^0+v$ and let $w$ be the change of the actions, linear in $\kappa_i\partial_{s_i}v_i$. The diagonal operator $(Av)_e=(\rho_i+\sum_l\text{rate}_le_l)v_e$ is invertible, and $\|\partial_{\sigma_k}v_i\|\le\|f_i\|/(\kappa_kY)$ for $f=Av$. The full equations become $f=Tf+S(\beta)+\Omega(\beta)f+Q(f)$. $S$ and $\Omega$ are analytic and vanish at $\beta=0$, and $Q$ is quadratic.
+2. **$T$.** It has two terms. In the first, capabilities feed pipelines. Its norm is of order $R/Y$. The second is $c_iw_j$ with $c_i=\mathcal G_i$ below, linear in the state. $\|c_i\|/Y\to\chi_i$ as $Y\to\infty$ with $R$ fixed.
+3. **Condition.** So the norms between the two players tend to
+$$N=\frac1\Delta\begin{pmatrix}\chi_1q_2&\chi_1k_1\\ \chi_2k_2&\chi_2q_1\end{pmatrix},\qquad\det N=-\frac{\chi_1\chi_2}{\Delta}\le0 .$$
+$N\ge0$ has one eigenvalue $\ge0$ and one $\le0$. The larger one is below one exactly if $1-\operatorname{tr}N+\det N>0$, which is the condition of the theorem. Then for a large $Y$ and suitable weights on the players $\|T\|<1$.
+4. **Family.** $I-T$ is invertible. The analytic implicit function theorem gives one small solution $f(\beta)$ for each small $\beta$. Its first derivative is $(I-T)^{-1}\partial S(0)$. $T$ maps polynomials of degree three to such polynomials, so this derivative is the polynomial solution used below, and it is the only solution in this space.
+5. **Equilibrium.** $\|w\|\to0$, so actions stay inside $(0,1)$ on a box on which $u^0$ does. For small $\beta$ capability drift points inward at its faces whatever the actions. The Hamiltonian is concave in the own action, so no measurable deviation gains.
+6. **Rest state.** At $\beta=0$ the closed loop is linear and triangular with negative rates, so it contracts in a weighted norm. A small $C^1$ change keeps this. ∎
+
+*What it does not give.* The size of "small enough". Equilibria on all capabilities in $[0,1]$. That the stage equilibrium is the only equilibrium at $\beta=0$. Uniqueness beyond this space. One worker reports that the linearized equations have other solutions near the rest state that break down inside the box. The author has not checked that example.
+
+### Proof of the formula
+
+At $\beta=0$ the drift of $r$ is $g_i-(g_i+\delta_i)r_i$ and does not involve actions. Policies are the stage equilibrium, which is linear in $m$. So $V_i^0$ is quadratic in $(m,s_j)$ and does not depend on $s_i$. Differentiate player $i$'s equation in $\beta_i$ and then in $s_i$. The response term contributes $g_im_i\partial_{r_i}V_i^0$. The change in the rival's policy enters through $\mathcal G_i=q_iu_i-d_im_j+\kappa_j\partial_{s_j}V_i^0$. This factor is free of $s_i$. *The change it multiplies is not.* The earlier proof overlooked that. With $P=\partial_{\beta_i}\partial_{s_i}V_i$ and $Q=\partial_{\beta_i}\partial_{s_j}V_j$,
+$$\dot u_i=\frac{k_j\kappa_iP+q_i\kappa_jQ}{\Delta},\qquad \dot u_j=\frac{k_i\kappa_jQ+q_j\kappa_iP}{\Delta},$$
+$$(\rho_i+\kappa_i)P=F\cdot\nabla P+g_im_i\,\partial_{r_i}V_i^0+\mathcal G_i\,\partial_{s_i}\dot u_j,\qquad (\rho_j+\kappa_j)Q=F\cdot\nabla Q+\mathcal G_j\,\partial_{s_j}\dot u_i .$$
+The solution has $P$ quadratic in $(m,s_j)$ and $Q$ quadratic in $(m,s_i)$. Since $\partial_{s_j}\mathcal G_i=-\kappa_j\eta_i$, the slopes $A=\partial_{s_j}P$ and $B=\partial_{s_i}Q$ solve two linear equations. Their values at rest are those in the theorem. There $\mathcal G_i=G_i$.
+
 At rest $F=0$. Differentiating the equation of $V_i^0$ in $r_i$ and in $s_j$ gives
 $$(\rho_i+g_i+\delta_i)\,\partial_{r_i}V_i^0=-a_iu_i-\frac{q_ja_i}{\Delta}G_i,\qquad (\rho_i+\kappa_j)\,\partial_{s_j}V_i^0=-h_iu_j .$$
 The rest state moves by $\partial_{\beta_i}r_i=r_im_iu_i$. Collect terms in $\ln L_i=\ln u_i+\ln m_i$. ∎
-
-At the baseline the branch exists because certified cells contain $\beta=0$ and are analytic in the responses. For other parameters the general existence condition of the [interior note](feedback_certificates_review.md) is needed as well.
 
 ## Numbers at the baseline
 
@@ -56,10 +79,43 @@ Log points per unit of the target's response.
 | **Total** | **−.489** | **−.486** |
 | Part due to the actor's own withdrawal | 54% | 53% |
 
-- **Withdrawal is as large as the direct effect.** The actor's own restraint, current and in advance, is more than half of what adaptation costs it in leverage.
+- **Withdrawal is as large as the direct effect.** The actor's own restraint, current and in advance, is 54% and 53% of what adaptation costs it in leverage at the baseline. With complementarity this is not a rule. It is 49% at complementarity .4, and 49.5% at a discount rate of .5.
 - **Patience matters most for restraint in advance.** It doubles to −.133 at a discount rate of .05 and falls to −.026 at .5. The total stays between −.45 and −.56.
 - **Harm barely matters.** Moving it from 0 to 1 changes the total by .012.
-- **Counterexample.** With complementarity .4, harm 5 and cost 1.5, restraint in advance turns positive (+.014 for the U.S.). A stronger response by the target then *raises* the starting restriction. Total long-run leverage still falls. So "adaptation makes actors cautious" is not a general law of this model. [Table](../outputs/scenario/weak_response/decomposition.csv)
+- **Restraint can turn.** With complementarity .4, harm 5 and cost 1.5, restraint in advance is positive (+.014 for the U.S.). A stronger response by the target then *raises* the starting restriction. Long-run leverage still falls there. It need not: see [below](#the-total-can-turn-as-well). [Table](../outputs/scenario/weak_response/decomposition.csv)
+
+## The total can turn as well
+
+Compare two flows at rest: what the actor gains from its own restriction, $a_iL_i$, and what it loses to its rival's, $d_iL_j$.
+
+**Corollary.** In the theorem:
+
+- **(a)** If $q_j=0$, leverage falls in the response.
+- **(b)** Suppose more restriction by $i$ hurts $j$ at the margin ($G_j\le0$). Then leverage falls whenever $d_iL_j+h_iu_j^2\le\frac94\,a_iL_i$.
+- **(c)** No condition on $d_i/a_i$ alone is enough. With $q_i=h_i=0<q_j$ leverage *rises* exactly if
+$$\frac{d_i}{a_i}>\frac{m_ik_j}{m_jq_j}\Bigl(1+\frac2{\Phi_i}\Bigr),\qquad\Phi_i=\frac{\kappa_i(g_i+\delta_i)}{(\rho_i+\kappa_i)(\rho_i+g_i+\delta_i)}<1 .$$
+
+*Proof.* Put $N_i=-G_i$, $z_i=q_ia_jm_j/(k_ja_im_i)$ and $\epsilon_i=\frac{\varphi_i\varphi_j}{1-\varphi_i\varphi_j}\cdot\frac{\rho_i+g_i+\delta_i}{\rho_i+\kappa_j+g_i+\delta_i}$. The formula is the same as
+$$\frac{\partial\ln L_i}{\partial\beta_i}\Big|_0=-\frac{r_iu_i}{1+z_i}\Bigl\{2+z_i+\Phi_i\Bigl[1-(1+\epsilon_i)\frac{q_jN_i}{\Delta u_i}\Bigr]+\frac{e_iN_j}{u_i}\Bigr\},$$
+$$e_i=\frac{q_iq_j\kappa_i\kappa_j^2h_i(g_i+\delta_i)}{\Delta^2(\rho_j+\kappa_j)(\rho_i+\kappa_j+g_i+\delta_i)(\rho_i+2\kappa_j)\,\sigma_i(1-\varphi_i\varphi_j)}\ge0 .$$
+(a) The bracket is at least $2$. (b) If the sign turns and $N_j\ge0$, then $(1+\epsilon_i)q_jN_i>\Delta u_i\bigl(1+\frac{2+z_i}{\Phi_i}\bigr)>3\Delta u_i\ge3k_ja_im_i$. Multiply by $u_i$ and use $q_ju_i\le k_ju_j$ to get $(1+\epsilon_i)\,u_jN_i>3a_iL_i$. Here $u_jN_i\le d_iL_j+h_iu_j^2$, and $\varphi_i\varphi_j<\frac14$ gives $\epsilon_i<\frac13$. (c) $\epsilon_i=z_i=e_i=0$, $N_i=d_im_j$ and $u_i=a_im_i/k_i$. ∎
+
+The condition is linear in $d_i$, so there is one threshold.
+
+| Case | Harm over gain, $d_1/a_1$ | Sign turns at | Effect on own leverage | Certified |
+|---|---:|---:|---:|---|
+| Baseline | .6 | 53 | −.489 | |
+| Baseline, complementarity .4 | .6 | 27 | −.632 | |
+| Harm twice the gain | 2 | **1.2** | **+.142** | $\beta_1\le1/200$, rises at least $.074\,\beta_1$ |
+| Baseline pipeline speeds | 3.3 | 1.9 | +.198 | $\beta_1\le1/200$, at least $.048\,\beta_1$ |
+| Baseline, complementarity .4, harm 30 | 37.5 | 27 | +.246 | $\beta_1\le1/4000$, at least $.18\,\beta_1$ |
+
+[Table](../outputs/scenario/weak_response/turning.csv) · [Parameters](../certificates/reversal.json) · [Standalone verifier](../certificates/verify_reversal.py)
+
+- **The thresholds 53 and 27 describe the baseline and not the model.** An earlier version read them as "only extreme harm reverses the sign". That was too strong.
+- **What the reversing cases share.** The target is already nearly independent, the actor itself is not, and the rival answers strongly. The *flow* of harm is then large: 40, 30 and 38 times the gain flow in the three cases. At the baseline $d_iL_j+h_iu_j^2$ is .72 and .65 times $a_iL_i$.
+- **What the certificate says.** For every $\beta_1$ up to the stated size and $\beta_2=0$ there is an exact equilibrium with interior actions on a box of capabilities of half-width .01 and all pipelines in $[0,1]$. Leverage at its rest state is above the zero-response level by at least the stated amount. The program uses rational arithmetic and shares no code with the project. It makes the existence proof above explicit.
+- **Larger responses.** Numerical solutions by one worker keep leverage above its zero-response level up to .7 in the first two cases. That is not certified.
 
 ## How far the signs extend
 
@@ -77,7 +133,7 @@ Costs, harm, complementarity, discounting, adjustment speed and depreciation wer
 | Raises the target's value | 52 of 52 |
 | All paths approach one rest state | 52 of 52 |
 
-The slope of the line of equal retention is 1.00 at zero response and between .69 and 1.47 across the cases. The counterexample above lies outside the registered directions, so 52 of 52 is not evidence of a universal law. The largest equation error is 1.8e−11.
+The slope of the line of equal retention is 1.00 at zero response and between .69 and 1.47 across the cases. The reversing cases above lie outside the registered directions, so 52 of 52 is not evidence of a universal law. The largest equation error is 1.8e−11.
 
 These cases are numerical and not certified. [Cases](../outputs/scenario/parameter_directions/cases.csv)
 

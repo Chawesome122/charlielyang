@@ -1,0 +1,6 @@
+case,effect_on_own_leverage,harm,gain,harm_at_which_the_sign_turns,turning_harm_over_gain,harm_flow_over_gain_flow,existence_gap,certified_up_to_response,certified_rise_per_unit_at_least,certified_least_action,certified_largest_action
+baseline,-0.4886781,0.5,0.8,42.163098,52.703873,0.52035617,0.97081597,,,,
+complementarity .4,-0.63215577,0.5,0.8,21.739426,27.174282,0.032286352,0.82289931,,,,
+harm twice the gain,0.14199951,1,0.5,0.60062767,1.2012553,39.800165,0.93879712,0.005,0.074796938,0.10020442,0.47006181
+baseline pipeline speeds,0.19765001,2,0.6,1.1545336,1.9242226,29.912007,0.94393939,0.005,0.048427992,0.1307544,0.38053669
+baseline with complementarity .4 and harm 30,0.2458621,30,0.8,21.739426,27.174282,38.46634,0.82289931,0.00025,0.18671659,0.52395971,0.55809603

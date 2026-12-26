@@ -180,6 +180,7 @@ def main():
         ["scripts/run_identification_map.py"],
         ["scripts/run_two_channels.py"],
         ["scripts/run_attribution_windows.py"],
+        ["scripts/check_independent.py"],
     ]
     if args.full:
         commands += [
