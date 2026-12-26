@@ -1,0 +1,251 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,array,booktabs,graphicx,xcolor}
+\usepackage[round,authoryear]{natbib}
+\usepackage{xurl}
+\usepackage{xr-hyper}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,filecolor=blue,pdftitle={Supplement to When Restrictions Erode Their Own Leverage},pdfauthor={Research working draft, authorship pending}]{hyperref}
+\usepackage{microtype}
+\externaldocument{revised_paper}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+\setlength{\belowcaptionskip}{6pt}
+\newtheorem{theorem}{Theorem}
+\renewcommand{\thetheorem}{S\arabic{theorem}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\newcommand{\R}{\mathbb{R}}
+\renewcommand{\labelitemi}{$\bullet$}
+\newcommand{\usd}{\symbol{36}}
+\newcommand{\doi}[1]{\begingroup\def\_{\string_}\edef\x{\endgroup\noexpand\href{https://doi.org/#1}}\x{\nolinkurl{#1}}}
+\title{Supplement to\\``When Restrictions Erode Their Own Leverage''}
+\author{Research working draft\\Authorship pending}
+\date{Information freeze: 11 October 2026\\Draft: 26 December 2026}
+\begin{document}
+\maketitle
+To our knowledge no human has checked the proofs, the programs or the certificates. Section~\ref{sec:Scheck} says which AI system checked what. Numbers without an S refer to the paper.
+
+\begin{center}\small
+\begin{tabular}{ll}\toprule
+Section & Content\\\midrule
+\ref{sec:Sexist} & Exact equilibria on the square: Theorem~\ref{thm:baseline}(a)\\
+\ref{sec:Srest} & One rest state and signs: Theorem~\ref{thm:baseline}(b) to (d), values\\
+\ref{sec:Sbinding} & Equilibria at an upper limit: Theorem~\ref{thm:Sbinding}. Nothing in the paper uses it\\
+\ref{sec:Ssmall} & Small responses: the three examples, a box of parameters, 52 further cases\\
+\ref{sec:Sdesign} & How precise readings of capability would have to be\\
+\ref{sec:Sevidence} & The evidence in detail\\
+\ref{sec:Scheck} & Who checked what, corrections, and how much of each source was read\\\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Exact equilibria on the square}\label{sec:Sexist}
+The method is that of Appendix~\ref{app:weak}. Each certificate fixes a rational center $\bar z$, radii $R$ and a polynomial pair $P$, and covers a cell of responses. The two responses enter as further variables without transport, so one computation covers the whole cell and the solution is analytic in them. $T$ acts on monomials, so its norm is a largest column sum. The verifier bounds it, the residual $\|E\|$ and $c_Q$ in integer arithmetic, and checks $4c_QM^2\|E\|<1$. It then checks that capability drift points inward on the box and that exact restrictions stay strictly between 0 and 1. Appendix~\ref{app:weak} turns this into an equilibrium against every measurable deviation. The 139 cells cover $[-.7,.7]^2$.
+
+\emph{One family.} On a common polydisc at most one solution satisfies $\|\mathcal L(V-P)\|<1/(2c_QM^2)$, because $S\mapsto-E+Q(\mathcal L^{-1}S)$ shrinks distances strictly there. For 431 of 432 touching pairs of cells the verifier places both solutions in one such ball at a common response pair. The inequality is strict and continuous, so they agree nearby and, by analyticity, on their common domain. The last pair agrees with a third cell on an open set and hence with each other. \hfill$\square$
+
+\section{One rest state and signs}\label{sec:Srest}
+On a cell the policy is $u=p+d$ with $p$ a known polynomial and $d$ analytic with coefficients that sum to at most $e$ in the unit polydisc. For $|y_l|\le tR_l$ with $t<1$, $|\partial_{y_l}d|\le(e/R_l)\max_nnt^{n-1}$. The same bound holds in the responses.
+
+\emph{Squeeze.} If all states in a box give restrictions in $U$, then $\limsup s_i\le\sup U_i$ and $\liminf s_i\ge\inf U_i$. Capability is then squeezed between the rest points of \eqref{eq:law} at those pipelines. Starting from the invariant box and adding a positive margin at each step gives a small box $K$ that every path enters for good.
+
+\emph{Contraction.} On $K$ the closed-loop Jacobian has logarithmic norm below $-.10$ in $\max(|r_i|,|s_i|/\omega)$ for a suitable $\omega$. Two paths in $K$ therefore converge to each other. Brouwer's theorem gives a rest state in the invariant box. It is unique and attracts every path. This is part (b).
+
+\emph{Signs.} At rest $s_i=u_i$ and $r_i/(1-r_i)=(g_i/\delta_i)e^{\beta_iu_i}$. Differentiating these equations and $u=u(z,\beta)$ gives linear equations for the derivatives of the rest state, with coefficients enclosed on $K$. The verifier solves them in rational intervals and obtains the signs in (c) and those of the ratio of the two shares on all 139 cells. Part (d) follows from strict monotonicity and the implicit function theorem.
+
+\emph{A second program}, written separately by a worker, repeats the whole computation in double precision with a bound on every rounding error. It adds three facts:
+\begin{itemize}
+\item A country's own response lowers its own long-run leverage on the whole square, by at most .09 in logs per unit.
+\item The \emph{difference} of the two shares, which the saved bounds of the first program leave undecided on four cells, falls by at least .036 per unit of $\beta_1$ and rises by at least .041 per unit of $\beta_2$.
+\item The signs of the values at $z_*$ quoted in Section~\ref{sec:baseline}: each side's value falls in its target's response, rises in its own, and rises when both rise together.
+\end{itemize}
+Only this second program certifies these three. \hfill$\square$
+
+\section{Equilibria at an upper limit}\label{sec:Sbinding}
+\begin{theorem}[Binding upper limits, computer-assisted]\label{thm:Sbinding}
+Let $q_i=.4$ and keep the other values of Table~\ref{tab:base}. For every response pair in $[-.2,.2]^2$, and for $(\pm.3,\pm.3)$, $(.4,.4)$ and $(.4,-.4)$, there is a feedback equilibrium on a box that starts at capability zero, in which a restriction equals one on an open set of low capability. The same holds for $(.5,.5)$ on a box that starts at capability $.1$.
+\end{theorem}
+The list is what the certificates cover. The pair $(-.4,.4)$ was not computed. At $(.7,.7)$ an equilibrium with restrictions strictly between their limits is certified on capabilities from .25 up. Whether one with a binding limit exists there from low capability is open. No equilibrium with a restriction at its \emph{lower} limit is certified. From capability .05 at responses of .3 the phase at the limit lasts about 1.6 years.
+
+\textbf{General statement and proof.} Let $X$ be a product of capability intervals and $[0,1]^2$, and let $k_i=1$, $q_i\ge0$ and $q_1q_2<1$. Let $V^*$ be analytic near $X$ and solve the system \emph{without} limits, with policies $u^*$. Put $D=\{x\in X:u_1^*\le1,\,u_2^*\le1\}$, $\psi=r_1+r_2$, $c_j=\partial_{s_j}\dot r_j$ and $\lambda_j=-\partial_{r_j}\dot r_j$.
+
+\textbf{A closed system.} Outside $D$ give each player a pair $w_j=(\pi_j,\sigma_j)$, a \emph{tentative action} $y_j=a_j(1-r_j)+\kappa_j\pi_j+q_j$ and the action $\hat u_j=\Pi_{[0,1]}(y_j)$, with
+\begin{equation}\label{eq:Sclosed}
+ \pi_j'=(\rho_j+\kappa_j)\pi_j-c_j\sigma_j,\qquad \sigma_j'=(\rho_j+\lambda_j)\sigma_j+a_j\hat u_j\qquad\text{along }\dot z=F(z,\hat u),
+\end{equation}
+and $w_j=w_j^*=(\partial_{s_j}V_j^*,\partial_{r_j}V_j^*)$ where a path enters $D$. On $D$ put $\hat u=u^*$ and $w=w^*$. The tentative action is the best reply to a rival at the limit, so \eqref{eq:Sclosed} contains no derivative of a policy. The regions are read off afterwards:
+\[
+ S_i=\{x\notin D:y_j<1\}\ (i\text{ at the limit, }j\text{ free}),\qquad B=\{x\notin D:y_1\ge1,\,y_2\ge1\}.
+\]
+The pair $w_j$ of the free player will turn out to be the gradient of $V_j$ in its own block. The pair $w_i$ of the limited player is only an \emph{index}: it drops the reaction of $j$ and is not the gradient of $V_i$, neither in $S_i$ nor in the part of $B$ behind $S_i$. Let $\mu_i=a_i(1-r_i)+\kappa_i\partial_{s_i}V_i+q_i\hat u_j-1$ be the true multiplier.
+
+\textbf{Assumptions}, each checked by the verifier in exact arithmetic:
+\begin{enumerate}
+\item[(H1)] $X$ is forward invariant for all admissible actions.
+\item[(H2)] $u^*>0$ on $X$. If $x\in D$ and $u_i^*(x)=1$, then $F(x,u^*)\cdot\nabla u_i^*<0$.
+\item[(H3)] $\dot\psi\ge c_0>0$ on the closure of $X\setminus D$. Capability drift does not depend on current actions.
+\item[(H4)] For each $S_i$ there is a closed box $Q_i$ for the pair $w_j$, its first derivatives, $\nabla V_i$, and the ratios of $\partial_{s_j}V_j$ and $\partial_{s_i}V_i$ to $(1-r)e^{\beta s}$ of the same player. It contains their exit values where $u_i^*=1$. Write $y'=\gamma y-f$ along the flow for each of these numbers. At all states with $\mu_i\ge0$ and $0\le y_j\le1$ and all arguments in $Q_i$, $\gamma>0$ and $f/\gamma$ lies in $Q_i$. For each player $k$ there is a closed box $R_k$ for a pair and the ratio of its first entry to $(1-r_k)e^{\beta_ks_k}$. It contains $w_k^*$ where $u_k^*=1$, and the values that the boxes $Q$ allow for $w_k$ and for $(\partial_{s_k},\partial_{r_k})V_k$. It has the same property for \eqref{eq:Sclosed} at all states where the tentative action formed from the pair is at least one.
+\item[(H5)] Where $Q_i$ was checked, $y_j>0$ and $\mu_i$ falls along the flow. Where $R_k$ was checked, the tentative action of $k$ falls along the flow. Only values that agree with their ratios count here.
+\end{enumerate}
+\emph{Claim. \eqref{eq:Sclosed} has exactly one Lipschitz solution on $X$. The payoffs of $\hat u$ are $C^1$, and $\hat u$ is an equilibrium against every measurable deviation, from every start in $X$.}
+
+\emph{Step 0. Core.} By (H2) no path leaves $D$, also not where both actions equal one. So $V^*$ is the discounted payoff on $D$, and after entry both $u^*<1$. On $\partial D$ with $u_i^*=1\ge u_j^*$ we get $y_j=u_j^*$ and $y_i=1+q_i(1-u_j^*)\ge1$. The two definitions of $\hat u$ agree.
+
+\emph{Step 1. Levels.} Let $P_c=X\cap\{\psi\ge c\}$, which is convex, and $Y_c=D\cup P_c$. A path from $P_c$ stays in $P_c$ until it enters $D$. Let $c_1$ be the largest value of $\psi$ on the closure of $X\setminus D$. A point outside $D$ moves to larger $\psi$, so this value is attained on $\partial D$ and $P_{c_1}\subset D$. So $(u^*,w^*)$ is the solution on $Y_{c_1}$.
+
+\emph{Step 2. Entry times.} Let $\hat u$ be a given Lipschitz field with constant $\Lambda$ that equals $u^*$ on $D$. By (H2) and compactness, close to $x'\in\partial D$ each $u_k^*$ that is at least one falls at a rate of at least some $\nu>0$. So a path from $y'$ enters $D$ within time $C_1|x'-y'|$ if $|x'-y'|\le r_0(\Lambda)$, with $C_1$ independent of $\Lambda$. The surfaces $\{u_k^*=1\}$ may cross, touch or coincide.
+
+\emph{Step 3. One step down.} Suppose a solution on $Y_c$ has $|w|\le M$ and Lipschitz constant at most $M$ on $P_c$. There is $\varepsilon(M)>0$ such that it extends in exactly one way to $Y_{c-\varepsilon}$. The known data are Lipschitz on $P_{c-\varepsilon}\cap Y_c$ with a constant that depends on $M$ only. (Take $x\in P_c\setminus D$ and a nearby $z\in D$ with $\psi(z)<c$. By (H3) the path from $z$ stays in $D$ and reaches $P_c$ at some $z'$ within $C|x-z|$ of $z$. Compare $x$ with $z'$ in $P_c$ and $z'$ with $z$ in $D$.) Take functions $w$ on $P_{c-\varepsilon}$ that equal these data on $Y_c$, with $|w|\le M+1$ and Lipschitz constant at most $M'$. Follow the field of $w$ to the first time $\theta\le\varepsilon/c_0$ in $Y_c$ and set
+\[
+ (\mathcal Tw)(x)=w(\phi_\theta(x))-\int_0^\theta N(\phi_t(x),w(\phi_t(x)))\,dt,
+\]
+with $N$ the right side of \eqref{eq:Sclosed}, which on this class has a bound that depends on $M$ only. Two starts at distance $d$ arrive within $Cd$ of each other in time, by (H3) at the level and by Step 2 at $\partial D$. So $\mathcal Tw$ has constant at most $C_2(M)+C_3(M')\varepsilon$. Two fields that differ by $e$ give results that differ by at most $C_4(M')\varepsilon e$. Choose first $M'$ above $C_2+1$ and above the constant of a Lipschitz extension of the data, then $\varepsilon$. Then $\mathcal T$ is a contraction of a nonempty class. The field is one function from the start and not a union of swept sheets, so gaps and overlaps cannot arise.
+
+\emph{Boxes.} Steps 4 to 7 use one fact. Let $y'=\gamma y-f$ start in a closed box backward in time, let $h$ be a function with $h\ge0$ at the start, and suppose that $\gamma>0$ and $f/\gamma$ lies in the box whenever $y$ is in the box and $h\ge0$, and that $h$ falls forward whenever in addition the ratios in $y$ agree with their values, as they do along the path. Then, backward, $y$ stays in the box and $h>0$. To see this, let $e$ be the distance of $y$ from the box after a time at which both still hold. Backward $h$ grows at a positive rate, so $h\ge0$ also at the projection of $y$ on the box as long as $e$ is small against the elapsed time, and there the field does not point outward up to $O(e)$. So $e'\le Le$ with $e=0$ at the start, and $e=0$.
+
+\emph{Step 4. The limited player.} By (H3) each path outside $D$ enters $D$, once, after at most $\tau_{\max}=(\max_X\psi-\min_X\psi)/c_0$. Let $x'$ be the entry point and $u_i^*(x')=1$. Then $w_i(x')=w_i^*(x')\in R_i$ and $y_i(x')=1+q_i(1-u_j^*)\ge1$. While $y_i\ge1$ the pair $w_i$ solves \eqref{eq:Sclosed} with $\hat u_i=1$, which does not involve $j$. With $h=y_i-1$ we get $y_i>1$ at all earlier times. So \emph{$i$ is at the limit on the whole path before $x'$.}
+
+\emph{Step 5. The region $S_i$.} Let $O_i$ be the set of points whose path enters where $u_i^*=1>u_j^*$ and has $0<y_j<1$ until then. By Step 4 $\hat u=(1,y_j)$ on it, and it is relatively open. \emph{Smoothness.} On $O_i$ the pair $(z,w_j)$ solves an analytic system. Let $E=(E_z,E_w)$ be its backward solution from $\Gamma_i=\{u_i^*=1>u_j^*\}$. Since $F$ crosses $\Gamma_i$, $E$ is an immersion. By Step 3 $E_w=w_j\circ E_z$ with $w_j$ Lipschitz, so $|DE_wv|\le M|DE_zv|$, first at interior points of $X$ and then by continuity at its faces. If $DE_zv=0$, then $DEv=0$ and $v=0$. Hence $E_z$ is locally invertible and $w_j$ is analytic, up to the exit surface. Comparing \eqref{eq:Sclosed} with the equations in $D$ gives the exit values: the Hessian of $V_j$ jumps by $G_jnn^\top/(F\cdot n)$ with $n=\nabla u_i^*$ and $G_j=\partial_{u_i}\pi_j^{\text{flow}}+\kappa_i\partial_{s_i}V_j^*$. \emph{Values.} Paths from $D\cup O_i$ stay in it and meet the exit surface once. Difference quotients of the flow are bounded on finite horizons, and by dominated convergence their limit solves the variational equation, which has one solution. So the flow map is $C^1$, and so is, for one fixed $T>\tau_{\max}$,
+\[
+ V_k(x)=\int_0^Te^{-\rho_kt}\pi_k\,dt+e^{-\rho_kT}V_k^*(\phi_T(x)).
+\]
+Hence $\rho_kV_k=\pi_k+F\cdot\nabla V_k$ on $O_i$. Differentiate it for $k=j$ in $s_j$ and $r_j$. The difference between $(\partial_{s_j},\partial_{r_j})V_j$ and $w_j$ solves a homogeneous linear equation and is zero at the exit. So $w_j$ is the gradient, and the first-order condition of $j$ holds. \emph{Bounds.} Start at the exit, where $\mu_i=0$, and use the fact above with $Q_i$ and $h=\mu_i$, as long as the path is in $O_i$. All listed numbers stay in $Q_i$ and $\mu_i>0$. By (H5) $y_j$ stays above a positive number, so the path can leave $O_i$ backward only through $y_j=1$.
+
+\emph{Step 6. The region $B$ and the order.} At such a point $w_j\in R_j$ by (H4). With $h=y_j-1$ we get $y_j>1$ at all earlier times, and $y_i>1$ by Step 4. If both $u_k^*(x')=1$, Step 4 applies to both players. So $S_i=O_i$, and paths run $B\to S_i\to D$, $S_i\to D$ or $B\to D$, with at most two switches.
+
+\emph{Step 7. Values and multipliers everywhere.} The argument of Step 5 now gives $V_k\in C^1(X)$ and $\rho_kV_k=\pi_k+F\cdot\nabla V_k$. No infinite-horizon integral and no switching time is differentiated. In $B$ actions are constant, so $(\partial_{s_k},\partial_{r_k})V_k$ solves \eqref{eq:Sclosed} with $\hat u_k=1$. Behind $S_i$ it starts for $i$ at a value that $Q_i$ allows, with $\mu_i>0$, and for $j$ at $w_j$, with $\mu_j=0$. Behind $D$ it starts at $w_k^*$ with $\mu_k=0$. By (H4) all these starts lie in $R_k$, and with $h=\mu_k$ both multipliers are positive at all earlier times.
+
+\emph{Step 8. One step size.} The gradient of $\hat u$ is bounded in $D$ and, by $Q_i$, in $S_i$. It is zero almost everywhere in $B$. $P_c$ is convex, so $\hat u$ has a Lipschitz constant that does not depend on $c$. By Gronwall and Step 2 the same holds for $w$. So one $\varepsilon$ serves every level, and finitely many steps reach $\min_X\psi$.
+
+\emph{Step 9. Optimality.} Both players' first-order conditions hold with the right multiplier signs, and Hamiltonians are concave in the own action. For a measurable deviation $v$ of player $i$ the path stays in $X$ and $\frac{d}{dt}(e^{-\rho_it}V_i)\le-e^{-\rho_it}\pi_i(z,v,\hat u_j)$ almost everywhere, whatever regions it visits. Integrating gives a payoff of at most $V_i(x)$, with equality at the policy. \hfill$\square$
+
+
+\textbf{What the program checks.} It checks (H1)--(H5), $\tau_{\max}$ (11 to 149 model years) and the analytic core in exact arithmetic for the 24 certificates behind Theorem~\ref{thm:Sbinding}. Steps 0 to 9 are a written argument, and no program tests them. The certificates for $(-.3,-.3)$, $(.3,-.3)$, $(-.3,.3)$ and $(.4,-.4)$ need the ratios in (H4). For responses of .4 and .5 the core uses a weighted coefficient norm. The method fails at $(.7,.7)$ from low capability because transport alone expands the coefficient norm there by a factor of 1.2.
+
+\section{Small responses}\label{sec:Ssmall}
+\textbf{The three examples of Table~\ref{tab:turn}.} All have $k_i=1$, $h_i=.05$, $b_i=.2$ and $\beta_2=0$.
+\begin{center}\small
+\begin{tabular}{lrrrrrrr}\toprule
+ & $a$ & $d$ & $q$ & $g$ & $\delta$ & $\kappa$ & $\rho$\\\midrule
+Example 1 & .5, .5 & 1, .5 & .05, .8 & .3, .05 & .06, .15 & 1, 1 & .05, .2\\
+Example 2 & .6, .4 & 2, .5 & .05, .75 & .24, .05 & .06, .1 & .5, .5 & .1, .2\\
+Example 3 & .8, .8 & 30, .5 & .4, .4 & .12, .1 & .08, .07 & .5, .5 & .2, .2\\\bottomrule
+\end{tabular}
+\end{center}
+A standalone program makes the existence proof of Theorem~\ref{thm:weak} explicit in rational arithmetic. For every $\beta_1$ up to the size in Table~\ref{tab:turn} there is an exact equilibrium with restrictions strictly between their limits on the box of capabilities within .01 of the rest state and all pipelines in $[0,1]$. Leverage at its rest state exceeds the zero-response level by at least the stated amount. In coefficients the sign turns at $d_1/a_1=1.2$, $1.9$ and $27$. At the baseline it turns at 53, and at 27 with $q_i=.4$. By numerical solution leverage stays above its zero-response level up to responses of .7 in the first two examples. That is not certified.
+
+\textbf{A box of parameters around the baseline.} If all twenty numbers of Table~\ref{tab:base} move independently by up to 2.5\%, or gains, harms, costs, retaliation and discounting by up to 5\%, then for all responses up to .11 in size an exact equilibrium exists, has one attracting rest state and shows erosion for both sides. One program shows this, and it has not been repeated.
+
+\textbf{Further out.} Costs, harms, retaliation, discounting, speeds and depreciation were each moved down and up, in directions written down before the computation, at four pairs of responses of $\pm.4$. In all 52 numerical equilibria a stronger response by the target lowers long-run leverage, the share kept and the controller's value, and raises the target's value. The examples above lie outside these directions. So 52 of 52 is no evidence of a universal law.
+
+\section{How precise readings would have to be}\label{sec:Sdesign}
+\begin{figure}[tbp]\centering
+\includegraphics[width=.84\textwidth]{../outputs/scenario/response_design/designs.pdf}
+\caption{Precision needed when growth may follow an unknown quadratic trend. Twenty yearly readings, true response $\pm.7$ (the worse sign is shown), 1.96 standard errors. Synthetic calculation.}\label{fig:Sdesign}
+\end{figure}
+Figure~\ref{fig:Sdesign} compares histories of one restriction. It asks how much noise in yearly readings of capability still lets the sign of a response of .7 be told from zero. Without a trend in growth, ending a restriction is most informative and tolerates noise of .041 (not shown in the figure). An unknown quadratic trend cuts that to .002. A comparison target with the same trend and no restriction restores .015. Everything here is computed inside the model.
+
+\section{The evidence in detail}\label{sec:Sevidence}
+\textbf{Records.} Trade files are archived with address, retrieval time and SHA256 digest, and with a release date where the source gives one. U.S.\ magnet imports \citep{USITCMonthly} come from an export of December 13, 2026. It carries no release date, so we cannot certify that it equals the edition available at the cutoff. Annual machine imports \citep{UNComtradeEquipment} and the monthly files for 2024 and 2025 \citep{UNComtradeMagnets} were last released before the cutoff. Files released after it are archived and not used. We fixed the product, the measure and the wording before requesting the machine files. The repository records the rule in the same commit as the results, so outsiders cannot verify that order. Under that rule the outcome is \emph{origin specific}: the total did not fall by more than 5\%, and at least one controlling origin fell by more than 10\%. Two did: the United States by 35\% and Japan by 10.5\%.
+
+\textbf{Attribution in other periods.} The magnet months August to December were chosen after the step in the Japanese label had been seen. Table~\ref{tab:Sruns} therefore covers every run of consecutive months of 2024 compared with the same months of 2025.
+\begin{table}[tbp]\centering\small
+\caption{Magnets: all 78 runs of consecutive months, 2024 against 2025. The part $\varphi^*$ is the share of the Japanese label's gain that would undo the fall, where that label rose. Two German records of 2024, 248 tonnes together, have implausible unit values.}\label{tab:Sruns}
+\begin{tabular}{lrrrr}\toprule
+ & China's share & Range & $\varphi^*$ between & $\varphi^*$ above 100\%\\
+Unit & fell in & of $\varphi^*$ & 50\% and 75\% in & or label fell, in\\\midrule
+Mass & 30 of 78 & 5\% to 202\% & 9 & 7\\
+Mass, without the German records & 69 of 78 & 24\% to 320\% & 8 & 51\\
+Customs value & 69 of 78 & from 14\% & 4 & 55\\\bottomrule
+\end{tabular}
+\end{table}
+For August to December the part is 64\%. It is 76\% without the Japanese record of August 2024, which is odd: 37 tonnes at \usd{}17 per kilogram, against 58 to 104 in the next four months. For September to December it is 99\%. In August to December Chinese tonnage rose, so the fall in share there is not a fall in volume. For machines $\varphi^*$ is 126\% from 2020, 144\% from 2022 and 84\% from 2023. The joint share of the United States, Japan and the Netherlands fell from 67\% to 59\%. To restore it, 143\% of the Malaysian gain would be needed.
+
+\textbf{Magnets: which assumption carries which conclusion.} U.S.\ imports recorded as Japanese rose by 97 tonnes to 194 in August to December 2025. Japan's own exports of the wider heading to the U.S.\ fell 22\% in the same months, or 11 to 14\% if ships took one or two months. This looks like proof of another route, and it is not. Table~\ref{tab:Sladder} separates what follows from the records, from added assumptions and only from data that are not public. A feasible allocation shows only that totals do not conflict. The records do not show misdeclaration.
+\begin{table}[tbp]\centering\small
+\caption{Magnets: from assumptions to conclusions. August to December 2025 unless stated. The heading is HS 8505.11, the U.S.\ line HTS 8505.11.0070.}\label{tab:Sladder}
+\begin{tabular}{>{\raggedright\arraybackslash}p{.40\textwidth}>{\raggedright\arraybackslash}p{.54\textwidth}}\toprule
+What is assumed or known & What follows\\\midrule
+\multicolumn{2}{l}{\emph{Records and shipping time, nothing about who made the goods}}\\
+Weights by label & China's label lost 2.1 points of share. If only the Japanese label is in doubt, in both years, the Chinese-made share changed by between $-6.0$ and $+4.5$ points\\\addlinespace
+Weights by label, January--July 2024 and 2026 & Chinese-labelled mass fell 457 tonnes, more than all 364 tonnes labelled Japanese in 2026\\\addlinespace
+No export used twice, one or two months at sea & Direct exports could cover the whole Japanese label if at least 95\% of them were sintered neodymium magnets. Once January 2026 is added they cannot: at least 3 tonnes of 231 did not come directly. With zero to two or one to three months at sea they can\\\midrule
+\multicolumn{2}{l}{\emph{With an assumption that can be defended but not checked}}\\
+Direct exports no richer in sintered magnets than any six months before the step allow (62\%) & At least 68 of the 194 tonnes did not come directly\\\addlinespace
+Every lot took the same zero, one or two months & At least 47, 30 or 33 tonnes did not come directly\\\addlinespace
+Free-on-board and customs values equal, unit values of \usd{}10--175 or \usd{}20--100 per kilogram & 10 of the 12 cases tested are impossible, each with an exact certificate. Two of them imply the rest, and a gap of 5 to 7\% between the two values would make those two possible. The heading's weights are partly United Nations estimates, so this rejects nothing by itself\\\addlinespace
+All added weight of grade UH, no stock, one named oxide producer & In the first quarter of 2026 the need (8.1 tonnes of oxide) equals that producer's output within rounding (8 tonnes)\\\midrule
+\multicolumn{2}{l}{\emph{Only with entry records that are not public}}\\
+Declared maker and country of dispatch & If only the Japanese label is in doubt, the fall in China's share is secure once more than 132 tonnes are matched to direct shipments that were not Chinese-made. It is gone if 62 were Chinese-made and the earlier label was right\\\addlinespace
+Alloy origin by lot, grade, qualification, stocks & Whether a magnet not made in China is independent of China\\\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Machines.} From 2024 to 2025 U.S.\ origin fell 35\% (48\% in U.S.\ records), or \usd{}1.1 billion, and Malaysian origin rose by \usd{}1.8 billion. If 61\% of that rise came from U.S.-controlled producers (90\% on U.S.\ records of the fall), U.S.-controlled supply did not fall in \emph{dollars}. For its \emph{share} not to fall, 67\% is needed, because total imports grew. Partner records often disagree. Malaysia recorded \usd{}36 million of such exports to China in 2024, when China recorded \usd{}1.6 billion. Singapore recorded \usd{}3.8 billion \emph{more} than China did. The recorded value of China's machine imports rose 3\% in 2025 after 22\% in 2024. The heading mixes tool generations, used machines and stockpiling, so this does not show that access to restricted tools held up.
+
+\textbf{Suppliers} \citep{ASMLEnd,AMAT2026Q3,Lam2026K,KLA2026K,TokyoElectron2026}. In the first half of 2026 ASML's system sales to China were 27--35\% below a year earlier, while three of four peers grew and one fell 5\% (Table~\ref{tab:Speers}). ASML's sales to China fell relative to each of the four peers.
+\begin{table}[tbp]\centering\small
+\caption{Change in sales to China, percent, each firm in its own reporting currency. Intervals reflect rounding in the source. Peers include parts and services, ASML systems only. Quarters are calendar quarters, except that those of Applied Materials end about a month later. The last two rows give China's share of each firm's revenue.}\label{tab:Speers}
+\begin{tabular}{lrrrrr}\toprule
+ & ASML & Applied M. & Lam & KLA & Tokyo El.\\\midrule
+2026H1 against 2025H1 (fixed in advance) & $-35$ to $-27$ & 6 & 13 & 2 & $-5$\\
+2026H1 against 2025H2 (fixed in advance) & $-60$ to $-56$ & missing & $-10$ & $-21$ & $-4$\\
+2026Q2 against 2024Q2 (fixed in advance) & $-62$ to $-58$ & missing & missing & $-17$ & $-20$ to $-19$\\\midrule
+China's share, 2025H1 & 26.5--27.5 & 30.0 & 33.4 & 28.1 & 36.2\\
+China's share, 2026H1 & 15.9--17.0 & 27.0 & 29.6 & 25.3 & 28.6\\\bottomrule
+\end{tabular}
+\end{table}
+Under the rule fixed in advance, which we applied to sales, the first row is labelled a decline specific to ASML. The three missing cells were not in the record when the rule was applied. Values transcribed later from the firms' filings, without archived originals, are $+13$ for Applied Materials in the second row, and $+16$ for it and $+14$ for Lam in the third. In shares of revenue all five firms fell. If each supplier's retained sales are a common factor $C$ times its own factor, ratios remove $C$ and leave ASML's retention relative to each peer, .58 to .77 in the first row. With $C=.70$ ASML's whole fall is common and the peers had offsetting gains. With $C=1$ none of it is. The panel cannot tell these apart. The ratio stays below one in all 2026 comparisons at printed rounding. If every printed figure were off by a full unit, one would not: against Tokyo Electron in the first quarter its upper end is 1.011. The Applied Materials and Lam values come from a transcription without archived originals.
+
+No effect of licensing can be read from this. NVIDIA's revenue from customers based in China and Hong Kong was \usd{}3.9 billion above a year earlier in one quarter and 9\% below over the half-year. Its new licensed programme accounts for less than \usd{}0.9 billion of the quarter \citep{NvidiaQ22027Access}. Chinese authorities publish totals of licensing decisions without sector or outcome \citep{MOFCOMDisclosure2025}.
+
+\textbf{Physical ceilings.} In the second quarter of 2026 the separated output reported by two named producers outside China, Lynas and Mountain Pass, could support at most 1{,}810 tonnes of magnets if a quarter of them were of grade SH, a high-temperature grade \citep{MPQ22026,LynasHeavy2026Jun}. That figure counts the mass of oxide as metal. Once oxide is converted without loss it is 1{,}580. Both assume free pooling of the two outputs and published recipes. Dysprosium binds once grade SH exceeds 4.9\% of the mix, and of the two only Lynas reports heavy output. Without that one owner the pair's ceiling for this mix is zero. Assumed processing losses lower the ceiling to 577 tonnes, and an assumed cap on qualified capacity sets it at 440. All reported heavy output is counted as dysprosium, which makes these ceilings generous. They are conditional bounds and not forecasts. For the added Japanese flow the binding quarter is the first of 2026. If all of it were of grade UH it would need 8.1 tonnes of dysprosium oxide, against 8 tonnes of combined dysprosium and terbium from Lynas in that quarter. Three quarters of that output, the share that a March 2026 agreement offers Japanese industry across \emph{all} heavy oxides, would be 6 tonnes, which falls short. Earlier stocks could close the gap, and nobody reports them.
+
+\textbf{Projects} \citep{AUSREMP2024,AUSREMP2025}. New supply is slow. In the Australian roster of 2024, 59 resource and energy projects had an exact date up to 2025. We leave out five hydrogen projects. Of the other 54, 14 were reported complete in the roster of October 31, 2025 and four could not be linked, so 26--33\% were complete two months before the end of the period. Among 14 critical-mineral projects two were complete. A plan that needs two average projects both complete holds with probability at most one third, whatever their dependence. Completion is an administrative label and not qualified output.
+
+\textbf{Left out.} The longer record also contains an index of policy opacity without admitted observations, forecasts of producer output, and grid approximations of the game. None is needed for the claims here. Its twelve planned national forecasts remain empty, because the inputs in Table~\ref{tab:map} are missing.
+
+\section{Who checked what}\label{sec:Scheck}
+All text, proofs and programs were written by AI systems. A supervisor outside the project has checked one counterexample. ``Outside AI'' is an AI referee that is not part of this project. ``Workers'' are AI agents inside it that derived a result again or tried to break it in separate folders. That is self-review.
+\begin{table}[tbp]\centering\small
+\caption{Checks of each result.}\label{tab:Scheck}
+\begin{tabular}{>{\raggedright\arraybackslash}p{.27\textwidth}>{\raggedright\arraybackslash}p{.24\textwidth}>{\raggedright\arraybackslash}p{.41\textwidth}}\toprule
+Result & Program & Read or attacked by\\\midrule
+Theorem~\ref{thm:separate} & Two constants & Three workers. One found the second equilibrium\\\addlinespace
+Theorem~\ref{thm:erosion} & Three examples & Outside supervisor (one counterexample to an earlier (c)), three workers\\\addlinespace
+Theorem~\ref{thm:forms} & One example, a random search & Written on December 26, 2026. Not yet attacked by anyone else\\\addlinespace
+Theorem~\ref{thm:weak} & Direct solution of the linear equations & Outside AI (found a missing term), three workers\\\addlinespace
+Corollary~\ref{cor:turn} & Exact arithmetic on random parameters, three certified examples & (b), (c): two workers. (a), (d): proposed by one worker, proved by the lead\\\addlinespace
+Theorem~\ref{thm:baseline} & Two programs without shared code & Outside AI on an earlier version, one worker\\\addlinespace
+Propositions~\ref{prop:backfire} to \ref{thm:endogenous} & None needed & Outside AI on an earlier version\\\addlinespace
+Propositions~\ref{prop:label}, \ref{prop:flow} & Recomputed from the raw files & Two workers\\\addlinespace
+Theorem~\ref{thm:Sbinding} & Conditions (H1) to (H5) only & Outside AI on an earlier proof, three workers\\\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{The programs} are in the folder \texttt{certificates}. None imports the code that found the certificates. They use integers and outward-rounded rationals, except the second program of Section~\ref{sec:Srest}. One command runs them and records the digest of each program and input. Each check comes with false claims that it must refuse.
+
+\textbf{Corrections to earlier versions.}
+\begin{itemize}
+\item The first-order formula lacked the term $R_i$. It had been claimed that the change in the rival's policy does not depend on the controller's own pipeline, which is false when $q_jh_i>0$.
+\item ``More than half of the loss is lower restriction'' was claimed in general. It is false at the upper limit, and the half needs quadratic cost.
+\item The proof of Theorem~\ref{thm:Sbinding} used regions before their order was proved and called an auxiliary index a gradient. No certificate changed. The printed conditions also left out the ratios that the program bounds.
+\item Uniqueness of equilibrium was left open and is false: there is a second equilibrium.
+\item A search for rest states with a system of 32 equations left out the curvature of policies. It is withdrawn, with every statement on stability or the number of rest states drawn from it.
+\item The reversal was first said to need extreme harm. That holds at the baseline only.
+\item Two thirds was first presented as common to both cases. It describes two periods.
+\end{itemize}
+
+\textbf{How much of each source was read.}
+\begin{itemize}
+\item \emph{Read, proofs not checked:} \citet{BeckoOConnor2024}, \citet{BertinelliPoncinZou2019}, \citet{Poncin2020} (Chapters 3 and 4), \citet{BressanPriuli2006} and \citet{BressanNguyen2018} (preprints). Statements only: \citet{Priuli2006}, \citet{HamadeneMannucci2018}, \citet{Varga2026}. In part: \citet{BaiJinLu2025} (working paper of September 2023), \citet{R02}.
+\item \emph{Abstract only:} \citet{R01}, \citet{R05}, \citet{R06}, \citet{R07}, \citet{R36}, \citet{HarrisVickers1995}, \citet{GerlaghLiski2011}, \citet{BressanShen2004}, \citet{Rowat2007}, \citet{EatonEngers1992}. \citet{CardosoSalantDaubanes2025}: abstract and passages reported to us.
+\item \emph{Bibliographic record only:} \citet{R04}, \citet{Hirschman1945}, \citet{Haavelmo1943}, \citet{Manski2003}.
+\end{itemize}
+We say of these works only what this reading supports. A specialist should check the comparison before publication.
+
+{\small\setlength{\bibsep}{2.5pt}
+\bibliographystyle{interdependence}
+\bibliography{references,primary_sources}}
+\end{document}

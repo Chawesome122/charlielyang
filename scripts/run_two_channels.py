@@ -82,8 +82,12 @@ def main():
     flow = {"magnets": [float(jan[y]["china"]) / 1e3 for y in ("2024", "2026")], "machines": [imports[y, "United States"] for y in (2021, 2025)]}
     whole = {"magnets": [float(jan[y]["total"]) / 1e3 for y in ("2024", "2026")], "machines": [totals[y] for y in (2021, 2025)]}
     swings = {"magnets": [float(jan[y]["total"]) for y in ("2024", "2025", "2026")], "machines": [totals[y] for y in range(2021, 2026)]}
+    # Two German records of 2024 have implausible unit values. The totals are also shown without them.
+    odd = sum(float(r["mass_kg"]) for r in monthly if (r["country"], r["month"]) in {("Germany", "2024-04"), ("Germany", "2024-06")})
+    clean = {"magnets": [swings["magnets"][0] - odd, *swings["magnets"][1:]], "machines": swings["machines"]}
     write(MEASURED / "recorded_flows.csv", [dict(channel=c, original_before=flow[c][0], original_after=flow[c][1], original_change_percent=100 * (flow[c][1] / flow[c][0] - 1), all_origins_change_percent=100 * (whole[c][1] / whole[c][0] - 1),
-          largest_one_year_change_all_origins_percent=100 * max((b / a - 1 for a, b in zip(swings[c], swings[c][1:])), key=abs)) for c in flow])
+          largest_one_year_change_all_origins_percent=100 * max((b / a - 1 for a, b in zip(swings[c], swings[c][1:])), key=abs),
+          all_origins_change_without_two_german_records_percent=100 * (clean[c][-1] / clean[c][0] - 1), largest_one_year_change_without_two_german_records_percent=100 * max((b / a - 1 for a, b in zip(clean[c], clean[c][1:])), key=abs)) for c in flow])
     demand = []
     for c in flow:
         q = plan["demand"][c]

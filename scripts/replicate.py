@@ -239,7 +239,7 @@ def main():
     complete = len(steps) == len(commands) and all(step["exit_code"] == 0 or only_absent_original(step["command"]) for step in steps)
     if complete and not args.no_pdf:
         from weaponized.reporting.latex import build_manuscript
-        for name, log in (("main", "manuscript"), ("revised_paper", "revised_paper")):
+        for name, log in (("main", "manuscript"), ("revised_paper", "revised_paper"), ("revised_supplement", "revised_supplement")):
             build = build_manuscript(ROOT, name=name, logdir=logdir)
             logpath = logdir/f"{log}.log"
             steps.append(dict(command=["latexmk", f"{name}.tex", "then_verified_convergent_pdflatex"], exit_code=int(not build["passed"]),

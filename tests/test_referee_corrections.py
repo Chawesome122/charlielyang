@@ -11,7 +11,7 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
-PAPER = (ROOT / "manuscript/revised_paper.tex").read_text()
+PAPER = "".join((ROOT / f"manuscript/{name}.tex").read_text() for name in ("revised_paper", "revised_supplement"))
 RECORD = (ROOT / "manuscript/main.tex").read_text()
 
 
@@ -184,7 +184,7 @@ WITHDRAWN = ("foreign access did not shrink", "could have covered grades up to U
              "4 to 15 roots", "exactly one of them stable", "only the certified branch had a stable rest state", "The angle between", "possible to UH", "own factor is below one", "Japan's own records show no such rise")
 
 
-@pytest.mark.parametrize("path", ["manuscript/revised_paper.tex", "manuscript/main.tex", "manuscript/claims.json", "docs/evidence_to_claims.md", "docs/identification_map_review.md", "docs/equipment_peer_panel_review.md",
+@pytest.mark.parametrize("path", ["manuscript/revised_paper.tex", "manuscript/revised_supplement.tex", "manuscript/main.tex", "manuscript/claims.json", "docs/evidence_to_claims.md", "docs/identification_map_review.md", "docs/equipment_peer_panel_review.md",
                                   "docs/equipment_trade_review.md", "docs/japan_attribution_review.md", "docs/japan_mechanism_review.md", "docs/adaptation_signal_review.md", "docs/evidence_closure_table.md", "docs/literature_comparison.md", "RESEARCH_STATUS.md"])
 def test_withdrawn_statements_are_gone(path):
     text = (ROOT / path).read_text()
@@ -223,7 +223,7 @@ def test_literature_record_separates_read_from_unread():
         assert re.fullmatch("[0-9a-f]{64}", r["sha256"]) and r["retrieved_utc"].startswith(("2026-12-23", "2026-12-24")) and r["archive_path"] is None and not r["original_at_vintage_bytes_certified"]
     page = (ROOT / "docs/literature_comparison.md").read_text()
     assert "No statement here is a priority claim" in page and "appears to be new" not in page.lower()
-    assert "We make no claim of priority" in PAPER and "later versions not read" in (ROOT / "manuscript/primary_sources.bib").read_text()
+    assert "We know of no earlier statement of these results, and a specialist should check that." in PAPER and "later versions not read" in (ROOT / "manuscript/primary_sources.bib").read_text()
 
 
 def test_zero_response_game_is_linear_quadratic():
@@ -241,7 +241,7 @@ def test_share_and_amount_are_not_mixed():
     """The machine channel needs 61% of the Malaysian rise in dollars and 67% in share."""
     page = (ROOT / "docs/equipment_trade_review.md").read_text()
     assert "*in share* | [64%](japan_attribution_review.md) | [67%](two_channels_review.md) |" in page and "*in the amount itself*" in page
-    assert "did not fall in \\emph{dollars}. Its \\emph{share} needs 67\\%" in PAPER
+    assert "did not fall in \\emph{dollars}. For its \\emph{share} not to fall, 67\\% is needed" in PAPER
 
 
 def test_the_one_full_unit_exception_is_printed_wherever_the_ordering_is():
@@ -268,4 +268,4 @@ def test_magnet_ladder_uses_the_saved_bounds():
 
 
 def test_withdrawn_search_is_named_as_withdrawn():
-    assert "The system left out the curvature of policies and is withdrawn" in PAPER
+    assert "left out the curvature of policies. It is withdrawn, with every statement on stability or the number of rest states drawn from it" in PAPER

@@ -1,4 +1,4 @@
-"""Standalone check of the numbers used in the hand proofs of Theorems A and B (docs/uncoupled_theorem.md).
+"""Standalone check of the numbers used in the hand proofs of Theorems 1 to 3 (docs/uncoupled_theorem.md).
 
 Standard library only, rational arithmetic only. It imports nothing from this project.
 
@@ -8,6 +8,7 @@ It checks
   concavity     sqrt2 w^(3/4) + w^2 < 1 for w = x(1-x)e^x on [0,1]            (one optimal control if 0 <= a beta <= k)
   convergence   1/4 + t(1-t) A(t) < 1 on [0,1]                                 (every optimal path settles, same range)
   shares        withdrawal shares in three comparisons: cap to cap, below the cap, and across it
+  other forms   linear growth: the share exceeds one half. A response that runs out: a stronger one raises restriction and leverage
   restraint     a second equilibrium, in which both sides refrain while no restriction is in the pipeline
 
 The arguments that turn these numbers into theorems are written, not checked here.
@@ -131,6 +132,29 @@ def share(primitives, low, high):
     return dict(limit_at_both=A.capped and B.capped, limit_at_low=A.capped, share=(u[0] / (u[0] + m[1]), u[1] / (u[1] + m[0])), fall=(u[0] + m[0], u[1] + m[1]))
 
 
+def other_forms():
+    """Rest states at a given x = beta u are rational if growth is: u = (a/k) m (1 - N), beta = x/u.
+
+    N = kappa/(rho+kappa) x g Phi'(x)/(rho + delta + g Phi(x)). Baseline of the first country, except g = delta = 3/10 in the second case.
+    """
+    def rest(x, value, slope, g, d, a=Q(4, 5), k=Q(1), kap=Q(1, 2), rho=Q(1, 5)):
+        G = g * value(x)
+        N = kap / (rho + kap) * x * g * slope(x) / (rho + d + G)
+        m = d / (d + G)
+        u = a / k * m * (1 - N)
+        need(0 < u < 1, "the action is not interior")
+        return dict(beta=x / u, u=u, m=m, N=N)
+    linear = [rest(x, lambda y: 1 + y, lambda y: Q(1), Q(3, 25), Q(2, 25)) for x in (Q(0), Q(1, 5))]
+    a, b = linear
+    need(a["beta"] < b["beta"] and a["N"] < b["N"], "linear growth: order")
+    need(a["u"] * b["m"] > b["u"] * a["m"] > 0 and a["m"] > b["m"], "linear growth: the fall in ln u is not the larger part")
+    late = [rest(x, lambda y: 1 + 2 * y ** 4 / (1 + y ** 4), lambda y: 8 * y ** 3 / (1 + y ** 4) ** 2, Q(3, 10), Q(3, 10)) for x in (Q(11, 8), Q(5))]
+    a, b = late
+    need(a["beta"] < b["beta"] and a["N"] > b["N"] and a["m"] > b["m"], "a response that runs out: order")
+    need(a["u"] < b["u"] and a["u"] * a["m"] < b["u"] * b["m"], "a response that runs out: leverage does not rise")
+    return linear, late
+
+
 def restraint(harm=Q(1, 2), cells=4000):
     """Baseline with zero response and zero complementarity, capability .25 on both sides, empty pipelines.
 
@@ -160,8 +184,10 @@ def main():
     need(across["limit_at_low"] and 0 < across["share"][0] and across["share"][1] < Q(1, 20), "across the cap")
     need(not inside["limit_at_low"] and inside["share"][0] > Q(1, 2), "below the cap")
     gain = restraint()
+    linear, late = other_forms()
+    pair = lambda rows: [{k: round(float(v), 4) for k, v in r.items()} | dict(leverage=round(float(r["u"] * r["m"]), 4)) for r in rows]
     show = lambda r: dict(withdrawal_share=[float(v) for v in r["share"]], fall_in_log_leverage=[float(v) for v in r["fall"]])
-    out = dict(passed=True, concavity_bound=float(H), convergence_bound=float(D), limit_to_limit=show(capped), across_the_limit=show(across), below_the_limit=show(inside), least_gain_from_mutual_restraint=[float(v) for v in gain])
+    out = dict(passed=True, concavity_bound=float(H), convergence_bound=float(D), limit_to_limit=show(capped), across_the_limit=show(across), below_the_limit=show(inside), least_gain_from_mutual_restraint=[float(v) for v in gain], linear_growth=pair(linear), response_that_runs_out=pair(late))
     print(json.dumps(out, indent=1))
     return out
 

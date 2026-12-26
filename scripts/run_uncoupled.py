@@ -12,9 +12,11 @@ from scipy.optimize import minimize
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
+from weaponized.game import functional_forms as forms  # noqa: E402
 from weaponized.game.uncoupled import Side, comparison, contraction_constant, leaving_response, payoff, rest_state, side, solve_path  # noqa: E402
 
 OUT = ROOT / "outputs/scenario/uncoupled"
+FORMS = [("exponential", 1, 1), ("exponential", 1, 2), ("exponential", .5, 2), ("exponential", 2, .5), ("linear", 1, 1), ("linear", 1, 2)]
 GAME = [dict(a=.8, k=1., g=.12, delta=.08, kappa=.5, rho=.2), dict(a=.8, k=1., g=.10, delta=.07, kappa=.5, rho=.2)]
 ACTORS = ("us", "china")
 
@@ -115,18 +117,25 @@ def main():
     write("unsettled", unsettled)
     second = [row for b in (0., .35, .7, 1.) for row in restraint(b)]
     write("second_equilibrium", second)
+    general = []
+    for form, theta, eps, g, delta, low, high in [(*f, .12, .08, 0, .7) for f in FORMS] + [("runs out", 1, 1, .3, .3, 8, 25)]:
+        p = dict(a=.8, k=1., g=g, delta=delta, kappa=.5, rho=.2, theta=theta, eps=eps)
+        found, ends = forms.compare(p, form, low, high), [forms.direct_optimum(p, form, b) for b in (low, high)]
+        general.append(dict(growth=form, gain_power=theta, marginal_cost_power=eps, response_from=low, response_to=high) | {k: float(v) for k, v in found.items()}
+                       | dict(largest_gap_of_direct_optimum_years_5_to_30=round(max(max(most - rest, rest - least) for rest, least, most in ends), 4)))
+    write("functional_forms", general)
     write("rest_states", rows)
     write("contraction", constants)
     write("numerical_checks", checks)
     ordered = all(x["leverage"] > y["leverage"] for x, y in zip(rows, rows[1:]) if x["actor"] == y["actor"])
     result = dict(classification="hypothetical_scenario", parameters_empirical=False, complementarity=0.0, computer_assisted_existence=False,
-                  passed=ordered and compared[0]["withdrawal_share"] == 0 and compared[0]["log_fall"] > 0 and compared[1]["withdrawal_share"] < .5 and min(r["withdrawal_share"] for r in compared[3:]) > .5 and min(r["gain_from_oscillating"] for r in unsettled) > .01 and min(r["least_gain_from_mutual_restraint"] for r in second[:6]) > 0 and all(r["contraction_constant_upper_bound"] < 1 for r in constants)
+                  passed=ordered and compared[0]["withdrawal_share"] == 0 and compared[0]["log_fall"] > 0 and compared[1]["withdrawal_share"] < .5 and min(r["withdrawal_share"] for r in compared[3:]) > .5 and min(r["gain_from_oscillating"] for r in unsettled) > .01 and min(r["least_gain_from_mutual_restraint"] for r in second[:6]) > 0 and all(r["contraction_constant_upper_bound"] < 1 for r in constants) and all(r["largest_gap_of_direct_optimum_years_5_to_30"] < .002 for r in general) and all(r["log_fall"] > 0 and r["withdrawal_share"] >= r["bound"] for r in general[:-1]) and general[-1]["log_fall"] < 0
                   and all(c["path_converged"] and c["end_gap_to_closed_form"] < 1e-6 and c["largest_gap_to_direct_optimum_first_ten_years"] < .01 for c in checks),
                   proof="docs/uncoupled_theorem.md", specialist_review=False, registered_complementarity=.15,
                   equilibrium_unique_among_all_strategies=False, not_claimed=["uniqueness among continuous strategies that condition on the rival's block", "convergence at every positive parameter value", "that the rest state is optimal where paths do not settle", "any estimate of a response"])
     (OUT / "analysis.json").write_text(json.dumps(result, indent=1) + "\n")
     print(json.dumps(result, indent=1))
-    for r in rows + constants + checks + compared + unsettled + second:
+    for r in rows + constants + checks + compared + unsettled + second + general:
         print(r)
     return 0 if result["passed"] else 1
 

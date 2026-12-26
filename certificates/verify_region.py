@@ -2,7 +2,7 @@
 
 Usage: python certificates/verify_region.py [--json FILE]
 Every primitive p in {g, delta, kappa, rho, a, d, k, h, b, q} x {1, 2} may move independently: p = p0 (1 + eps_p tau_p), |tau_p| <= 1.
-The responses are beta_j = b_j + w_j tau_j. The proof is the one of Theorem 1 with all moving parameters as extra variables without
+The responses are beta_j = b_j + w_j tau_j. The proof is the one of Theorem 5(a) with all moving parameters as extra variables without
 transport; the discount rate enters A only at its centre value, and rho(tau) - rho_0 goes into B. K^-1(tau) is an enclosed series.
 The polynomial pair is computed here in plain floating point. Its quality is then bounded, so an inaccurate one is refused.
 """

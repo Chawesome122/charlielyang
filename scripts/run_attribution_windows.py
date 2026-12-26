@@ -121,6 +121,25 @@ def main():
                          | compare(machines[y], machines[2025], "United States", labels))
     write("windows", table)
 
+    # Every run of whole months within the year, 2024 against 2025, so that no reader has to trust one choice.
+    sweep = []
+    for unit in ("mass_kg", "customs_value_usd"):
+        for skip in (frozenset(), GERMAN_2024):
+            for a in range(1, 13):
+                for b in range(a, 13):
+                    c = compare(magnets(unit, span(2024, a, b), skip), magnets(unit, span(2025, a, b)), "China", ["Japan"])
+                    sweep.append(dict(unit=unit, without_two_german_records=bool(skip), first_month=a, last_month=b, recorded_share_change_points=c["share_after_percent"] - c["share_before_percent"], recorded_share_fell=c["recorded_share_fell"],
+                                      part_of_the_labels_rise=c["part_of_the_labels_rise"] if c["recorded_share_fell"] else ""))
+    write("month_runs", sweep)
+    counts = {}
+    for unit in ("mass_kg", "customs_value_usd"):
+        for skip in (False, True):
+            runs = [r for r in sweep if r["unit"] == unit and r["without_two_german_records"] == skip]
+            fell = [r for r in runs if r["recorded_share_fell"]]
+            known = [float(r["part_of_the_labels_rise"]) for r in fell if r["part_of_the_labels_rise"] != ""]
+            counts[f"{unit}{', without two German records' if skip else ''}"] = dict(runs=len(runs), share_fell=len(fell), label_rose_too=len(known), threshold_least=min(known), threshold_largest=max(known), threshold_between_half_and_three_quarters=sum(.5 <= x <= .75 for x in known), label_alone_cannot_undo=sum(x > 1 for x in known) + len(fell) - len(known))
+    odd = {k: compare(magnets("mass_kg", span(2024, a, 12), s), magnets("mass_kg", span(2025, a, 12)), "China", ["Japan"])["part_of_the_labels_rise"] for k, a, s in (("without the Japanese record of August 2024", 8, {("Japan", "2024-08")}), ("September to December", 9, frozenset()))}
+
     # Shipping. Only months whose Japanese file was released by the cutoff can be used.
     month = {r["month"]: r for r in rows("outputs/empirical/japan_exports/monthly.csv")}
     sent = {m: Q(r["japan_exports_to_us_kg"]) for m, r in month.items() if r["released_by_cutoff"] == "True"}
@@ -155,12 +174,13 @@ def main():
     pick = lambda **k: next(r for r in table if all(r[a] == b for a, b in k.items()))
     late, value = pick(months="August to December", unit="mass_kg"), pick(months="January to July", before="2024", unit="customs_value_usd", without_two_german_records=False)
     before_rule, year = pick(before="2021", labels="Malaysia"), pick(before="2024", labels="Malaysia")
-    main_windows = [r for r in table if r["recorded_share_fell"] and not r["without_two_german_records"] and r["labels"] in ("Japan", "Malaysia") and r["before"] in ("2024", "2021")]
+    main_windows = [r for r in table if r["recorded_share_fell"] and not r["without_two_german_records"] and r["labels"] in ("Japan", "Malaysia") and r["before"] in ("2021", "2024", "2025")]
     result = dict(classification="retrospective_partial_identification", passed=True, exploratory=True, registered_before_data=False, control_observed=False, mislabelling_shown=False, policy_effect_identified=False,
                   found_by="internal AI audit of commit b57db04, recomputed by the lead", single_label_threshold=dict(magnets_late_2025_mass=float(late["part_of_the_labels_rise"]), magnets_january_july_value=float(value["part_of_the_labels_rise"]),
                   machines_from_2024=float(year["part_of_the_labels_rise"]), machines_from_2021=float(before_rule["part_of_the_labels_rise"])),
                   malaysian_label_alone_can_undo_the_fall_since_2021=not before_rule["fall_survives_any_attribution_of_these_labels"],
                   part_of_all_other_labels_that_cancels=[float(min(r["part_of_all_other_labels"] for r in main_windows)), float(max(r["part_of_all_other_labels"] for r in main_windows))],
+                  month_runs_2024_to_2025=counts, late_2025_threshold_by_mass_if={k: float(v) for k, v in odd.items()},
                   sintered_part_like_for_like_2024=float(same["largest_sintered_part_of_direct_exports"]), sintered_part_highest_before_the_step=float(early["largest_sintered_part_of_direct_exports"]),
                   least_value_gap_percent=[min(r["least_gap_percent"] for r in gaps), max(r["least_gap_percent"] for r in gaps)])
     (OUT / "analysis.json").write_text(json.dumps(result, indent=1) + "\n")

@@ -11,11 +11,11 @@
    "program": "certificates/verify_benchmark.py",
    "inputs": [],
    "arithmetic": "rational, standard library",
-   "claims": "Theorem A(a), (b): the two constants in the proofs. Theorem B(c): shares at, across and below the limit. The second equilibrium: restraint pays at every date.",
+   "claims": "Theorem 1(a), (b): the two constants in the proofs. Theorem 2(c): shares at, across and below the limit. Theorem 3: linear growth, and a response that runs out, where leverage rises. The second equilibrium: restraint pays at every date.",
    "assumptions": "q = 0. The written proof turns the constants into the theorem.",
-   "expected": "both constants below one; shares 0, below .05 and above .5; both margins positive",
+   "expected": "both constants below one; shares 0, below .05 and above .5; the lower action is the larger part under linear growth and leverage rises where the response runs out; both margins positive",
    "negative_tests": "tests/test_standalone_theory_checks.py: larger responses, less harm",
-   "program_sha256": "b027336a20103beaabe419845ac7edd81753ef32e6571a88a2ca41f756a302ee",
+   "program_sha256": "5e50f577a05fae1af2d86434b3883a0dcefb5e9a82504281f795896b5a58ac21",
    "passed": true,
    "found": {
     "concavity_bound": 0.9595441245709023,
@@ -53,6 +53,38 @@
     "least_gain_from_mutual_restraint": [
      0.08310034602076125,
      0.041580646212213586
+    ],
+    "linear_growth": [
+     {
+      "beta": 0.0,
+      "u": 0.32,
+      "m": 0.4,
+      "N": 0.0,
+      "leverage": 0.128
+     },
+     {
+      "beta": 0.7295,
+      "u": 0.2742,
+      "m": 0.3571,
+      "N": 0.0404,
+      "leverage": 0.0979
+     }
+    ],
+    "response_that_runs_out": [
+     {
+      "beta": 7.9608,
+      "u": 0.1727,
+      "m": 0.2807,
+      "N": 0.2308,
+      "leverage": 0.0485
+     },
+     {
+      "beta": 25.0289,
+      "u": 0.1998,
+      "m": 0.2502,
+      "N": 0.002,
+      "leverage": 0.05
+     }
     ]
    }
   },
@@ -66,7 +98,7 @@
     }
    ],
    "arithmetic": "rational, standard library",
-   "claims": "Theorem 4 and Corollary 1: exact equilibria in which a stronger response raises long-run leverage.",
+   "claims": "Theorem 4 and Corollary 1, Table 4: exact equilibria in which a stronger response raises long-run leverage.",
    "assumptions": "The argument in the program's header. One response varies, the other is zero.",
    "expected": "three cases certified with a positive slope",
    "negative_tests": "tests/test_standalone_theory_checks.py: seven altered cases are refused",
@@ -144,11 +176,11 @@
     }
    ],
    "arithmetic": "double precision with rounding bounds added to every error term, NumPy",
-   "claims": "Theorems 1, 2 and 5 on all 139 cells, with the ordinary difference of the two retained shares, which the project's own program leaves undecided on four cells.",
-   "assumptions": "Table 1 values. The candidate polynomials come from the certificate file; everything else is recomputed. Written argument in Appendices B and C.",
+   "claims": "Theorem 5(a) to (d) on all 139 cells, with the ordinary difference of the two retained shares, which the project's own program leaves undecided on four cells.",
+   "assumptions": "Baseline values (Table 3). The candidate polynomials come from the certificate file; everything else is recomputed. Written argument in Appendix B and Supplement S1 and S2.",
    "expected": "all cells accepted without subdivision",
    "negative_tests": "tests/test_second_verifier.py: altered polynomials and parameters are refused",
-   "program_sha256": "b007880be9449afbd45245d17687474b767c2afd20e03c10ea70bcb32e4257f0",
+   "program_sha256": "8cb46a7a127a6e147b1ad92ead4479e136ae15510ac748a575f6a640cd108aad",
    "passed": true,
    "found": {
     "cells": 139,
@@ -164,15 +196,15 @@
    "inputs": [
     {
      "path": "certificates/verify_difference.py",
-     "sha256": "b007880be9449afbd45245d17687474b767c2afd20e03c10ea70bcb32e4257f0"
+     "sha256": "8cb46a7a127a6e147b1ad92ead4479e136ae15510ac748a575f6a640cd108aad"
     }
    ],
    "arithmetic": "double precision with rounding bounds added to every error term, NumPy",
-   "claims": "Near zero response exact equilibria, one attracting rest state each and erosion for both sides hold on a box of primitives around Table 1, not only at Table 1.",
-   "assumptions": "Responses up to .1125 in size. The proof of Theorem 1 with primitives as extra variables. One program, no second one.",
+   "claims": "Near zero response exact equilibria, one attracting rest state each and erosion for both sides hold on a box of primitives around the baseline of Table 3, not only at it.",
+   "assumptions": "Responses up to .1125 in size. The proof of Theorem 5(a) with primitives as extra variables. One program, no second one.",
    "expected": "all twenty primitives by 2.5 percent, and ten of them by 5 percent",
    "negative_tests": "tests/test_second_verifier.py: a box that is too wide is refused",
-   "program_sha256": "c8d306bd096659326dbcceb6bf816e06a5b1e4fee6d3a0b65ad35144122e8649",
+   "program_sha256": "509e7e795cb068d8dd74eb9e79544825ee3c9d24b588a6ee6b6fb212b2e29203",
    "passed": true,
    "found": {
     "regions": [

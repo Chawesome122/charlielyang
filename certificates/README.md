@@ -34,7 +34,7 @@ The others import the first one. Each prints a refusal with its reason.
 | Program | Checks | Needs |
 |---|---|---|
 | `verify_difference.py` | The response square again: existence, one rest state, all signs, and the ordinary difference of the two shares kept. Double precision with a bound on every rounding error | NumPy |
-| `verify_benchmark.py` | The two constants in the proof of [Theorem A](../docs/uncoupled_theorem.md), the withdrawal shares at and below the limit, the second equilibrium | Nothing |
+| `verify_benchmark.py` | The two constants in the proof of [Theorem 1](../docs/uncoupled_theorem.md), the withdrawal shares at and below the limit, linear growth and a response that runs out (Theorem 3), the second equilibrium | Nothing |
 | `verify_reversal.py` | Exact equilibria in which the sign of erosion [turns](../docs/weak_response_theorem.md#the-total-can-turn-as-well) | Nothing |
 | `verify_region.py` | Near zero response: existence, one rest state and erosion on a *box of primitives* around the baseline | NumPy, `verify_difference.py` |
 | `verify_attribution.py` | The attribution thresholds and shipping bounds of the two cases, from the monthly and yearly tables | Nothing |

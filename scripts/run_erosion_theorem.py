@@ -120,20 +120,22 @@ def main():
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.9), sharey=True, constrained_layout=True)
     names = [(-.7, "Response −.7"), (0., "No response"), (.7, "Response .7")]
     colors = dict(catch_up="#257de0", adaptation="#f47230", withdrawal="#00b894")
-    labels = dict(catch_up="Catch-up without any response", adaptation="Adaptation", withdrawal="Own withdrawal")
+    labels = dict(catch_up="Catch-up without any response", adaptation="Adaptation", withdrawal="Withdrawal over time")
+    hatches = dict(catch_up="", adaptation="....", withdrawal="////")      # readable without colour
     for ax, side, title in zip(axes, ("us", "china"), ("United States", "China")):
         for k, (b, _) in enumerate(names):
             p = next(x for x in parts if x["side"] == side and x["response_of_target"] == b == x["response_of_rival_target"])
             down, up = 0., 0.
             for part in colors:
-                v = 100 * (p[f"{part}_low"] + p[f"{part}_high"]) / 2
-                ax.bar(k, v, bottom=down if v < 0 else up, width=.5, color=colors[part], edgecolor="white", lw=1.5, label=labels[part] if k == 0 else None)
+                v = (p[f"{part}_low"] + p[f"{part}_high"]) / 2
+                ax.bar(k, v, bottom=down if v < 0 else up, width=.5, color=colors[part], edgecolor="white", hatch=hatches[part], lw=1.5, label=labels[part] if k == 0 else None)
                 if v < 0:
                     down += v
                 else:
                     up += v
-            total = 50 * (p["total_low"] + p["total_high"])
+            total = (p["total_low"] + p["total_high"]) / 2
             ax.plot([k - .32, k + .32], [total] * 2, color="#191919", lw=1.6, label="Total" if k == 0 else None)
+            ax.text(k + .36, total, f"{total:.2f}".replace("-0.", "−.").replace("-", "−"), fontsize=7.5, va="center", color="#191919")
         ax.set_title(title, fontsize=9, loc="left", color="#191919")
         ax.axhline(0, color="#666666", lw=.8)
         ax.set_xticks(range(3), [n for _, n in names], fontsize=8)
@@ -141,7 +143,7 @@ def main():
         ax.set_axisbelow(True)
         ax.spines[["top", "right", "left", "bottom"]].set_visible(False)
         ax.tick_params(colors="#666666", labelsize=8, length=0)
-    axes[0].set_ylabel("Change in log leverage × 100", fontsize=8, color="#666666")
+    axes[0].set_ylabel("Change in log leverage", fontsize=8, color="#666666")
     fig.legend(*axes[0].get_legend_handles_labels(), frameon=False, fontsize=8, loc="outside lower center", ncols=4)
     for suffix, meta in (("pdf", {"CreationDate": None, "ModDate": None}), ("png", {"Software": None})):
         fig.savefig(OUT / f"decomposition.{suffix}", dpi=200, metadata=meta)

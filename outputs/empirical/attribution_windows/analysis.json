@@ -16,8 +16,50 @@
  "malaysian_label_alone_can_undo_the_fall_since_2021": false,
  "part_of_all_other_labels_that_cancels": [
   0.03523343499846761,
-  0.4457355179417531
+  0.5209174051326042
  ],
+ "month_runs_2024_to_2025": {
+  "mass_kg": {
+   "runs": 78,
+   "share_fell": 30,
+   "label_rose_too": 30,
+   "threshold_least": 0.053616227363738486,
+   "threshold_largest": 2.020262652156714,
+   "threshold_between_half_and_three_quarters": 9,
+   "label_alone_cannot_undo": 7
+  },
+  "mass_kg, without two German records": {
+   "runs": 78,
+   "share_fell": 69,
+   "label_rose_too": 69,
+   "threshold_least": 0.23659058740676545,
+   "threshold_largest": 3.1950056511481306,
+   "threshold_between_half_and_three_quarters": 8,
+   "label_alone_cannot_undo": 51
+  },
+  "customs_value_usd": {
+   "runs": 78,
+   "share_fell": 69,
+   "label_rose_too": 54,
+   "threshold_least": 0.14115452477923315,
+   "threshold_largest": 151.55131109060284,
+   "threshold_between_half_and_three_quarters": 4,
+   "label_alone_cannot_undo": 55
+  },
+  "customs_value_usd, without two German records": {
+   "runs": 78,
+   "share_fell": 70,
+   "label_rose_too": 54,
+   "threshold_least": 0.14115452477923315,
+   "threshold_largest": 151.55131109060284,
+   "threshold_between_half_and_three_quarters": 4,
+   "label_alone_cannot_undo": 56
+  }
+ },
+ "late_2025_threshold_by_mass_if": {
+  "without the Japanese record of August 2024": 0.7594167745134691,
+  "September to December": 0.9853934818115523
+ },
  "sintered_part_like_for_like_2024": 0.5113372188206018,
  "sintered_part_highest_before_the_step": 0.6156880666477565,
  "least_value_gap_percent": [

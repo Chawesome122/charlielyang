@@ -4,8 +4,8 @@
     python3 verify_difference.py response_square.json.gz [--json OUT] [--only K ...] [--depth N]
 
 Shares no code with verify_certificate.py, verify_connection.py or verify_rest.py. Needs NumPy only.
-For each cell it (1) re-proves the exact equilibrium (Theorem 1) for the pinned polynomials, (2) encloses the closed loop, proves one
-attracting rest state (Theorem 2), and (3) signs, for every response pair in the tile, with K_i = L_i(rest)/L_i(start):
+For each cell it (1) re-proves the exact equilibrium (Theorem 5(a)) for the pinned polynomials, (2) encloses the closed loop, proves one
+attracting rest state (Theorem 5(b)), and (3) signs, for every response pair in the tile, with K_i = L_i(rest)/L_i(start):
     d ln L_i/d beta_j, d ln K_i/d beta_j (all i, j),  d(ln K_1 - ln K_2)/d beta_j,  d(K_1 - K_2)/d beta_j,
     and at the start z* the derivatives of actions and values.
 What makes the bounds tighter than those of verify_rest.py:
@@ -365,7 +365,7 @@ SL = 2.0**-30
 
 
 def existence(c, reach=(8.0, 16.0, 24.0)):
-    """Own proof of Theorem 1 for one cell. Returns a dict of bounds; c.err_u then holds the action error."""
+    """Own proof of Theorem 5(a) for one cell. Returns a dict of bounds; c.err_u then holds the action error."""
     for r in reach:
         c.inverse(r); c.fixed_point()
         if c.kappa < 0.3: break

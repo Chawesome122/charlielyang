@@ -50,7 +50,7 @@ def test_the_rise_of_the_malaysian_label_undoes_the_fall_from_2024_and_not_from_
 def test_the_paper_prints_the_saved_windows():
     page = (ROOT / "manuscript/revised_paper.tex").read_text()
     table = page[page.index("label{tab:windows}"):page.index("The answer depends on the period")]
-    for months, before, unit, line in (("August to December", "2024", "mass_kg", "Aug.--Dec., 2024 to 2025 & mass &"), ("August to December", "2024", "customs_value_usd", None), ("January to July", "2024", "mass_kg", "Jan.--July, 2024 to 2026 & mass &"),
+    for months, before, unit, line in (("August to December", "2024", "mass_kg", "Aug.--Dec., 2024 to 2025 & mass &"), ("August to December", "2024", "customs_value_usd", None), ("January to July", "2024", "mass_kg", "Jan.--July, 2024 to 2026$^{\\,a}$ & mass &"),
                                        ("January to July", "2024", "customs_value_usd", None), ("January to December", "2024", "customs_value_usd", None), ("January to December", "2024", "usd_million", None), ("January to December", "2021", "usd_million", None)):
         r = find(months=months, before=before, unit=unit, labels="Malaysia" if unit == "usd_million" else "Japan", without_two_german_records="" if unit == "usd_million" else "False")
         text = f"{float(r['share_before_percent']):.1f} to {float(r['share_after_percent']):.1f} & {100 * float(r['part_of_the_labels_rise']):.0f}\\% & {100 * float(r['part_of_all_other_labels']):.0f}\\%"

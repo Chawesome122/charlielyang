@@ -169,15 +169,15 @@ def test_turning_point_without_the_rivals_interaction_has_the_printed_form():
 
 def test_turning_table_and_paper_agree():
     table = {r["case"]: r for r in csv.DictReader((OUT / "weak_response/turning.csv").open())}
-    tex = (ROOT / "manuscript/revised_paper.tex").read_text()
+    tex, supplement = ((ROOT / f"manuscript/{name}.tex").read_text() for name in ("revised_paper", "revised_supplement"))
     value = lambda name, key: float(table[name][key])
     assert round(value("baseline", "turning_harm_over_gain")) == 53 and round(value("complementarity .4", "turning_harm_over_gain")) == 27
-    assert "exceeds 53 times the gain $a_1$, or 27 times at complementarity .4" in tex
+    assert "At the baseline it turns at 53, and at 27 with $q_i=.4$" in supplement
     name = "harm twice the gain"
     assert value(name, "harm") == 2 * value(name, "gain") and round(value(name, "turning_harm_over_gain"), 1) == 1.2 and f"$+{value(name, 'effect_on_own_leverage'):.3f}$".replace("0.", ".") in tex
-    assert value(name, "certified_rise_per_unit_at_least") >= .074 and "$.074\\,\\beta_1$" in tex and value(name, "certified_up_to_response") == .005
+    assert value(name, "certified_rise_per_unit_at_least") >= .074 and "$\\beta_1\\le.005$: at least $.074$" in tex and value(name, "certified_up_to_response") == .005
     w = Weak(baseline())
     for i, printed in enumerate((".72", ".65")):
         u, m = w.rest[2:], [1 - x for x in w.rest[:2]]
         assert f"{float((w.p['damage'][i] * u[1-i] * m[1-i] + w.p['h'][i] * u[1-i]**2) / (w.p['a'][i] * u[i] * m[i])):.2f}"[1:] == printed
-    assert "is .72 and .65 times" in tex
+    assert "At the baseline the ratio is .72 for the U.S. and .65 for China" in tex
