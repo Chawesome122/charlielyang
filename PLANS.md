@@ -269,3 +269,12 @@ Next in order: a specialist reading of the binding proof, full texts of four pap
 - **Literature.** The [comparison](docs/literature_comparison.md) now rests on reading the three closest papers in earlier versions.
 
 Next in order: a specialist reading of Appendix C of the paper, then entry-level records for the Japanese label.
+
+## Publication candidate, December 26
+
+- **Method.** Nine independent AI workers derived or attacked each result in separate folders. Only the lead edited this branch. Three further reviewers read a fixed commit.
+- **Corrected.** "More than half" holds only from an interior start. The first-order formula lacked a term. Equilibrium is not unique in general. The binding proof had a circular order of steps. The attribution result depends on the period and unit.
+- **New.** Theorem A for all responses up to $k/a$. Existence near zero response, a rule for when the sign turns, and three certified reversals. A second program for the response square. A certified box of primitives around the baseline.
+- **Where to look.** [Theorem map](docs/theorem_map.md), [claims](docs/evidence_to_claims.md), [review packet](docs/independent_review_packet.md), [response to reviews](docs/internal_review_response.md), [gaps](docs/publication_path_assessment.md#what-stands-between-the-draft-and-submission).
+- **Open.** A human specialist. Census weights by air and sea. The R02 original. A sign rule at larger responses. A binding limit at (.7, .7) from low capability.
+- **Unchanged.** All 12 original empirical forecast cells are unestimated.

@@ -1,74 +1,48 @@
-# Checklist for the follow-up review by the AI referee
+# Checklist for the next AI review
 
-Prepared December 23, 2026. It covers only what changed since commit `78773f8`: the changed proofs, the verifier for rest states, the attribution bounds and the corrected tables. Findings and answers are in the [response](../RESPONSE_TO_REFEREE.md). No part of this has been checked by anyone but the author.
+Prepared December 26, 2026. It covers what changed since commit `23490a9`, whose review was cut short. The [version of December 23](superseded/codex_verification_checklist_before_20261226.md) is kept. Answers to the interim objections are in the [response](internal_review_response.md).
 
-**Please try to break each item. A program that passes shows only what it computes, and not that a proof is right.**
+**Please try to break each item. A passing program shows only what it computes.**
 
-## A. Proof for binding limits (critical)
+## A. Points raised in the interrupted review
 
-Read the [proof](binding_action_theorem.md#proof). No program tests these steps. The programs below check assumptions (H1) to (H5) only. The first took nine minutes on this machine.
-
-| Check | What would refute it |
+| Interim objection | What to check now |
 |---|---|
-| Step 2: the entry time into $D$ is at most $C_1\lvert x'-y'\rvert$, with $C_1$ independent of the field's Lipschitz constant | A corner or tangency in which $\max_k u_k^*-1$ does not fall at rate $\nu$ |
-| Step 3(a): the known data are Lipschitz on $Y_c\cap P_{c-\varepsilon}$, which need not be convex | Two close points, one in $D$ below level $c$ and one outside $D$, with distant values |
-| Step 3(c): the Lipschitz constant is $C''(M)+C'''(M')\varepsilon$ | A hidden dependence of $C''$ on $M'$ |
-| Step 5: $DE_z$ is invertible, because $w_j$ is already Lipschitz | A path on which that inequality fails, above all at a face of the box |
-| Step 7: (H4) and (H5) hold along the whole path | A state where the verifier assumed more than the path satisfies |
-| Step 8: one step size serves all levels | A bound that grows with the number of steps |
-| (H4): the limited player's index lies in the second product | An exit value outside it |
+| A rival-policy term is missing in the first-order formula | Equation (reply) in Appendix E, and the class `Weak` in [the code](../src/weaponized/game/weak_response.py). Does your correction equal ours at $a=(.3,.2)$, $d=(8,3)$, $k=(1,.75)$, $q=(.5,.4)$, $h=(1,.05)$, $\kappa=(1.5,.25)$, $\rho=.05$, $g=.25$, $\delta=(.2,.04)$? For U.S. leverage we get −.0348. The old formula gives +.0432 |
+| An auxiliary variable was taken for a payoff derivative after a switch | The [binding note](binding_action_theorem.md) now calls the limited player's pair an *index* everywhere and never uses it as a gradient. Does your switching example contradict any sentence in Steps 4 to 7? |
+| Four cells needed tighter bounds for the ordinary difference | [Second program](../certificates/verify_difference.py). All 139 cells, no subdivision |
+| An error in an earlier-period comparison | We could not tell which one was meant. Four such errors were found and corrected, listed in the response. **Please name yours** |
+| A stale digest in the input snapshot | `scripts/check_committed_claims.py --release --revision <commit>` runs before anything is rebuilt |
 
-```bash
-python3 certificates/verify_binding.py certificates/binding.json.gz
-```
+## B. New claims
 
-```bash
-python3 certificates/verify_binding.py certificates/binding_wide.json.gz
-```
-
-## B. Rest states of the certified policies
-
-Read the [argument](equilibrium_branch_review.md#one-rest-state-and-signs-on-the-whole-square). The first program runs for tens of minutes, the second for two. It claims one attracting rest state **for each certified policy**, and nothing on other equilibria.
-
-| Check | What would refute it |
+| Claim | What would refute it |
 |---|---|
-| Derivatives of the policy error, $\lvert\partial\delta_i\rvert\le e_i\max_n nt^{n-1}$ | A coordinate whose rescaling to the unit polydisc is missed |
-| The squeeze: every path enters and keeps the small box | A path that stays outside |
-| The logarithmic norm holds on the whole small box | A state or response in a tile not covered |
-| Signs in the comparative statics, and neighbouring cells describing one function | Two cells whose equilibria differ on their overlap |
-| The omitted curvature term lies in [.0101908, .0102791] at responses of .7 | Another value |
+| Theorem A(a): $d^2J\le-k(1-H)\lVert v\rVert^2$ with $H<.97$ for $\beta\le k/a$ | A direction $v$ and parameters with a positive second variation |
+| Theorem A(b): all own-target equilibrium paths settle for $\beta\le k/a$ | An optimal path whose action keeps oscillating |
+| Theorem A(d): none settles for very large $\beta$ | A stable rest state at arbitrarily large $\beta$ under the printed inequality |
+| The second equilibrium at $\beta=q=0$ | A profitable deviation from a state with empty pipelines |
+| Theorem 4: exact equilibria near zero response if $(q_1+\chi_1)(q_2+\chi_2)<k_1k_2$ | Parameters inside that range at which $I-T$ is singular |
+| Corollary 1(b): erosion if $d_iL_j+h_iu_j^2\le\frac94a_iL_i$ and $G_j\le0$ | A parameter set with a positive total |
+| Three certified reversals | A failed inequality in [`verify_reversal.py`](../certificates/verify_reversal.py), or a gap in the argument in its header |
+| The box of primitives, 2.5% around the baseline | A failure of [`verify_region.py`](../certificates/verify_region.py)'s written argument. Only one program covers this |
 
 ```bash
-python3 certificates/verify_rest.py certificates/response_square.json.gz --workers 4
+.venv/bin/python scripts/check_independent.py
 ```
 
-```bash
-.venv/bin/python certificates/verify_curvature.py certificates/points.json
-```
-
-## C. Bounds for magnets
+## C. Evidence
 
 | Statement | Where |
 |---|---|
-| The fall in China's share is secure only if more than 132.1 t match direct shipments that were not Chinese-made | [Code](../src/weaponized/rare_earths/japan_attribution.py) · [Values](../outputs/empirical/japan_attribution/thresholds.csv) |
-| 61.7 t, or 64% of the added flow, cancels that fall | Same |
-| Mixed lags of one and two months cover 193,832 kg, and no common lag does | [Coverage](../outputs/empirical/lag_allocation/coverage.csv) |
-| 10 of 12 joint mass-and-value cases are infeasible, each with an exact certificate | [Code](../src/weaponized/rare_earths/lag_allocation.py) · [Results](../outputs/empirical/lag_allocation) |
-| Grade UH needs 8.1 t of Dy oxide in 2026 Q1, against 8 t of Dy and Tb together | [Balance](../outputs/empirical/japan_mechanism/quarterly_balance.csv) |
-
-## D. Corrected equipment tables
-
-| Statement | Where |
-|---|---|
-| China's share of revenue fell at all five firms | [Shares](../outputs/empirical/equipment_peer_panel/revenue_shares.csv) |
-| The registered rule was applied to sales and not refitted | [Note](equipment_peer_panel_review.md) |
-| ASML's relative retention is .58 to .77 in the first halves. One quarterly upper bound reaches 1.011 | [Bounds](../outputs/empirical/identification_map/supplier_factor_bounds.csv) |
-| No text claims a licensing effect or that foreign access did not shrink | [Paper](../manuscript/revised_paper.pdf) |
+| Every window and unit for the attribution threshold, 17% to 236% of one label's gain | [Table](../outputs/empirical/attribution_windows/windows.csv) |
+| At least 68 t of 194 t did not come directly if the product mix stayed within its earlier ceiling | [Table](../outputs/empirical/attribution_windows/direct_shipments.csv) |
+| At least 3 t of 231 t did not, with no such assumption | Same |
 
 ```bash
-.venv/bin/python -m pytest -q tests/test_referee_corrections.py tests/test_lag_allocation.py tests/test_binding_actions.py
+python3 -I certificates/verify_attribution.py
 ```
 
 ## Not in scope
 
-New parameter ranges, new cases, the causal design, and the national forecasts, which stay unestimated.
+New cases, a causal design and the national forecasts, which stay unestimated.

@@ -54,6 +54,10 @@ The filings establish some H200 and MI308 shipments and selected grants, revenue
 
 ## Optional access from this environment
 
+### AR-13 · U.S. Census weights by air and sea
+
+The Census trade API at `api.census.gov` publishes monthly weights by country of origin and transport mode for the tariff line of sintered magnets. Air freight takes days and not months, so the split would tighten the shipping bounds for the added Japanese-origin magnets. The host is outside this environment's network. Allowing it is enough. Only months released by October 11, 2026 would be used.
+
 ### AR-12 · Two texts for the literature check
 
 Two texts are still unread. Bai, Jin and Lu (July 2024 and the 2025 journal version) sit on sites that refuse automated access, so a person must open them in a browser. Zou, Poncin and Bertinelli (2022) is offered by its [repository](https://orbilu.uni.lu/handle/10993/50252) on request to the author. We read their 2019 preprint and the related dissertation instead. [Comparison and access record](docs/literature_comparison.md)

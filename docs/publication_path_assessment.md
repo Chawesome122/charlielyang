@@ -22,13 +22,13 @@ The original audit has 22 of 85 criteria verified, 58 partial, 4 blocked and 1 n
 
 **Question.** When does a restriction erode its own leverage, and what data could show it?
 
-**Main claim.** In certified equilibria a target's adaptation lowers long-run leverage against it, to first order mostly because the restrictor itself holds back. For the same reason observed data are biased against finding adaptation. The public records of two chokepoints cannot settle it.
+**Main claim.** If the two restrictions do not interact, a target's stronger response lowers long-run leverage against it wherever play settles. If they interact, the sign depends on what the controller loses to its rival relative to what it gains itself. The controller's own easing makes observed data biased against finding adaptation. The public records of two chokepoints cannot settle it.
 
 | Part | Strongest result | Status |
 |---|---|---|
-| Theory | Exact equilibria, signs on the whole square, and a [closed form](weak_response_theorem.md) | Proved by the author with computer assistance. The binding-limit proof is new and needs an outside reader |
+| Theory | [A sign for all parameters without interaction](uncoupled_theorem.md), a [rule for when it turns](weak_response_theorem.md#the-total-can-turn-as-well), and exact equilibria on both sides | Proved by hand and with programs. Checked by the author and AI workers. Needs an outside reader |
 | Identification | [Reacting policy traces the restrictor's own rule](response_design_theorem.md). Exact sets under drift | Proved |
-| Evidence | In both channels [about two thirds of the rise under one origin label](two_channels_review.md) would undo the fall in the restrictor's share | Bounded, with control unobserved |
+| Evidence | How much relabelling would undo each recorded fall, in [every period and unit](attribution_windows_review.md): 17% to 236% of one label's gain, about two thirds in the two periods used in the text | Bounded, with control unobserved |
 | Link | The theory says which quantity is needed. Both records fit every response studied | Proved for the flow equation. Not a test |
 
 **Must be excluded:** any estimate of the response, any ranking of the two countries' leverage in common units, national service forecasts, the opacity index, causal effects of licensing, and "restrictions are self-defeating" as a general statement.
@@ -53,10 +53,17 @@ An earlier version of this page recommended two papers, theory first. The author
 
 ## What stands between the draft and submission
 
-| Gate | Needed | Who |
-|---|---|---|
-| R0 · Sources | R02 original with the registered hash. Originals for two suppliers. Historical versions of some files | User |
-| R8 · Manuscript | Full-text reading of four papers. A named author's choice of venue. A final edit | User and author |
-| R9 · Outside checks | A differential-games specialist, a trade-data specialist and a run on a second machine | Independent people |
+Ranked by what would actually stop a defensible submission.
 
-The proofs are the largest risk. One specialist reading the [binding theorem](binding_action_theorem.md) and the interior argument would reduce it more than any further computation.
+| Rank | Gap | Who can close it | How |
+|---:|---|---|---|
+| 1 | **No human specialist has read the proofs.** Errors were found in four theorems this year, each by a reader and never by a program | A differential-games specialist | [Packet](independent_review_packet.md), two to three hours for Theorems A, B and 4 |
+| 2 | **Novelty is not established.** Several close papers are known here from abstracts or passages only | The author or an economist with library access | [Reading list and what to look for](literature_comparison.md) |
+| 3 | **The model's payoffs are assumed.** A referee may ask which conclusion survives other forms | The author, with an economist | Theorem B needs a gain proportional to what the target lacks. The paper says so |
+| 4 | **The interaction case is local.** The sign rule holds near zero response. The square covers one baseline | Further theory | A sign rule at larger responses. Not needed for the present claims |
+| 5 | **Two equipment firms rest on a transcription** | The user | Save the filings in a browser (AR-09) |
+| 6 | **R02 original missing** | The user | One file with a fixed digest (AR-10). It affects no result |
+| 7 | **Only one computer has run everything** | Anyone | Clone, build the container, run one command |
+| 8 | Venue, author statement, final edit | The author | – |
+
+**Theorem 3 is not on this list.** If its proof failed again, one theorem and one appendix would go and the paper would stand. More computation would not close ranks 1 to 3.

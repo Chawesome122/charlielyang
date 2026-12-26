@@ -1,66 +1,75 @@
 # Packet for an independent reviewer
 
-Prepared for whoever the author chooses. No human reviewer has been contacted. An independent AI referee read commit `78773f8`, not this version. Its findings and our answers are in the [response](../RESPONSE_TO_REFEREE.md). The paper has not been cleared for publication.
+Two to three hours are enough for the first part. No human reviewer has been contacted. The paper has not been cleared for publication.
 
-## Brief
+**Who has read what.** An AI referee outside the project read commit `78773f8` and began a second review of `23490a9`. AI workers inside the project derived the present results again or attacked them on December 26, 2026. **No human specialist has read any proof.**
 
-**Question.** When does a restriction on a chokepoint erode its own leverage, and what data could show it?
+## The paper in five lines
 
-**Paper.** [Revised draft](../manuscript/revised_paper.pdf), 21 pages with proofs and an evidence appendix. Everything else in the repository is background.
+1. Two countries restrict each other. A restriction may speed up its target's capability.
+2. If the restrictions do not interact, a stronger response lowers long-run leverage wherever play settles (Theorem B). It settles for responses up to $k/a$ (Theorem A).
+3. If they interact, the sign can turn. A comparison of two flows says when, near zero response (Corollary 1). Exact equilibria on both sides are certified.
+4. The controller's own easing hides the effect in data (Theorem 9).
+5. Two active cases show recorded shares falling. The records do not show who controls the goods, or any adaptation.
 
-**Claims.** [One record per conclusion](evidence_to_claims.md), with its status and what speaks against it.
+[Paper](../manuscript/revised_paper.pdf) · [What depends on what](theorem_map.md) · [One record per claim](evidence_to_claims.md)
 
-**What would change the paper most:** an error in the proof of Theorem 3 or Theorem 1.
+## Differential games or optimal control: read these pages
 
-## Questions by specialist
+| Order | Result | Statement | Proof | Longer version |
+|---:|---|---|---|---|
+| 1 | Theorems A and B, second equilibrium | Sections 5.1 and 6.2 | Appendix A | [Note](uncoupled_theorem.md) |
+| 2 | Theorem 4 and Corollary 1 | Section 6.3 | Appendix E, first three parts | [Note](weak_response_theorem.md) |
+| 3 | Theorem 1 | Section 5.2 | Appendix B | [Note](feedback_certificates_review.md) |
+| 4 | Theorems 2 and 5 | Sections 5.2 and 6.3 | Appendix C | [Note](equilibrium_branch_review.md#one-rest-state-and-signs-on-the-whole-square) |
+| 5 | Theorem 3 | Section 5.2 | Appendix D | [Note](binding_action_theorem.md) |
 
-### Differential games or PDE (first priority)
+**The questions**, in order of how much depends on the answer, are in the [theorem map](theorem_map.md#questions-for-a-specialist-in-differential-games). Rows 1 and 2 carry the paper. Row 5 has the longest proof and nothing else depends on it.
 
-1. **Theorem 3, Steps 1 to 3 and 8.** The policy field is one Lipschitz solution of a closed system, extended level by level. Is the contraction sound where both limits bind at once and at the faces of the box, and is the step size really independent of the level?
-2. **Theorem 3, Steps 5 and 6.** Is the projection of characteristics shown to be invertible, and is the flow map $C^1$ through at most two switches?
-3. **Theorem 1.** The linear operator is shown to be onto by a Neumann series for a power of $T$. Are the domain and the loss of one derivative handled correctly?
-4. **One family.** Is the overlap argument for the 431 pairs, and the indirect link for the last pair, sound?
-5. Is any of this already known? The closest works found are in the [comparison](literature_comparison.md).
+**Where errors were found before.** Knowing this may save time.
 
-### Economics (second priority)
+| Error | Where | Found by |
+|---|---|---|
+| The neutrality term of the linear operator was dropped in the first existence proof | Theorem 1 | The author |
+| A system of 32 equations for rest states left out policy curvature | Withdrawn | AI referee |
+| The proof for binding limits assumed the field it was building | Theorem 3 | AI referee |
+| The rebuilt proof used the order of regions before proving it, and called an index a gradient | Theorem 3 | Two internal workers. The referee had flagged the second point |
+| The rival's reply to the controller's pipeline was missing | Theorem 4 | AI referee, then three internal derivations |
+| "More than half" was false at the upper limit | Theorem B | Supervisor |
+| Uniqueness was called open. A second equilibrium exists | Theorem A | One internal worker |
 
-6. Is the payoff in equation (2) a fair minimal model? Which conclusion would change first under another?
-7. Is the bias in Theorem 9 already standard in work on endogenous sanctions?
-8. Section 8 reads both cases through the model without testing it. Is that boundary clear throughout, and are Propositions 10 and 11 the right bridge? [Method](two_channels_review.md)
+## Economics
 
-### Trade data (third priority)
+1. Is the payoff in equation (2) a fair minimal model? Gains are proportional to what the target lacks. That drives the doubling of the loss in Theorem B.
+2. Is the interaction term $q_iu_iu_j$ the right way to model retaliation? The sign reversal rests on it.
+3. Is the bias in Theorem 9 already standard in work on endogenous sanctions?
+4. Section 8 reads both cases through the model without testing it. Is that boundary clear throughout?
 
-9. Is HS 8486.20 the right line, and is Malaysia's $36m against China's $1.6bn a known reporting pattern?
-10. Is the reading of Japan's "final destination" correct for magnets shipped through a third country?
+## Trade data
 
-## Reproduce it
+5. Is HS 8486.20 the right line for restricted machines?
+6. Is Malaysia's $36m of exports against China's $1.6bn of imports in 2024 a known reporting pattern?
+7. Is the reading of Japan's "final destination" right for magnets shipped through a third country?
+8. Are one or two months at sea reasonable limits for these goods?
 
-Python 3.10 or later is enough for the first command. The others need NumPy.
+## Run the certificates
 
-```bash
-python3 -I certificates/verify_certificate.py certificates/points.json
-```
+Python 3.10 or later is enough for the first four commands. The last one needs NumPy.
 
-```bash
-python3 certificates/verify_binding.py certificates/binding_wide.json.gz
-```
+| Command | Covers | Time |
+|---|---|---|
+| `python3 -I certificates/verify_benchmark.py` | Constants in the proof of Theorem A, withdrawal shares, second equilibrium | 1 s |
+| `python3 -I certificates/verify_reversal.py certificates/reversal.json` | Three equilibria in which leverage rises | 1 s |
+| `python3 -I certificates/verify_attribution.py` | Attribution and shipping bounds | 1 s |
+| `python3 -I certificates/verify_certificate.py certificates/response_square.json.gz` | Theorem 1 on 139 cells, integer arithmetic | Long |
+| `python3 certificates/verify_difference.py certificates/response_square.json.gz` | Theorems 1, 2 and 5 on 139 cells, second program | 3 min |
 
-```bash
-python3 certificates/verify_rest.py certificates/response_square.json.gz
-```
+[All programs, files and what a pass means](../certificates/README.md). The programs check inequalities. The step from these to an equilibrium is a written argument.
 
-The full run rebuilds every output and takes about 45 minutes on four cores. [Setup and container](../README.md)
+The full run takes about 45 minutes on four cores. It ends with exit code 1, because one licensed original (R02) is not distributed.
 
 ```bash
 python scripts/replicate.py
-```
-
-It ends with exit code 1, because one licensed original (R02) is not distributed. The [run record](../outputs/diagnostics/end_to_end_replication.json) shows which steps passed.
-
-The comparison of the two chokepoints:
-
-```bash
-python scripts/run_two_channels.py
 ```
 
 ## Pinned inputs
@@ -72,14 +81,6 @@ python scripts/run_two_channels.py
 | All code, inputs and outputs | [Run manifest](../outputs/run_manifest.json) |
 | Information cutoff | October 11, 2026 |
 
-## Five results to look at
-
-1. [Three parts of leverage loss](../outputs/scenario/erosion_theorem/decomposition.pdf)
-2. [Closed form and its parts](weak_response_theorem.md)
-3. [Precision needed by design](../outputs/scenario/response_design/designs.pdf)
-4. [Both chokepoints under relabelling](../outputs/empirical/two_channels/attribution.pdf)
-5. [Table of what is and is not identified](evidence_to_claims.md#unidentified)
-
 ## What to return
 
-A dated report that names the version read, lists errors by theorem, and says which conclusions exceed their support. For a second-machine run, the commands, logs and image digest.
+A dated report that names the version read, lists errors by theorem and says which conclusions exceed their support. "I could not follow this step" is a useful finding.
