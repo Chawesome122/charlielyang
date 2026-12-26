@@ -25,16 +25,16 @@
       "phase": "convergence_verification",
       "stable_auxiliary_files": true,
       "before_sha256": {
-        "revised_paper.aux": "e9accec326eee79b120a85916a13f48f5330da5d03fe58426f1a010885448ba2",
+        "revised_paper.aux": "ccd1496263c18357e70c1975aab7954fddd01a0242153c9992d92b49fc2e831f",
         "revised_paper.toc": null,
         "revised_paper.out": "159c5705230e897b75f37cec05b96d2c9d612148fa5bc66920d1a8fabc3e4708",
-        "revised_paper.bbl": "55b67daf4374a79b5ac60aba42ef8deb7a5292822b7696019feb81d20fbe2f07"
+        "revised_paper.bbl": "605812ee6edfce969712b8be3ee0bad3fa08f5461acf29d9669cc1af5c161171"
       },
       "after_sha256": {
-        "revised_paper.aux": "e9accec326eee79b120a85916a13f48f5330da5d03fe58426f1a010885448ba2",
+        "revised_paper.aux": "ccd1496263c18357e70c1975aab7954fddd01a0242153c9992d92b49fc2e831f",
         "revised_paper.toc": null,
         "revised_paper.out": "159c5705230e897b75f37cec05b96d2c9d612148fa5bc66920d1a8fabc3e4708",
-        "revised_paper.bbl": "55b67daf4374a79b5ac60aba42ef8deb7a5292822b7696019feb81d20fbe2f07"
+        "revised_paper.bbl": "605812ee6edfce969712b8be3ee0bad3fa08f5461acf29d9669cc1af5c161171"
       },
       "final_log_issues": []
     }

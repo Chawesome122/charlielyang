@@ -1,6 +1,6 @@
 # How do the results compare with earlier work?
 
-Updated December 26, 2026. **No statement here is a priority claim.** We read nine texts in full or in part and checked none of their proofs. A specialist must check the comparison before submission.
+Updated December 26, 2026. **No statement here is a priority claim.** We read ten texts in full or in part and checked none of their proofs. A specialist must check the comparison before submission.
 
 ## What survives the comparison
 
@@ -22,6 +22,7 @@ What does *not* survive: that a country may hold back today to keep a rival depe
 | Theorem S1, binding limit | New proof for this structure, **not yet confirmed by anyone else** | Rowat 2007 for one bounded linear-quadratic class. Hamadène and Mannucci 2018 with noise |
 | Theorem 4, first-order parts | New calculation, standard perturbation | None found for this decomposition |
 | Corollary 1, when the sign turns | New statement from Theorem 4 | None found |
+| Theorem S3, a continuum of equilibria | Known kind of result, here tied to the wish for a stronger target | Rowat 2007 (abstract read): a continuum in a linear-quadratic game that vanishes as the lower bounds are removed. Tsutsui and Mino 1990 (record only). Bressan and Priuli 2006 for one state |
 | Proposition 6, backfiring | Elementary | |
 | Propositions 7 and 8, bounded drift and imprecise data | Partial identification applied to this model | Standard interval arguments (Manski 2003, not read) |
 | Proposition 9, policy that reacts | Classic simultaneity bias, computed in this model | Haavelmo 1943, not read |
@@ -37,7 +38,7 @@ What does *not* survive: that a country may hold back today to keep a rival depe
 | Time | Two dates, peace and conflict | Infinite horizon | Continuous, with an entry date | Continuous, infinite horizon |
 | Equilibrium | Commitment | Ramsey and Markov | Open-loop. The dissertation also solves Markovian strategies in each country's own reserves | Feedback on the state, checked against all measurable deviations |
 | Does restriction change the rival's capability? | Yes, through private investment | Yes, through innovation | No. The rival's reserves do not respond | Yes, with an unknown sign |
-| Main finding | Peacetime policy should build foreign capital that makes foreign prices more sensitive to trade. In the calibration it promotes trade with China | Only the Markov government subsidizes its own innovation when private innovation is efficient | The entrant waits until reserves are equal. Open-loop play pays more overall | Response lowers leverage, mostly through the restrictor's own withdrawal |
+| Main finding | Peacetime policy should build foreign capital that makes foreign prices more sensitive to trade. In the calibration it promotes trade with China | Only the Markov government subsidizes its own innovation when private innovation is efficient | The entrant waits until reserves are equal. Open-loop play pays more overall | Without interaction the response lowers leverage. With strong retaliation it can raise it |
 
 - **What theirs have and ours lacks.** Becko and O'Connor and Bai, Jin and Lu have households, prices and welfare. Ours takes payoffs as given. That is a weakness.
 - **Commitment.** We solve no commitment problem and cannot say how the result would change under one.
@@ -77,7 +78,7 @@ What does *not* survive: that a country may hold back today to keep a rival depe
 | Bai, Jin and Lu, July 2024, 2025 draft and journal versions | NBER and the journal site refuse automated access (403). The author's and LSE's sites lie outside this environment's network (one attempt each, December 26). Our comparison rests on the September 2023 version |
 | Zou, Poncin and Bertinelli 2022 (R04), published version | The [repository](https://orbilu.uni.lu/handle/10993/50252) offers it only on request to the author. No one was contacted. We read the [2019 preprint](https://orbilu.uni.lu/handle/10993/39982) by the same authors and the [dissertation](https://orbilu.uni.lu/handle/10993/43749) instead |
 | Cardoso, Salant and Daubanes 2025 | MIT, CESifo, DTU and Stockholm copies lie outside this environment's network (one attempt each, December 26) |
-| Harris and Vickers 1995, Gerlagh and Liski 2011, Rowat 2007, Eaton and Engers 1992 | Only abstracts and bibliographic records were open to us |
+| Harris and Vickers 1995, Gerlagh and Liski 2011, Rowat 2007, Tsutsui and Mino 1990, Eaton and Engers 1992 | Only abstracts and bibliographic records were open to us |
 | Hirschman 1945, Haavelmo 1943, Manski 2003 | Cited as the usual sources for dependence as power, simultaneity and partial identification. Only their records were checked |
 
 An unread text supports no claim of novelty here. Versions, digests and retrieval times are in the [source record](../metadata/theory_literature_sources.json). The texts are copyrighted and are not in Git.

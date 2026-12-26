@@ -2,6 +2,8 @@
 
 Dated December 23, 2026. The report covers commit `78773f8`. **It does not cover this version.** The referee has not seen any change below. "Codex" in this project is an AI system, so none of this is a specialist review.
 
+*Added December 26, 2026.* The paper was rewritten since. Its Appendix C is now Supplement S3, its Section 3 on the literature is Section 2, and the binding theorem is Theorem S1. Two texts listed below as unread have since been read. The current record is the [response to the later reviews](docs/internal_review_response.md) and the [literature comparison](docs/literature_comparison.md).
+
 | Severity | Finding | Status now |
 |---|---|---|
 | Critical | 1. The binding-limit proof assumed the global field it was building | **Corrected by a new proof.** Needs outside review |

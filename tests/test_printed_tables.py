@@ -155,3 +155,10 @@ def test_ceiling_after_conversion_to_metal():
     metal = 2 * 162.500 / (2 * 162.500 + 3 * 15.999)
     assert len(best) == 1 and round(best[0], -1) == 1810 and round(best[0] * metal, -1) == 1580
     assert "1{,}810 tonnes" in SUPPLEMENT and "it is 1{,}580" in SUPPLEMENT
+
+
+def test_nvidia_revenue_sentence():
+    """Customers based in China and Hong Kong, by headquarters, from the filing of August 26, 2026."""
+    value = {r["claim_id"]: float(r["reported_revenue_usd_million"]) for r in rows("data/processed/semiconductor_revenue_bounds/claims.csv") if "headquarters" in r["claim_id"]}
+    quarter, half = ((value[f"NVDA-2026-Q2:headquarters:FY2027{p}"], value[f"NVDA-2026-Q2:headquarters:FY2026{p}"]) for p in ("Q2", "H1"))
+    assert f"{(quarter[0] - quarter[1]) / 1e3:.1f} billion above a year earlier in one quarter and {100 * (1 - half[0] / half[1]):.0f}\\% below over the half-year" in SUPPLEMENT

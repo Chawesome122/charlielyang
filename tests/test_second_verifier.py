@@ -142,17 +142,70 @@ def test_ray_verifier_refuses_gaps_and_mixed_games():
     route = dict(contraction=.1, action_margin=.1, rate=.1, du=[ray.other.I(1., 1.)] * 2, dl=[ray.other.I(1., 1.)] * 2, end=end)
     found = [dict(interval=(interval[n], interval[n + 1]), routes=[route, route]) for n in (0, 1)]
     linked = [dict(linked=True, cells=["a", "b"])]
-    assert ray.join(cells, found, linked)["largest_response"] == "1/10"
+    assert ray.join(cells, found, linked, {})["largest_response"] == "1/10"
     with pytest.raises(ray.exact.Refused, match="fill"):
-        ray.join(cells, [found[0], found[1] | dict(interval=(ray.Q(3, 50), interval[2]))], linked)
+        ray.join(cells, [found[0], found[1] | dict(interval=(ray.Q(3, 50), interval[2]))], linked, {})
     with pytest.raises(ray.exact.Refused, match="fill"):
-        ray.join(cells[1:], found[1:], [])
+        ray.join(cells[1:], found[1:], [], {})
     with pytest.raises(ray.exact.Refused, match="a"):
-        ray.join(cells, found, [dict(linked=False, cells=["a", "b"], reason="not shown")])
+        ray.join(cells, found, [dict(linked=False, cells=["a", "b"], reason="not shown")], {})
     with pytest.raises(ray.exact.Refused, match="different games"):
-        ray.join([cells[0], copy.deepcopy(RAYS[-1])], found, linked)
+        ray.join([cells[0], copy.deepcopy(RAYS[-1])], found, linked, {})
     with pytest.raises(ray.exact.Refused, match="exceed"):
         ray.log_ratio_low(ray.Q(9, 10), ray.Q(1))
+    with pytest.raises(ray.exact.Refused, match="no cell"):
+        ray.check([])
+
+
+def test_static_values_are_those_of_the_closed_form_module():
+    from weaponized.game.weak_response import Weak, baseline
+    for n in (0, 8, 14):
+        game = {k: v for k, v in RAYS[n]["parameters"].items() if k != "beta"}
+        w = Weak(baseline(**{k: tuple(v) for k, v in game.items()}))
+        assert ray.static_values(game) == [{tuple(e): v for e, v in x.items() if v} for x in w.V]
+
+
+def test_a_ray_must_start_at_the_static_equilibrium(monkeypatch):
+    cell = copy.deepcopy(RAYS[14])
+    cell["_bounds"] = connection.bounds(cell)
+    found = ray.starts_static(cell)
+    assert float(found["distance"]) < 1e-6 < .1 < float(found["uniqueness_radius"])
+    values = ray.static_values
+    monkeypatch.setattr(ray, "static_values", lambda p: [{e: x + 10 * (sum(e) == 0) for e, x in v.items()} for v in values(p)])
+    with pytest.raises(ray.exact.Refused, match="static"):
+        ray.starts_static(cell)
+    late = copy.deepcopy(cell)
+    late["parameters"]["beta"] = ["1/2", "0"]
+    with pytest.raises(ray.exact.Refused, match="zero response"):
+        ray.starts_static(late)
+
+
+@pytest.mark.parametrize("change", [
+    lambda c: c["value"][0].__setitem__(slice(0, 16), [str(int(x) + 5 * 2**60) for x in c["value"][0][:16]]),
+    lambda c: c["value"][0].__setitem__(0, str(1 << 54)),
+    lambda c: (c["exponents"].insert(0, [0] * 6), [row.insert(0, str(1 << 40)) for row in c["value"]]),
+    lambda c: c["value"][0].pop()], ids=["sum that would wrap around", "coefficient too large", "repeated exponent", "missing coefficient"])
+def test_malformed_polynomials_are_refused_by_every_reader(change):
+    """An earlier version of the fast route accepted the first and the third."""
+    cell = copy.deepcopy(RAYS[0])
+    change(cell)
+    for fast in (True, False):
+        with pytest.raises(ray.exact.Refused, match="coefficient|exponent"):
+            ray.exact.operator(cell, 3, fast)
+    if len(cell["exponents"]) != len(RAYS[0]["exponents"]):
+        with pytest.raises(ray.exact.Refused, match="exponent"):
+            connection.expand(cell, [ray.Q(x) for x in cell["center"]], [ray.Q(x) for x in cell["radii"]], [ray.Q(0)] * 2)
+        with pytest.raises(AssertionError, match="exponent"):
+            second.cell_from(cell)
+
+
+def test_integer_sums_cannot_wrap_around():
+    space = ray.exact.Space(0, 2, 0, True)
+    big = ray.exact.Ball(space, np.full(space.size, 2**62, dtype=np.int64))
+    with pytest.raises(ray.exact.Refused, match="range"):
+        big.size()
+    with pytest.raises(ray.exact.Refused, match="range"):
+        big + big
 
 
 def test_neighbouring_cells_of_a_ray_are_joined_only_with_their_own_solution():
@@ -163,8 +216,12 @@ def test_neighbouring_cells_of_a_ray_are_joined_only_with_their_own_solution():
     far = copy.deepcopy(a)
     bump(far, 50)                                               # outside the ball in which the solution is unique
     assert not connection.link((far, b))["linked"]
-    with pytest.raises(ray.exact.Refused, match="residual"):
+    with pytest.raises(ray.exact.Refused, match="too large"):
         connection.bounds(far)
+    near = copy.deepcopy(a)
+    bump(near, 2)
+    with pytest.raises(ray.exact.Refused, match="interior|residual"):
+        connection.bounds(near)
 
 
 def test_ray_file_covers_the_printed_ranges():

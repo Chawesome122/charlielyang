@@ -8,7 +8,7 @@ Two to three hours are enough for the first part. No human reviewer has been con
 
 1. Two countries restrict each other. A restriction may speed up its target's capability.
 2. If the restrictions do not interact, a stronger response lowers long-run leverage wherever play settles (Theorem 2, and Theorem 3 for other functions). It settles for responses up to $k/a$ (Theorem 1).
-3. If they interact, the sign can turn. A controller that suffers enough from its rival can want a stronger target. If that motive is strong enough, its leverage rises with the target's response, and in our examples both restrict more (Theorem 4, Corollary 1, Theorem S2). At the baseline this does not happen (Theorem 5). Exact equilibria on both sides are certified.
+3. If they interact, the sign can turn. A controller that suffers enough from its rival can want a stronger target. If that motive is strong enough, its leverage rises with the target's response, and in our examples both restrict more (Theorem 4, Corollary 1, Theorem S2). There other equilibria can lie next to these, and the sign then depends on which are compared (Theorem S3, proved without pipeline damage to the controller). At the baseline leverage falls (Theorem 5). Exact equilibria on both sides are certified.
 4. The controller's own easing hides the effect in data (Proposition 9).
 5. Two active cases show recorded shares falling. The records do not show who controls the goods, or any adaptation.
 
@@ -23,9 +23,10 @@ Two to three hours are enough for the first part. No human reviewer has been con
 | 3 | Theorem 5(a) | Section 7 | Appendix B, Supplement S1 | [Note](feedback_certificates_review.md) |
 | 4 | Theorem 5(b) to (d) | Section 7 | Supplement S2 | [Note](equilibrium_branch_review.md#one-rest-state-and-signs-on-the-whole-square) |
 | 5 | Theorem S2 | Supplement S4 | Same argument as rows 3 and 4 | [Note](weak_response_theorem.md#the-total-can-turn-as-well) |
-| 6 | Theorem S1 | Supplement S3 | Supplement S3 | [Note](binding_action_theorem.md) |
+| 6 | Theorem S3 | Supplement S4 | Same place | [Note](weak_response_theorem.md#other-equilibria-theorem-s3) |
+| 7 | Theorem S1 | Supplement S3 | Supplement S3 | [Note](binding_action_theorem.md) |
 
-**The questions**, in order of how much depends on the answer, are in the [theorem map](theorem_map.md#questions-for-a-specialist-in-differential-games). Rows 1 and 2 carry the paper. Row 6 has the longest proof and nothing else depends on it.
+**The questions**, in order of how much depends on the answer, are in the [theorem map](theorem_map.md#questions-for-a-specialist-in-differential-games). Row 1 carries the general answer, row 2 the case in which it turns, and rows 3 and 4 the baseline. Row 6 limits what row 2 says. Row 7 has the longest proof and nothing else depends on it.
 
 **Where errors were found before.** Knowing this may save time.
 
@@ -37,11 +38,15 @@ Two to three hours are enough for the first part. No human reviewer has been con
 | The rebuilt proof used the order of regions before proving it, and called an index a gradient | Theorem S1 | Two internal workers. The referee had flagged the second point |
 | The printed conditions left out bounds on a ratio that the program uses | Theorem S1 | A third internal worker |
 | The rival's reply to the controller's pipeline was missing | Theorem 4 | AI referee, then three internal derivations |
-| "More than half" was false at the upper limit | Theorem 2 | Supervisor |
+| "More than half" was false at the upper limit | Theorem 2 | A supervisor who works through another AI system |
 | "Loses more than twice what it gains", without pipeline damage | Text around Corollary 1 | Internal worker, by a counterexample |
 | Uniqueness was called open. A second equilibrium exists | Theorem 1 | One internal worker |
 | Existence was used and not stated, and a formula could take the root of a negative number | Theorem 3 | One internal worker |
 | "Both restrict more" was stated without the conditions under which it is proved | Text around Corollary 1 | One internal worker |
+| Equilibria with rising leverage were presented as if nothing else lay nearby. A continuum does | Theorem 4 at the examples, Theorem S2 | One internal worker |
+| "The one analytic family through the static equilibrium", in a draft of the text on Theorem S3. There are infinitely many | Text around Theorem S3 | One internal worker |
+| The bound for existence depends on the box | Theorem 3 | The same worker |
+| Integers could wrap around in the fast route of the exact verifier. No pinned file was affected | `verify_certificate.py` | The same worker |
 
 ## Economics
 

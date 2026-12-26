@@ -22,7 +22,7 @@ The original audit has 22 of 85 criteria verified, 58 partial, 4 blocked and 1 n
 
 **Question.** When does a restriction erode its own leverage, and what data could show it?
 
-**Main claim.** If the two restrictions do not interact, a target's stronger response lowers long-run leverage against it wherever play settles. If they interact, the sign depends on what the controller loses to its rival relative to what it gains itself. A controller that loses enough can want a stronger target. If that motive is strong enough, both sides restrict more. The controller's own easing makes observed data biased against finding adaptation. The public records of two chokepoints cannot settle it.
+**Main claim.** If the two restrictions do not interact, a target's stronger response lowers long-run leverage against it wherever play settles. If they interact, the sign depends on what the controller loses to its rival relative to what it gains itself. A controller that loses enough can want a stronger target. If that motive is strong enough, both sides can restrict more. But then other equilibria can lie next to these, and the sign depends on which is played. The controller's own easing makes observed data biased against finding adaptation. The public records of two chokepoints cannot settle it.
 
 | Part | Strongest result | Status |
 |---|---|---|
@@ -57,13 +57,21 @@ Ranked by what would actually stop a defensible submission.
 
 | Rank | Gap | Who can close it | How |
 |---:|---|---|---|
-| 1 | **No human specialist has read the proofs.** Errors were found in four theorems this year, each by a reader and never by a program | A differential-games specialist | [Packet](independent_review_packet.md), two to three hours for Theorems 1 to 4 |
+| 1 | **No human specialist has read the proofs.** Errors were found in the text or proof of six theorems this year, each by a reader and never by a program | A differential-games specialist | [Packet](independent_review_packet.md), two to three hours for Theorems 1 to 4 |
 | 2 | **Novelty is not established.** Several close papers are known here from abstracts or passages only | The author or an economist with library access | [Reading list and what to look for](literature_comparison.md) |
-| 3 | **The model's payoffs are assumed.** Without interaction Theorem 3 now covers other growth, gain and cost functions, and shows where the result fails. With interaction the wish for a stronger target holds for general payoffs, and the reversal itself is known only for one interaction term | The author, with an economist | A foundation for the payoff, or the same analysis for a second interaction term |
-| 4 | **The interaction case has no general rule for responses of ordinary size.** The sign rule holds near zero response. Beyond that there are certified ranges at four parameter sets: the baseline, where leverage falls, and three examples, where it rises. In a fourth example the reversal does not last | Further theory | A sign rule at larger responses. Not needed for the present claims |
+| 3 | **The model's payoffs are assumed.** Without interaction Theorem 3 now covers other gain and cost functions and many growth functions, and shows where the result fails. With interaction the wish for a stronger target holds for general payoffs, and the reversal itself is known only for one interaction term | The author, with an economist | A foundation for the payoff, or the same analysis for a second interaction term |
+| 4 | **The interaction case has no general rule for responses of ordinary size.** The sign rule holds near zero response. Beyond that there are certified ranges at four parameter sets: the baseline, where leverage falls, and three examples, where it rises. In a fourth example the reversal does not last. Where a controller wants a stronger target there can be a continuum of equilibria, and we know no argument that selects one | Further theory | A selection argument, for example noise or a finite horizon, and then a sign rule at larger responses. Not needed for the present claims |
 | 5 | **Two equipment firms rest on a transcription** | The user | Save the filings in a browser (AR-09) |
 | 6 | **R02 original missing** | The user | One file with a fixed digest (AR-10). It affects no result |
 | 7 | **Only one computer has run everything** | Anyone | Clone, build the container, run one command |
 | 8 | Venue, author statement, final edit | The author | – |
+
+**What a journal could still object to if every proof is right.** An internal referee named these on December 26, and editing does not remove them.
+
+- **The general theorem is simple.** Without interaction the game is two problems with one controller each. The doubling follows from a gain that is proportional to what the target lacks and from quadratic cost.
+- **Another equilibrium exists.** In it neither side restricts, and both prefer it. The results are about strategies that look only at the own target.
+- **Where the sign turns, the model can have many equilibria** (Theorem S3). The reversal is a statement about one family of them. A referee may call it an artifact of selection. The paper says so. The proof needs a controller without pipeline damage. For the certified examples the evidence is numerical.
+- **The reversal needs large losses.** In the examples the sign turns where the loss is 18 to 45 times the gain. At the baseline the loss is .72 of the gain.
+- **The cases do not test the theory.** The paper says so. A reader may still ask why they belong in one paper.
 
 **Theorem S1, on binding limits, is not on this list.** If its proof failed again, one section of the supplement would go and the paper would stand. More computation would not close ranks 1 to 3.

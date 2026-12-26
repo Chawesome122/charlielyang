@@ -10,6 +10,7 @@ from fractions import Fraction as Q
 from pathlib import Path
 
 import mpmath as mp
+import numpy as np
 import pytest
 
 from weaponized.game import functional_forms as forms
@@ -315,7 +316,9 @@ def test_the_reversal_beyond_the_certified_ranges_is_reported_as_numerical():
     change = {b: float(r["change_in_log_leverage"]) for b, r in third.items() if r["solved"] == "True"}
     assert found["Example 3"]["highest_at"] == .1 and found["Example 3"]["first_response_below_the_start"] == .3 and third[.7]["solved"] == "False"
     assert [round(change[b], 3) for b in (.1, .3, .6)] == [.013, -.015, -.123]
-    assert ".013 above its level without a response, and is .015 below it at .3 and .123 below it at .6" in SUPPLEMENT and "it peaks near a response of .1, and from .3 on it is below" in PAPER
+    family = {float(r["response"]): float(r["change_in_log_leverage"]) for r in rows("outputs/scenario/weak_response/one_controller.csv") if r["example"] == "Example 3"}
+    assert max(family, key=family.get) == .1 and max(v for b, v in family.items() if .3 <= b <= .7) < 0 and max(family) == .7
+    assert "it peaks near a response of .1, and at every computed response from .3 to .7 it is below" in PAPER
 
 
 def test_a_response_that_fades_without_running_out_can_still_fail_the_condition():
@@ -341,3 +344,43 @@ def test_wanting_a_stronger_target_is_not_enough():
     w = Weak(baseline(a=("1/2", "1/2"), damage=("3/10", "1/2"), q=("1/20", "4/5"), growth=("3/10", "1/20"), delta=("3/50", "3/20"), kappa=("1", "1"), discount=("1/20", "1/5"), cost=("1", "1"), h=("1/20", "1/20")))
     move = [w.action_slope(i, 0, w.rest) + at(diff(w.u[i], 0), w.rest) * w.rest[0] * (1 - w.rest[0]) * w.rest[2] for i in (0, 1)]
     assert at(diff(w.V[0], 0), w.rest) > .11 and [round(float(v), 4) for v in move] == [-.0019, -.0015] and round(float(w.long_run(0, 0)), 3) == -.107
+
+
+def rest_curve(growth, slope, p, n=4000, top=40.0):
+    """Rest states along x = beta u for a growth function: N, u, m on a grid, with the response each belongs to."""
+    x = np.linspace(1e-6, top, n)
+    foresight = p["kappa"] / (p["rho"] + p["kappa"]) * p["g"] * x * slope(x) / (p["rho"] + p["delta"] + p["g"] * growth(x))
+    lacks = p["delta"] / (p["delta"] + p["g"] * growth(x))
+    action = np.minimum(1, np.maximum(0, p["a"] * lacks ** p["gamma"] * (1 - p["gamma"] * foresight)) ** (1 / p["eps"]))
+    return x, foresight, action, lacks
+
+
+def draw(pick):
+    return dict(g=pick.uniform(.01, 1), delta=pick.uniform(.01, 1), rho=pick.uniform(.01, .5), kappa=pick.uniform(.1, 3), a=pick.uniform(.2, 3), gamma=pick.uniform(.3, 2), eps=pick.uniform(.5, 3))
+
+
+def test_a_marginal_response_that_declines_can_meet_the_condition_of_theorem_three():
+    pick = random.Random(41)
+    for _ in range(200):
+        power, p = pick.uniform(.05, .95), draw(pick)
+        _, n, action, lacks = rest_curve(lambda x: (1 + x) ** power, lambda x: power * (1 + x) ** (power - 1), p)
+        assert (np.diff(n) > 0).all() and (np.diff(action * lacks)[action[:-1] > 0] < 0).all()
+    assert "does not fade" not in PAPER and "dies away" not in PAPER
+
+
+def test_convex_growth_with_one_rest_state_per_response_erodes_leverage_even_where_foresight_falls():
+    """The argument in Appendix A. Growth is linear with a soft kink, so foresight can fall behind the kink."""
+    pick, used, falling = random.Random(43), 0, 0
+    for _ in range(3000):
+        p, height, sharp, kink = draw(pick), pick.uniform(.1, 20), pick.uniform(.5, 8), pick.uniform(0, 6)
+        growth = lambda x: 1 + .05 * x + height * np.logaddexp(0, sharp * (x - kink)) / sharp
+        slope = lambda x: .05 + height / (1 + np.exp(-sharp * (x - kink)))
+        x, n, action, lacks = rest_curve(growth, slope, p)
+        positive = action > 0
+        response = x[positive] / action[positive]
+        if positive[np.argmin(positive):].any() and not positive.all() or not (np.diff(response) > 0).all():
+            continue                                                                     # more than one rest state for some response
+        used += 1
+        falling += bool((np.diff(n)[:positive.sum() - 1] < 0).any())
+        assert (np.diff((action * lacks)[positive]) < 0).all()
+    assert used > 1000 and falling > 200, (used, falling)

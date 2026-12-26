@@ -4,7 +4,7 @@ Dated December 26, 2026. Three kinds of reader are kept apart here. Result numbe
 
 | Reader | What it is | Weight |
 |---|---|---|
-| **Supervisor** | Checked one counterexample against the headline of Theorem 2 (then B) | Outside the project's code |
+| **Supervisor**, who works through another AI system | Sent one counterexample against the headline of Theorem 2 (then B). Not counted as a human check | Outside the project's code |
 | **"Codex"** | An AI referee outside this project. Its second review, of `23490a9`, stopped before a final report. We know its interim points from the supervisor only | Outside, incomplete, not a specialist |
 | **Workers** | AI agents started by the lead. They worked in separate folders from the same commit | **Self-review.** Independent code and derivations, same project |
 
@@ -26,7 +26,7 @@ Accepted. With $q=0$, $a/k=3$, all rates 1 and the response raised from .05 to .
 | **Four cells need tighter bounds for the ordinary difference of retained shares** | Confirmed: cells 72, 87, 88 and 119. A [second program](../certificates/verify_difference.py) settles all 139 cells without subdivision | One worker, rerun by the lead |
 | **An error in an earlier-period comparison** | We could not tell which one was meant. Four errors of that kind were found, see section 3 | One worker, lead |
 | **A stale digest in the input snapshot** | Reproduced. The register is now checked against the committed files before anything is rebuilt | One worker on a clean clone |
-| **164 container claims not confirmed** | See the release record of this version | This project's own container run, same machine |
+| **164 container claims not confirmed** | Correct for that release: the container's check against the committed claims file failed there. For this version see the [release record](../outputs/diagnostics/claude_publication_validation.json) | This project's own container run, same machine |
 
 ## 3. What the first wave of workers found
 
@@ -53,7 +53,7 @@ All three are AI workers inside this project. **This is self-review.** Each read
 |---|---|---|
 | The paper does not say plainly that no human has checked it. Table 1 lists "Author" as a checker | Said in the status paragraph, in Table 1 and in the supplement. The column is gone. The supplement says which AI system checked what | Done. **A named, responsible human author is still missing** |
 | "Leverage" is pressure in use, and two headline findings depend on that | Defined as such in the abstract and the first paragraph. Potential leverage, the dependence alone, is reported beside it. It always falls to first order | Done |
-| The threshold of "twice" is illustrated by cases with 30 to 40 times | Table 4 prints the loss over the gain, where the sign turns, and the certified range for each example. The text says that the bound is far from the turning point and does not apply to two of the examples | Done |
+| The threshold of "twice" is illustrated by cases with 30 to 40 times | Table 4 prints the loss over the gain, where the sign turns, and the certified range for each example. The text says that the bound is far from the turning point and does not apply to three of the examples | Done |
 | The strategic insight is buried and half explained | Own section, new Corollary 1(a) and (d), and the point that both sides end up restricting more | Done, proved |
 | "More than half" is a property of quadratic cost | New Theorem 3 gives the bound for other powers and shows where the direction itself fails | Done, and more general than asked |
 | "Withdrawal" has two meanings | *Lower restriction* for two rest states, *withdrawal* for change over time | Done |
@@ -108,7 +108,7 @@ This reviewer rederived Theorems 1, 2 and 4, Corollary 1(b) and (c), and Proposi
 | In rare cases leverage rises although the controller does not want a stronger target | Printed as the second case outside (d) |
 | Two certificates do not meet the printed (H4), because the program drops a ratio whose rate is not positive | (H4) says so. No certificate is lost |
 | Theorem 3 did not say that an equilibrium exists | Stated and proved for small responses |
-| "Unless the response runs out" is narrower than the condition | Now: unless the marginal response dies away, even over a range only |
+| "Unless the response runs out" is narrower than the condition | Reworded twice. The paper now says that growth must not flatten too much, and when that is sure to fail |
 | Wording of the formula in Theorem 3, of Corollary 1(a), of Step 3 and of the argument about boxes | Adopted, also in the longer note |
 
 They checked Theorem 3 on random games and by direct optimization, Corollary 1 on 500,000 random parameter sets, and every ratio in the 24 binding certificates.
@@ -125,7 +125,43 @@ They checked Theorem 3 on random games and by direct optimization, Corollary 1 o
 | 17 printed table numbers could be changed at once without a failing test | [Every numeric table](../tests/test_printed_tables.py) is now rebuilt from saved data and compared |
 | Stale statements in the status page, the audit, the reviewer packet and the citation file | Updated |
 
-The certificates of Theorem S2, the wider Corollary 1(d) and the existence part of Theorem 3 came after these two reviews. A fifth reviewer is attacking them.
+**A second referee** read the paper, its supplement and the companion pages at commit `d1e7f6f`. They traced 78 numbers in the text to saved files, coded Theorem 4 and Corollary 1 anew from the printed formulas and ran them on 234,000 random games without a violation. No theorem fell. Two sentences in the paper were false or misleading.
+
+| Finding | Answer |
+|---|---|
+| **"The condition fails if the marginal response dies away" is false.** With growth $(1+x)^p$, $0<p<1$, the marginal response goes to zero and Theorem 3 applies | **Correct.** The paper now says when the condition is sure to fail, and gives this example. Five other pages repeated the sentence and are changed |
+| **"Both sides gain" at the baseline** contradicts Section 5: a side loses when only its target's response rises | **Correct.** The abstract, introduction, limits and conclusion now say that both gain when both responses rise together |
+| For convex growth leverage falls even where the condition of Theorem 3 fails | Adopted with a short proof. The lead checked it and a test runs it on random games |
+| "A supervisor has checked one counterexample" reads like a human check | Reworded. It came through another AI system and is not counted |
+| Ranges and limits missing in three sentences, 14 stale or conflicting lines in companion pages | Corrected |
+| **Reasons for which a journal could still reject the paper:** without interaction the game is two problems with one controller each. A second equilibrium with zero leverage exists that both prefer. The retaliation term has no foundation. The sign turns only where the loss is 18 to 45 times the gain. The cases do not test the theory. No human has checked the proofs | **Not answered by editing.** The paper states each of them. They are in the [assessment](publication_path_assessment.md) |
+
+**A second mathematical reviewer** attacked the proofs that were new at commit `d1e7f6f`. No theorem fell. One finding changes what the paper may say.
+
+| Finding | Answer |
+|---|---|
+| **Where the sign turns, equilibrium is not determined.** In all four examples infinitely many smooth equilibria surround ours, with long-run leverage above and below it. They occur exactly where the controller wants a stronger target | **Correct, and the most important finding of this round.** The lead reproduced it with separate code, reduced the case without pipeline damage to one controller's equation and proved it for small responses as Theorem S3. The abstract, introduction, Table 1, Section 6, limits and conclusion now say that the sign depends on which equilibria are compared. Theorem 5 is unchanged |
+| Beyond the certified ranges a small residual does not show which equilibrium was computed | **Correct.** These numbers now come from a method that follows the analytic family by construction. Example 3 moved by up to .005 |
+| No program showed that the certified ranges start at the static equilibrium | Added to [`verify_ray.py`](../certificates/verify_ray.py). It holds in all three |
+| Theorem 3: the bound for existence depends on the box | **Correct.** Restated |
+| Integers could wrap around in the fast route of `verify_certificate.py`, so that a false certificate passed. Repeated exponents were read in two ways | **Correct.** Both are now refused, with tests. No pinned file is affected |
+| Six passages claim slightly more than is shown, for example that two programs without shared code check the *signs* on ranges | Corrected. `verify_ray.py` also refuses an empty file |
+
+They rederived the formulas behind Theorem S2, reproduced its bounds with two solvers of their own, and searched 87,936 random games for a violation of Corollary 1 without finding one.
+
+**A third mathematical reviewer** attacked Theorem S3 and every sentence that uses it, before it was committed. The theorem and the reduction hold. The text around them claimed too much in several places.
+
+| Finding | Answer |
+|---|---|
+| **"The one analytic family that contains the static equilibrium" is false.** Infinitely many analytic families pass through it, with any slope in the response | **Correct.** The lead reproduced slopes of +.9, +.13 and −.65 in Example 1. The text now says *one* family and states how it differs from the others |
+| **"No other equilibrium lies near" is false without smooth values.** At the baseline without pipeline damage, equilibria with small jumps lie next to the static one | **Correct.** Restated for smooth values. The construction is in Supplement S4 with its proof, and a test checks it |
+| The theorem needs a controller without pipeline damage. All certified examples have a little | **Correct.** Said in the abstract, introduction, Section 6, limits and conclusion |
+| "At a hypothetical baseline neither happens" is not supported | **Correct.** The sentence is gone. The baseline is described as erosion along the certified family |
+| A second case, $S_1>1$, also gives a continuum | Added to the theorem, with a test |
+| Hypotheses of Theorem 4, continuous restrictions, and three steps of the proof were not spelled out | Added |
+| The ranges of leverage are ends of a grid | Said |
+
+They rederived everything from the game, checked the reduction symbolically and solved for members of the continuum with their own program at responses 0 and .4. Of 18 simulated deviations by each country none paid.
 
 ## 5. What failed
 
@@ -136,4 +172,5 @@ The certificates of Theorem S2, the wider Corollary 1(d) and the existence part 
 - The effect of a side's own response on the share it keeps. Open on part of the square.
 - A proof that play settles for other functions at responses of a stated size. Theorem 3 gives small responses only.
 - A certificate for Example 3 beyond a response of 1/4000. The method that covers ranges in the other three examples did not work there.
+- A selection argument among the equilibria of Theorem S3 at positive responses.
 - A foundation for the retaliation term. The wish for a stronger target needs only that the rival answers strongly. The reversal itself was worked out for one term.

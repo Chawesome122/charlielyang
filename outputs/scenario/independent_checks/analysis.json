@@ -180,7 +180,7 @@
    "assumptions": "One response varies, the other is zero. Written argument in Appendix B and Supplement S1 and S2. The two cell programs share no code, this one imports both.",
    "expected": "all 28 cells accepted by both programs, 25 pairs joined, every slope positive",
    "negative_tests": "tests/test_second_verifier.py: altered cells, missing cells and an example without a reversal are refused",
-   "program_sha256": "d914dc4ccc4846b59256d7767c8b0c014ecb318e4ef839f54c1bd07fecbb62f8",
+   "program_sha256": "da2a31143bea1e199251897f5d7267a96068eb08050f98b191e187d9b1f3eb55",
    "passed": true,
    "found": {
     "rays": [
@@ -241,6 +241,10 @@
        0.017722800925925927,
        0.3450520833333333
       ],
+      "static_start": {
+       "distance": "0.000000590014078",
+       "uniqueness_radius": "0.781462714233697"
+      },
       "routes": [
        {
         "arithmetic": "exact integers",
@@ -337,6 +341,10 @@
        0.027705627705627706,
        0.24704184704184703
       ],
+      "static_start": {
+       "distance": "0.000023849588195",
+       "uniqueness_radius": "1.829351500966020"
+      },
       "routes": [
        {
         "arithmetic": "exact integers",
@@ -433,6 +441,10 @@
        0.004081632653061225,
        0.14476190476190476
       ],
+      "static_start": {
+       "distance": "0.000000021119561",
+       "uniqueness_radius": "0.370638493400807"
+      },
       "routes": [
        {
         "arithmetic": "exact integers",
@@ -489,7 +501,7 @@
    "assumptions": "Baseline values (Table 3). The candidate polynomials come from the certificate file; everything else is recomputed. Written argument in Appendix B and Supplement S1 and S2.",
    "expected": "all cells accepted without subdivision",
    "negative_tests": "tests/test_second_verifier.py: altered polynomials and parameters are refused",
-   "program_sha256": "8cb46a7a127a6e147b1ad92ead4479e136ae15510ac748a575f6a640cd108aad",
+   "program_sha256": "599c811a95f7eb08b981d0957c9dc541d4443a13ced7fe641c841a7a13e2e47a",
    "passed": true,
    "found": {
     "cells": 139,
@@ -505,7 +517,7 @@
    "inputs": [
     {
      "path": "certificates/verify_difference.py",
-     "sha256": "8cb46a7a127a6e147b1ad92ead4479e136ae15510ac748a575f6a640cd108aad"
+     "sha256": "599c811a95f7eb08b981d0957c9dc541d4443a13ced7fe641c841a7a13e2e47a"
     }
    ],
    "arithmetic": "double precision with rounding bounds added to every error term, NumPy",

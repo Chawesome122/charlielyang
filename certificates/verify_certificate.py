@@ -7,7 +7,8 @@ Needs only the Python standard library. It reads a pinned certificate (rational
 numbers and integer polynomial coefficients) and shares no code with the program
 that searched for it. No floating-point number enters a decision. If NumPy is
 installed the same integer products run on int64 arrays; ``--pure`` turns that
-off. Both routes give identical integers.
+off. Both routes give identical integers: the fast one refuses any sum that could
+leave the int64 range.
 
 THE GAME. Initiators i = 0 (United States), 1 (China); j = 1-i is the rival.
 States z = (r0, r1, s0, s1): r_i is the capability targeted by i, s_i its
@@ -136,7 +137,9 @@ class Ball:
 
     def __add__(self, o):
         if self.s.np:
-            return Ball(self.s, self.c + o.c, self.err + o.err)
+            c = self.c + o.c
+            need(not (((self.c ^ c) & (o.c ^ c)) < 0).any(), "a sum left the range of the integer format")
+            return Ball(self.s, c, self.err + o.err)
         return Ball(self.s, [a + b for a, b in zip(self.c, o.c)], self.err + o.err)
 
     def __neg__(self):
@@ -147,6 +150,8 @@ class Ball:
 
     def size(self):
         """Upper bound for the norm, in units."""
+        if self.s.np:                                       # the double-precision sum tells whether the integer sum can wrap around
+            need(float(self.s.np.abs(self.c.astype(float)).sum()) < 2.0**62, "a coefficient norm left the range of the integer format")
         return (int(self.s.np.abs(self.c).sum()) if self.s.np else sum(map(abs, self.c))) + self.err
 
     def grades(self):
@@ -503,6 +508,8 @@ def operator(cert, extra=3, fast=True, contain=True):
     # Strict containment makes w analytic, hence the policies Lipschitz, on the closed box.
     need(not contain or all(center[l] - radii[l] < box[l][0] and box[l][1] < center[l] + radii[l] for l in range(4)), "the box is not inside the open polydisc")
     exponents = [tuple(e) for e in cert["exponents"]]
+    need(len(set(exponents)) == len(exponents) and all(len(row) == len(exponents) for row in cert["value"]), "a repeated exponent or a missing coefficient")
+    need(all(abs(int(a)) < 1 << (BITS + 4) for row in cert["value"] for a in row), "a coefficient is too large")
     d = max(sum(e[:4]) for e in exponents)
     t = max(sum(e[4:]) for e in exponents)
     s = Space(len(moves), d + extra, t + 1 if moves else 0, fast)

@@ -56,7 +56,7 @@ $N\ge0$ has one eigenvalue $\ge0$ and one $\le0$. The larger one is below one ex
 5. **Equilibrium.** $\|w\|\to0$, so actions stay inside $(0,1)$ on a box on which $u^0$ does. For small $\beta$ capability drift points inward at its faces whatever the actions. The Hamiltonian is concave in the own action, so no measurable deviation gains.
 6. **Rest state.** At $\beta=0$ the closed loop is linear and triangular with negative rates, so it contracts in a weighted norm. A small $C^1$ change keeps this. ∎
 
-*What it does not give.* The size of "small enough". Equilibria on all capabilities in $[0,1]$. That the stage equilibrium is the only equilibrium at $\beta=0$. Uniqueness beyond this space. One worker reports that the linearized equations have other solutions near the rest state that break down inside the box. The lead has not checked that example.
+*What it does not give.* The size of "small enough". Equilibria on all capabilities in $[0,1]$. That the stage equilibrium is the only equilibrium at $\beta=0$. Uniqueness beyond this space. [Other equilibria](#other-equilibria-theorem-s3) exist nearby where a controller wants a stronger target. An earlier remark here, that such solutions break down inside the box, is wrong for the examples below.
 
 ### Proof of the formula
 
@@ -123,9 +123,43 @@ The condition is linear in $d_i$, so there is one threshold.
 - **Both sides restrict more in these examples.** Per unit of $\beta_1$ the long-run restrictions change by $+.025$ and $+.020$, by $+.043$ and $+.032$, by $+.306$ and $+.122$, and by $+.005$ and $+.003$.
 - **The motive is not tied to the printed retaliation term.** Take smooth payoffs $\pi_i(u_i,u_j,m_i,m_j)$ without pipeline damage. At $\beta=0$ capabilities move on their own, so play is a static game at each date. By the envelope theorem $d\pi_i/dm_i=\partial_{m_i}\pi_i+\partial_{u_j}\pi_i\,du_j/dm_i$. A small change of $m_i$ at rest decays at rate $g_i+\delta_i$, so $V_i$ falls in $m_i$ exactly if this is negative. Only the motive is general. That leverage then rises was worked out for the printed payoff only.
 - **The bound $\frac94$ is not sharp.** A reviewer's search found no reversal below about 2.6. Leaving pipeline damage out of the loss gives a false rule: with $h_1=1.2$ leverage can rise although $d_1L_2$ is only .14 of $a_1L_1$.
-- **What the ranges say (Theorem S2).** For every $\beta_1$ in the range and $\beta_2=0$ there is an exact feedback equilibrium with interior actions on a box with all pipelines in $[0,1]$ and all capabilities from a printed lower corner up. The equilibria of one range form one analytic family. Each has one rest state in the box, and every path in the box converges to it. There both restrictions and both leverages rise strictly in $\beta_1$. Two programs that share no code check each of the 28 cells, and one shows that the 25 pairs of neighbours carry the same equilibrium. The parameters of Example 4 were searched for so that the proof works up to .7.
+- **What the ranges say (Theorem S2).** For every $\beta_1$ in the range and $\beta_2=0$ there is an exact feedback equilibrium with interior actions on a box with all pipelines in $[0,1]$ and all capabilities from a printed lower corner up. The equilibria of one range form one analytic family. Each has one rest state in the box, and every path in the box converges to it. There both restrictions and both leverages rise strictly in $\beta_1$. Two programs that share no code check existence and the rest state in each of the 28 cells. One function turns their bounds into the signs. One program shows that the 25 pairs of neighbours carry the same equilibrium and that each range starts at the static equilibrium. The parameters of Example 4 were searched for so that the proof works up to .7.
 - **What the first certificate says.** For every $\beta_1$ up to 1/200 (Examples 1 and 2) or 1/4000 (Example 3) and $\beta_2=0$ there is an exact equilibrium with interior actions on a box of capabilities of half-width .01 and all pipelines in $[0,1]$. Leverage at its rest state is above the zero-response level by at least the stated amount. The program uses rational arithmetic and shares no code with the project. It makes the existence proof above explicit.
-- **Beyond the certified ranges** there are [numerical solutions](../outputs/scenario/weak_response/larger_responses.csv) only. In Examples 1 and 2 leverage rises up to .7. **In Example 3 the reversal does not last:** log leverage peaks near a response of .1, .013 above its level without a response, and is .015 below it at .3 and .123 below it at .6. At .7 the method did not converge.
+- **Beyond the certified ranges** there are numerical solutions only. Without pipeline damage to country 1 they [follow the family of Theorem 4](../outputs/scenario/weak_response/one_controller.csv) by construction. In Examples 1, 2 and 4 leverage rises up to .7. **In Example 3 the reversal does not last:** log leverage peaks near a response of .1, .013 above its level without a response, and is .016 below it at .3, .128 below it at .6 and .173 below it at .7. [Collocation with the printed damage](../outputs/scenario/weak_response/larger_responses.csv) stays within .007 of these values where it converges. Its small residual alone would not single out this family.
+
+## Other equilibria (Theorem S3)
+
+Found by an internal reviewer in the four examples on December 26, 2026, then proved by the lead. A third AI worker attacked the proof. It held, and several sentences around it were changed. [Code](../src/weaponized/game/one_controller.py) · [Run](../scripts/run_many_equilibria.py) · Proof in [Supplement S4](../manuscript/revised_supplement.pdf)
+
+**One controller's equation.** Let only country 1's target respond, and let country 1 bear no pipeline damage ($\beta_2=h_1=0$). Look at continuously differentiable values that do not depend on $s_2$, with continuous restrictions strictly between their limits. Then country 2 chooses its static best reply, and with $p=\partial_{s_1}V_1$
+$$\rho_1V_1=\pi_1^\circ(r)+\kappa_1(S_1^\circ-s_1)\,p+\frac{\kappa_1^2k_1k_2^2}{2\Delta^2}\,p^2+\dot r\cdot\nabla_rV_1,\qquad S_1=u_1+\frac{q_2}{\Delta}\,(q_1u_1-d_1m_2).$$
+$S_1^\circ$ is $S_1$ at the static equilibrium. This is a single controller who steers the pipeline toward $S_1$ and not toward $u_1$. The rival's reply makes the difference.
+
+- **(a) Isolated.** If $S_1>0$ at an empty pipeline and $S_1<1$ at a full one, no other equilibrium of this kind has a slope $\partial_{s_1}V_1$ close by.
+- **(b) A continuum.** $S_1<0$ at the zero-response rest state is exactly the condition of Corollary 1(a): the controller wants a stronger target. Then, under the conditions of Theorem 4, for every small $\beta_1\ge0$ infinitely many smooth equilibria lie around that of Theorem 4. Their long-run leverages fill an interval that does not shrink to a point as $\beta_1\to0$. The same holds if $S_1>1$, which needs $q_1q_2>0$ and is not a wish for a stronger target.
+
+**What follows.** With one responding target and $h_i=0$ every rise of leverage in Theorem 4 lies in case (b). So there the sign depends on which equilibria are compared. Theorem 4, the table above and Theorem S2 follow *one* analytic family through the static equilibrium at zero response. In it the single controller above would come to rest at the pipeline $S_1<0$, which never occurs. Analyticity alone does not single it out: for every number $c$ there is another analytic family through the same equilibrium whose slope of $\ln L_1$ at zero differs by $c$ times a fixed number. At zero response, without pipeline damage, pipelines affect no payoff, and strategies that ignore them are the natural choice. For positive responses we know no such argument.
+
+**Why.** If both sides restrict less once the pipeline is fuller, a fuller pipeline is worth having to a controller whom its rival hurts much, and it restricts more to fill it. These are the equilibria with more leverage. If both restrict more once it is fuller, the controller keeps it low. Those have less leverage, and the controller is better off in them.
+
+**Small jumps.** Part (a) is about smooth values. At zero response and without pipeline damage there are equilibria, as close to the static one as we like, in which both restrictions drop a little when the pipeline passes a certain level. The baseline without pipeline damage is such a case. Long-run leverage is slightly lower. The proof is in Supplement S4, and a [test](../tests/test_many_equilibria.py) checks every inequality on 4,000 random states. We have not extended them to positive responses.
+
+| Example, response | Family of Theorem 4 | Other equilibria found, at least from | to |
+|---|---:|---:|---:|
+| 1, 0 | 0 | −1.29 | +.85 |
+| 1, .4 | +.043 | −.98 | +.79 |
+| 2, 0 | 0 | −1.05 | +1.01 |
+| 2, .3 | +.047 | −.79 | +.93 |
+| 3, 0 | 0 | −1.47 | +.38 |
+| 3, .3 | −.016 | −1.01 | +.27 |
+| 4, 0 | 0 | −3.76 | +1.31 |
+| 4, .7 | +.097 | −.36 | +1.27 |
+
+Change in $\ln L_1$ from the static equilibrium at zero response, without pipeline damage to country 1, numerical. [Values](../outputs/scenario/weak_response/many_equilibria.csv)
+
+- **With the printed pipeline damage** ($h_1=.05$ in all four examples) the theorem does not apply. Other solutions still turn up in Example 1, with residuals below 1e−6: −.22 to +.21 at zero response and −.13 to +.49 at .4. [Values](../outputs/scenario/weak_response/printed_games.csv)
+- **At the baseline** $S_1=.35$ and $S_2=.36$. The theorem does not cover it, because both sides bear pipeline damage. The same program, started away from the certified equilibrium, returns to it at responses 0 and .7. In Examples 1 to 4 $S_1$ is −.53, −.91, −5.25 and −.30.
+- **Precedent.** For a linear-quadratic game Rowat (2007) reports in the abstract a continuum of nonlinear strategies that vanishes as the lower bounds on state and control are removed.
 
 ### Two cases outside the conditions of (d)
 

@@ -106,7 +106,7 @@ ADDITIONAL_ANALYSIS_PATHS = {
     "outputs/scenario/erosion_theorem": (
         "analysis.json", "decomposition.csv", "tie_formula.csv", "observation_design.csv", "odds_design.csv", "decomposition.pdf",
     ),
-    "outputs/scenario/weak_response": ("analysis.json", "decomposition.csv", "backfire.csv", "turning.csv", "larger_responses.csv", "larger_responses.json"),
+    "outputs/scenario/weak_response": ("analysis.json", "decomposition.csv", "backfire.csv", "turning.csv", "larger_responses.csv", "larger_responses.json", "one_controller.csv", "many_equilibria.csv", "printed_games.csv", "many_equilibria.json"),
     "outputs/scenario/uncoupled": ("analysis.json", "rest_states.csv", "contraction.csv", "numerical_checks.csv", "comparisons.csv", "unsettled.csv", "second_equilibrium.csv", "functional_forms.csv"),
     "outputs/scenario/independent_checks": ("analysis.json", "second_verifier.csv"),
     "outputs/scenario/rest_state": ("analysis.json", "signs.csv", "tiles.json"),

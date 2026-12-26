@@ -232,6 +232,12 @@
    "source_url": "https://www.hhs.se/contentassets/dbfe3327f48c4879a60655f68620984a/csd_workingpaper_20250106.pdf",
    "result": "host outside this environment's network on 2026-12-26, one attempt",
    "read": false
+  },
+  {
+   "title": "Tsutsui and Mino 1990",
+   "source_url": "https://doi.org/10.1016/0022-0531(90)90071-Q",
+   "result": "Bibliographic record (MaRDI portal) and descriptions in later papers seen in search results on 2026-12-26 only",
+   "read": false
   }
  ],
  "tls_note": "The repository orbilu.uni.lu sends an incomplete certificate chain, which this machine cannot verify. Certificate checks were never switched off. The two open texts were read through the session's web reader."

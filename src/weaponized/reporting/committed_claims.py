@@ -83,7 +83,7 @@ def committed_files(root: Path, revision: str = "HEAD") -> dict:
 
 def left_out(path: str) -> bool:
     """What the release manifest does not list: logs, leftovers of LaTeX, and manifests, of which the current one cannot hold its own digest."""
-    return Path(path).name == Path(MANIFEST).name or Path(path).suffix in {".aux", ".log", ".out", ".fls", ".fdb_latexmk", ".blg"}
+    return Path(path).name == Path(MANIFEST).name or Path(path).suffix in {".aux", ".log", ".out", ".fls", ".fdb_latexmk", ".blg", ".bbl", ".toc"}
 
 
 def check_manifest(registered: dict, found: dict) -> dict:

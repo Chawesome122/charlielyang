@@ -319,6 +319,7 @@ def game(cert): return {k: [Q(x) for x in v] for k, v in cert['parameters'].item
 def cell_from(cert):
     E = np.array(cert['exponents'], dtype=int); nt = E.shape[1]-4
     if nt == 0: E = np.c_[E, np.zeros((len(E), 2), int)]
+    assert len({tuple(e) for e in E.tolist()}) == len(E), "a repeated exponent"
     s, si = uniq(E[:, :4]); t, ti = uniq(E[:, 4:])
     P = []
     for row in cert['value']:

@@ -47,7 +47,7 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 - **Status:** established for gains and costs that are powers and growth functions that meet a printed condition.
 - **Statement:** Theorem 3. The part of the loss that is the lower restriction is at least $\gamma/(\gamma+\varepsilon)$, one half in the baseline model and one third if marginal cost rises with the square of the restriction.
 - **Support:** [proof and cases](uncoupled_theorem.md#theorem-3-other-growth-gain-and-cost-functions), [numbers](../outputs/scenario/uncoupled/functional_forms.csv), [rational example](../certificates/verify_benchmark.py), [tests at random parameters](../tests/test_publication_candidate.py).
-- **Against it:** if the marginal response dies away the result fails, even if that happens over a range only. In a printed example leverage rises by 3%.
+- **Against it:** if growth has a ceiling the condition fails somewhere. In a printed example leverage rises by 3%. For convex growth the direction survives without the condition.
 - **Checked by:** see the [response to the reviews](internal_review_response.md#later-checks).
 
 ### 1. Exact feedback equilibria exist for every response pair up to .7 in size
@@ -60,7 +60,7 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 
 ### 2. Equilibria exist in which a restriction sits at its upper limit
 - **Status:** established, by computer-assisted proof.
-- **Statement:** Theorem S1 in the supplement, at complementarity .4 and responses up to .4 from capability zero, .5 from .1.
+- **Statement:** Theorem S1 in the supplement, at complementarity .4, for all pairs up to .2 in size and at listed pairs up to .4 from capability zero, and at .5 from .1.
 - **Assumptions:** the printed box, equilibrium policies kept in their certified ranges, and the inequalities that the program checks on every subbox.
 - **Support:** [theorem and proof](binding_action_theorem.md), [program](../certificates/verify_binding.py), [24 cases](../outputs/scenario/binding_actions/binding_certificates.csv).
 - **Against it:** an AI referee outside the project found that the first proof assumed the global field it was meant to build. The rebuilt proof was then attacked by two workers. Both found the same circular order of steps and the same repair. No certificate changed. A third found that the printed conditions left out bounds on a ratio, which the program uses and four listed cases need. They are now stated. **This proof most needs an outside reader.** Nothing else in the paper uses it.
@@ -84,13 +84,14 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 - **Corrected:** the published formula left out the rival's reply to the controller's pipeline. At the baseline that term is −.000002. At other parameters it can turn the sign.
 
 ### 4b. The sign can turn when the restrictions interact
-- **Status:** established near zero response by a formula, and on ranges of the response in three examples by computer-assisted proof.
+- **Status:** established near zero response by a formula, and on ranges of the response in three examples by computer-assisted proof, each time along one analytic family of equilibria.
+- **Not unique (Theorem S3):** where the controller wants a stronger target, infinitely many smooth equilibria lie next to this family. This is proved for small responses, one responding target and no pipeline damage to the controller. With the damage of the certified examples it is shown numerically in one. Some have more long-run leverage and some less, so the model need not determine the sign there. At the baseline no smooth neighbour was found. Small jumps are not excluded. [Statement and sizes](weak_response_theorem.md#other-equilibria-theorem-s3), [values](../outputs/scenario/weak_response/many_equilibria.csv).
 - **Statement:** Corollary 1 and Theorem S2. (a) At the margin of the zero-response rest state the controller gains from a stronger target only if it loses more to its rival's restriction than it gains from its own. (b) If more restriction by the controller hurts the rival, erosion is safe while $d_iL_j+h_iu_j^2\le\frac94a_iL_i$. At the baseline the left side is .72 and .65 times $a_iL_i$. (d) Where leverage rises, the controller restricts more in the long run. Its rival does too if the controller bears no pipeline damage or the rival gains at the margin from the controller's restriction.
 - **Certified on a range:** leverage *rises* with every response from 0 to .4, .3 and .7 in Examples 1, 2 and 4. In Example 4 it is then at least 10% higher. [28 cells](../certificates/stronger_response.json.gz), [program](../certificates/verify_ray.py).
 - **Certified near zero:** three families, among them Example 3. In Example 1 the harm coefficient is only twice the gain. [Certificates](../certificates/reversal.json), [program](../certificates/verify_reversal.py), [table](../outputs/scenario/weak_response/turning.csv).
 - **Against it:** the losses in these examples are 30 to 145 times the gains. In Example 3 the reversal does not last: by numerical solution leverage is below its starting level from a response of .3 on. Outside the conditions in (d) the rival can restrict less.
 - **Corrected:** an earlier version read the baseline thresholds of 53 and 27 as "only extreme harm reverses the sign". Another said that the controller must lose more than twice what it gains, without counting pipeline damage. That is false: a reviewer found a reversal at .14.
-- **Open:** a rule for responses that are not small. [Numerical solutions](../outputs/scenario/weak_response/larger_responses.csv) reach .7 in three examples and .6 in one.
+- **Open:** a rule for responses that are not small, and an argument that selects one of the equilibria. [Numerical solutions along the family of Theorem 4](../outputs/scenario/weak_response/one_controller.csv) reach .7 in all four examples.
 
 ### 5. Each certified policy leads to one long-run state
 - **Status:** established for starts in the printed box.

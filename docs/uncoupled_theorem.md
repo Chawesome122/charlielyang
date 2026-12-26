@@ -120,7 +120,7 @@ At the margin at $\beta=0$ with $u<1$ the share is between one half and two thir
 5. **Negative responses.** On any interval $[-c,c]$ with $c\le3$ on which $\Lambda<1$, long-run leverage is strictly decreasing in the response.
 6. **Without settling.** For *all* positive parameters and from every start, the most that the restrictor can earn from its own chokepoint, $\max_uJ$, falls strictly in $\beta\ge0$.
 
-**Example with zero share.** $a/k=3$ and $g=\delta=\rho=\kappa=1$. At responses .05 and .10 the action is one, and leverage falls from .4875 to .4750. $\Lambda\le.23$, so Theorem 1 applies and paths do settle. The supervisor found this case. [Comparisons](../outputs/scenario/uncoupled/comparisons.csv)
+**Example with zero share.** $a/k=3$ and $g=\delta=\rho=\kappa=1$. At responses .05 and .10 the action is one, and leverage falls from .4875 to .4750. $\Lambda\le.23$, so Theorem 1 applies and paths do settle. A supervisor who works through another AI system found this case. [Comparisons](../outputs/scenario/uncoupled/comparisons.csv)
 
 ### Proof
 
@@ -148,9 +148,9 @@ and $-c\le0$ for $|x|\nu\le1$. So $L$ falls in $x$. By Theorem 1 each $\beta\in[
 
 Replace $e^{\beta s}$ by $\Phi(\beta s)$, the gain by $aum^\gamma$ and the marginal cost $ku$ by $ku^\varepsilon$, with $\gamma,\varepsilon>0$ and $\Phi$ positive, twice continuously differentiable and strictly increasing. Let
 $$N(x)=\frac{\kappa}{\rho+\kappa}\cdot\frac{g\,x\,\Phi'(x)}{\rho+\delta+g\Phi(x)}\quad\text{never fall in }x\ge0 .$$
-Then the only possible rest state solves $u=\min\{1,[\frac akm^\gamma(1-\gamma N(\beta u))]_+^{1/\varepsilon}\}$ with $[v]_+=\max(v,0)$, and this has one solution. Parts 2, 4 (for the restriction) and 6 of Theorem 2 hold. In part 3 "more than one half" becomes "at least $\gamma/(\gamma+\varepsilon)$". For small enough $\beta\ge0$ there is exactly one equilibrium in continuous own-target strategies on every box $r\le\bar r<1$ that growth cannot leave, and every own-target equilibrium path settles.
+Then the only possible rest state solves $u=\min\{1,[\frac akm^\gamma(1-\gamma N(\beta u))]_+^{1/\varepsilon}\}$ with $[v]_+=\max(v,0)$, and this has one solution. Parts 2, 4 (for the restriction) and 6 of Theorem 2 hold. In part 3 "more than one half" becomes "at least $\gamma/(\gamma+\varepsilon)$". For small enough $\beta\ge0$ every own-target equilibrium path settles. On each box $r\le\bar r<1$ that growth cannot leave there is exactly one equilibrium in continuous own-target strategies for all $\beta\ge0$ below a bound that may depend on the box.
 
-*Corrected on December 26, 2026.* An earlier version did not say that such an equilibrium exists for these functions, and its formula had no $[\cdot]_+$, although $\gamma N$ can exceed one. An internal reviewer found both.
+*Corrected on December 26, 2026.* An earlier version did not say that such an equilibrium exists for these functions, and its formula had no $[\cdot]_+$, although $\gamma N$ can exceed one. An internal reviewer found both. Another found that the bound for existence may depend on $\bar r$, which was not said.
 
 *Why.* Below the limit $\varepsilon|\Delta\ln u|=\gamma|\Delta\ln m|+|\Delta\ln(1-\gamma N)|$. The rest of the proof is that of Theorem 2, with $x=\beta u$ as parameter. It is written out in the paper, Appendix A.
 
@@ -164,7 +164,9 @@ Then the only possible rest state solves $u=\min\{1,[\frac akm^\gamma(1-\gamma N
 [All cases](../outputs/scenario/uncoupled/functional_forms.csv), U.S. values with $q=0$. A direct numerical optimization settles at each printed rest state.
 
 - **When it holds.** For the exponential, for $1+x^p$ with $p=1$ or $p\ge2$, and whenever $\ln\Phi$ is convex.
-- **When it fails.** If the marginal response dies away, even over a range only. With $\Phi=1+2x^4/(1+x^4)$ and $g=\delta=.3$ a response of 25 instead of 8 *raises* the restriction from .17 to .20 and leverage by 3%. The target is close to the most it can reach, so holding back no longer buys anything. Leverage is then still about a quarter of its level without a response. Growth without a ceiling does not help: adding $x^2/500$ to $\Phi$ keeps the failure. The rest states are exact. That play settles there is numerical.
+- **When it must fail.** If growth has a ceiling, because $x\Phi'(x)$ then returns to zero. A marginal response that merely declines can meet the condition: $\Phi=(1+x)^p$ with $0<p<1$ does.
+- **Convex growth.** If $\Phi$ is convex and each response has one rest state, leverage falls even where $N$ falls. There $1/x\le1/x+\Phi''/\Phi'<g\Phi'/(\rho+\delta+g\Phi)<-(\ln m)'$, while $(\ln u)'\le1/x$ because $\beta=x/u(x)$ rises. So a reversal without interaction needs growth that flattens somewhere, or several rest states for one response. (One worker proposed this argument and the lead checked it.)
+- **An example of failure.** With $\Phi=1+2x^4/(1+x^4)$ and $g=\delta=.3$ a response of 25 instead of 8 *raises* the restriction from .17 to .20 and leverage by 3%. The target is close to the most it can reach, so holding back no longer buys anything. Leverage is then still about a quarter of its level without a response. Growth without a ceiling does not help: adding $x^2/500$ to $\Phi$ keeps the failure. The rest states are exact. That play settles there is numerical.
 - **What it means.** The direction is robust. The half is a property of quadratic cost.
 
 ## What is not claimed
@@ -176,7 +178,7 @@ Then the only possible rest state solves $u=\min\{1,[\frac akm^\gamma(1-\gamma N
 
 ## With complementarity the answer can reverse
 
-With $q>0$ the actor may gain from a more capable target, because it then restricts less later and the rival answers less. If the rival's restriction costs it much more than its own restriction earns, leverage *rises* in the response. This happens in exact equilibria at parameters of ordinary size. The rule and the certified cases are in the [note on small responses](weak_response_theorem.md#the-total-can-turn-as-well).
+With $q>0$ the actor may gain from a more capable target, because it then restricts less later and the rival answers less. If the rival's restriction costs it much more than its own restriction earns, leverage *rises* in the response. This happens in exact equilibria in which no single coefficient is extreme, although the losses are 30 to 145 times the gains. The rule and the certified cases are in the [note on small responses](weak_response_theorem.md#the-total-can-turn-as-well).
 
 ## Checks
 

@@ -26,9 +26,14 @@ Prepared December 26, 2026. It covers what changed since commit `23490a9`, whose
 | Corollary 1(b): erosion if $d_iL_j+h_iu_j^2\le\frac94a_iL_i$ and $\Gamma_j\le0$ | A parameter set with a positive total |
 | Theorem 3: leverage falls for other growth, gain and cost functions if $N$ never falls, and at least $\gamma/(\gamma+\varepsilon)$ of the fall is the lower restriction | A growth function that meets the condition and gives a higher rest leverage at a higher response |
 | Corollary 1(a): $i$ wants a stronger target exactly if $-q_j\Gamma_i>\Delta u_i$ | A sign error in $\partial_{r_i}V_i^0$ |
-| Corollary 1(d): where leverage rises both restrictions rise, if $h_i=0$ | A rival whose restriction falls |
+| Corollary 1(d): where leverage rises the controller's restriction rises. The rival's does too if $h_i=0$ or $\Gamma_j\ge0$. The controller wants a stronger target if $h_i=0$ or $\Gamma_j\le0$ | A case inside these conditions that fails. Two outside them are printed in Supplement S4 |
+| Theorem 3, existence: one equilibrium in continuous own-target strategies for small responses | A $\Phi$, $\gamma$ or $\varepsilon$ that meets the conditions and breaks the contraction |
 | Supplement S3: (H4) with ratio bounds is what the verifier checks | A quantity that `verify_binding.py` bounds and the text does not name |
-| Three certified reversals | A failed inequality in [`verify_reversal.py`](../certificates/verify_reversal.py), or a gap in the argument in its header |
+| Theorem S2: leverage rises with every response from 0 to .4, .3 and .7 in three games | A false cell that [`verify_ray.py`](../certificates/verify_ray.py) accepts, or an equilibrium computed by other means whose rest state lies outside its bounds |
+| Theorem S3(a): no other *smooth* equilibrium nearby if $0<S_1<1$ | A second continuously differentiable solution of the one-controller equation with a slope close by |
+| Theorem S3(b): infinitely many equilibria near that of Theorem 4 if $-q_2\Gamma_1>\Delta u_1$ or $S_1>1$, with $\beta_2=h_1=0$ | A gap in the method of characteristics on the box, or a profitable deviation from a member that [`one_controller.py`](../src/weaponized/game/one_controller.py) builds |
+| Supplement S4: equilibria with small jumps next to the static one at the baseline with $h_1=0$ | A profitable deviation at the jump |
+| Three certified reversals near zero response | A failed inequality in [`verify_reversal.py`](../certificates/verify_reversal.py), or a gap in the argument in its header |
 | The box of primitives, 2.5% around the baseline | A failure of [`verify_region.py`](../certificates/verify_region.py)'s written argument. Only one program covers this |
 
 ```bash

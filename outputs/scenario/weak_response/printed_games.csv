@@ -1,0 +1,9 @@
+example,response,start_moved_by,change_in_log_leverage,restriction,rival_restriction,least_action,largest_action,residual_below
+Example 1,0.0,-0.012,-0.217,0.0856,0.4350,0.06,0.46,1e-07
+Example 1,0.0,0.01,0.068,0.1139,0.4805,0.07,0.52,1e-07
+Example 1,0.0,0.03,0.209,0.1310,0.5212,0.01,0.59,1e-06
+Example 1,0.4,-0.012,-0.133,0.0961,0.4436,0.05,0.47,1e-06
+Example 1,0.4,0.01,0.168,0.1315,0.4880,0.10,0.51,1e-07
+Example 1,0.4,0.03,0.488,0.1843,0.5246,0.12,0.56,1e-07
+Baseline,0.0,0.03,-0.000,0.3779,0.3861,0.38,0.40,1e-12
+Baseline,0.7,0.03,-0.306,0.3204,0.3775,0.24,0.39,1e-07

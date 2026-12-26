@@ -1,6 +1,6 @@
 # Checking the equilibrium certificates
 
-These files prove that exact stationary feedback equilibria exist in the hypothetical four-state game. The argument is in the [certificate review](../docs/feedback_certificates_review.md). You need Python 3.10 or later and nothing else for the main verifier. The other checks also need NumPy, for 64-bit integers.
+These files prove that exact stationary feedback equilibria exist in the hypothetical four-state game. The argument is in the [certificate review](../docs/feedback_certificates_review.md). You need Python 3.10 or later and nothing else for the main verifier. Some other checks also need NumPy, as listed below.
 
 ```bash
 python3 -I certificates/verify_certificate.py certificates/points.json
@@ -37,7 +37,7 @@ The others import the first one. Each prints a refusal with its reason.
 | `verify_difference.py` | The response square again: existence, one rest state, all signs, and the ordinary difference of the two shares kept. Double precision with a bound on every rounding error | NumPy |
 | `verify_benchmark.py` | The two constants in the proof of [Theorem 1](../docs/uncoupled_theorem.md), the withdrawal shares at and below the limit, linear growth and a response that fades (Theorem 3), the second equilibrium | Nothing |
 | `verify_reversal.py` | Exact equilibria in which the sign of erosion [turns](../docs/weak_response_theorem.md#the-total-can-turn-as-well) | Nothing |
-| `verify_ray.py` | [Theorem S2](../docs/weak_response_theorem.md#the-total-can-turn-as-well): leverage and restrictions rise with every response on three ranges. Each cell goes through `verify_certificate.py` with `verify_rest.py` and, separately, through `verify_difference.py`. `verify_connection.py` joins neighbours | NumPy |
+| `verify_ray.py` | [Theorem S2](../docs/weak_response_theorem.md#the-total-can-turn-as-well): leverage and restrictions rise with every response on three ranges. Each cell goes through `verify_certificate.py` with `verify_rest.py` and, separately, through `verify_difference.py`. `verify_connection.py` joins neighbours. The first cell of a range is shown to start at the static equilibrium. Other equilibria [exist nearby](../docs/weak_response_theorem.md#other-equilibria-theorem-s3) | NumPy |
 | `verify_region.py` | Near zero response: existence, one rest state and erosion on a *box of primitives* around the baseline | NumPy, `verify_difference.py` |
 | `verify_attribution.py` | The attribution thresholds and shipping bounds of the two cases, from the monthly and yearly tables | Nothing |
 

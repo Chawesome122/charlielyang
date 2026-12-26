@@ -38,6 +38,7 @@ def expand(cert, center, radii, tau):
     """The polynomials of a cell in the coordinates of a smaller polydisc: integers in 2^-BITS and an error bound per
     coefficient sum. Exact integer arithmetic with object arrays."""
     exponents = [tuple(e) for e in cert["exponents"]]
+    need(len(set(exponents)) == len(exponents), "a repeated exponent")
     n = [max(e[l] for e in exponents) + 1 for l in range(4)]
     moves = len(tau)
     power = [[(t**k * (1 << FINE)).__round__() for k in range(max((e[4 + j] for e in exponents), default=0) + 1)] for j, t in enumerate(tau)]
