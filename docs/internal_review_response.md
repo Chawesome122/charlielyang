@@ -189,6 +189,7 @@ They checked the step formula symbolically, both derivative bounds term by term,
 
 ## 5. What failed
 
+- The first full runs of the candidate. Four references had been added by hand to a file that the pipeline regenerates, so the rebuilt papers lacked them. [Record](../outputs/diagnostics/release_attempts/2026-12-26_04e05f3_failed.json). Fixed, with a test, and both runs were repeated.
 - A general sign rule for the interaction case at larger responses. None was found.
 - A certified equilibrium with a binding limit at responses of .7 from low capability. The method cannot reach it.
 - A box of primitives that covers the whole response square. The certified box is small and near zero response.

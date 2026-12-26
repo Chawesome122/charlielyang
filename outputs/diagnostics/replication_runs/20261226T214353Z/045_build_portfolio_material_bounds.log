@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "freeze": "2026-10-11",
+  "aligned_quarters": 4,
+  "original_numeric_cells_checked": 12,
+  "grade_recipe_cases": 4,
+  "lp_verifications": 336,
+  "threshold_comparisons": 448,
+  "adaptation_cut_comparisons": 288,
+  "max_lp_ceiling_error_tonnes": 1.8189894035458565e-12,
+  "maximum_lp_dual_gap": 1.1102230246251565e-16,
+  "maximum_lp_mass_balance_error_tonnes": 1.8189894035458565e-12,
+  "empirical_bloc_service_identified": false,
+  "empirical_N_minus_one_service_identified": false,
+  "empirical_forecast_cells_admitted": 0,
+  "mass_ceiling_scope": "conditional_named_two_owner_portfolio_only",
+  "empirical_bloc_endpoint_information": [
+    0,
+    1
+  ],
+  "empirical_bloc_n_minus_one_endpoint_information": [
+    0,
+    1
+  ]
+}

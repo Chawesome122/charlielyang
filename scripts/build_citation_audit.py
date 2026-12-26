@@ -106,10 +106,9 @@ def date_string(message: dict, key: str) -> str:
     return "-".join(str(v).zfill(4 if i == 0 else 2) for i, v in enumerate(parts))
 
 
-def main() -> None:
+def build() -> tuple[list[dict], str]:
+    """The audit rows and the text of manuscript/references.bib. Entries added to that file by hand are lost: use primary_sources.bib."""
     rows, bibliography = [], []
-    manuscripts = ROOT / "manuscript"
-    manuscripts.mkdir(exist_ok=True)
     for index in range(1, 41):
         key = f"R{index:02d}"
         path = ROOT / "data/raw/literature" / (key + "_crossref.json")
@@ -168,11 +167,17 @@ def main() -> None:
                 fields["note"] = "Original agency entry archived and read; see source-to-claim audit and legal chronology for binding details."
         bibliography.append("@" + kind + "{" + key + ",\n" + ",\n".join("  " + name + " = {" + tex(str(value)) + "}" for name, value in fields.items() if value) + "\n}\n")
         rows.append(row)
+    return rows, "% Generated from archived evidence. Verification limitations remain explicit.\n\n" + "\n".join(bibliography)
+
+
+def main() -> None:
+    rows, bibliography = build()
+    (ROOT / "manuscript").mkdir(exist_ok=True)
     with (ROOT / "metadata/citation_audit.csv").open("w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
-    (manuscripts / "references.bib").write_text("% Generated from archived evidence. Verification limitations remain explicit.\n\n" + "\n".join(bibliography))
+    (ROOT / "manuscript/references.bib").write_text(bibliography)
     print(f"Built {len(rows)} auditable bibliography entries; no network access.")
 
 

@@ -1,0 +1,9 @@
+{'model': 'stage_only', 'n': 347, 'completed': 19, 'expected': 18.179, 'observed_over_expected': 1.045, 'ratio_p025': 0.617, 'ratio_p975': 1.485, 'slope': 1.945, 'slope_p025': 0.962, 'slope_p975': 3.021, 'intercept': 2.62, 'sponsors': 279}
+{'model': 'target_only', 'n': 347, 'completed': 19, 'expected': 18.552, 'observed_over_expected': 1.024, 'ratio_p025': 0.627, 'ratio_p975': 1.424, 'slope': 1.219, 'slope_p025': 0.775, 'slope_p975': 1.957, 'intercept': 0.531, 'sponsors': 279}
+{'model': 'target_plus_stage', 'n': 347, 'completed': 19, 'expected': 18.474, 'observed_over_expected': 1.028, 'ratio_p025': 0.629, 'ratio_p975': 1.434, 'slope': 1.175, 'slope_p025': 0.767, 'slope_p975': 1.859, 'intercept': 0.437, 'sponsors': 279}
+{'printed_target_in_2024': 'due 2024 or earlier', 'projects': 8, 'completed': 3, 'unlinked': 1, 'share_low': 0.375, 'share_high': 0.5}
+{'printed_target_in_2024': 'due 2025', 'projects': 46, 'completed': 11, 'unlinked': 3, 'share_low': 0.239, 'share_high': 0.304}
+{'printed_target_in_2024': 'due 2026', 'projects': 54, 'completed': 1, 'unlinked': 6, 'share_low': 0.019, 'share_high': 0.13}
+{'printed_target_in_2024': 'due 2027 or later', 'projects': 70, 'completed': 0, 'unlinked': 6, 'share_low': 0.0, 'share_high': 0.086}
+{'printed_target_in_2024': 'no exact year', 'projects': 208, 'completed': 4, 'unlinked': 23, 'share_low': 0.019, 'share_high': 0.13}
+{'printed_target_in_2024': 'all due by 2025', 'projects': 54, 'completed': 14, 'unlinked': 4, 'share_low': 0.259, 'share_high': 0.333}

@@ -1,0 +1,101 @@
+{
+ "outcome": "FAILED. Not a release. Both runs built the paper and the supplement with unresolved citations.",
+ "cause": "Four entries (Hirschman1945, EatonEngers1992, Haavelmo1943, Manski2003) had been added by hand to manuscript/references.bib, which scripts/build_citation_audit.py regenerates. The rebuild dropped them.",
+ "missed_earlier": "An interrupted run had already changed the same file. It was restored without asking why.",
+ "fix": "The entries now stand in manuscript/primary_sources.bib, and tests/test_bibliography.py checks that the generated file is what its script writes and that every cited key has an entry.",
+ "scope": "Publication candidate of December 26, 2026. Separate from the records of earlier releases",
+ "started_from": "b57db042057efc7c5ea8136c230d07adc0a43a63",
+ "code_commit": "04e05f3f36edae02ee5f21ba704e3259a0e4f477",
+ "committed_evidence_checked_before_the_run": {
+  "passed": true,
+  "claims": 184,
+  "distinct_evidence_files": 178,
+  "revision": "04e05f3f36edae02ee5f21ba704e3259a0e4f477"
+ },
+ "complete_validation_passed": false,
+ "host": {
+  "command": "python scripts/replicate.py",
+  "network": "not used by the pipeline",
+  "steps": 132,
+  "failed_steps": [
+   "scripts/validate.py",
+   "latexmk revised_paper.tex then_verified_convergent_pdflatex",
+   "latexmk revised_supplement.tex then_verified_convergent_pdflatex"
+  ],
+  "tests": 1039,
+  "test_failures": 0,
+  "test_skips": 0,
+  "validation_checks": 15986,
+  "validation_failures": [
+   "Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"
+  ]
+ },
+ "container": {
+  "command": "python scripts/container_extension_check.py",
+  "network": "none",
+  "image_built_from": "git archive of 04e05f3, project Dockerfile, pinned base image",
+  "image": "sha256:c489d75276692b5c29486c28ff57fb2c25148032bf6e9610efea97697cc53f6c",
+  "exit_code": 1,
+  "started_utc": "2026-12-26T21:44:29.28325578Z",
+  "finished_utc": "2026-12-26T23:13:51.90266524Z",
+  "steps": 132,
+  "failed_steps": [
+   "scripts/validate.py",
+   "latexmk revised_paper.tex then_verified_convergent_pdflatex",
+   "latexmk revised_supplement.tex then_verified_convergent_pdflatex"
+  ],
+  "tests": 1039,
+  "test_failures": 0,
+  "test_skips": 4,
+  "validation_checks": 15986,
+  "validation_failures": [
+   "Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"
+  ],
+  "own_report": {
+   "passed": false
+  },
+  "artifacts_compared": 602,
+  "artifacts_identical": 602,
+  "artifacts_that_differ": [],
+  "claims_compared_with_host": 184,
+  "claims_scientifically_identical": "not computed in this record. The container compared its rebuilt claims with the committed ones: 184 of 184 identical",
+  "report": "outputs/diagnostics/claude_publication_container_replay.json"
+ },
+ "wider_comparison": {
+  "folders": [
+   "outputs/empirical",
+   "outputs/scenario",
+   "outputs/conditional"
+  ],
+  "files": 724,
+  "identical": 714,
+  "differ": [
+   "outputs/empirical/opacity/module_manifest.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_negative_n17_mid_player0.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_negative_n17_mid_player1.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_negative_n17_zero_player0.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_negative_n17_zero_player1.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_positive_n17_zero_player0.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_positive_n17_zero_player1.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_positive_n21_zero_player0.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_positive_n21_zero_player1.json",
+   "outputs/scenario/game/independent_saved_candidate_audit.json"
+  ],
+  "in_one_run_only": []
+ },
+ "manuscripts": {
+  "main": 99,
+  "revised_paper": 27,
+  "revised_supplement": 18,
+  "same_text_in_both": {
+   "main": true,
+   "revised_paper": true,
+   "revised_supplement": true
+  }
+ },
+ "large_games_recomputed": false,
+ "same_machine": true,
+ "second_machine_reproduction": false,
+ "external_specialist_review": false,
+ "meaning_of_tests": "Tests check code, printed numbers and stated assumptions. They do not check a written proof."
+}
