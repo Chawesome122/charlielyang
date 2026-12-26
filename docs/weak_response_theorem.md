@@ -1,4 +1,4 @@
-# How adaptation lowers leverage in equilibrium: an exact formula
+# How adaptation changes leverage near zero response: an exact formula (Theorem 4 and Corollary 1)
 
 Every parameter is hypothetical. **Corrected on December 26, 2026.** The formula published before dropped one term. Five derivations now agree on the version below: one by an outside AI referee, one by the author, and by two AI workers inside the project one symbolic, one by hand and one from the full nonlinear equations. A differential-games specialist has not reviewed it. [Superseded version](superseded/weak_response_theorem_before_20261226.md)
 
@@ -12,6 +12,8 @@ At $\beta=0$ actions do not move capabilities, and the analytic equilibrium is e
 
 Player $i$ restricts capability $r_i$. Its rival is $j$. At the zero-response rest state $r_i=g_i/(g_i+\delta_i)$, $m_i=1-r_i$, and
 $$u_i=\frac{k_ja_im_i+q_ia_jm_j}{\Delta},\qquad \Delta=k_ik_j-q_iq_j>0,\qquad L_i=u_im_i .$$
+In the paper $x_i$ is called $w_i$, $G_i$ is $\Gamma_i$ and $\Phi_i$ is $\phi_i$.
+
 $x_i=k_ja_im_i/(\Delta u_i)\in(0,1]$ is the part of $u_i$ that comes from $i$'s own gain. It is one without complementarity. The effect of a small rise in the rival's action on $i$ is
 $$G_i=q_iu_i-d_im_j-\frac{\kappa_jh_iu_j}{\rho_i+\kappa_j}.$$
 
@@ -88,17 +90,19 @@ Log points per unit of the target's response.
 
 Compare two flows at rest: what the actor gains from its own restriction, $a_iL_i$, and what it loses to its rival's, $d_iL_j$.
 
-**Corollary.** In the theorem:
+**Corollary 1.** In the theorem:
 
-- **(a)** If $q_j=0$, leverage falls in the response.
-- **(b)** Suppose more restriction by $i$ hurts $j$ at the margin ($G_j\le0$). Then leverage falls whenever $d_iL_j+h_iu_j^2\le\frac94\,a_iL_i$.
-- **(c)** No condition on $d_i/a_i$ alone is enough. With $q_i=h_i=0<q_j$ leverage *rises* exactly if
+- **(a) Wanting a stronger target.** At the zero-response rest state $i$'s value rises in its target's capability exactly if $-q_jG_i>\Delta u_i$. This requires $d_iL_j+h_iu_j^2>a_iL_i$: at the margin $i$ loses more to its rival's restriction than it gains from its own. The term $h_iu_j^2$ is pipeline damage. It counts twice its payoff flow, because it is a marginal loss.
+- **(b) Safe range.** Leverage falls in the response if $q_j=0$. It also falls if more restriction by $i$ hurts $j$ at the margin ($G_j\le0$) and $d_iL_j+h_iu_j^2\le\frac94\,a_iL_i$.
+- **(c) Exact rule.** No condition on $d_i/a_i$ alone is enough. With $q_i=h_i=0<q_j$ leverage *rises* exactly if
 $$\frac{d_i}{a_i}>\frac{m_ik_j}{m_jq_j}\Bigl(1+\frac2{\Phi_i}\Bigr),\qquad\Phi_i=\frac{\kappa_i(g_i+\delta_i)}{(\rho_i+\kappa_i)(\rho_i+g_i+\delta_i)}<1 .$$
 
-*Proof.* Put $N_i=-G_i$, $z_i=q_ia_jm_j/(k_ja_im_i)$ and $\epsilon_i=\frac{\varphi_i\varphi_j}{1-\varphi_i\varphi_j}\cdot\frac{\rho_i+g_i+\delta_i}{\rho_i+\kappa_j+g_i+\delta_i}$. The formula is the same as
+- **(d) Both restrict more.** Where leverage rises, $i$'s long-run restriction rises. If $h_i=0$, its rival's does too, and $i$ wants a stronger target.
+
+*Proof.* (a) is the slope $\partial_{r_i}V_i^0$ above. If $-q_jG_i>\Delta u_i$, multiply by $u_j$ and use $k_ju_j\ge q_ju_i$, $\Delta u_i\ge k_ja_im_i$ and $-G_i\le d_im_j+h_iu_j$. For the rest put $N_i=-G_i$, $z_i=q_ia_jm_j/(k_ja_im_i)$ and $\epsilon_i=\frac{\varphi_i\varphi_j}{1-\varphi_i\varphi_j}\cdot\frac{\rho_i+g_i+\delta_i}{\rho_i+\kappa_j+g_i+\delta_i}$. The formula is the same as
 $$\frac{\partial\ln L_i}{\partial\beta_i}\Big|_0=-\frac{r_iu_i}{1+z_i}\Bigl\{2+z_i+\Phi_i\Bigl[1-(1+\epsilon_i)\frac{q_jN_i}{\Delta u_i}\Bigr]+\frac{e_iN_j}{u_i}\Bigr\},$$
 $$e_i=\frac{q_iq_j\kappa_i\kappa_j^2h_i(g_i+\delta_i)}{\Delta^2(\rho_j+\kappa_j)(\rho_i+\kappa_j+g_i+\delta_i)(\rho_i+2\kappa_j)\,\sigma_i(1-\varphi_i\varphi_j)}\ge0 .$$
-(a) The bracket is at least $2$. (b) If the sign turns and $N_j\ge0$, then $(1+\epsilon_i)q_jN_i>\Delta u_i\bigl(1+\frac{2+z_i}{\Phi_i}\bigr)>3\Delta u_i\ge3k_ja_im_i$. Multiply by $u_i$ and use $q_ju_i\le k_ju_j$ to get $(1+\epsilon_i)\,u_jN_i>3a_iL_i$. Here $u_jN_i\le d_iL_j+h_iu_j^2$, and $\varphi_i\varphi_j<\frac14$ gives $\epsilon_i<\frac13$. (c) $\epsilon_i=z_i=e_i=0$, $N_i=d_im_j$ and $u_i=a_im_i/k_i$. ∎
+(b) If $q_j=0$, the bracket is at least $2$. If the sign turns and $N_j\ge0$, then $(1+\epsilon_i)q_jN_i>\Delta u_i\bigl(1+\frac{2+z_i}{\Phi_i}\bigr)>3\Delta u_i\ge3k_ja_im_i$. Multiply by $u_i$ and use $q_ju_i\le k_ju_j$ to get $(1+\epsilon_i)\,u_jN_i>3a_iL_i$. Here $u_jN_i\le d_iL_j+h_iu_j^2$, and $\varphi_i\varphi_j<\frac14$ gives $\epsilon_i<\frac13$. (c) $\epsilon_i=z_i=e_i=0$, $N_i=d_im_j$ and $u_i=a_im_i/k_i$. (d) The direct part is negative, so $\ln u_i$ rises where $\ln L_i$ does. If $h_i=0$, then $A=B=0$, and the rival's first-order condition gives $k_j\dot u_j=q_j\dot u_i$ at rest. Also $\epsilon_i=e_i=0$, so the bracket is negative only if $q_jN_i>\Delta u_i$. ∎
 
 The condition is linear in $d_i$, so there is one threshold.
 
@@ -113,7 +117,9 @@ The condition is linear in $d_i$, so there is one threshold.
 [Table](../outputs/scenario/weak_response/turning.csv) · [Parameters](../certificates/reversal.json) · [Standalone verifier](../certificates/verify_reversal.py)
 
 - **The thresholds 53 and 27 describe the baseline and not the model.** An earlier version read them as "only extreme harm reverses the sign". That was too strong.
-- **What the reversing cases share.** The target is already nearly independent, the actor itself is not, and the rival answers strongly. The *flow* of harm is then large: 40, 30 and 38 times the gain flow in the three cases. At the baseline $d_iL_j+h_iu_j^2$ is .72 and .65 times $a_iL_i$.
+- **What the reversing cases share.** The loss is large: $d_1L_2+h_1u_2^2$ is 40, 30 and 39 times $a_1L_1$. The sign turns at 25, 18 and 28. At the baseline the ratio is .72 and .65, and the sign would turn at 55. In the first case the target is already nearly independent, the actor is not, and the rival answers strongly. The third is the baseline with large harm.
+- **Both sides restrict more.** Per unit of $\beta_1$ the long-run restrictions change by $+.025$ and $+.020$, by $+.043$ and $+.032$, and by $+.306$ and $+.122$.
+- **The bound $\frac94$ is not sharp.** A reviewer's search found no reversal below about 2.6. Leaving pipeline damage out of the loss gives a false rule: with $h_1=1.2$ leverage can rise although $d_1L_2$ is only .14 of $a_1L_1$.
 - **What the certificate says.** For every $\beta_1$ up to the stated size and $\beta_2=0$ there is an exact equilibrium with interior actions on a box of capabilities of half-width .01 and all pipelines in $[0,1]$. Leverage at its rest state is above the zero-response level by at least the stated amount. The program uses rational arithmetic and shares no code with the project. It makes the existence proof above explicit.
 - **Larger responses.** Numerical solutions by one worker keep leverage above its zero-response level up to .7 in the first two cases. That is not certified.
 

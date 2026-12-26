@@ -142,6 +142,16 @@ def test_leverage_falls_in_the_safe_range():
     assert inside > 25
 
 
+def test_leverage_can_rise_although_the_loss_without_pipeline_damage_is_small():
+    """A reviewer's counterexample to an earlier sentence. The corollary counts pipeline damage and is not contradicted."""
+    w = Weak(baseline(a=("3/5", "1/20"), damage=("1/20", "3"), cost=("1", "1"), h=("6/5", "1/20"), q=("1/100", "8/5"), growth=("1/2", "1/2"), delta=("1/2", "1/2"), kappa=("1", "1"), discount=("1/100", "1/20")))
+    _, loss, gain = parts(w)
+    plain = w.p["damage"][0] * w.rest[3] * (1 - w.rest[1])
+    assert w.existence_gap() > 0 and max(w.rest[2:]) < 1 and w.constants(0)[1] < 0
+    assert w.long_run(0, 0) > Q(48, 1000) and plain < gain / 7 and loss > Q(9, 4) * gain
+    assert "more than twice" not in PAPER
+
+
 def test_turning_table_prints_every_saved_column():
     saved = {r["case"]: r for r in rows("outputs/scenario/weak_response/turning.csv")}
     sign = lambda v, d: (f"${v:+.{d}f}$" if abs(v) >= 1 else f"${v:+.{d}f}$".replace("0.", "."))

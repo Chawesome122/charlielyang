@@ -22,7 +22,7 @@ The original audit has 22 of 85 criteria verified, 58 partial, 4 blocked and 1 n
 
 **Question.** When does a restriction erode its own leverage, and what data could show it?
 
-**Main claim.** If the two restrictions do not interact, a target's stronger response lowers long-run leverage against it wherever play settles. If they interact, the sign depends on what the controller loses to its rival relative to what it gains itself. The controller's own easing makes observed data biased against finding adaptation. The public records of two chokepoints cannot settle it.
+**Main claim.** If the two restrictions do not interact, a target's stronger response lowers long-run leverage against it wherever play settles. If they interact, the sign depends on what the controller loses to its rival relative to what it gains itself. A controller that loses enough can want a stronger target, and then both sides restrict more. The controller's own easing makes observed data biased against finding adaptation. The public records of two chokepoints cannot settle it.
 
 | Part | Strongest result | Status |
 |---|---|---|
@@ -39,16 +39,16 @@ An earlier version of this page recommended two papers, theory first. The author
 
 | Part | Role in the argument | Where |
 |---|---|---|
-| Two cases | Pose the problem: the restrictor's recorded share fell in both | Section 2 |
-| Theory | The central contribution: when adaptation lowers leverage, and why | Sections 4 to 6 |
-| Identification | What would have to be observed | Section 7 |
-| Cases read through the model | [How much relabelling or demand would hide the truth](two_channels_review.md) | Section 8 |
-| Implications | What follows for policy if the model holds | Section 9 |
-| Proofs and detailed evidence | Complete, but out of the main line | Appendices |
+| Two cases | Pose the problem: the restrictor's recorded share fell in both | Section 3 |
+| Theory | The central contribution: when adaptation lowers leverage, when it raises it, and why | Sections 4 to 7 |
+| Identification | What would have to be observed | Section 8 |
+| Cases read through the model | [How much relabelling or demand would hide the truth](two_channels_review.md) | Section 9 |
+| Implications | What follows for policy if the model holds | Section 10 |
+| Proofs and detailed evidence | Hand proofs in the appendices. Computer-assisted proofs, the evidence and the record of checks in the [supplement](../manuscript/revised_supplement.pdf) | Appendices A to C, S1 to S7 |
 
 **Two risks remain, and the draft handles them openly.**
 
-1. **Readers may take the cases as a test.** The paper says in the abstract, the introduction, Section 8 and the limits that they are not one. No parameter comes from the data.
+1. **Readers may take the cases as a test.** The paper says in the abstract, the introduction, Section 9 and the limits that they are not one. No parameter comes from the data.
 2. **No single referee covers both halves.** The [review packet](independent_review_packet.md) splits the questions by specialist. An interdisciplinary journal in political economy or economic security would fit better than a pure theory outlet.
 
 ## What stands between the draft and submission
@@ -57,13 +57,13 @@ Ranked by what would actually stop a defensible submission.
 
 | Rank | Gap | Who can close it | How |
 |---:|---|---|---|
-| 1 | **No human specialist has read the proofs.** Errors were found in four theorems this year, each by a reader and never by a program | A differential-games specialist | [Packet](independent_review_packet.md), two to three hours for Theorems A, B and 4 |
+| 1 | **No human specialist has read the proofs.** Errors were found in four theorems this year, each by a reader and never by a program | A differential-games specialist | [Packet](independent_review_packet.md), two to three hours for Theorems 1 to 4 |
 | 2 | **Novelty is not established.** Several close papers are known here from abstracts or passages only | The author or an economist with library access | [Reading list and what to look for](literature_comparison.md) |
-| 3 | **The model's payoffs are assumed.** A referee may ask which conclusion survives other forms | The author, with an economist | Theorem B needs a gain proportional to what the target lacks. The paper says so |
+| 3 | **The model's payoffs are assumed.** Without interaction Theorem 3 now covers other growth, gain and cost functions, and shows where the result fails. With interaction nothing is known beyond the printed form, and the reversal rests on one interaction term | The author, with an economist | A foundation for the payoff, or the same analysis for a second interaction term |
 | 4 | **The interaction case is local.** The sign rule holds near zero response. The square covers one baseline | Further theory | A sign rule at larger responses. Not needed for the present claims |
 | 5 | **Two equipment firms rest on a transcription** | The user | Save the filings in a browser (AR-09) |
 | 6 | **R02 original missing** | The user | One file with a fixed digest (AR-10). It affects no result |
 | 7 | **Only one computer has run everything** | Anyone | Clone, build the container, run one command |
 | 8 | Venue, author statement, final edit | The author | – |
 
-**Theorem 3 is not on this list.** If its proof failed again, one theorem and one appendix would go and the paper would stand. More computation would not close ranks 1 to 3.
+**Theorem S1, on binding limits, is not on this list.** If its proof failed again, one section of the supplement would go and the paper would stand. More computation would not close ranks 1 to 3.

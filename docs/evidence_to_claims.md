@@ -1,6 +1,6 @@
 # What supports each central conclusion
 
-One record per conclusion of the [integrated paper](../manuscript/revised_paper.pdf). Game parameters are hypothetical throughout. No proof in its present form has had outside review. "Workers" are AI agents inside the project. What depends on what is in the [theorem map](theorem_map.md).
+One record per conclusion of the [integrated paper](../manuscript/revised_paper.pdf) and its [supplement](../manuscript/revised_supplement.pdf). Game parameters are hypothetical throughout. No proof in its present form has had outside review. "Workers" are AI agents inside the project. What depends on what is in the [theorem map](theorem_map.md).
 
 | Status | Meaning |
 |---|---|
@@ -11,11 +11,11 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 
 ## The question
 
-**When can use of a chokepoint create incentives that erode the controller's future leverage?** If the two restrictions do not interact: whenever the target's capability responds to restriction and play settles. If they interact: near zero response it depends on two flows, what the controller gains from its own restriction and what it loses to its rival's. While the loss is no more than about twice the gain, erosion is safe. Beyond that it can turn.
+**When can use of a chokepoint create incentives that erode the controller's future leverage?** If the two restrictions do not interact: whenever the target's capability responds to restriction and play settles. If they interact: near zero response it depends on what the controller gains from its own restriction and what it loses at the margin to its rival's, pipeline damage included. Suppose the rival is hurt in turn. Then erosion is safe while the loss is at most 2.25 times the gain. A controller that loses much more can want a stronger target, and leverage can then rise in the response.
 
 | Type of claim | Where | Not to be confused with |
 |---|---|---|
-| Written proof for all positive parameters | A and B | A result about the baseline, which has complementarity |
+| Written proof for all positive parameters | A, B and B2 | A result about the baseline, which has complementarity |
 | Certified interior policies | 1 | Uniqueness of equilibrium. In general it is **false**: see A |
 | Binding limits, by a proof repaired twice | 2 | A confirmed theorem. **Nobody outside the project has checked it** |
 | One attracting rest state per certified policy | 5 | One rest state for the game |
@@ -30,7 +30,7 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 
 ### A. Without complementarity there is one equilibrium in continuous own-target strategies
 - **Status:** established for all positive parameters and responses between zero and $k/a$, which is 1.25 at the baseline. For either sign, established where a printed constant is below one, as on $[-.7,.7]$ at the baseline with $q=0$.
-- **Statement:** Theorem A. A best response against all measurable deviations. Every path settles at one rest state.
+- **Statement:** Theorem 1. A best response against all measurable deviations. Every path settles at one rest state.
 - **Support:** [proof](uncoupled_theorem.md), [rational check of its constants](../certificates/verify_benchmark.py), [bounds](../outputs/scenario/uncoupled/contraction.csv).
 - **Checked by:** the author and two workers. One attacked it.
 - **Against it:** the word *continuous* is needed. A [second equilibrium](../outputs/scenario/uncoupled/second_equilibrium.csv) exists in which both refrain while no pipeline has been used.
@@ -38,14 +38,21 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 
 ### B. Without complementarity erosion is general where play settles
 - **Status:** established for all positive parameters and responses of zero or more, in own-target equilibria whose paths settle.
-- **Statement:** Theorem B. A stronger response strictly lowers long-run leverage. If the compared range starts with an action below the limit, more than half of the loss, in logs, is the controller's own withdrawal. While the action stays at the limit, that share is **zero**.
+- **Statement:** Theorem 2. A stronger response strictly lowers long-run leverage. If the compared range starts with an action below the limit, more than half of the loss, in logs, is the controller's own withdrawal. This half needs quadratic cost. While the action stays at the limit, that share is **zero**.
 - **Support:** [proof](uncoupled_theorem.md), [the four cases](../outputs/scenario/uncoupled/comparisons.csv), [tests at random parameters](../tests/test_uncoupled.py).
 - **Corrected:** an earlier version said "more than half" without the condition. That is false at the limit.
 - **Against it:** for very large responses play need not settle, and then the comparison says nothing. An [example](../outputs/scenario/uncoupled/unsettled.csv) is printed.
 
+### B2. The direction does not depend on the chosen functions, and the half does
+- **Status:** established for gains and costs that are powers and growth functions that meet a printed condition.
+- **Statement:** Theorem 3. The part of the loss that is the lower restriction is at least $\gamma/(\gamma+\varepsilon)$, one half in the baseline model and one third if marginal cost rises with the square of the restriction.
+- **Support:** [proof and cases](uncoupled_theorem.md#theorem-3-other-growth-gain-and-cost-functions), [numbers](../outputs/scenario/uncoupled/functional_forms.csv), [rational example](../certificates/verify_benchmark.py), [tests at random parameters](../tests/test_publication_candidate.py).
+- **Against it:** if the response runs out the result fails. In a printed example leverage rises by 3%.
+- **Checked by:** see the [response to the reviews](internal_review_response.md).
+
 ### 1. Exact feedback equilibria exist for every response pair up to .7 in size
 - **Status:** established, by computer-assisted proof.
-- **Statement:** Theorem 1. Interior policies, on printed boxes, forming one analytic family.
+- **Statement:** Theorem 5(a). Interior policies, on printed boxes, forming one analytic family.
 - **Assumptions:** the registered law of motion and payoffs. States in the printed box.
 - **Support:** [proof](feedback_certificates_review.md), [program](../certificates/verify_certificate.py), [second program](../certificates/verify_difference.py) by a worker, [139 cells](../certificates/response_square.json.gz), [connection](equilibrium_branch_review.md).
 - **Against it:** an error in the written argument would not be caught by the program. An earlier version of the proof had a gap, now repaired.
@@ -53,13 +60,14 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 
 ### 2. Equilibria exist in which a restriction sits at its upper limit
 - **Status:** established, by computer-assisted proof.
-- **Statement:** Theorem 3, at complementarity .4 and responses up to .4 from capability zero, .5 from .1.
+- **Statement:** Theorem S1 in the supplement, at complementarity .4 and responses up to .4 from capability zero, .5 from .1.
 - **Assumptions:** the printed box, equilibrium policies kept in their certified ranges, and the inequalities that the program checks on every subbox.
 - **Support:** [theorem and proof](binding_action_theorem.md), [program](../certificates/verify_binding.py), [24 cases](../outputs/scenario/binding_actions/binding_certificates.csv).
-- **Against it:** an AI referee outside the project found that the first proof assumed the global field it was meant to build. The rebuilt proof was then attacked by two workers. Both found the same circular order of steps and the same repair. No certificate changed. **This proof most needs an outside reader.** Nothing else in the paper uses it.
+- **Against it:** an AI referee outside the project found that the first proof assumed the global field it was meant to build. The rebuilt proof was then attacked by two workers. Both found the same circular order of steps and the same repair. No certificate changed. A third found that the printed conditions left out bounds on a ratio, which the program uses and four listed cases need. They are now stated. **This proof most needs an outside reader.** Nothing else in the paper uses it.
 - **Open:** (.7, .7) from low capability, and lower limits.
 
-### 3. A stronger response by the target lowers long-run leverage against it
+### 3. At the baseline a stronger response by the target lowers long-run leverage against it
+- **Statement:** Theorem 5(c) and (d).
 - **Status:** established on the response square at the registered baseline. Numerical in 52 other cases.
 - **Size:** .27 to .76 log points per unit of response for the U.S., .28 to .76 for China.
 - **Support:** [signs](../outputs/scenario/rest_state/signs.csv), [program](../certificates/verify_rest.py), [second program](../outputs/scenario/independent_checks/second_verifier.csv), [other primitives](../outputs/scenario/parameter_directions/cases.csv).
@@ -77,9 +85,9 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 
 ### 4b. The sign can turn when the restrictions interact
 - **Status:** established near zero response.
-- **Statement:** Corollary 1. If more restriction by the controller hurts the rival at the margin, erosion is safe while $d_iL_j+h_iu_j^2\le\frac94a_iL_i$. At the baseline the left side is .72 and .65 times $a_iL_i$.
+- **Statement:** Corollary 1. (a) At the margin of the zero-response rest state the controller gains from a stronger target only if it loses more to its rival's restriction than it gains from its own. (b) If more restriction by the controller hurts the rival, erosion is safe while $d_iL_j+h_iu_j^2\le\frac94a_iL_i$. At the baseline the left side is .72 and .65 times $a_iL_i$. (d) Where leverage rises, the controller restricts more in the long run, and so does its rival if there is no pipeline damage to the controller.
 - **Certified cases:** three families of exact equilibria in which leverage *rises* with the response. In one the harm is only twice the gain. [Certificates](../certificates/reversal.json), [program](../certificates/verify_reversal.py), [table](../outputs/scenario/weak_response/turning.csv).
-- **Corrected:** an earlier version read the baseline thresholds of 53 and 27 as "only extreme harm reverses the sign".
+- **Corrected:** an earlier version read the baseline thresholds of 53 and 27 as "only extreme harm reverses the sign". Another said that the controller must lose more than twice what it gains, without counting pipeline damage. That is false: a reviewer found a reversal at .14.
 - **Open:** how far from zero response the reversal lasts. Numerical solutions reach .7.
 
 ### 5. Each certified policy leads to one long-run state
@@ -98,13 +106,14 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 ### 7. If policy reacts to capability, the raw relation is biased against finding adaptation
 - **Status:** established in the model. Conditional for real data.
 - **Assumptions:** the actor restricts less when the target is more capable.
+- **Statement:** Proposition 9.
 - **Size:** a raw slope of −4.9 to −5.6 when the true response is zero.
-- **Support:** [theorem](response_design_theorem.md), [simulation](../outputs/scenario/response_design/endogenous_bias.csv).
+- **Support:** [proof](response_design_theorem.md), [simulation](../outputs/scenario/response_design/endogenous_bias.csv).
 - **Against it:** an actor in a technology race may restrict more as its target grows. The bias could then go the other way.
 
 ### 8. Under bounded drift the possible responses form an exact interval
 - **Status:** established.
-- **Statement:** Theorem 7. The sign is identified exactly when the capability index moves by more than the drift bound.
+- **Statement:** Proposition 7. A nonzero response, and with it its sign, is identified exactly when the capability index moves by more than the drift bound.
 - **Support:** [proof](response_design_theorem.md), [examples](../outputs/scenario/response_design/drift_sets.csv).
 - **Assumptions:** known capability, depreciation and restriction history. **None is observed today.**
 
@@ -118,10 +127,11 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 ### 10. The late-2025 fall in China's magnet share is not established
 - **Status:** bounded.
 - **Size:** 62 of 194 tonnes recorded as Japanese, 64% of the rise, would cancel it if Chinese-made. The fall is certain only if more than 132 t is matched to direct entries that were not Chinese-made.
-- **Source:** U.S. import records by month, Japanese export records. Released before the cutoff.
+- **Source:** Japanese export records and the UN files, released before the cutoff. U.S. import records by month come from an export of December 13, 2026. It carries no release date, so its agreement with the edition of October 11 is **not certified**.
 - **Support:** [bounds](japan_attribution_review.md), [thresholds](../outputs/empirical/japan_attribution/thresholds.csv), [recalculation by a separate program](../certificates/verify_attribution.py).
 - **Alternatives:** Japanese plants, a third country of dispatch, or coding. With shipping times of one and two months mixed, Japan's direct exports could cover the [whole flow](japan_exports_review.md#mixed-shipping-times). The records show no misdeclaration.
 - **Corrected:** an earlier version used the least that came another way as if it were the most.
+- **Depends on the window:** the months were chosen after the step was seen. Across [all 78 runs of months](attribution_windows_review.md#every-run-of-months) the share fell in 30 by mass, and the part of the Japanese gain that would undo it runs from 5% to 202%.
 - **What does hold:** Chinese tonnage fell by 457 t between early 2024 and early 2026.
 
 ### 11. The recorded value of China's imports of chip-making machines rose through 2025
@@ -133,7 +143,7 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 
 ### 12. The fall in U.S. origin need not be a fall in U.S.-controlled supply
 - **Status:** bounded, exploratory.
-- **Size:** 61% of the added Malaysian value would cancel the fall in *dollars*. The fall in *share* needs 67%, because total imports grew.
+- **Size:** 61% of the added Malaysian value would cancel the fall in *dollars*. The fall in *share* needs 67%, because total imports grew. From 2021 it needs 130%, so that label alone cannot undo it.
 - **Support:** [label check](../outputs/empirical/equipment_trade/label_check.csv).
 - **Alternatives:** Malaysian or other foreign producers, or goods in transit. The maker is not observed.
 

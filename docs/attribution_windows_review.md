@@ -1,8 +1,8 @@
 # How much does the attribution result depend on period and unit?
 
-**Finding.** A lot. Over the two periods used first, about two thirds of the gain under one other label would undo the recorded fall. Over longer periods one label is not always enough. Since 2021, the last full year before the U.S. rules, Malaysian relabelling alone **cannot** undo the fall in the U.S. share of China's machine imports. If every other label is in doubt, control over 4% to 45% of the goods under other names is enough. The records contain nothing that rules that out.
+**Finding.** A lot. Over the two periods used first, about two thirds of the gain under one other label would undo the recorded fall. Over longer periods one label is not always enough. Since 2021, the last full year before the U.S. rules, Malaysian relabelling alone **cannot** undo the fall in the U.S. share of China's machine imports. If every other label is in doubt, control over 4% to 52% of the goods under other names is enough (63% in one case, without two odd German records). The records contain nothing that rules that out.
 
-[Run](../scripts/run_attribution_windows.py) · [All windows](../outputs/empirical/attribution_windows/windows.csv) · [Sintered share](../outputs/empirical/attribution_windows/sintered_ceiling.csv) · [Direct shipments](../outputs/empirical/attribution_windows/direct_shipments.csv) · [Paper, Table 5](../manuscript/revised_paper.pdf)
+[Run](../scripts/run_attribution_windows.py) · [All windows](../outputs/empirical/attribution_windows/windows.csv) · [Sintered share](../outputs/empirical/attribution_windows/sintered_ceiling.csv) · [Direct shipments](../outputs/empirical/attribution_windows/direct_shipments.csv) · [All runs of months](../outputs/empirical/attribution_windows/month_runs.csv) · [Paper, Table 7](../manuscript/revised_paper.pdf)
 
 **Exploratory.** An internal AI audit of commit `b57db04` raised this on December 26, 2026, after all records had been read. The lead recomputed it with separate code. Every window that was computed is reported.
 
@@ -31,6 +31,18 @@ Let the restrictor's recorded share go from $W_0/N_0$ to $W_1/N_1$, and put $T=N
 - **Value shares also move with prices.** A fall in a value share is not a fall in quantity.
 - **The two periods used first.** The machine years were fixed before the files were requested. The magnet months were chosen after the step was seen.
 
+## Every run of months
+
+The months August to December were chosen after the step in the Japanese label had been seen. So every run of consecutive months of 2024 was compared with the same months of 2025.
+
+| Unit | China's share fell in | Range of φ* where it fell | Between 50% and 75% in | One label cannot undo the fall in |
+|---|---:|---:|---:|---:|
+| Mass | 30 of 78 | 5% to 202% | 9 | 7 |
+| Mass, without the two German records | 69 of 78 | 24% to 320% | 8 | 51 |
+| Value | 69 of 78 | from 14% | 4 | 55 |
+
+For August to December φ* is 76% without the Japanese record of August 2024. For September to December it is 99%. So "about two thirds" describes the window and nothing more.
+
 ## Shipping, like for like
 
 The earlier figure of "at most 48%" for the year before used no shipping time, although the 2025 figure beside it used one or two months. On the same rule:
@@ -48,7 +60,7 @@ The earlier figure of "at most 48%" for the year before used no shipping time, a
 | Aug 2025–Jan 2026, 231 t | none on the product mix | **3 t** |
 | | mix at most 62% | 91 t (39%) |
 
-The first and third rows need only that no export is used twice and that ships take one or two months. The 62% rows assume that the product mix did not move beyond its earlier ceiling. That can be defended and not checked. None of this shows who made the goods or which way they came.
+The first and third rows need only that no export is used twice and that ships take one or two months. With zero to two or one to three months the 3 t become zero. The 62% rows assume that the product mix did not move beyond its earlier ceiling. That can be defended and not checked. None of this shows who made the goods or which way they came.
 
 ## What it changes
 

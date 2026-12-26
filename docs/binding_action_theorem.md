@@ -44,10 +44,12 @@ Write $\mu_i=a_i(1-r_i)+\kappa_i\partial_{s_i}V_i+q_i\hat u_j-1$ for the true mu
 - **(H1)** $X$ is forward invariant for all admissible actions.
 - **(H2)** $u^*>0$ on $X$. If $x\in D$ and $u_i^*(x)=1$, then $F(x,u^*)\cdot\nabla u_i^*<0$.
 - **(H3)** $\dot\psi\ge c_0>0$ on the closure of $X\setminus D$. This does not depend on actions, because $\dot r$ does not.
-- **(H4)** For each $S_i$ there is a product $Q_i$ of closed intervals for the pair $w_j$, its first derivatives and $\nabla V_i$. It holds their exit values where $u_i^*=1$. Write $y'=\gamma y-f$ along the flow for each number. At every state with $\mu_i\ge0$ and $0\le y_j\le1$, and all arguments in $Q_i$, $\gamma>0$ and $f/\gamma$ lies in $Q_i$. For each player $k$ there is a product $R_k$ for a pair. It holds $w_k^*$ where $u_k^*=1$, and the values that $Q_0,Q_1$ allow for $w_k$ and for $(\partial_{s_k},\partial_{r_k})V_k$. It has the same property for (C) at every state where the tentative action formed from the pair is at least one.
+- **(H4)** For each $S_i$ there is a product $Q_i$ of closed intervals for the pair $w_j$, its first derivatives and $\nabla V_i$. It holds their exit values where $u_i^*=1$. Write $y'=\gamma y-f$ along the flow for each number. At every state with $\mu_i\ge0$ and $0\le y_j\le1$, and all arguments in $Q_i$, $\gamma>0$ and $f/\gamma$ lies in $Q_i$. **The boxes may also bound a ratio:** that of $\partial_{s_j}V_j$ or $\partial_{s_i}V_i$ to $(1-r)e^{\beta s}$ of the same player. For each player $k$ there is a product $R_k$ for a pair, with a bound on the same ratio of its first entry. It holds $w_k^*$ where $u_k^*=1$, and the values that $Q_0,Q_1$ allow for $w_k$ and for $(\partial_{s_k},\partial_{r_k})V_k$. It has the same property for (C) at every state where the tentative action formed from the pair is at least one.
 - **(H5)** Where $Q_i$ was checked, $y_j>0$ and $\mu_i$ falls along the flow. Where $R_k$ was checked, the tentative action of $k$ falls along the flow.
 
 The condition $\mu_i\ge0$ in (H4) matters. Without it the bounds fail, by .042 at responses (.4, .4). The verifier has always used it. The earlier text did not say so.
+
+The ratios matter too. Along the flow $\omega=\pi_j/[(1-r_j)e^{\beta_js_j}]$ solves $\omega'=(\rho_j+\kappa_j+\dot r_j/(1-r_j)-\beta_j\dot s_j)\,\omega-\beta_jg_j\sigma_j$, an equation of the same form. Without these bounds the verifier refuses the certificates at $(-.3,-.3)$, $(.3,-.3)$, $(-.3,.3)$ and $(.4,-.4)$, and it accepts $(0,0)$ and $(.3,.3)$. The printed conditions left them out until December 26, 2026.
 
 **Then** (C) has exactly one Lipschitz solution on $X$. The payoffs $V_i$ of $\hat u$ are $C^1$. $\hat u$ is the unique mutual best reply in the constrained Hamiltonians at $\nabla V$ everywhere on $X$, and it is a Nash equilibrium against every measurable unilateral deviation, from every start in $X$.
 
@@ -93,6 +95,8 @@ Let $t^*$ be the last backward time up to which both hold, and $e$ the distance 
 
 *Smoothness.* Let $x_0\in O_i$. Its path runs to a point of $\Gamma_i^\circ=\{u_i^*=1>u_j^*\}$, an analytic surface with normal $n=\nabla u_i^*$ and $F\cdot n<0$. Near this path $(z,w_j)$ solves an analytic autonomous system in $\mathbb R^6$. Let $E(\xi,t)$ be its backward solution from $(\xi,w_j^*(\xi))$, $\xi\in\Gamma_i^\circ$. Because $F\cdot n\ne0$, $E$ is an immersion. Let $E_z$, $E_w$ be its parts. On $X$, $E_w=w_j\circ E_z$ with $w_j$ Lipschitz, so $|DE_wv|\le M|DE_zv|$ for every direction $v$. This holds first at interior points of $X$, whose paths stay interior until entry, and then by continuity at faces. If $DE_zv=0$, then $DE_wv=0$, so $DEv=0$ and $v=0$. So $DE_z$ is invertible, and $w_j=E_w\circ E_z^{-1}$ is analytic near $x_0$, up to and including the exit surface. **This is where the projection of characteristics is shown to be invertible.** It follows from the Lipschitz solution of Step 3 and is not assumed.
 
+*Values are analytic.* Paths cross $\Gamma_i^\circ$ at a positive speed, so the entry time is analytic on $O_i$, and so are $V_j$ and $V_i$ there once the path is known to be.
+
 *Exit values.* On the $S_i$ side of $\Gamma_i^\circ$, the derivatives of $\pi_j$ along the surface equal those of $\pi_j^*$, and the derivative along $F$ is given by (C). In $D$ the derivative along $F$ has the extra term $-(\partial_{s_j}u_i^*)G_j$ with $G_j=\partial_{u_i}\pi_j^{\rm flow}+\kappa_i\partial_{s_i}V_j^*$. So
 $$\nabla\pi_j^{S}=\nabla\pi_j^*+\frac{G_j}{F\cdot n}\,n_{s_j}\,n,\qquad \nabla\sigma_j^{S}=\nabla\sigma_j^*+\frac{G_j}{F\cdot n}\,n_{r_j}\,n .$$
 This is the rank-one Hessian jump that the verifier uses. Here it is derived from (C) alone.
@@ -137,6 +141,7 @@ $\tau_{\max}$ is computed for each certificate on its own box. The smallest clim
 | **Steps 4 to 7 were circular. Step 4 placed $w_j$ in the first product. That was checked only for $\mu_i\ge0$, which Step 7 proved with the help of Step 4** | **Two reviewers inside the project, separately, December 26, 2026** | **The proof was incomplete. The result stands** | **$S_i$ is treated first and locally, then $B$. No new hypothesis** |
 | $q_i\ge0$ was not stated. Without it the claim is false: at $q_i=-1/5$ the action jumps by .126 on $\partial D$ | One of the two | No certificate has $q<0$, and the verifier refuses it | Added |
 | (H4) was printed without the condition $\mu_i\ge0$ that the verifier uses | One of the two | No | Stated |
+| (H4) was printed without the ratio bounds that four listed certificates need | A third internal reviewer | No. The result stands | Stated |
 | The paper called $w_i$ the gradient of $V_i$ in $B$. Behind $S_i$ that is false | Both | No. Nothing used it | Corrected |
 | Step 3 used one constant for the bound and the slope of $w$ | Both | No | Two constants |
 | The interior symbol was stated for zero complementarity only | Referee | No | [Corrected below](#the-interior-symbol) |

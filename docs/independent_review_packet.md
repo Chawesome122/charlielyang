@@ -7,22 +7,22 @@ Two to three hours are enough for the first part. No human reviewer has been con
 ## The paper in five lines
 
 1. Two countries restrict each other. A restriction may speed up its target's capability.
-2. If the restrictions do not interact, a stronger response lowers long-run leverage wherever play settles (Theorem B). It settles for responses up to $k/a$ (Theorem A).
-3. If they interact, the sign can turn. A comparison of two flows says when, near zero response (Corollary 1). Exact equilibria on both sides are certified.
-4. The controller's own easing hides the effect in data (Theorem 9).
+2. If the restrictions do not interact, a stronger response lowers long-run leverage wherever play settles (Theorem 2, and Theorem 3 for other functions). It settles for responses up to $k/a$ (Theorem 1).
+3. If they interact, the sign can turn. A controller that suffers enough from its rival can want a stronger target, and then both restrict more (Theorem 4, Corollary 1). At the baseline this does not happen (Theorem 5). Exact equilibria on both sides are certified.
+4. The controller's own easing hides the effect in data (Proposition 9).
 5. Two active cases show recorded shares falling. The records do not show who controls the goods, or any adaptation.
 
-[Paper](../manuscript/revised_paper.pdf) · [What depends on what](theorem_map.md) · [One record per claim](evidence_to_claims.md)
+[Paper](../manuscript/revised_paper.pdf) · [Supplement](../manuscript/revised_supplement.pdf) · [What depends on what](theorem_map.md) · [One record per claim](evidence_to_claims.md)
 
 ## Differential games or optimal control: read these pages
 
 | Order | Result | Statement | Proof | Longer version |
 |---:|---|---|---|---|
-| 1 | Theorems A and B, second equilibrium | Sections 5.1 and 6.2 | Appendix A | [Note](uncoupled_theorem.md) |
-| 2 | Theorem 4 and Corollary 1 | Section 6.3 | Appendix E, first three parts | [Note](weak_response_theorem.md) |
-| 3 | Theorem 1 | Section 5.2 | Appendix B | [Note](feedback_certificates_review.md) |
-| 4 | Theorems 2 and 5 | Sections 5.2 and 6.3 | Appendix C | [Note](equilibrium_branch_review.md#one-rest-state-and-signs-on-the-whole-square) |
-| 5 | Theorem 3 | Section 5.2 | Appendix D | [Note](binding_action_theorem.md) |
+| 1 | Theorems 1 to 3, second equilibrium | Section 5 | Appendix A | [Note](uncoupled_theorem.md) |
+| 2 | Theorem 4 and Corollary 1 | Section 6 | Appendix B | [Note](weak_response_theorem.md) |
+| 3 | Theorem 5(a) | Section 7 | Appendix B, Supplement S1 | [Note](feedback_certificates_review.md) |
+| 4 | Theorem 5(b) to (d) | Section 7 | Supplement S2 | [Note](equilibrium_branch_review.md#one-rest-state-and-signs-on-the-whole-square) |
+| 5 | Theorem S1 | Supplement S3 | Supplement S3 | [Note](binding_action_theorem.md) |
 
 **The questions**, in order of how much depends on the answer, are in the [theorem map](theorem_map.md#questions-for-a-specialist-in-differential-games). Rows 1 and 2 carry the paper. Row 5 has the longest proof and nothing else depends on it.
 
@@ -30,20 +30,22 @@ Two to three hours are enough for the first part. No human reviewer has been con
 
 | Error | Where | Found by |
 |---|---|---|
-| The neutrality term of the linear operator was dropped in the first existence proof | Theorem 1 | The author |
+| The neutrality term of the linear operator was dropped in the first existence proof | Theorem 5(a) | The author |
 | A system of 32 equations for rest states left out policy curvature | Withdrawn | AI referee |
-| The proof for binding limits assumed the field it was building | Theorem 3 | AI referee |
-| The rebuilt proof used the order of regions before proving it, and called an index a gradient | Theorem 3 | Two internal workers. The referee had flagged the second point |
+| The proof for binding limits assumed the field it was building | Theorem S1 | AI referee |
+| The rebuilt proof used the order of regions before proving it, and called an index a gradient | Theorem S1 | Two internal workers. The referee had flagged the second point |
+| The printed conditions left out bounds on a ratio that the program uses | Theorem S1 | A third internal worker |
 | The rival's reply to the controller's pipeline was missing | Theorem 4 | AI referee, then three internal derivations |
-| "More than half" was false at the upper limit | Theorem B | Supervisor |
-| Uniqueness was called open. A second equilibrium exists | Theorem A | One internal worker |
+| "More than half" was false at the upper limit | Theorem 2 | Supervisor |
+| "Loses more than twice what it gains", without pipeline damage | Text around Corollary 1 | Internal worker, by a counterexample |
+| Uniqueness was called open. A second equilibrium exists | Theorem 1 | One internal worker |
 
 ## Economics
 
-1. Is the payoff in equation (2) a fair minimal model? Gains are proportional to what the target lacks. That drives the doubling of the loss in Theorem B.
-2. Is the interaction term $q_iu_iu_j$ the right way to model retaliation? The sign reversal rests on it.
-3. Is the bias in Theorem 9 already standard in work on endogenous sanctions?
-4. Section 8 reads both cases through the model without testing it. Is that boundary clear throughout?
+1. Is the payoff in equation (2) a fair minimal model? Gains are proportional to what the target lacks. That drives the doubling of the loss in Theorem 2. Theorem 3 shows what other powers do.
+2. Is the interaction term $q_iu_iu_j$ the right way to model retaliation? The reversal, and the wish for a stronger target, rest on it.
+3. Is the bias in Proposition 9 already standard in work on endogenous sanctions?
+4. Section 9 reads both cases through the model without testing it. Is that boundary clear throughout?
 
 ## Trade data
 
@@ -58,11 +60,11 @@ Python 3.10 or later is enough for the first four commands. The last one needs N
 
 | Command | Covers | Time |
 |---|---|---|
-| `python3 -I certificates/verify_benchmark.py` | Constants in the proof of Theorem A, withdrawal shares, second equilibrium | 1 s |
+| `python3 -I certificates/verify_benchmark.py` | Constants in the proof of Theorem 1, withdrawal shares, two examples for Theorem 3, second equilibrium | 1 s |
 | `python3 -I certificates/verify_reversal.py certificates/reversal.json` | Three equilibria in which leverage rises | 1 s |
 | `python3 -I certificates/verify_attribution.py` | Attribution and shipping bounds | 1 s |
-| `python3 -I certificates/verify_certificate.py certificates/response_square.json.gz` | Theorem 1 on 139 cells, integer arithmetic | Long |
-| `python3 certificates/verify_difference.py certificates/response_square.json.gz` | Theorems 1, 2 and 5 on 139 cells, second program | 3 min |
+| `python3 -I certificates/verify_certificate.py certificates/response_square.json.gz` | Theorem 5(a) on 139 cells, integer arithmetic | Long |
+| `python3 certificates/verify_difference.py certificates/response_square.json.gz` | Theorem 5 on 139 cells, second program | 3 min |
 
 [All programs, files and what a pass means](../certificates/README.md). The programs check inequalities. The step from these to an equilibrium is a written argument.
 

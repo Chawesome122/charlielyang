@@ -4,9 +4,10 @@ Updated December 26, 2026. **No statement here is a priority claim.** We read ni
 
 ## What survives the comparison
 
-1. **A sign for all parameter values, and a share with a stated condition.** Without complementarity, and wherever play settles in own-target strategies, a target's stronger positive response strictly lowers long-run leverage at every positive value of the other parameters. If the restriction starts below its upper limit, more than half of the loss, in logs, is the restrictor's own withdrawal. If it stays at the limit, none is. [Theorem B](uncoupled_theorem.md) proves this by hand. We did not find such a statement in what we read.
-2. **Exact equilibria with a binding limit,** in a game with four states and no noise. [Theorem 3](binding_action_theorem.md) is the strongest mathematical claim and the least secure one. It is under review.
-3. **An account of why the loss is hard to see,** joined to two active chokepoints. The parts are standard. The combination is ours.
+1. **A sign for all parameter values, and a share with a stated condition.** Without complementarity, and wherever play settles in own-target strategies, a target's stronger positive response strictly lowers long-run leverage at every positive value of the other parameters. With quadratic cost, and if the restriction starts below its upper limit, more than half of the loss, in logs, is the restrictor's own withdrawal. If it stays at the limit, none is. [Theorems 2 and 3](uncoupled_theorem.md) prove this by hand, the second for a class of other functions. We did not find such a statement in what we read.
+2. **A condition under which a controller wants a stronger target,** and exact equilibria in which a stronger response raises leverage. [Corollary 1](weak_response_theorem.md#the-total-can-turn-as-well). We did not find it in what we read.
+3. **Exact equilibria with a binding limit,** in a game with four states and no noise. [Theorem S1](binding_action_theorem.md), in the supplement, is the least secure claim. Nothing else uses it.
+4. **An account of why the loss is hard to see,** joined to two active chokepoints. The parts are standard. The combination is ours.
 
 What does *not* survive: that a country may hold back today to keep a rival dependent. Becko and O'Connor have that idea. So do older papers on sellers who deter a substitute.
 
@@ -14,15 +15,16 @@ What does *not* survive: that a country may hold back today to keep a rival depe
 
 | Result | Kind | Closest earlier work |
 |---|---|---|
-| Theorem A, equilibrium without complementarity | New statement, standard tools (contraction, first-order condition) | Poncin 2020 also restricts each country to its own stock |
-| Theorem B, erosion and the restrictor's share of it | New statement, short proof | None found |
-| Theorem 1, interior equilibria | Known method adapted to this game, computer-assisted | Bressan and Nguyen 2018, one state |
-| Theorems 2 and 5, rest state and signs | Computer-assisted application at one parameter set | Standard contraction and enclosure methods |
-| Theorem 3, binding limit | New proof for this structure, **not yet confirmed by anyone else** | Rowat 2007 for one bounded linear-quadratic class. Hamadène and Mannucci 2018 with noise |
+| Theorem 1, equilibrium without complementarity | New statement, standard tools (contraction, first-order condition) | Poncin 2020 also restricts each country to its own stock |
+| Theorems 2 and 3, erosion and the restrictor's share of it | New statement, short proof | None found |
+| Theorem 5(a), interior equilibria | Known method adapted to this game, computer-assisted | Bressan and Nguyen 2018, one state |
+| Theorem 5(b) to (d), rest state and signs | Computer-assisted application at one parameter set | Standard contraction and enclosure methods |
+| Theorem S1, binding limit | New proof for this structure, **not yet confirmed by anyone else** | Rowat 2007 for one bounded linear-quadratic class. Hamadène and Mannucci 2018 with noise |
 | Theorem 4, first-order parts | New calculation, standard perturbation | None found for this decomposition |
+| Corollary 1, when the sign turns | New statement from Theorem 4 | None found |
 | Proposition 6, backfiring | Elementary | |
-| Theorems 7 and 8, bounded drift and imprecise data | Partial identification applied to this model | Standard interval arguments |
-| Theorem 9, policy that reacts | Classic simultaneity bias, computed in this model | Textbook |
+| Propositions 7 and 8, bounded drift and imprecise data | Partial identification applied to this model | Standard interval arguments (Manski 2003, not read) |
+| Proposition 9, policy that reacts | Classic simultaneity bias, computed in this model | Haavelmo 1943, not read |
 | Propositions 10 and 11, labels and flows | Accounting identities | |
 | Tables of demand paths and the .7 responses | Numerical examples at hypothetical parameters | |
 
@@ -49,13 +51,13 @@ What does *not* survive: that a country may hold back today to keep a rival depe
 | Work | Setting | Result | What it means for us |
 |---|---|---|---|
 | Bressan and Priuli 2006 | One state, infinite horizon | Existence, uniqueness in some cases, a game with infinitely many equilibria | No claim about how many equilibria exist |
-| Bressan and Nguyen 2018 | One state, near linear-quadratic | Solutions survive small nonlinear changes. Generically there is one or infinitely many | Our Theorem 1 asks the same question with four states |
+| Bressan and Nguyen 2018 | One state, near linear-quadratic | Solutions survive small nonlinear changes. Generically there is one or infinitely many | Our Theorem 5(a) asks the same question with four states |
 | Priuli 2006 | One state, costs with a kink | One, none or infinitely many admissible solutions | Existence cannot be assumed, even in simple games |
 | Hamadène and Mannucci 2018 | Bounded controls, noise in every state, finite horizon | Regular values and Nash equilibria | Noise smooths the equations. We have none |
 | Rowat 2007 (abstract) | Linear-quadratic, controls bounded below | A linear solution and a condition for a continuum of others | Limits on actions can multiply equilibria |
-| Varga and others 2026 | Linear-quadratic with input limits | Approximate equilibria by predictive control. A bound on the distance between paths in the unconstrained case | They treat the exact constrained solution as intractable. Theorem 3 gives exact ones, for a few parameter sets |
+| Varga and others 2026 | Linear-quadratic with input limits | Approximate equilibria by predictive control. A bound on the distance between paths in the unconstrained case | They treat the exact constrained solution as intractable. Theorem S1 gives exact ones, for a few parameter sets |
 
-**The price of Theorems 1 and 3 is generality.** Published theorems cover open sets of games. Each of our certificates covers one parameter point or a small box.
+**The price of Theorems 5 and S1 is generality.** Published theorems cover open sets of games. Each of our certificates covers one parameter point or a small box.
 
 ## Other work
 
@@ -75,6 +77,7 @@ What does *not* survive: that a country may hold back today to keep a rival depe
 | Bai, Jin and Lu, July 2024, 2025 draft and journal versions | NBER and the journal site refuse automated access (403). The author's and LSE's sites lie outside this environment's network (one attempt each, December 26). Our comparison rests on the September 2023 version |
 | Zou, Poncin and Bertinelli 2022 (R04), published version | The [repository](https://orbilu.uni.lu/handle/10993/50252) offers it only on request to the author. No one was contacted. We read the [2019 preprint](https://orbilu.uni.lu/handle/10993/39982) by the same authors and the [dissertation](https://orbilu.uni.lu/handle/10993/43749) instead |
 | Cardoso, Salant and Daubanes 2025 | MIT, CESifo, DTU and Stockholm copies lie outside this environment's network (one attempt each, December 26) |
-| Harris and Vickers 1995, Gerlagh and Liski 2011, Rowat 2007 | Only abstracts and bibliographic records were open to us |
+| Harris and Vickers 1995, Gerlagh and Liski 2011, Rowat 2007, Eaton and Engers 1992 | Only abstracts and bibliographic records were open to us |
+| Hirschman 1945, Haavelmo 1943, Manski 2003 | Cited as the usual sources for dependence as power, simultaneity and partial identification. Only their records were checked |
 
 An unread text supports no claim of novelty here. Versions, digests and retrieval times are in the [source record](../metadata/theory_literature_sources.json). The texts are copyrighted and are not in Git.

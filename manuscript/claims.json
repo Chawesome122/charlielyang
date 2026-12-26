@@ -873,7 +873,19 @@
     "claim": "Without complementarity and for responses between zero and cost over gain there is exactly one equilibrium in continuous own-target strategies, and all its paths settle.",
     "classification": "theoretical_written_proof_author_checked",
     "evidence": "outputs/scenario/independent_checks/analysis.json",
-    "sha256": "49fd0b3903415eab5b297aeae9eb92ff591fec5115d4f5c5870818939ba986b6"
+    "sha256": "a422a81dd35c800c3c6389f145c58a7b3ced8a51c3b5c8ca01251ff3e7343ef1"
+  },
+  {
+    "claim": "Without complementarity the direction of erosion holds for other growth, gain and cost functions if the marginal response does not run out. At least gamma/(gamma+epsilon) of the log loss is then the lower restriction. If the response runs out, leverage can rise.",
+    "classification": "theoretical_hand_proof_and_counterexample",
+    "evidence": "outputs/scenario/uncoupled/functional_forms.csv",
+    "sha256": "840288de451257da28b6ba92513079b6f1723f9f28a5ece8b466982b1ea695c8"
+  },
+  {
+    "claim": "With complementarity a controller can gain from a more capable target near zero response. This requires that at the margin it loses more to its rival's restriction than it gains from its own. Where leverage rises in the response the controller restricts more.",
+    "classification": "theoretical_hand_proof_at_first_order",
+    "evidence": "outputs/scenario/weak_response/turning.csv",
+    "sha256": "eb3610193c6d41b7c23401061eee39dfaca97361ed7e3bb2f8ac4dd47d2b485a"
   },
   {
     "claim": "Without complementarity a second equilibrium exists in discontinuous Markov strategies, in which both sides refrain while no pipeline has been used.",
@@ -885,19 +897,19 @@
     "claim": "Near zero response exact interior equilibria exist under a stated bound on the interaction, and leverage falls in the response if the loss flow to the rival is at most 9/4 of the own gain flow and the rival is hurt at the margin.",
     "classification": "theoretical_written_proof_author_checked",
     "evidence": "outputs/scenario/weak_response/turning.csv",
-    "sha256": "cbadf9afffbd44ee2943757e59f3d533bfc1b0aba7d3af3ec427abe17a618033"
+    "sha256": "eb3610193c6d41b7c23401061eee39dfaca97361ed7e3bb2f8ac4dd47d2b485a"
   },
   {
     "claim": "In three certified families of exact equilibria near zero response a stronger response by the target raises long-run leverage against it.",
     "classification": "theoretical_computer_assisted_counterexample",
     "evidence": "outputs/scenario/independent_checks/analysis.json",
-    "sha256": "49fd0b3903415eab5b297aeae9eb92ff591fec5115d4f5c5870818939ba986b6"
+    "sha256": "a422a81dd35c800c3c6389f145c58a7b3ced8a51c3b5c8ca01251ff3e7343ef1"
   },
   {
     "claim": "If all twenty primitives move independently by up to 2.5 percent around the baseline and responses are at most .1125 in size, exact equilibria with one attracting rest state exist and a stronger target response lowers long-run leverage.",
     "classification": "theoretical_computer_assisted_robustness",
     "evidence": "outputs/scenario/independent_checks/analysis.json",
-    "sha256": "49fd0b3903415eab5b297aeae9eb92ff591fec5115d4f5c5870818939ba986b6"
+    "sha256": "a422a81dd35c800c3c6389f145c58a7b3ced8a51c3b5c8ca01251ff3e7343ef1"
   },
   {
     "claim": "On the whole response square each side's value at the start falls in its target's response, rises in its own, and rises when both responses rise together.",
@@ -1014,10 +1026,16 @@
     "sha256": "66a743db22160d41c9421d2f8589f6e292bbda50e096a1d4ca4546b510326e80"
   },
   {
-    "claim": "If every other label is in doubt, control over 4 to 45 percent of the goods recorded under other origins, depending on period and unit, would undo each recorded fall in the restrictor's share.",
+    "claim": "If every other label is in doubt, control over 4 to 52 percent of the goods recorded under other origins, depending on period and unit, would undo each recorded fall in the restrictor's share.",
     "classification": "exploratory_partial_identification",
     "evidence": "outputs/empirical/attribution_windows/windows.csv",
     "sha256": "66a743db22160d41c9421d2f8589f6e292bbda50e096a1d4ca4546b510326e80"
+  },
+  {
+    "claim": "Of all 78 runs of consecutive months of 2024 compared with the same months of 2025, China's recorded share of U.S. sintered magnet imports by mass fell in 30, and between 5 and 202 percent of the Japanese label's gain would undo that fall.",
+    "classification": "exploratory_partial_identification",
+    "evidence": "outputs/empirical/attribution_windows/month_runs.csv",
+    "sha256": "aef1be190e7285596b1d95370221958c343196825cc2c460054ec8eafe1722d2"
   },
   {
     "claim": "If the sintered part of Japan's direct exports was no higher than any six months before the step allow, 62 percent, at least 68 of the 194 tonnes labelled Japanese in late 2025 did not come directly.",

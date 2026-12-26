@@ -79,4 +79,4 @@ def test_second_equilibrium_numbers_match_the_rational_check():
     exact = [float(v) for v in bench.restraint()]                # leaves out pipeline damage, so it is lower
     assert rows[0., "us"] > exact[0] > .083 and rows[0., "china"] > exact[1] > .041 and rows[.7, "china"] > 0 > rows[1., "china"]
     tex = (ROOT / "manuscript/revised_paper.tex").read_text()
-    assert "by at least .083 for the United States and .041 for China" in tex and "holds at responses of .7 and fails at 1" in tex
+    assert "by at least .083 for the United States and .041 for China" in tex and "the same holds at responses of .7. At 1 it fails" in tex
