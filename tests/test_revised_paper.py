@@ -86,7 +86,7 @@ def test_cases_are_read_and_not_used_as_a_test():
 def test_two_channels_match_the_printed_numbers():
     table = {r["channel"]: r for r in rows("outputs/empirical/two_channels/attribution.csv")}
     percent = {c: f"{100 * float(r['part_of_rise_that_cancels']):.0f}" for c, r in table.items()}
-    assert f"$\\varphi^*={percent['magnets']}\\%$ for magnets and {percent['machines']}\\% for machines" in TEX
+    assert f"91.3 to 89.2 & {percent['magnets']}\\%" in TEX and f"9.5 to 6.0 & {percent['machines']}\\%" in TEX and "about two thirds of the gain under one other label" in TEX
     for c, r in table.items():
         assert float(r["part_of_rise_that_cancels"]) < 1 and r["direction_identified"] == "False"
         assert f"Fell by {-float(r['recorded_share_change_points']):.1f} points or rose by up to {float(r['share_change_if_whole_rise_attributed_points']):.1f}" in TEX

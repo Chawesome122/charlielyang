@@ -1982,6 +1982,33 @@
         "machines": 0.668227
       }
     },
+    "attribution_windows": {
+      "classification": "retrospective_partial_identification",
+      "passed": true,
+      "exploratory": true,
+      "registered_before_data": false,
+      "control_observed": false,
+      "mislabelling_shown": false,
+      "policy_effect_identified": false,
+      "found_by": "internal AI audit of commit b57db04, recomputed by the lead",
+      "single_label_threshold": {
+        "magnets_late_2025_mass": 0.6367163182245109,
+        "magnets_january_july_value": 2.3640757149802507,
+        "machines_from_2024": 0.6682272329186799,
+        "machines_from_2021": 1.3047337833747965
+      },
+      "malaysian_label_alone_can_undo_the_fall_since_2021": false,
+      "part_of_all_other_labels_that_cancels": [
+        0.03523343499846761,
+        0.4457355179417531
+      ],
+      "sintered_part_like_for_like_2024": 0.5113372188206018,
+      "sintered_part_highest_before_the_step": 0.6156880666477565,
+      "least_value_gap_percent": [
+        4.705354171003404,
+        6.812420717188952
+      ]
+    },
     "import_mass_allocation": {
       "passed": true,
       "positive_origins": 41,

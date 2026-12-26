@@ -42,7 +42,7 @@ An independent AI referee supplied two counterexamples. We rebuilt them with our
 | December | 24,327 | 11,996 | 36,323 |
 | **Total** | 121,374 | 72,458 | **193,832** |
 
-No kilogram is used twice. The pattern needs at least 95% of June–November direct exports to have been sintered neodymium magnets, against at most 48% a year earlier. That is a demand on an unobserved product mix and not a contradiction.
+No kilogram is used twice. The pattern needs at least 95% of June–November direct exports to have been sintered neodymium magnets, against at most 51% a year earlier on the same rule ([correction](attribution_windows_review.md#shipping-like-for-like)). With January 2026 added, direct exports fall short by at least 3 t. That is a demand on an unobserved product mix and not a contradiction.
 
 **Mass only: the whole heading, every month of 2025.** With lags of one or two months, all arrivals can be covered. The sintered line then comes entirely from direct exports. The rest needs at least 92.9 t first declared to Canada or Mexico.
 

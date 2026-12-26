@@ -62,7 +62,7 @@ The two cases & Public records by the cutoff & Measured or bounded & Archived fi
 \textbf{Magnets.} In 2024 China made about 94\% of the world's sintered permanent magnets and refined 91\% of the rare earths they need \citep{IEARareEarth2025}. Announcement No.~18 of April 4, 2025 requires an export licence for listed items in seven element families, among them dysprosium and terbium \citep{MOFCOMREE18}. Both are used in magnets for high temperatures \citep{DOEMagnets2022}. Broader rules announced in October were suspended on November 7, five of their phases before taking effect \citep{MOFCOMREE70}. The April rule stayed. From January to July 2024 China supplied 87\% of U.S. sintered magnet imports by mass.
 
 \begin{table}[H]\centering\small
-\caption{Two active chokepoints as recorded. Trade by customs origin, in editions public by the cutoff except the U.S. magnet file, a retrospective export.}\label{tab:cases}
+\caption{Two active chokepoints as recorded. Trade by customs origin, in editions public by the cutoff except the U.S. magnet file, a retrospective export. Other periods and units matter and are in Table~\ref{tab:windows}.}\label{tab:cases}
 \begin{tabular}{lll}\toprule
  & Chips: machines to China & Magnets to the United States\\\midrule
 Restrictor and target & United States, China & China, United States\\
@@ -80,7 +80,7 @@ Table~\ref{tab:cases} looks like diversification in both directions. The restric
 The chokepoints also differ. Machines are capital goods that embody a technology. A magnet is a material input, and a small quantity of a heavy rare earth may be the only scarce part of it. And they meet: ASML reports preparing from early 2024 for restrictions on the magnets in its own machines, with no material effect on customers by its annual report \citep{ASMLAnnual2025}. The model below treats the two capabilities as separate and leaves out that input link.
 
 \section{Related work}
-\textbf{Holding back to keep a target dependent is not our idea.} \citet{BeckoOConnor2024} ask how a country should trade in peacetime if it may need leverage in a later conflict. Its policy should build foreign capital that makes foreign prices more sensitive to trade, and in their calibration it promotes trade with China. They have two dates and a home government that commits. \citet{BaiJinLu2025} let governments set trade and innovation policy knowing that both change a rival's innovation, with and without commitment. In their main analysis the foreign government is passive. There a higher export tax can discourage foreign innovation, so the dynamic motive can call for \emph{more} restriction. Here a restriction can build the target's capability and calls for less. Which applies depends on the sign of the response, which we leave open. A related literature studies sellers whose customers develop a substitute \citep{HarrisVickers1995,GerlaghLiski2011}.
+\textbf{Holding back to keep a target dependent is not our idea.} \citet{BeckoOConnor2024} ask how a country should trade in peacetime if it may need leverage in a later conflict. Its policy should build foreign capital that makes foreign prices more sensitive to trade, and in their calibration it promotes trade with China. They have two dates and a home government that commits. \citet{BaiJinLu2025} let governments set trade and innovation policy knowing that both change a rival's innovation, with and without commitment. In their main analysis the foreign government is passive. Two contrasts matter. First, a higher export tax can discourage foreign innovation there, so the dynamic motive can call for \emph{more} restriction. Here a restriction can build the target's capability and calls for less. Which applies depends on the sign of the response, which we leave open. Second, in their one-sector case the dynamic motive vanishes at the steady state, where policy can no longer move prices over time (2023 version, Proposition 2). Here it does not vanish: capability depreciates, so a settled restriction still sustains it, and the controller still holds back (Theorem~\ref{thm:erosion}). With many sectors and externalities part of their motive survives as well. In the oil market, \citet{CardosoSalantDaubanes2025} let a target build a shadow fleet in reply to a price cap, so that a tighter cap can raise its profit. They follow the target's profit along given caps. We follow the leverage of a controller that chooses. A related literature studies sellers whose customers develop a substitute \citep{HarrisVickers1995,GerlaghLiski2011}.
 
 What we add to this work is a game in which both governments restrict each other continuously, without commitment, while each target's capability responds. In it we sign the effect of the response on leverage and split it into its parts. Unlike the first two papers we have no households or prices. Payoffs are taken as given.
 
@@ -88,7 +88,7 @@ What we add to this work is a game in which both governments restrict each other
 
 \textbf{Differential games.} Value equations of such games can be ill-posed \citep{BressanShen2004}. With one state and an infinite horizon there may be one, none or infinitely many equilibria \citep{BressanPriuli2006,Priuli2006}. Those of one-state linear-quadratic games survive small nonlinear perturbations \citep{BressanNguyen2018}. At zero response our game is linear-quadratic, and we ask the same with four states and responses of stated size. The one-state proofs reduce the problem to ordinary differential equations, which four states do not allow. With limits on actions, regular solutions are known when noise enters every state \citep{HamadeneMannucci2018}. Even linear-quadratic games then gain further equilibria \citep{Rowat2007}, and recent work computes approximations because it regards exact ones as intractable \citep{Varga2026}. Theorem~\ref{thm:binding} constructs exact ones without noise. The price is generality: each certificate covers one set of parameters or a small box.
 
-\emph{Reading level.} We read \citet{R02}, \citet{BeckoOConnor2024}, a 2023 version of \citet{BaiJinLu2025}, the 2019 preprint and the dissertation on rare earths, and the texts of Bressan and co-authors, Priuli, Hamad\`ene and Mannucci, and Varga and co-authors in preprint, without checking proofs. The others, among them \citet{R04}, we know from abstracts or records only. We make no claim of priority, and a specialist should check the comparison.
+\emph{Reading level.} We read \citet{R02}, \citet{BeckoOConnor2024}, a 2023 version of \citet{BaiJinLu2025}, the 2019 preprint and the dissertation on rare earths, and the texts of Bressan and co-authors, Priuli, Hamad\`ene and Mannucci, and Varga and co-authors in preprint, without checking proofs. The others, among them \citet{R04} and \citet{CardosoSalantDaubanes2025}, we know from abstracts, records or reported passages only. We make no claim of priority, and a specialist should check the comparison.
 
 \section{A game of mutual restriction}\label{sec:model}
 Two countries, $i\in\{1,2\}$, with rival $j\neq i$. Country 1 is the United States and country 2 is China. Country $i$ chooses a restriction $u_i\in[0,1]$. It acts on the rival's \emph{capability} $r_i\in[0,1]$: the share of its need that the rival can meet without $i$. So $r_1$ is China's capability in chips and $r_2$ is U.S. capability in magnets. Restriction works through a pipeline $s_i$:
@@ -251,43 +251,57 @@ We now return to the shifts in Table~\ref{tab:cases}. In the model leverage is $
 
 \subsection{Origin is not control}
 \begin{proposition}[Attribution]\label{prop:label}
-Let the restrictor's recorded share fall from $W_0/N_0$ to $W_1/N_1$ while another label gains $J>0$. If a part $\varphi$ of that gain was made under the restrictor's control and all else is recorded correctly, the controlled share changes by $W_1/N_1-W_0/N_0+\varphi J/N_1$. It is unchanged at
-\[
- \varphi^*=\frac{N_1W_0/N_0-W_1}{J}.
-\]
-If nothing is known about $\varphi\in[0,1]$, a fall in the controlled share is established exactly when $\varphi^*>1$.
+Let the restrictor's recorded share fall from $W_0/N_0$ to $W_1/N_1$, let goods under its own name be its own, and put $T=N_1W_0/N_0-W_1>0$.
+\begin{enumerate}
+\item[(a)] If less than $T$ of the goods under other labels at the second date was under its control, its true share fell, whatever was mislabelled at the first date. No larger amount has this property.
+\item[(b)] Suppose only one other label is in doubt, and only a part $\varphi$ of its gain $J>0$. The true share is then unchanged at $\varphi^*=T/J$. A fall is established for every $\varphi\in[0,1]$ exactly when $\varphi^*>1$.
+\end{enumerate}
 \end{proposition}
 
-\begin{figure}[tbp]\centering
-\includegraphics[width=\textwidth]{../outputs/empirical/two_channels/attribution.pdf}
-\caption{Change in the restrictor's share if part of one other label belongs to it. Left: August--December 2024 to 2025, by mass. Right: 2024 to 2025, by value. The lines are accounting identities. No record shows where on them the truth lies.}\label{fig:attribution}
-\end{figure}
+\begin{table}[H]\centering\small
+\caption{How much relabelling would undo the recorded fall. One label: Japan for magnets, Malaysia for machines. Above 100\% that label's gain cannot undo the fall. A share by value also moves with prices.}\label{tab:windows}
+\begin{tabular}{llrrr}\toprule
+ & & Restrictor's share & Part of one & Part of all\\
+Period & Unit & as recorded, \% & label's gain, $\varphi^*$ & other labels\\\midrule
+\multicolumn{5}{l}{\emph{Magnets to the United States}}\\
+Aug.--Dec., 2024 to 2025 & mass & 91.3 to 89.2 & 64\% & 20\%\\
+ & value & 82.4 to 81.7 & 17\% & 4\%\\
+Jan.--July, 2024 to 2026 & mass & 87.4 to 82.0 & 71\% & 30\%\\
+ & value & 84.9 to 72.8 & 236\% & 45\%\\
+Calendar years, 2024 to 2025 & mass & 88.9 to 90.3 & \multicolumn{2}{c}{no fall}\\
+ & value & 84.0 to 81.2 & 171\% & 15\%\\\midrule
+\multicolumn{5}{l}{\emph{Machines to China}}\\
+2024 to 2025 & value & 9.5 to 6.0 & 67\% & 4\%\\
+2021 to 2025 & value & 17.4 to 6.0 & 130\% & 12\%\\\bottomrule
+\end{tabular}
+\end{table}
 
-The two channels give nearly the same answer (Figure~\ref{fig:attribution}): $\varphi^*=64\%$ for magnets and 67\% for machines. Neither exceeds one, so \emph{neither record establishes that dependence on the restrictor fell.}
+The answer depends on the period, the unit and which labels are in doubt (Table~\ref{tab:windows}). Over the periods of Table~\ref{tab:cases}, about two thirds of the gain under one other label would undo the fall in both cases. Over longer periods one label is not always enough. The year 2021 is the last full one before the U.S. rules. Since then the U.S. share of China's machine imports has fallen so far that Malaysian relabelling alone cannot undo it, even if \emph{every} machine recorded as Malaysian in 2025 had been under U.S. control. If Singapore is in doubt as well, 64\% of the two gains would. And if any label may be, control over 4 to 45\% of the goods under other names is enough. So \emph{the records establish a fall in dependence only for a reader who can rule out that much control behind other labels.} They contain nothing with which to do so.
 
-\textbf{Magnets.} U.S. imports recorded as Japanese rose by 97 tonnes to 194 \citep{USITCMonthly}. If 62 of the 194 tonnes were Chinese-made, China's share would not have fallen. Japan's own exports of the wider heading to the U.S. fell 22\% in the same months \citep{UNComtradeMagnets}. This looks like proof of another route, and it is not. Table~\ref{tab:ladder} separates what follows from the records, from added assumptions and only from data that are not public.
+\textbf{Magnets.} U.S. imports recorded as Japanese rose by 97 tonnes to 194 in late 2025 \citep{USITCMonthly}. If 62 of the 194 tonnes were Chinese-made and the earlier label was right, China's share did not fall. Japan's own exports of the wider heading to the U.S. fell 22\% in the same months, or 11 to 14\% if ships took one or two months \citep{UNComtradeMagnets}. This looks like proof of another route, and it is not. Table~\ref{tab:ladder} separates what follows from the records, from added assumptions and only from data that are not public.
 
 \begin{table}[H]\centering\small
 \caption{Magnets: from assumptions to conclusions. August--December 2025 unless stated.}\label{tab:ladder}
 \begin{tabular}{>{\raggedright\arraybackslash}p{.40\textwidth}>{\raggedright\arraybackslash}p{.54\textwidth}}\toprule
 What is assumed or known & What follows\\\midrule
 \multicolumn{2}{l}{\emph{Records only, nothing about who made the goods}}\\
-Weights by label & China's label lost 2.1 points of share. The Chinese-made share lies between 2.1 points lower and 4.5 higher\\
+Weights by label & China's label lost 2.1 points of share. If only the Japanese label is in doubt, in both years, the Chinese-made share changed by between $-6.0$ and $+4.5$ points\\
 Weights by label, January--July 2024 and 2026 & Chinese-labelled mass fell 457 tonnes, more than all 364 tonnes labelled Japanese in 2026\\
-No export used twice, one or two months at sea & Direct exports could cover the whole Japanese label if at least 95\% of them were sintered neodymium magnets. The year before that share was at most 48\%\\\midrule
+No export used twice, one or two months at sea & Direct exports could cover the whole Japanese label if at least 95\% of them were sintered neodymium magnets. Once January 2026 is added they cannot: at least 3 tonnes of 231 did not come directly\\\midrule
 \multicolumn{2}{l}{\emph{With an assumption that can be defended but not checked}}\\
-Every lot took the same zero, one or two months & At least 36, 18 or 12 tonnes did not come directly\\
-Free-on-board and customs values equal, prices within a stated range & 10 of the 12 cases tested are impossible, each with an exact certificate\\
-All added weight of grade UH, no stock, one named oxide producer & In the first quarter of 2026 that producer's output falls short\\\midrule
+Direct exports no richer in sintered magnets than any six months before the step allow (62\%) & At least 68 of the 194 tonnes did not come directly\\
+Every lot took the same zero, one or two months & At least 47, 30 or 33 tonnes did not come directly\\
+Free-on-board and customs values equal, prices within a stated range & 10 of the 12 cases tested are impossible, each with an exact certificate. Two of them imply the rest, and a gap of 5 to 7\% between the two values would make those two possible\\
+All added weight of grade UH, no stock, one named oxide producer & In the first quarter of 2026 the need (8.1 tonnes of oxide) equals that producer's output within rounding (8 tonnes)\\\midrule
 \multicolumn{2}{l}{\emph{Only with entry records that are not public}}\\
-Declared maker and country of dispatch & The fall in China's share is secure if more than 132 tonnes are matched to direct shipments that were not Chinese-made, and gone if 62 were Chinese-made\\
+Declared maker and country of dispatch & The fall in China's share is secure if more than 132 tonnes are matched to direct shipments that were not Chinese-made, and gone if 62 were Chinese-made and the earlier label was right\\
 Alloy origin by lot, grade, qualification, stocks & Whether a magnet not made in China is independent of China\\\bottomrule
 \end{tabular}
 \end{table}
 
 A feasible allocation shows only that totals do not conflict. It is not evidence of a route. The records do not show misdeclaration.
 
-\textbf{Machines.} U.S. origin fell 35\% (48\% in U.S. records), or \usd{}1.1 billion, and Malaysian origin rose by \usd{}1.8 billion \citep{UNComtradeEquipment}. If 61\% of that rise came from U.S.-controlled producers, U.S.-controlled supply did not fall in \emph{dollars}. Its \emph{share} needs 67\%, because total imports grew. Malaysia recorded \usd{}36 million of such exports to China in 2024, when China recorded \usd{}1.6 billion.
+\textbf{Machines.} U.S. origin fell 35\% (48\% in U.S. records), or \usd{}1.1 billion, and Malaysian origin rose by \usd{}1.8 billion \citep{UNComtradeEquipment}. If 61\% of that rise came from U.S.-controlled producers (90\% on U.S. records of the fall), U.S.-controlled supply did not fall in \emph{dollars}. Its \emph{share} needs 67\%, because total imports grew. Malaysia recorded \usd{}36 million of such exports to China in 2024, when China recorded \usd{}1.6 billion.
 
 The recorded value of China's machine imports rose 3\% in 2025 after 22\% in 2024. The heading mixes tool generations, used machines and stockpiling, so this does not show that access to restricted tools held up.
 
@@ -318,13 +332,13 @@ Every row fits its record exactly. To tell a response of $+.7$ from $-.7$, deman
 \subsection{What bounds capability and restriction}
 Two further kinds of evidence speak to the model's objects directly. Appendix~\ref{app:evidence} gives the details.
 
-\textbf{Capability is limited by its scarcest input.} In the second quarter of 2026, the separated output reported by two named producers outside China, Lynas and Mountain Pass, could support at most 1{,}810 tonnes of magnets if a quarter of them were of a high-temperature grade. Dysprosium binds, and of the two only Lynas reports heavy output. Without that one owner the pair's ceiling for this mix is zero. A rising share of non-Chinese magnets can therefore coexist with dependence on a single source of heavy rare earths. New supply is slow: of 54 Australian resource projects due by 2025, 26--33\% were reported complete.
+\textbf{Capability is limited by its scarcest input.} In the second quarter of 2026, the separated output reported by two named producers outside China, Lynas and Mountain Pass, could support at most 1{,}810 tonnes of magnets if a quarter of them were of a high-temperature grade, or 1{,}580 once oxide is converted to metal. Dysprosium binds, and of the two only Lynas reports heavy output. Without that one owner the pair's ceiling for this mix is zero. A rising share of non-Chinese magnets can therefore coexist with dependence on a single source of heavy rare earths. New supply is slow: of 54 Australian resource projects due by the end of 2025, 26--33\% were reported complete by October 31, 2025.
 
-\textbf{Restriction is not one number.} In the first half of 2026 ASML's system sales to China were 27--35\% below a year earlier, while three of four peers grew and one fell 5\%. So suppliers did not change in one proportion, whichever peer is compared, over the half-year. How much of ASML's fall was common to the industry is not identified, since its peers may have had offsetting gains. China's share of revenue fell at all five firms. No effect of licensing can be read from this. NVIDIA's quarterly revenue from China and Hong Kong was \usd{}3.9 billion above a year earlier, and its new licensed programme accounts for less than \usd{}0.9 billion \citep{NvidiaQ22027Access}. Chinese authorities publish totals of licensing decisions without sector or outcome \citep{MOFCOMDisclosure2025}. The dates of the rules are known. Their intensity is not.
+\textbf{Restriction is not one number.} In the first half of 2026 ASML's system sales to China were 27--35\% below a year earlier, while three of four peers grew and one fell 5\%. So suppliers did not change in one proportion, whichever peer is compared, over the half-year. How much of ASML's fall was common to the industry is not identified, since its peers may have had offsetting gains. China's share of revenue fell at all five firms. No effect of licensing can be read from this. NVIDIA's revenue from customers based in China and Hong Kong was \usd{}3.9 billion above a year earlier in one quarter and 9\% below over the half-year. Its new licensed programme accounts for less than \usd{}0.9 billion of the quarter \citep{NvidiaQ22027Access}. Chinese authorities publish totals of licensing decisions without sector or outcome \citep{MOFCOMDisclosure2025}. The dates of the rules are known. Their intensity is not.
 
 \subsection{Where the evidence stops}
 \begin{table}[H]\centering\small
-\caption{The model's objects and what public records say about them. The ranges in the second row vary only the attribution of one label.}\label{tab:map}
+\caption{The model's objects and what public records say about them. The ranges in the second row use the periods of Table~\ref{tab:cases} and vary only the attribution of one label's gain.}\label{tab:map}
 \begin{tabular}{>{\raggedright\arraybackslash}p{.18\textwidth}>{\raggedright\arraybackslash}p{.29\textwidth}>{\raggedright\arraybackslash}p{.29\textwidth}p{.13\textwidth}}\toprule
 Object & Machines to China & Magnets to the U.S. & Status\\\midrule
 Trade by origin & Annual value & Monthly mass & Measured\\
@@ -337,7 +351,7 @@ Gains, harms, discounting & Assumed & Assumed & Assumed\\\bottomrule
 \end{tabular}
 \end{table}
 
-Section~\ref{sec:identify} lists four requirements for a test. Neither case meets one of them in full. No capability series exists in physical terms with a stable denominator. No change in restriction has been shown to be unrelated to the target's progress. The suspension of November 2025 comes closest, but most of the rules it covered had not taken effect, and nothing shows that its timing was unrelated to progress on either side. No untouched comparison target has been found, and no yearly capability reading exists whose precision could be judged.
+Section~\ref{sec:identify} lists four requirements for a test. Neither case meets one of them in full. No capability series exists in physical terms with a stable denominator. No change in restriction has been shown to be unrelated to the target's progress. The suspension of November 2025 comes closest. But it left the April rule in place, the one that covers the elements in these magnets. Most of the rules it did cover had not taken effect, and nothing shows that its timing was unrelated to progress on either side. No untouched comparison target has been found, and no yearly capability reading exists whose precision could be judged.
 
 \section{What the framework implies for coercive policy}\label{sec:policy}
 These statements follow from the model under its assumptions. The cases illustrate them and do not confirm them.
@@ -512,14 +526,14 @@ The pipeline rises, so $A(\tau)\le1/(\rho+\lambda(\tau))$. Since $ge^{\beta s}/(
 
 \textbf{Theorem~\ref{thm:endogenous}.} (a) Each observation satisfies $u=R(r)$ and $\ln\frac r{1-r}=\ln(g/\delta)+\beta u$. For another response $b$ take $\ln(g/\delta)+(\beta-b)u$. (b) Differentiate, using $r(1-r)\le\frac14$. (c) Linearize to $x=\varepsilon+\beta u$ and $u=\nu-cx$ with $c>0$, $1+c\beta>0$ and $\varepsilon,\nu$ independent. The slope is $w\beta+(1-w)(-1/c)$ with $w=\sigma_\nu^2/(\sigma_\nu^2+c^2\sigma_\varepsilon^2)$. \hfill$\square$
 
-\textbf{Proposition~\ref{prop:label}.} The controlled amount in the second period is $W_1+\varphi J$ and the total is still $N_1$. The change is linear and increasing in $\varphi$, negative at zero, and zero only at $\varphi^*$. It is negative on all of $[0,1]$ exactly when $\varphi^*>1$. \hfill$\square$
+\textbf{Proposition~\ref{prop:label}.} Let $A_0,A_1\ge0$ be the goods under other labels that the restrictor controls. Its true share changes by $(W_1+A_1)/N_1-(W_0+A_0)/N_0$, which is negative iff $A_1<T+N_1A_0/N_0$. This holds for every $A_0\ge0$ if $A_1<T$, and fails at $A_0=0$, $A_1=T$. Such an $A_1$ is possible because $W_0\le N_0$ gives $T\le N_1-W_1$. For (b) put $A_0=0$ and $A_1=\varphi J$. \hfill$\square$
 
 \textbf{Proposition~\ref{prop:flow}.} From \eqref{eq:law}, $1-r_b(t)>0$ at all times if it is positive at the start, because $\frac{d}{dt}(1-r)\ge-g(1-r)e^{\beta s}$. So $D_b$ is well defined and positive, and no other path gives $M$. \hfill$\square$
 
 \section{Evidence in more detail}\label{app:evidence}
 \textbf{Records.} Trade files are archived with address, retrieval time, release date and SHA256 digest. U.S. magnet imports come from a retrospective monthly export \citep{USITCMonthly}, so earlier vintages are not certified. Annual machine imports come from UN Comtrade in editions released by the cutoff \citep{UNComtradeEquipment}. We fixed the product, the measure and the wording before requesting the machine files. Under that rule the outcome is \emph{origin specific}: the total did not fall by more than 5\%, and one controlling origin fell by more than 10\%.
 
-\textbf{Attribution in other windows.} For magnets between January--July of 2024 and of 2026, China's share fell from 87.4\% to 82.0\%, and $\varphi^*=71\%$. Two German records from 2024, 248 tonnes together, have implausible unit values. Without them the recorded fall is 11.3 points instead of 5.5. In August--December 2025 Chinese tonnage rose, so the fall in share there is not a fall in volume. For machines the joint share of the three controlling origins fell from 67\% to 59\%.
+\textbf{Attribution in other windows.} Two German magnet records from 2024, 248 tonnes together, have implausible unit values. Without them the recorded fall by mass between January--July of 2024 and of 2026 is 11.3 points instead of 5.5, and $\varphi^*$ is 146\% instead of 71\%. In August--December 2025 Chinese tonnage rose, so the fall in share there is not a fall in volume. The Japanese record of August 2024 is also odd: 37 tonnes at \usd{}17 per kilogram, against 58 to 104 in the next four months. For machines $\varphi^*$ is 126\% from 2020, 144\% from 2022 and 84\% from 2023. For machines the joint share of the three controlling origins fell from 67\% to 59\%.
 
 \begin{table}[H]\centering\small
 \caption{Change in sales to China, percent. Intervals reflect rounding in the source. Peers include parts and services, ASML systems only. The last two rows give China's share of each firm's revenue.}\label{tab:peers}
@@ -533,11 +547,11 @@ China's share, 2026H1 & 15.9--17.0 & 27.0 & 29.6 & 25.3 & 28.6\\\bottomrule
 \end{tabular}
 \end{table}
 
-\textbf{Suppliers} \citep{ASMLEnd,AMAT2026Q3,Lam2026K,KLA2026K,TokyoElectron2026}. Under the rule fixed in advance, which we applied to sales, the first row is labelled a decline specific to ASML. In shares of revenue all five firms fell. If each supplier's retained sales are a common factor $G$ times its own factor, ratios remove $G$ and leave ASML's retention relative to each peer, .58 to .77 in the first row. With $G=.70$ ASML's whole fall is common and the peers had offsetting gains. With $G=1$ none of it is. The panel cannot tell these apart. The ratio stays below one in all 2026 comparisons at printed rounding. If every printed figure were off by a full unit, one would not: against Tokyo Electron in the first quarter its upper end is 1.011. The Applied Materials and Lam values come from a transcription without archived originals.
+\textbf{Suppliers} \citep{ASMLEnd,AMAT2026Q3,Lam2026K,KLA2026K,TokyoElectron2026}. Under the rule fixed in advance, which we applied to sales, the first row is labelled a decline specific to ASML. The three missing cells were not in the record when the rule was applied. Values transcribed later from the firms' filings, without archived originals, are $+13$ for Applied Materials in the second row, and $+16$ for it and $+14$ for Lam in the third. In shares of revenue all five firms fell. If each supplier's retained sales are a common factor $G$ times its own factor, ratios remove $G$ and leave ASML's retention relative to each peer, .58 to .77 in the first row. With $G=.70$ ASML's whole fall is common and the peers had offsetting gains. With $G=1$ none of it is. The panel cannot tell these apart. The ratio stays below one in all 2026 comparisons at printed rounding. If every printed figure were off by a full unit, one would not: against Tokyo Electron in the first quarter its upper end is 1.011. The Applied Materials and Lam values come from a transcription without archived originals.
 
-\textbf{Physical ceilings.} The 1{,}810 tonnes assume complete conversion, free pooling of both producers' output and published recipes for a mix with 25\% of grade SH \citep{MPQ22026,LynasHeavy2026Jun}. Under those recipes dysprosium binds once grade SH exceeds 4.9\% of the mix. Assumed recovery, route and qualification limits lower the ceiling to 440 tonnes. All reported heavy output is counted as dysprosium, which makes these ceilings generous. They are conditional bounds and not forecasts. For the added Japanese flow the binding quarter is the first of 2026. If all of it were of grade UH it would need 8.1 tonnes of dysprosium oxide, against 8 tonnes of combined dysprosium and terbium from Lynas in that quarter \citep{LynasHeavy2026Jun}. Three quarters of that output, the share that a March 2026 agreement offers Japanese industry across \emph{all} heavy oxides, would be 6 tonnes. Earlier stocks could close the gap, and nobody reports them. A pooled half year hides this shortfall.
+\textbf{Physical ceilings.} The 1{,}810 tonnes assume complete conversion, free pooling of both producers' output and published recipes for a mix with 25\% of grade SH \citep{MPQ22026,LynasHeavy2026Jun}. Under those recipes dysprosium binds once grade SH exceeds 4.9\% of the mix. Assumed recovery, route and qualification limits lower the ceiling to 440 tonnes. All reported heavy output is counted as dysprosium, which makes these ceilings generous. They are conditional bounds and not forecasts. For the added Japanese flow the binding quarter is the first of 2026. If all of it were of grade UH it would need 8.1 tonnes of dysprosium oxide, against 8 tonnes of combined dysprosium and terbium from Lynas in that quarter \citep{LynasHeavy2026Jun}. The two are equal within rounding. Three quarters of that output, the share that a March 2026 agreement offers Japanese industry across \emph{all} heavy oxides, would be 6 tonnes, which falls short. Earlier stocks could close the gap, and nobody reports them.
 
-\textbf{Projects} \citep{AUSREMP2024,AUSREMP2025}. Of 54 projects due by 2025 in the 2024 roster, 14 were reported complete a year later and four could not be linked. Among 14 critical-mineral projects two were complete. A plan that needs two average projects both complete holds with probability at most one third, whatever their dependence. Completion is an administrative label and not qualified output.
+\textbf{Projects} \citep{AUSREMP2024,AUSREMP2025}. Of 54 projects due by 2025 in the 2024 roster, 14 were reported complete in the roster of October 31, 2025 and four could not be linked. Among 14 critical-mineral projects two were complete. A plan that needs two average projects both complete holds with probability at most one third, whatever their dependence. Completion is an administrative label and not qualified output.
 
 \textbf{Left out.} The longer record also contains an index of policy opacity without admitted observations, forecasts of producer output, and grid approximations of the game. None is needed for the claims here. Its twelve planned national forecasts remain empty, because the inputs in Table~\ref{tab:map} are missing.
 

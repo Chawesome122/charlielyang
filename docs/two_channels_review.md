@@ -1,6 +1,6 @@
 # Both chokepoints on one construction
 
-**Finding.** In both channels the restrictor's recorded share fell and one other origin rose. If about two thirds of that rise was made under the original control, the shift is undone: **64% for magnets, 67% for machines.** Both records also fit every adaptation response we study. They show that the question matters. They do not test or calibrate the model.
+**Finding.** In both channels the restrictor's recorded share fell and one other origin rose. Over the periods below, about two thirds of that rise under the original control would undo the shift: **64% for magnets, 67% for machines.** That they agree is a coincidence of period and unit. [Other windows](attribution_windows_review.md) give 17% to 236%, and since 2021 Malaysian relabelling alone cannot undo the fall for machines. Both records also fit every adaptation response we study. They show that the question matters. They do not test or calibrate the model.
 
 [Run](../scripts/run_two_channels.py) · [Plan](../configs/claude_integration.yaml) · [Attribution](../outputs/empirical/two_channels/attribution.csv) · [Figure](../outputs/empirical/two_channels/attribution.pdf) · [Demand](../outputs/scenario/flow_equivalence/demand_requirement.csv) · [Paper](../manuscript/revised_paper.pdf)
 

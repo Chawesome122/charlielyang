@@ -1,0 +1,25 @@
+channel,months,before,after,unit,labels,without_two_german_records,note,share_before_percent,share_after_percent,amount_that_cancels,part_of_the_labels_rise,part_of_the_labels_later_total,part_of_all_other_labels,fall_survives_any_attribution_of_these_labels,recorded_share_fell,lowest_possible_change_points,highest_possible_change_points
+magnets to the United States,August to December,2024,2025,mass_kg,Japan,False,"used in the main text, chosen after the step was seen",91.305345,89.197895,61702.905,0.63671632,0.31833188,0.19509628,False,True,-10.802105,8.6946545
+magnets to the United States,August to December,2024,2025,customs_value_usd,Japan,False,"used in the main text, chosen after the step was seen",82.35869,81.714426,725465.38,0.17136521,0.080071691,0.035233435,False,True,-18.285574,17.64131
+magnets to the United States,January to July,2024,2026,mass_kg,Japan,False,matched months,87.429454,81.974193,200964.93,0.70751088,0.55148028,0.30263615,False,True,-18.025807,12.570546
+magnets to the United States,January to July,2024,2026,mass_kg,Japan,True,matched months,93.250769,81.974193,415414.84,1.4624966,1.1399655,0.62557953,True,True,-18.025807,6.749231
+magnets to the United States,January to July,2024,2026,customs_value_usd,Japan,False,matched months,84.915527,72.784701,19191706,2.3640757,1.2364637,0.44573552,True,True,-27.215299,15.084473
+magnets to the United States,January to July,2024,2026,customs_value_usd,Japan,True,matched months,85.355591,72.784701,19887914,2.4498361,1.2813183,0.46190525,True,True,-27.215299,14.644409
+magnets to the United States,January to July,2025,2026,mass_kg,Japan,False,earlier period includes the first months of the rule,91.36415,81.974193,345914.16,1.3993348,0.94924443,0.52091741,False,True,-18.025807,8.6358502
+magnets to the United States,January to July,2025,2026,customs_value_usd,Japan,False,earlier period includes the first months of the rule,80.783913,72.784701,12655242,1.4445691,0.81533905,0.29392336,False,True,-27.215299,19.216087
+magnets to the United States,January to December,2024,2025,mass_kg,Japan,False,same calendar years as the machine record,88.926207,90.33139,-86296.168,-0.6451857,-0.27744128,-0.14533455,False,False,-9.6686096,11.073793
+magnets to the United States,January to December,2024,2025,mass_kg,Japan,True,same calendar years as the machine record,92.46957,90.33139,131311.49,0.98173879,0.42216507,0.22114651,False,True,-9.6686096,7.5304303
+magnets to the United States,January to December,2024,2025,customs_value_usd,Japan,False,same calendar years as the machine record,83.969499,81.249376,6123203.2,1.7051812,0.38702814,0.14506839,False,True,-18.750624,16.030501
+magnets to the United States,January to December,2024,2025,customs_value_usd,Japan,True,same calendar years as the machine record,84.243127,81.249376,6739159.4,1.8767118,0.42596077,0.15966137,False,True,-18.750624,15.756873
+machines to China,January to December,2019,2025,usd_million,Malaysia,,,22.063941,5.9766365,5576.7894,1.6682065,1.6183077,0.17109901,True,True,-94.023364,77.936059
+machines to China,January to December,2019,2025,usd_million,Malaysia and Singapore,,,22.063941,5.9766365,5576.7894,0.68437283,0.60982239,0.17109901,False,True,-94.023364,77.936059
+machines to China,January to December,2020,2025,usd_million,Malaysia,,,17.793011,5.9766365,4096.2383,1.2583787,1.1886721,0.12567488,True,True,-94.023364,82.206989
+machines to China,January to December,2020,2025,usd_million,Malaysia and Singapore,,,17.793011,5.9766365,4096.2383,0.54956006,0.447924,0.12567488,False,True,-94.023364,82.206989
+machines to China,January to December,2021,2025,usd_million,Malaysia,,last full year before the rule,17.43268,5.9766365,3971.3268,1.3047338,1.1524245,0.12184252,True,True,-94.023364,82.56732
+machines to China,January to December,2021,2025,usd_million,Malaysia and Singapore,,last full year before the rule,17.43268,5.9766365,3971.3268,0.63884786,0.43426492,0.12184252,False,True,-94.023364,82.56732
+machines to China,January to December,2022,2025,usd_million,Malaysia,,,15.879139,5.9766365,3432.7796,1.440687,0.99614551,0.10531959,False,True,-94.023364,84.120861
+machines to China,January to December,2022,2025,usd_million,Malaysia and Singapore,,,15.879139,5.9766365,3432.7796,0.61002178,0.37537474,0.10531959,False,True,-94.023364,84.120861
+machines to China,January to December,2023,2025,usd_million,Malaysia,,,10.414242,5.9766365,1538.3306,0.8397258,0.44640243,0.047196842,False,True,-94.023364,89.585758
+machines to China,January to December,2023,2025,usd_million,Malaysia and Singapore,,,10.414242,5.9766365,1538.3306,0.46255916,0.16821658,0.047196842,False,True,-94.023364,89.585758
+machines to China,January to December,2024,2025,usd_million,Malaysia,,"used in the main text, fixed before the files were requested",9.5046952,5.9766365,1223.029,0.66822723,0.35490624,0.037523213,False,True,-94.023364,90.495305
+machines to China,January to December,2024,2025,usd_million,Malaysia and Singapore,,"used in the main text, fixed before the files were requested",9.5046952,5.9766365,1223.029,0.45933488,0.13373833,0.037523213,False,True,-94.023364,90.495305

@@ -104,7 +104,9 @@ def test_lag_numbers_in_both_manuscripts():
     a = json.loads((ROOT / "outputs/empirical/lag_allocation/analysis.json").read_text())
     assert a["part_of_the_exports_used_that_must_be_sintered"] >= .95 and "at least 95\\% of them were sintered neodymium magnets" in PAPER
     earlier = [float(r["earlier_sintered_share_most"]) for r in rows("outputs/empirical/japan_attribution/thresholds.csv") if r["window"].startswith("August")]
-    assert round(100 * max(earlier)) == 48 and "at most 48\\%" in PAPER and "at most 48\\%" in RECORD
+    assert round(100 * max(earlier)) == 48 and "at most 48\\%" in RECORD          # no shipping time: replaced in the paper by the bound on one rule
+    ceiling = {(r["lag_min_months"], r["first_export_month"]): float(r["largest_sintered_part_of_direct_exports"]) for r in rows("outputs/empirical/attribution_windows/sintered_ceiling.csv")}
+    assert round(100 * ceiling["1", "202412"]) == 62 and "than any six months before the step allow (62\\%)" in PAPER and "at most 48" not in PAPER
     assert not a["one_common_lag_covers_the_line"] and a["mixed_lags_of_one_and_two_months_cover_the_line"] and not a["actual_route_identified"]
 
 
@@ -216,12 +218,12 @@ def test_resume_refuses_changed_outputs():
 
 def test_literature_record_separates_read_from_unread():
     record = json.loads((ROOT / "metadata/theory_literature_sources.json").read_text())
-    assert len(record["read"]) == 9 and len(record["not_read"]) == 6 and not any(r["read"] for r in record["not_read"])
+    assert len(record["read"]) == 9 and len(record["not_read"]) == 13 and not any(r["read"] for r in record["not_read"])
     for r in record["read"]:
         assert re.fullmatch("[0-9a-f]{64}", r["sha256"]) and r["retrieved_utc"].startswith(("2026-12-23", "2026-12-24")) and r["archive_path"] is None and not r["original_at_vintage_bytes_certified"]
     page = (ROOT / "docs/literature_comparison.md").read_text()
     assert "No statement here is a priority claim" in page and "appears to be new" not in page.lower()
-    assert "We make no claim of priority" in PAPER and "journal version not read" in (ROOT / "manuscript/primary_sources.bib").read_text()
+    assert "We make no claim of priority" in PAPER and "later versions not read" in (ROOT / "manuscript/primary_sources.bib").read_text()
 
 
 def test_zero_response_game_is_linear_quadratic():
@@ -257,8 +259,12 @@ def test_magnet_ladder_uses_the_saved_bounds():
     total = float(row["reallocation_that_cancels_t"]) / (before - after)
     assert round(100 * (after + japan / total), 1) == 95.8 and round(100 * (after + japan / total - before), 1) == 4.5
     page = (ROOT / "docs/magnet_assumption_ladder.md").read_text()
-    assert "89.2% to 95.8%" in page and "4.5 higher" in PAPER and "2.1 points lower" in PAPER
-    assert "36.3, 17.7 or 12.0 t" in page and "36, 18 or 12 tonnes did not come directly" in PAPER
+    first = next(r for r in rows("outputs/empirical/two_channels/attribution.csv") if r["channel"] == "magnets")
+    assert round(100 * (after - before - float(row["us_line_before_t"]) / float(first["total_before"])), 1) == -6.0
+    assert "between −6.0 and +4.5 points" in page and "between $-6.0$ and $+4.5$ points" in PAPER
+    assert "36.3, 17.7 or 12.0 t" in page
+    lots = [float(r["uncovered_kg"]) / 1e3 for r in rows("outputs/empirical/lag_allocation/coverage.csv") if r["same_lag_for_all_lots"] == "True"]
+    assert [f"{v:.1f}" for v in lots] == ["46.5", "30.4", "32.8"] and "46.5, 30.4 or 32.8 t" in page and "47, 30 or 33 tonnes did not come directly" in PAPER
 
 
 def test_withdrawn_search_is_named_as_withdrawn():

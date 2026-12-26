@@ -774,7 +774,7 @@
     "sha256": "36fc36816196a5193523941fa1900f233d5798957db4628d24eafb00802b74e5"
   },
   {
-    "claim": "If monthly mass and value must both match, lags of one and two months are infeasible by exact certificate at stated unit-value ranges, and adding same-month direct shipments is feasible.",
+    "claim": "If monthly mass and value must both match, lags of one and two months are infeasible by exact certificate at stated unit-value ranges, and adding same-month direct shipments is feasible for unit values of USD 10 to 175 but not of USD 20 to 100 per kilogram.",
     "classification": "conditional_feasibility_on_estimated_weights",
     "evidence": "outputs/empirical/lag_allocation/mass_and_value.csv",
     "sha256": "1d935238e63aac18f48c8ebaed2225d8fc6591ad0bfcf7bdeeffe11aff8e5eb5"
@@ -966,7 +966,7 @@
     "sha256": "a7723c0804033d14679f920d98f5d45481b89fa210fe7ed4159cffb296655c7a"
   },
   {
-    "claim": "Whatever the dependence between projects, a plan that needs two projects of average record both reported completed on time holds with probability at most one third.",
+    "claim": "Whatever the dependence between projects, a plan that needs two projects of average record both reported completed by October 31, 2025 holds with probability at most one third.",
     "classification": "retrospective_administrative_schedule_bound",
     "evidence": "outputs/empirical/schedule_risk/joint_plans.csv",
     "sha256": "3dc3e702e8450de74ad5032da92f57f16de2ba22cbf15d41dfa0dc3b919553fe"
@@ -976,6 +976,30 @@
     "classification": "exploratory_partial_identification",
     "evidence": "outputs/empirical/two_channels/attribution.csv",
     "sha256": "0d2e30f6c95b6dc611dbd30745449ec201dc484997d137e514d649c155538040"
+  },
+  {
+    "claim": "Since 2021, relabelling of the Malaysian gain alone cannot undo the fall in the U.S. share of China's recorded machine imports, which would need 130 percent of that gain.",
+    "classification": "exploratory_partial_identification",
+    "evidence": "outputs/empirical/attribution_windows/windows.csv",
+    "sha256": "66a743db22160d41c9421d2f8589f6e292bbda50e096a1d4ca4546b510326e80"
+  },
+  {
+    "claim": "If every other label is in doubt, control over 4 to 45 percent of the goods recorded under other origins, depending on period and unit, would undo each recorded fall in the restrictor's share.",
+    "classification": "exploratory_partial_identification",
+    "evidence": "outputs/empirical/attribution_windows/windows.csv",
+    "sha256": "66a743db22160d41c9421d2f8589f6e292bbda50e096a1d4ca4546b510326e80"
+  },
+  {
+    "claim": "If the sintered part of Japan's direct exports was no higher than any six months before the step allow, 62 percent, at least 68 of the 194 tonnes labelled Japanese in late 2025 did not come directly.",
+    "classification": "conditional_shipping_bound",
+    "evidence": "outputs/empirical/attribution_windows/direct_shipments.csv",
+    "sha256": "189407b59a9a3ffa1cc8249a7432cb35c8771ba838d0fc3ddff0591ebc9a7a89"
+  },
+  {
+    "claim": "With no export used twice and one or two months at sea, Japan's direct exports fall at least 3 tonnes short of the 231 tonnes labelled Japanese between August 2025 and January 2026.",
+    "classification": "conditional_shipping_bound",
+    "evidence": "outputs/empirical/attribution_windows/direct_shipments.csv",
+    "sha256": "189407b59a9a3ffa1cc8249a7432cb35c8771ba838d0fc3ddff0591ebc9a7a89"
   },
   {
     "claim": "At hypothetical parameters both recorded flows fit adaptation responses of -.7, 0 and .7 exactly, with demand changes that differ by 2 to 3 percent for magnets and 12 to 21 percent for machines.",

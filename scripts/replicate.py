@@ -179,6 +179,7 @@ def main():
         ["scripts/run_equipment_trade.py"],
         ["scripts/run_identification_map.py"],
         ["scripts/run_two_channels.py"],
+        ["scripts/run_attribution_windows.py"],
     ]
     if args.full:
         commands += [

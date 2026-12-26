@@ -1,6 +1,6 @@
 # What do printed start years imply for a supply plan?
 
-**Finding.** Of 54 Australian projects due by 2025, between 26% and 33% were reported Completed by October 2025. If a plan needs two projects of that average record, the chance that both are reported complete on time is at most 33%. That holds however their delays are related.
+**Finding.** Of 54 Australian projects due by 2025, between 26% and 33% were reported Completed by October 2025. If a plan needs two projects of that average record, the chance that both are reported complete by that date is at most 33%. That holds however their delays are related.
 
 [Run](../scripts/run_schedule_risk.py) · [Completion bounds](../outputs/empirical/schedule_risk/completion_bounds.csv) · [Joint plans](../outputs/empirical/schedule_risk/joint_plans.csv) · [Calibration of the forecasts](australian_calibration_review.md)
 

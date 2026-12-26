@@ -31,7 +31,7 @@ Let $J=193.8$ t be the recorded Japanese flow and $m=61.7$ t the Chinese-made pa
 | Every kilogram Japan shipped directly, 157.5 t | 0 to 36.3 | 89.2% to 90.4% | Yes, under that assumption |
 
 - **What Japan's records do bound.** At most 157, 176 or 182 t could have come directly at one common lag of zero, one or two months. So at least 36, 18 or 12 t came otherwise *if every lot took the same time*. [Mixed shipping times remove even that](japan_exports_review.md#mixed-shipping-times).
-- **What is necessary.** To secure the fall, at least 84%, 75% or 73% of direct shipments had to be sintered neodymium. This is necessary and not sufficient. A year earlier the figure was at most 48%. At that mix, direct shipments could not have secured the fall at any of these lags.
+- **What is necessary.** To secure the fall, at least 84%, 75% or 73% of direct shipments had to be sintered neodymium. This is necessary and not sufficient. A year earlier the figure was at most 51% on the same shipping rule, and at most 62% in any six months before the step (corrected December 26, 2026, from 48% without shipping time). At that mix, direct shipments could not have secured the fall at any of these lags.
 - **What would help.** An upper bound on the Chinese-made part needs entry data that show dispatch and maker. Export totals can never give one.
 
 ## The 71% threshold against its denominators

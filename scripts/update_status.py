@@ -313,7 +313,7 @@ def main():
          "The controlling producer is not observed. Value is not capability."),
         (["14-10", "14-21", "C14", "C15"],
          "docs/two_channels_review.md", "outputs/empirical/two_channels",
-         "One construction for both channels. About two thirds of the rise under one other origin label would undo the fall in the restrictor's share. "
+         "One construction for both channels. Over the periods used first, about two thirds of the rise under one other origin label would undo the fall in the restrictor's share. "
          "Both flows fit every response studied. No control, capability or response is identified."),
         (["14-07", "14-08", "14-21", "C04", "C05", "C06", "C07"],
          "docs/schedule_risk_review.md", "outputs/empirical/schedule_risk",
@@ -391,8 +391,8 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - [Japan's export records do not show the gain](docs/japan_exports_review.md). From August to December 2024 to the same months of 2025, U.S. records of Japanese-origin sintered magnets rose 100% by mass. Japan's exports to the U.S. under the wider heading fell 22%. With shipping times of one and two months mixed, direct exports could still cover the whole U.S. line. No route is identified. China, Vietnam and Taiwan have no matched monthly record.
 - [All four equipment peers](docs/equipment_peer_panel_review.md) are read for the registered contrast. Three of four grew while ASML fell 27% to 35%. Two other periods give the opposite wording. China's share of revenue fell at all five firms. ASML kept less of its China sales than each peer in every 2026 comparison. How much is common to the industry is not identified.
 - [Chip-making machines imported by China](docs/equipment_trade_review.md): total value rose 3% in 2025 while U.S. origin fell 35% and Malaysian origin more than doubled. Trade records do not show who controls a maker.
-- [Schedule risk](docs/schedule_risk_review.md): a plan needing two average projects both reported complete on time holds with probability at most one third, under any dependence.
-- [Both chokepoints on one construction](docs/two_channels_review.md): about two thirds of the rise under one other origin label would undo the fall in the restrictor's share, 64% for magnets and 67% for machines. Both flows fit every response studied.
+- [Schedule risk](docs/schedule_risk_review.md): a plan needing two average projects both reported complete by October 31, 2025 holds with probability at most one third, under any dependence.
+- [Both chokepoints on one construction](docs/two_channels_review.md): about two thirds of the rise under one other origin label would undo the fall in the restrictor's share over the periods used first, 64% for magnets and 67% for machines. [Other periods and units](docs/attribution_windows_review.md) give 17% to 236%, and since 2021 the Malaysian label alone cannot undo the fall for machines. Both flows fit every response studied.
 - [Integrated paper](manuscript/revised_paper.pdf), its [claim records](docs/evidence_to_claims.md), a [review packet](docs/independent_review_packet.md) and the [two paths to completion](docs/publication_path_assessment.md).
 - [Attribution bounds for Japan](docs/japan_attribution_review.md): 62 t of Chinese-made flow under the Japanese label would cancel the fall in China's share. It is secure only if more than 132 t match direct shipments that were not Chinese-made. The fall in Chinese tonnage from early 2024 to early 2026 survives any reattribution of that label.
 - [China's own export records](docs/china_exports_review.md) for 2025, released before the cutoff, give no sign of more direct shipments recorded under another origin. Among eleven trading partners only Japan and Vietnam received more Chinese magnets.

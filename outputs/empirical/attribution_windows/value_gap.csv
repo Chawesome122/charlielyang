@@ -1,0 +1,5 @@
+unit_value_low_usd_per_kg,unit_value_high_usd_per_kg,shipping,arrivals,value_allowed_to_move,least_gap_percent
+10,175,both routes one or two months,August to December 2025,exports,4.7053542
+10,175,both routes one or two months,August to December 2025,arrivals,5.816365
+20,100,"direct zero to two, onward one or two",August to December 2025,exports,4.8814278
+20,100,"direct zero to two, onward one or two",August to December 2025,arrivals,6.8124207
