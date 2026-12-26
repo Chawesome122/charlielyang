@@ -2427,14 +2427,15 @@
       "closed_form_equals_linear_solution": true,
       "order": "first order in the responses, exact rationals",
       "baseline_total": [
-        -0.4886756346846661,
-        -0.4863828827779762
+        -0.48867809581346894,
+        -0.48638513540217265
       ],
+      "largest_change_from_the_superseded_formula": 4.3856929265101285e-05,
       "baseline_own_withdrawal_share": [
-        0.5359930121568264,
-        0.5330488342105232
+        0.535995349034563,
+        0.5330509968290287
       ],
-      "tie_slope_at_zero": 0.9973921302309583,
+      "tie_slope_at_zero": 0.997395537808208,
       "restraint_positive_cases": [
         [
           "counterexample: complementarity .4, harm 5, cost 1.5",

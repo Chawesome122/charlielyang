@@ -10,7 +10,7 @@ import sys
 
 import pytest
 
-from weaponized.reporting.committed_claims import check_commit, check_register, check_working_tree
+from weaponized.reporting.committed_claims import MANIFEST, check_commit, check_register, check_release, check_working_tree
 
 ROOT = Path(__file__).resolve().parents[1]
 STALE = "a8442c4"   # the release whose container run failed on this digest
@@ -109,3 +109,32 @@ def test_command_line_exit_code():
     if not has_commit(STALE):
         pytest.skip("this copy has no Git history")
     assert subprocess.run([sys.executable, "scripts/check_committed_claims.py", "--revision", STALE], cwd=ROOT, capture_output=True).returncode == 1
+
+
+def _repository(folder, files):
+    for path, text in files.items():
+        (folder/path).parent.mkdir(parents=True, exist_ok=True)
+        (folder/path).write_text(text)
+    for command in (["init", "-q"], ["add", "-A"], ["-c", "user.name=t", "-c", "user.email=t@example.invalid", "commit", "-qm", "x"]):
+        subprocess.run(["git", *command], cwd=folder, check=True)
+
+
+@pytest.mark.skipif(not shutil.which("git"), reason="needs git")
+def test_release_manifest_is_compared_with_committed_bytes(tmp_path):
+    files = {"outputs/a.csv": "1\n", "manuscript/p.tex": "text\n"}
+    digest = {p: hashlib.sha256(t.encode()).hexdigest() for p, t in files.items()}
+
+    def result(name, change, registered=digest):
+        folder = tmp_path/name
+        folder.mkdir()
+        _repository(folder, files | change | {MANIFEST: json.dumps(dict(file_sha256=registered))})
+        for path in files:
+            (folder/path).write_text(files[path])   # a clean working copy must not hide what was committed
+        return check_release(folder)
+
+    assert result("clean", {})["passed"]
+    assert result("stale", {"outputs/a.csv": "2\n"})["changed"] == ["outputs/a.csv"]
+    assert result("added", {"outputs/b.csv": "2\n"})["unlisted"] == ["outputs/b.csv"]
+    gone = result("absent", {}, digest | {"data/raw/x.pdf": "0" * 64})
+    assert gone["listed_but_not_in_release"] == ["data/raw/x.pdf"] and gone["passed"]
+    assert not result("empty", {}, {})["passed"]

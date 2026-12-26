@@ -53,15 +53,23 @@ def test_formula_and_table():
     m = [1 - x for x in r]
     u = [(k * a * m[i] + q * a * m[1 - i]) / delta for i in (0, 1)]
     parts = []
+
+    def reply(i):                                      # equation (reply) of the appendix, symmetric values except growth and depreciation
+        j = 1 - i
+        G = [q * u[x] - harm * m[1 - x] - kap * h * u[1 - x] / (rho + kap) for x in (0, 1)]
+        eta, sigma = h / (rho + 2 * kap), rho + 2 * kap
+        phi = kap**2 * eta * k / (delta * sigma)
+        A = g[i] * m[i] / (sigma * (1 - phi**2)) * kap * eta * q * a / (delta * (rho + kap + g[i] + d[i]))
+        return k * kap**2 / (delta**2 * u[i]) * (-k * G[i] * phi * A / (rho + kap) + q * G[j] * A / (rho + kap))
     for i in (0, 1):
         j = 1 - i
         x, G = k * a * m[i] / (delta * u[i]), q * u[i] - harm * m[j] - kap * h * u[j] / (rho + kap)
-        parts.append((-r[i] * u[i], -x * r[i] * u[i], -kap * g[i] * m[i] * k * a * (u[i] + q * G / delta) / ((rho + kap) * (rho + g[i] + d[i]) * delta * u[i])))
+        parts.append((-r[i] * u[i], -x * r[i] * u[i], -kap * g[i] * m[i] * k * a * (u[i] + q * G / delta) / ((rho + kap) * (rho + g[i] + d[i]) * delta * u[i]) + reply(i)))
     for name, row in zip(("Direct", "Reaction", "Restraint in advance"), zip(*parts)):
         assert f"{name} & " + " & ".join(f"$-{-float(v):.3f}$".replace("0.", ".") for v in row) in TEX
     assert "\\mathbf{-.489}" in TEX and round(float(sum(parts[0])), 3) == -.489 and round(float(sum(parts[1])), 3) == -.486
     saved = json.loads((ROOT / "outputs/scenario/weak_response/analysis.json").read_text())["baseline_total"]
-    assert [float(sum(p)) for p in parts] == pytest.approx(saved)
+    assert [float(sum(p)) for p in parts] == pytest.approx(saved, abs=1e-14)
 
 
 def test_claims_stay_inside_the_evidence():

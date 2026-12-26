@@ -16,7 +16,7 @@ sys.path.insert(0, str(ROOT / "certificates"))
 import verify_certificate as base  # noqa: E402
 
 from weaponized.game import response_design as rd  # noqa: E402
-from weaponized.game.weak_response import Weak, baseline  # noqa: E402
+from weaponized.game.weak_response import MONOMIALS as MON, Weak, baseline  # noqa: E402
 
 OUT = ROOT / "outputs/scenario"
 
@@ -30,6 +30,43 @@ def test_closed_form_equals_the_linear_solve(change):
         p, m = w.p, 1 - w.rest[0]
         simple = -p["a"][0] * m / p["cost"][0] * (2 * w.rest[0] + p["kappa"][0] * p["growth"][0] / ((p["discount"][0] + p["kappa"][0]) * (p["discount"][0] + p["growth"][0] + p["delta"][0])))
         assert w.long_run(0, 0) == simple
+
+
+COUPLED = dict(h=("3/5", "9/10"), q=("3/10", "1/2"), kappa=("1/5", "9/10"), discount=("1/10", "3/10"))
+
+
+@pytest.mark.parametrize("change", [{}, COUPLED])
+def test_first_order_solution_satisfies_the_full_linearized_game(change):
+    """Written from the value equations alone. The old closed form and the old linear solve both dropped the rival's
+    policy change and so agreed with each other. This check does not use either."""
+    from weaponized.game.weak_response import ONE, UNIT, add, at, diff, mul, scale
+    w = Weak(baseline(**change))
+    p = w.p
+    for i in range(2):
+        j = 1 - i
+        P, R = w.push[i], w.cross[i]
+        # invert the two first-order conditions k u - q u_rival = a m + kappa dV/ds for the policy changes
+        own, rival = w._policy(i, P, R)
+        assert add(scale(own, p["cost"][i]), scale(rival, -p["q"][i])) == scale(P, p["kappa"][i])
+        assert add(scale(rival, p["cost"][j]), scale(own, -p["q"][j])) == scale(R, p["kappa"][j])
+        # derivative in s_i (or s_j) of rho W = pi_u(rival) du_rival + F.grad W + g m_i s_i dV/dr_i
+        for x, y, shift in ((i, P, rival), (j, R, own)):
+            z = 1 - x
+            gain = add(scale(w.u[x], p["q"][x]), scale(w.m[z], -p["damage"][x]), scale(diff(w.V[x], 2 + z), p["kappa"][z]))
+            assert not diff(gain, 2 + x)
+            push = {UNIT[2 + i]: Q(1)}
+            source = add(mul(gain, shift), scale(mul(mul(w.m[i], push), diff(w.V[x], i)), p["growth"][i]))
+            right = add(diff(source, 2 + x), *[scale(mul(w.drift[l], diff(y, l)), Q(1)) for l in range(4)], scale(y, -p["kappa"][x]))
+            assert add(scale(y, p["discount"][x]), scale(right, Q(-1))) == {}
+        assert ONE in MON and at(P, w.rest)
+        assert (w.formula(i) == w.superseded_formula(i)) == (p["q"][j] * p["h"][i] == 0)
+
+
+@pytest.mark.parametrize("change, expected", [({}, (-0.48867809581347, -0.48638513540217))])
+def test_total_matches_a_nonlinear_solution_of_the_game(change, expected):
+    """Values from an independent high-order solution of the full value equations, differentiated numerically in the response."""
+    w = Weak(baseline(**change))
+    assert [float(w.long_run(i, i)) for i in range(2)] == pytest.approx(expected, abs=1e-12)
 
 
 def test_values_solve_the_zero_response_equation():

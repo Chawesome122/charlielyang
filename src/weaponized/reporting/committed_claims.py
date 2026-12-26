@@ -50,3 +50,50 @@ def check_commit(root: Path, revision: str = "HEAD") -> dict:
             raise FileNotFoundError(path)
         return shown.stdout
     return check_register(json.loads(read(REGISTER)), read) | dict(revision=revision)
+
+
+MANIFEST = "outputs/run_manifest.json"
+
+
+def committed_files(root: Path, revision: str = "HEAD") -> dict:
+    """SHA256 of every file in a commit, read from the object store and not from the working tree."""
+    listing = subprocess.run(["git", "ls-tree", "-r", "-z", revision], cwd=root, capture_output=True, check=True).stdout
+    entries = []
+    for row in listing.split(b"\0"):
+        if row:
+            head, path = row.split(b"\t", 1)
+            if head.split()[1] == b"blob":
+                entries.append((head.split()[2], path.decode()))
+    out = {}
+    with subprocess.Popen(["git", "cat-file", "--batch"], cwd=root, stdin=subprocess.PIPE, stdout=subprocess.PIPE) as batch:
+        for blob, path in entries:
+            batch.stdin.write(blob + b"\n")
+            batch.stdin.flush()
+            left = int(batch.stdout.readline().split()[2])
+            digest = hashlib.sha256()
+            while left:
+                part = batch.stdout.read(min(left, 1 << 20))
+                digest.update(part)
+                left -= len(part)
+            batch.stdout.read(1)
+            out[path] = digest.hexdigest()
+        batch.stdin.close()
+    return out
+
+
+def check_manifest(registered: dict, found: dict) -> dict:
+    """Compare the release manifest with files as they are. A file that is listed and not present is reported, never assumed."""
+    changed = sorted(p for p, digest in registered.items() if p in found and found[p] != digest)
+    absent = sorted(p for p in registered if p not in found)
+    covered = {p.split("/", 1)[0] for p in registered if "/" in p}
+    unlisted = sorted(p for p in found if p not in registered and p.split("/", 1)[0] in covered and Path(p).name != Path(MANIFEST).name
+                      and Path(p).suffix not in {".aux", ".log", ".out", ".fls", ".fdb_latexmk", ".blg"})
+    return dict(passed=bool(registered) and not changed and not unlisted, listed=len(registered), matched=len(registered) - len(changed) - len(absent),
+                changed=changed, listed_but_not_in_release=absent, unlisted=unlisted)
+
+
+def check_release(root: Path, revision: str = "HEAD") -> dict:
+    """Every file named in the committed manifest against the bytes in the same commit."""
+    found = committed_files(root, revision)
+    shown = subprocess.run(["git", "show", f"{revision}:{MANIFEST}"], cwd=root, capture_output=True, check=True).stdout
+    return check_manifest(json.loads(shown)["file_sha256"], found) | dict(revision=revision)

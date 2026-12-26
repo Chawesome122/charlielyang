@@ -1,0 +1,26 @@
+{
+ "classification": "hypothetical_scenario",
+ "passed": true,
+ "closed_form_equals_linear_solution": true,
+ "order": "first order in the responses, exact rationals",
+ "baseline_total": [
+  -0.4886756346846661,
+  -0.4863828827779762
+ ],
+ "baseline_own_withdrawal_share": [
+  0.5359930121568264,
+  0.5330488342105232
+ ],
+ "tie_slope_at_zero": 0.9973921302309583,
+ "restraint_positive_cases": [
+  [
+   "counterexample: complementarity .4, harm 5, cost 1.5",
+   "us"
+  ],
+  [
+   "counterexample: complementarity .4, harm 5, cost 1.5",
+   "china"
+  ]
+ ],
+ "parameters_empirical": false
+}

@@ -17,11 +17,11 @@
 \title{When Restrictions Erode Their Own Leverage\\[0.4em]
 \large A dynamic theory, read against semiconductor and rare-earth chokepoints}
 \author{Research working draft\\Authorship and specialist review pending}
-\date{Information freeze: 11 October 2026\\Draft: 24 December 2026}
+\date{Information freeze: 11 October 2026\\Draft: 26 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-When can using a chokepoint create incentives that erode the controller's own future leverage? We study a dynamic game in which two countries restrict each other and a restriction may speed up its target's capability. If neither country's restriction changes the other's marginal gain, erosion is general. At all positive parameter values, a stronger response by the target lowers long-run leverage against it, and more than half of the loss, in logs, is the controller's own withdrawal. If the restrictions do interact, deterrence can work the other way. At our hypothetical baseline it does not: computer-assisted proofs give an equilibrium for every pair of responses in a square around zero, with the same sign throughout. We also construct equilibria in which a restriction sits at its upper limit. Withdrawal makes adaptation hard to see. When policy reacts to capability, the data trace the controller's own rule and are biased against finding adaptation. Two active cases show how far public records fall short of a test. China's share of U.S. sintered magnet imports fell in late 2025, and so did the U.S. share of China's imports of chip-making machines. Either fall would vanish if about two thirds of the rise under one other origin label came from producers under the original control, and both records fit every response we study. The cases establish that the question matters and what is missing. They do not test or calibrate the theory. We state which evidence would.
+When can using a chokepoint create incentives that erode the controller's own future leverage? We study a dynamic game in which two countries restrict each other and a restriction may speed up its target's capability. Suppose first that neither country's restriction changes the other's marginal gain. Then, wherever play settles, a stronger positive response lowers long-run leverage against the target, whatever the other parameters. If the controller starts below its upper limit, more than half of the loss, in logs, is its own withdrawal. If it stays at the limit, none is. When the restrictions interact, deterrence can work the other way. At our hypothetical baseline it does not: computer-assisted proofs give an equilibrium for every pair of responses in a square around zero, with the same sign throughout. We also construct equilibria in which a restriction sits at its upper limit. Withdrawal makes adaptation hard to see. When policy reacts to capability, the data trace the controller's own rule and are biased against finding adaptation. Two active cases show how far public records fall short of a test. China's share of U.S. sintered magnet imports fell in late 2025, and so did the U.S. share of China's imports of chip-making machines. Either fall would vanish if about two thirds of the rise under one other origin label came from producers under the original control, and both records fit every response we study. The cases establish that the question matters and what is missing. They do not test or calibrate the theory. We state which evidence would.
 \end{abstract}
 \textbf{Keywords:} economic coercion; weaponized interdependence; export controls; dynamic games; partial identification; rare earths; semiconductor equipment.
 
@@ -34,7 +34,7 @@ A chokepoint is valuable while others depend on it. Using it gives them a reason
 
 \textbf{Answers.}
 \begin{enumerate}
-\item \emph{Erosion is general when the two restrictions do not interact.} It then needs only a positive response. More than half of the loss is the controller's own withdrawal (Theorem~\ref{thm:erosion}). If they interact, a strong enough wish to deter the rival can reverse the sign. At our baseline it does not (Theorem~\ref{thm:signs}).
+\item \emph{Erosion is general when the two restrictions do not interact.} Wherever play settles, it then needs only a positive response. More than half of the loss is the controller's own withdrawal if its restriction starts below the upper limit, and none is while the restriction stays at the limit (Theorem~\ref{thm:erosion}). If they interact, a strong enough wish to deter the rival can reverse the sign. At our baseline it does not (Theorem~\ref{thm:signs}).
 \item \emph{Observed leverage or trade does not reveal it.} Capability would have grown anyway, and policy reacts to capability, so the raw relation can have the wrong sign (Section~\ref{sec:identify}).
 \item \emph{The records of both chokepoints show changed origin labels. They do not show changed control or adaptation.} We measure how much relabelling, or how much movement in demand, would hide the truth in each case (Section~\ref{sec:data}).
 \end{enumerate}
@@ -170,7 +170,7 @@ Let $q_1=q_2=0$, let all other parameters be positive, and consider own-target e
 \begin{enumerate}
 \item[(a)] For $\beta_i\ge0$ the only possible rest state solves $u_i=\min\{1,\frac{a_i}{k_i}m_i(1-x_in_i)\}$, which has one solution.
 \item[(b)] On $\beta_i\ge0$ a stronger response strictly lowers long-run leverage $L_i=u_im_i$ and never raises $u_i$. As $\beta_i\to\infty$, $L_i\to0$.
-\item[(c)] While $u_i<1$, more than half of the fall in $\ln L_i$ is the fall in $\ln u_i$. At $\beta_i=0$ that share is between one half and two thirds.
+\item[(c)] Compare two responses $0\le\beta<\beta'$. If $u_i<1$ at $\beta$, more than half of the fall in $\ln L_i$ is the fall in $\ln u_i$. If $u_i=1$ at both, none of it is. An action below one never rises to one. At the margin at $\beta_i=0$ with $u_i<1$ the share is between one half and two thirds.
 \item[(d)] For $\beta_i>0$ and $u_i<1$ a more patient controller settles at a lower restriction.
 \item[(e)] $L_i$ also falls strictly in $\beta_i$ on any $[-c,c]$, $c\le3$, on which $\Lambda_i<1$.
 \end{enumerate}
@@ -179,10 +179,11 @@ The reason for (c) is short. The gain from restricting is proportional to what t
 
 \subsection{Three parts at small responses, and when the sign can turn}
 \begin{theorem}[First-order cost of adaptation]\label{thm:weak}
-Suppose zero-response actions are interior and the analytic family passes through $\beta=0$. Let $r_i=g_i/(g_i+\delta_i)$, $m_i=1-r_i$, $u_i=(k_ja_im_i+q_ia_jm_j)/\Delta$, $x_i=k_ja_im_i/(\Delta u_i)$ and $G_i=q_iu_i-d_im_j-\kappa_jh_iu_j/(\rho_i+\kappa_j)$. Then
+Suppose zero-response actions are interior and an analytic equilibrium family with the first-order term of Appendix~\ref{app:short} passes through $\beta=0$. Let $r_i=g_i/(g_i+\delta_i)$, $m_i=1-r_i$, $u_i=(k_ja_im_i+q_ia_jm_j)/\Delta$, $x_i=k_ja_im_i/(\Delta u_i)$ and $G_i=q_iu_i-d_im_j-\kappa_jh_iu_j/(\rho_i+\kappa_j)$. Then
 \begin{equation}\label{eq:weak}
- \frac{\partial\ln L_i}{\partial\beta_i}\Big|_{0}=\underbrace{-r_iu_i}_{\text{direct}}\;\underbrace{-\,x_ir_iu_i}_{\text{reaction}}\;\underbrace{-\,\frac{\kappa_ig_im_ik_ja_i\,(u_i+q_jG_i/\Delta)}{(\rho_i+\kappa_i)(\rho_i+g_i+\delta_i)\,\Delta\,u_i}}_{\text{restraint in advance}} .
+ \frac{\partial\ln L_i}{\partial\beta_i}\Big|_{0}=\underbrace{-r_iu_i}_{\text{direct}}\;\underbrace{-\,x_ir_iu_i}_{\text{reaction}}\;\underbrace{-\,\frac{\kappa_ig_im_ik_ja_i\,(u_i+q_jG_i/\Delta)}{(\rho_i+\kappa_i)(\rho_i+g_i+\delta_i)\,\Delta\,u_i}+R_i}_{\text{restraint in advance}} .
 \end{equation}
+The term $R_i$, given in \eqref{eq:reply}, is the rival's reply to the controller's pipeline. It is proportional to $q_jh_i$ and vanishes if either is zero.
 \end{theorem}
 The first two parts are always negative. The third turns positive when $q_jG_i+\Delta u_i<0$: a controller that suffers much from its rival's restriction starts tougher, because slowing the target also softens the rival. This is deterrence, and only complementarity creates it. It has to be strong to change the total. With the other values of Table~\ref{tab:base}, long-run U.S. leverage would rise with the response, to first order, once the harm $d_1$ exceeds 53 times the gain $a_1$, or 27 times at complementarity .4. No equilibrium is certified at such values.
 
@@ -215,7 +216,7 @@ At $x=.7$ these shares are at most 53\% and 32\%. A tougher permanent restrictio
 At an upper limit there is no marginal choice. Reaction and restraint vanish and leverage falls only through capability. From capability .05 at complementarity .4 and responses of .3, that phase lasts about 1.6 years.
 
 \section{What data could reveal it?}\label{sec:identify}
-The controller's withdrawal is most of the loss, and it is also what an observer sees first. This section asks when the response itself can be learned, first with capability in hand. Section~\ref{sec:data} turns to trade records, which are further from the model.
+Unless a restriction sits at its limit, the controller's withdrawal is most of the loss, and it is also what an observer sees first. This section asks when the response itself can be learned, first with capability in hand. Section~\ref{sec:data} turns to trade records, which are further from the model.
 
 Consider one target and drop the index. Let growth $g(t)$ vary over time and define
 \[
@@ -361,7 +362,7 @@ These statements follow from the model under its assumptions. The cases illustra
 \end{itemize}
 
 \section{Conclusion}
-When can using a chokepoint erode the controller's future leverage? In the model, whenever the target's capability responds to restriction and the two sides' restrictions do not interact. The parameter values change the size and not the sign. If they interact, only a strong wish to deter the rival can undo it. More than half of the loss is the controller's own withdrawal, because the gain from restricting shrinks with what the target still lacks.
+When can using a chokepoint erode the controller's future leverage? In the model, whenever the target's capability responds to restriction, the two sides' restrictions do not interact and play settles. The parameter values change the size and not the sign. If they interact, only a strong wish to deter the rival can undo it. Below the upper limit more than half of the loss is the controller's own withdrawal, because the gain from restricting shrinks with what the target still lacks. At the limit the loss comes from the target alone.
 
 The same mechanism hides itself. The data record a controller who eases off as its target catches up, which happens with or without adaptation. The two active cases show this gap in practice. In both, the restrictor's recorded share has fallen and one other origin has risen. In both, the fall vanishes if about two thirds of that rise stayed under the original control, and the record fits every response we study. So the evidence supports a measured shift in labels, a bound on what it can mean and a list of what is missing.
 
@@ -476,11 +477,28 @@ so $V_i\in C^1(X)$ and $\rho_iV_i=\pi_i+F\cdot\nabla V_i$. No infinite-horizon i
 The verifier checks (H1)--(H5), $\tau_{\max}$ (11 to 149 model years) and the analytic core in exact arithmetic for the 24 certificates behind Theorem~\ref{thm:binding}. Steps 0 to 9 are a written argument, and no program tests them. For responses of .4 and .5 the core uses a weighted coefficient norm. The method fails at (.7,.7) from low capability because transport alone expands the coefficient norm there by a factor of 1.2.
 
 \section{Proofs for Sections~\ref{sec:erode} to \ref{sec:data}}\label{app:short}
-\textbf{Theorem~\ref{thm:weak}.} At $\beta=0$ capabilities do not depend on actions. Policies are the stage equilibrium, linear in $m$, and $V_i^0$ is quadratic in $(m,s_j)$ and free of $s_i$. Differentiate $i$'s equation in $\beta_i$ and then in $s_i$. The response contributes $g_im_i\partial_{r_i}V_i^0$. The change in the rival's policy has a factor free of $s_i$ and drops out. So $P_i=\partial_{\beta_i}\partial_{s_i}V_i$ solves $(\rho_i+\kappa_i)P_i=F\cdot\nabla P_i+g_im_i\partial_{r_i}V_i^0$, and $\partial_{\beta_i}u_i=k_j\kappa_iP_i/\Delta$. At rest $F=0$. Differentiating the equation of $V_i^0$ gives
+\textbf{Theorem~\ref{thm:weak}.} At $\beta=0$ capabilities do not depend on actions. Policies are the stage equilibrium, linear in $m$, and $V_i^0$ is quadratic in $(m,s_j)$ and free of $s_i$. The first derivative in $\beta_i$ changes both policies. With $P=\partial_{\beta_i}\partial_{s_i}V_i$ and $Q=\partial_{\beta_i}\partial_{s_j}V_j$ the changes are
 \[
- (\rho_i+g_i+\delta_i)\partial_{r_i}V_i^0=-a_iu_i-\frac{q_ja_i}{\Delta}G_i,\qquad(\rho_i+\kappa_j)\partial_{s_j}V_i^0=-h_iu_j .
+ \dot u_i=\frac{k_j\kappa_iP+q_i\kappa_jQ}\Delta,\qquad\dot u_j=\frac{k_i\kappa_jQ+q_j\kappa_iP}\Delta .
 \]
-The rest state moves by $\partial_{\beta_i}r_i=r_im_iu_i$. Collect terms in $\ln L_i$. \hfill$\square$
+Let $\mathcal G_i=q_iu_i-d_im_j+\kappa_j\partial_{s_j}V_i^0$ be the effect of the rival's action on $i$. It is free of $s_i$. Differentiating the value equations in $\beta_i$, and then in $s_i$ and $s_j$,
+\[
+ (\rho_i+\kappa_i)P=F\cdot\nabla P+g_im_i\partial_{r_i}V_i^0+\mathcal G_i\,\partial_{s_i}\dot u_j,\qquad
+ (\rho_j+\kappa_j)Q=F\cdot\nabla Q+\mathcal G_j\,\partial_{s_j}\dot u_i .
+\]
+There is a solution with $P$ quadratic in $(m,s_j)$ and $Q$ quadratic in $(m,s_i)$, and it is the one meant in the theorem. At rest $F=0$ and $\mathcal G_i=G_i$. Put $\eta_i=h_i/(\rho_i+2\kappa_j)$, so that $\partial_{s_j}^2V_i^0=-\eta_i$, and $\sigma_i=\rho_i+\kappa_i+\kappa_j$. Then $A=\partial_{s_j}P$ and $B=\partial_{s_i}Q$ are at rest
+\[
+ A=\frac{g_im_i}{\sigma_i(1-\varphi_i\varphi_j)}\cdot\frac{\kappa_j\eta_iq_ja_i}{\Delta(\rho_i+\kappa_j+g_i+\delta_i)},\qquad B=-\varphi_jA,\qquad
+ \varphi_i=\frac{\kappa_j^2\eta_ik_i}{\Delta\sigma_i},\quad\varphi_j=\frac{\kappa_i^2\eta_jk_j}{\Delta\sigma_j},
+\]
+\begin{equation}\label{eq:reply}
+ R_i=\frac{k_j\kappa_i\kappa_j}{\Delta^2u_i}\Bigl[\frac{k_iG_iB}{\rho_i+\kappa_i}+\frac{q_iG_jA}{\rho_j+\kappa_j}\Bigr].
+\end{equation}
+The rest follows from
+\[
+ (\rho_i+g_i+\delta_i)\partial_{r_i}V_i^0=-a_iu_i-\frac{q_ja_i}{\Delta}G_i,\qquad(\rho_i+\kappa_j)\partial_{s_j}V_i^0=-h_iu_j,\qquad\partial_{\beta_i}r_i=r_im_iu_i
+\]
+at rest, collecting terms in $\ln L_i$. An earlier version dropped $R_i$. It claimed that the change in the rival's policy is free of $s_i$, which is false when $q_jh_i>0$. At the baseline $R_i$ is $-.000002$. \hfill$\square$
 
 \textbf{Proposition~\ref{prop:backfire}.} The first share follows from $L_\infty=u\delta/(\delta+ge^{\beta u})$. For the second let $m=1-r$, $C(u)=\int_0^\infty e^{-\rho t}um\,dt$ and $\lambda=\delta+ge^{\beta s}$. Then $y=\partial r/\partial u$ solves $y'=-\lambda y+\beta gme^{\beta s}\partial_us$ with $0\le\partial_us\le1$. Exchanging the order of integration,
 \[

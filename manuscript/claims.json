@@ -861,7 +861,7 @@
     "claim": "To first order in the responses, the equilibrium leverage loss from adaptation is a closed form in the primitives with direct, reaction and restraint parts.",
     "classification": "theoretical_closed_form",
     "evidence": "outputs/scenario/weak_response/decomposition.csv",
-    "sha256": "76bab6edd80d5c526874eb30fd4e55a3de774965d9d36dbd9aeef13864c00b29"
+    "sha256": "ccb8fda173b446fa4e474f86814b396d63921de4ac89e2ba3ba432003f97358b"
   },
   {
     "claim": "Without complementarity and at all positive parameters, a stronger positive response lowers long-run leverage in equilibria whose paths settle, and more than half of the log loss is the controller's own withdrawal.",

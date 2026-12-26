@@ -37,8 +37,10 @@ def main():
             direct, reaction, restraint = w.parts(i)
             agree &= restraint == w.formula(i)
             total = direct + reaction + restraint
+            foresight, reply, passed = w.formula_parts(i)
             rows.append(dict(case=name, actor=actor, interior_on_box=w.interior(((Q(1, 4), Q(3, 4)),) * 2), direct=direct, reaction=reaction, restraint_in_advance=restraint, total=total,
-                             own_withdrawal_share=(reaction + restraint) / total, start_action_slope=w.action_slope(i, i, (Q(1, 4), Q(1, 4), Q(0), Q(0))), effect_of_rival_target_response=w.long_run(i, 1 - i), share_kept=w.kept(i, i), slope_of_tie_line=-gap[0] / gap[1]))
+                             own_withdrawal_share=(reaction + restraint) / total, start_action_slope=w.action_slope(i, i, (Q(1, 4), Q(1, 4), Q(0), Q(0))), effect_of_rival_target_response=w.long_run(i, 1 - i), share_kept=w.kept(i, i), slope_of_tie_line=-gap[0] / gap[1],
+                             foresight_about_target=foresight, rival_reply_to_pipeline=reply, rival_change_passed_on=passed, superseded_restraint=w.superseded_formula(i)))
     write("decomposition", rows)
     p, limits = baseline(), []
     for i, actor in enumerate(("us", "china")):
@@ -47,7 +49,8 @@ def main():
     write("backfire", limits)
     b = [r for r in rows if r["case"] == "baseline"]
     result = dict(classification="hypothetical_scenario", passed=agree and all(r["total"] < 0 for r in rows), closed_form_equals_linear_solution=agree, order="first order in the responses, exact rationals",
-                  baseline_total=[float(r["total"]) for r in b], baseline_own_withdrawal_share=[float(r["own_withdrawal_share"]) for r in b], tie_slope_at_zero=float(b[0]["slope_of_tie_line"]),
+                  baseline_total=[float(r["total"]) for r in b], largest_change_from_the_superseded_formula=max(abs(float(r["restraint_in_advance"] - r["superseded_restraint"])) for r in rows),
+                  baseline_own_withdrawal_share=[float(r["own_withdrawal_share"]) for r in b], tie_slope_at_zero=float(b[0]["slope_of_tie_line"]),
                   restraint_positive_cases=[[r["case"], r["actor"]] for r in rows if r["restraint_in_advance"] > 0], parameters_empirical=False)
     (OUT / "analysis.json").write_text(json.dumps(result, indent=1) + "\n")
     print(json.dumps(result, indent=1))
