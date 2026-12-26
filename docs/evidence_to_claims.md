@@ -32,7 +32,7 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 - **Status:** established for all positive parameters and responses between zero and $k/a$, which is 1.25 at the baseline. For either sign, established where a printed constant is below one, as on $[-.7,.7]$ at the baseline with $q=0$.
 - **Statement:** Theorem 1. A best response against all measurable deviations. Every path settles at one rest state.
 - **Support:** [proof](uncoupled_theorem.md), [rational check of its constants](../certificates/verify_benchmark.py), [bounds](../outputs/scenario/uncoupled/contraction.csv).
-- **Checked by:** the author and two workers. One attacked it.
+- **Checked by:** the lead, an AI system, and two AI workers. One attacked it.
 - **Against it:** the word *continuous* is needed. A [second equilibrium](../outputs/scenario/uncoupled/second_equilibrium.csv) exists in which both refrain while no pipeline has been used.
 - **Open:** other continuous strategies, for example ones that react to the rival's block.
 

@@ -212,13 +212,13 @@ All text, proofs and programs were written by AI systems. A supervisor outside t
 \caption{Checks of each result.}\label{tab:Scheck}
 \begin{tabular}{>{\raggedright\arraybackslash}p{.27\textwidth}>{\raggedright\arraybackslash}p{.24\textwidth}>{\raggedright\arraybackslash}p{.41\textwidth}}\toprule
 Result & Program & Read or attacked by\\\midrule
-Theorem~\ref{thm:separate} & Two constants & Three workers. One found the second equilibrium\\\addlinespace
-Theorem~\ref{thm:erosion} & Three examples & Outside supervisor (one counterexample to an earlier (c)), three workers\\\addlinespace
+Theorem~\ref{thm:separate} & Two constants & Four workers. One found the second equilibrium\\\addlinespace
+Theorem~\ref{thm:erosion} & Three examples & Outside supervisor (one counterexample to an earlier (c)), four workers\\\addlinespace
 Theorem~\ref{thm:forms} & One example, a random search & Written on December 26, 2026. Not yet attacked by anyone else\\\addlinespace
-Theorem~\ref{thm:weak} & Direct solution of the linear equations & Outside AI (found a missing term), three workers\\\addlinespace
-Corollary~\ref{cor:turn} & Exact arithmetic on random parameters, three certified examples & (b), (c): two workers. (a), (d): proposed by one worker, proved by the lead\\\addlinespace
-Theorem~\ref{thm:baseline} & Two programs without shared code & Outside AI on an earlier version, one worker\\\addlinespace
-Propositions~\ref{prop:backfire} to \ref{thm:endogenous} & None needed & Outside AI on an earlier version\\\addlinespace
+Theorem~\ref{thm:weak} & Direct solution of the linear equations & Outside AI (found a missing term), four workers. One solved the linearized game at 400 random parameter sets\\\addlinespace
+Corollary~\ref{cor:turn} & Exact arithmetic on random parameters, three certified examples & (b), (c): three workers. (a), (d): proposed by one worker, proved by the lead\\\addlinespace
+Theorem~\ref{thm:baseline} & Two programs without shared code & Outside AI on an earlier version, two workers\\\addlinespace
+Propositions~\ref{prop:backfire} to \ref{thm:endogenous} & None needed & Outside AI on an earlier version, one worker\\\addlinespace
 Propositions~\ref{prop:label}, \ref{prop:flow} & Recomputed from the raw files & Two workers\\\addlinespace
 Theorem~\ref{thm:Sbinding} & Conditions (H1) to (H5) only & Outside AI on an earlier proof, three workers\\\bottomrule
 \end{tabular}
@@ -234,6 +234,7 @@ Theorem~\ref{thm:Sbinding} & Conditions (H1) to (H5) only & Outside AI on an ear
 \item Uniqueness of equilibrium was left open and is false: there is a second equilibrium.
 \item A search for rest states with a system of 32 equations left out the curvature of policies. It is withdrawn, with every statement on stability or the number of rest states drawn from it.
 \item The reversal was first said to need extreme harm. That holds at the baseline only.
+\item It was said that a reversal needs a loss of more than twice the gain, without counting pipeline damage. With large damage leverage can rise although the plain loss is .14 of the gain. Corollary~\ref{cor:turn} counts it.
 \item Two thirds was first presented as common to both cases. It describes two periods.
 \end{itemize}
 

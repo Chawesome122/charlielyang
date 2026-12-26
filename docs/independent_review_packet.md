@@ -8,7 +8,7 @@ Two to three hours are enough for the first part. No human reviewer has been con
 
 1. Two countries restrict each other. A restriction may speed up its target's capability.
 2. If the restrictions do not interact, a stronger response lowers long-run leverage wherever play settles (Theorem 2, and Theorem 3 for other functions). It settles for responses up to $k/a$ (Theorem 1).
-3. If they interact, the sign can turn. A controller that suffers enough from its rival can want a stronger target, and then both restrict more (Theorem 4, Corollary 1). At the baseline this does not happen (Theorem 5). Exact equilibria on both sides are certified.
+3. If they interact, the sign can turn. A controller that suffers enough from its rival can want a stronger target. If that motive is strong enough, both restrict more (Theorem 4, Corollary 1). At the baseline this does not happen (Theorem 5). Exact equilibria on both sides are certified.
 4. The controller's own easing hides the effect in data (Proposition 9).
 5. Two active cases show recorded shares falling. The records do not show who controls the goods, or any adaptation.
 
@@ -30,7 +30,7 @@ Two to three hours are enough for the first part. No human reviewer has been con
 
 | Error | Where | Found by |
 |---|---|---|
-| The neutrality term of the linear operator was dropped in the first existence proof | Theorem 5(a) | The author |
+| The neutrality term of the linear operator was dropped in the first existence proof | Theorem 5(a) | The lead AI |
 | A system of 32 equations for rest states left out policy curvature | Withdrawn | AI referee |
 | The proof for binding limits assumed the field it was building | Theorem S1 | AI referee |
 | The rebuilt proof used the order of regions before proving it, and called an index a gradient | Theorem S1 | Two internal workers. The referee had flagged the second point |
@@ -43,7 +43,7 @@ Two to three hours are enough for the first part. No human reviewer has been con
 ## Economics
 
 1. Is the payoff in equation (2) a fair minimal model? Gains are proportional to what the target lacks. That drives the doubling of the loss in Theorem 2. Theorem 3 shows what other powers do.
-2. Is the interaction term $q_iu_iu_j$ the right way to model retaliation? The reversal, and the wish for a stronger target, rest on it.
+2. Is the interaction term $q_iu_iu_j$ the right way to model retaliation? The reversal rests on it. The wish for a stronger target does not.
 3. Is the bias in Proposition 9 already standard in work on endogenous sanctions?
 4. Section 9 reads both cases through the model without testing it. Is that boundary clear throughout?
 

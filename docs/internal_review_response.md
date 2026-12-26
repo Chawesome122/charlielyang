@@ -19,7 +19,7 @@ Accepted. With $q=0$, $a/k=3$, all rates 1 and the response raised from .05 to .
 | Objection | Answer | Checked by |
 |---|---|---|
 | **Theorem 4 lacks a rival-policy term** | **Correct.** The rival's policy change depends on the controller's own pipeline when $q_jh_i>0$. The corrected formula is in the paper. The baseline moves in the sixth decimal. At other parameters the sign can change | Two workers derived it separately, the lead a third time. All agree with a direct solution of the linearized equations in 1,500 random rational cases |
-| **Reversal thresholds of 53 and 27** | Kept as numbers for the baseline. The reading "only extreme harm" is **withdrawn**. In one certified case the sign turns at 1.2 times | Same, and a [standalone program](../certificates/verify_reversal.py) |
+| **Reversal thresholds of 53 and 27** | Kept as numbers for the baseline. The reading "only extreme harm" is **withdrawn**. In one certified case the sign turns where the coefficient of harm is 1.2 times that of gain. As a loss over a gain that is 25 times | Same, and a [standalone program](../certificates/verify_reversal.py) |
 | **Is the reversal real, or only on a hypothetical branch?** | Real. The paper now proves that equilibria exist near zero response. Three families with a reversed sign are certified | One worker, lead |
 | **Binding theorem (now S1): an auxiliary variable was taken for a payoff derivative** | **Correct.** One sentence called the limited player's index a gradient behind a switch. It is not. The proof no longer uses it that way | Two workers |
 | **Binding theorem as a whole** | Both workers also found that the regions were used before their order was proved. Both arrived at the same new order. No certificate changed. Nothing else in the paper depends on this theorem | Two workers. **Not by anyone outside** |
@@ -59,7 +59,7 @@ All three are AI workers inside this project. **This is self-review.** Each read
 | "Withdrawal" has two meanings | *Lower restriction* for two rest states, *withdrawal* for change over time | Done |
 | The general result is stated without its restriction to own-target strategies | Added in the abstract, introduction, Theorem 2, limits and conclusion | Done |
 | Novelty is attached to the part without strategic interaction | Rewritten. Commitment plays no role there, and the paper says so | Done |
-| The interaction term has no motivation | Read as retaliation, with its side effect stated | Done. **A foundation for it is still missing** |
+| The interaction term has no motivation | Read as retaliation, with its side effect stated. The motive for wanting a stronger target is shown for general payoffs | Done. **A foundation for the term is still missing** |
 | "Two thirds" depends on the window | All windows are in Table 7. All 78 runs of months are in the supplement. The abstract no longer prints the number | Done |
 | The cases take more space than the theory | Chip suppliers, material ceilings, projects and the ladder of assumptions moved to the supplement | Done |
 | Binding limits do not earn their place | Moved to the supplement as Theorem S1 | Done |
@@ -109,4 +109,4 @@ The reviewers above did not see Theorem 3, Corollary 1(a) and (d) and the new te
 - Monthly weights by air and sea from the U.S. Census. The host is closed to this environment.
 - The effect of a side's own response on the share it keeps. Open on part of the square.
 - A proof that play settles for other functions at responses of a stated size. Theorem 3 gives small responses only.
-- A foundation for the retaliation term. The reversal rests on it.
+- A foundation for the retaliation term. The wish for a stronger target needs only that the rival answers strongly. The reversal itself was worked out for one term.

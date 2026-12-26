@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.22)  26 DEC 2026 13:48
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.22)  26 DEC 2026 13:52
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -626,11 +626,11 @@ Package rerunfilecheck Info: File `revised_supplement.out' has not changed.
 Here is how much of TeX's memory you used:
  13523 strings out of 476106
  207272 string characters out of 5793932
- 1952975 words of memory out of 5000000
+ 1953975 words of memory out of 5000000
  35115 multiletter control sequences out of 15000+600000
  574043 words of font info for 168 fonts, out of 8000000 for 9000
  59 hyphenation exceptions out of 8191
- 75i,12n,79p,1389b,666s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,12n,79p,1389b,664s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texl
@@ -647,10 +647,10 @@ hare/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/te
 xlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/
 texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-
 dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on revised_supplement.pdf (12 pages, 310900 bytes).
+Output written on revised_supplement.pdf (12 pages, 311205 bytes).
 PDF statistics:
- 456 PDF objects out of 1000 (max. 8388607)
- 361 compressed objects within 4 object streams
+ 455 PDF objects out of 1000 (max. 8388607)
+ 360 compressed objects within 4 object streams
  67 named destinations out of 1000 (max. 500000)
  27710 words of extra memory for PDF output out of 29859 (max. 10000000)
 

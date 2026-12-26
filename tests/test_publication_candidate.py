@@ -152,6 +152,29 @@ def test_leverage_can_rise_although_the_loss_without_pipeline_damage_is_small():
     assert "more than twice" not in PAPER
 
 
+def test_a_controller_can_want_a_stronger_target_under_another_form_of_retaliation():
+    """Retaliation q u_i u_j/(1+u_j) in place of q u_i u_j. The envelope formula against a direct change of the stage game."""
+    a, d, k, q, m = (.5, .5), (1., .5), (1., 1.), (.05, 1.2), (.17, .75)
+
+    def stage(m):
+        u = [.3, .5]
+        for _ in range(500):
+            u = [(a[i] * m[i] + q[i] * u[1 - i] / (1 + u[1 - i])) / k[i] for i in (0, 1)]
+        return u
+
+    def payoff(m):
+        u = stage(m)
+        return a[0] * u[0] * m[0] - d[0] * u[1] * m[1] - k[0] * u[0] ** 2 / 2 + q[0] * u[0] * u[1] / (1 + u[1])
+
+    e, u = 1e-6, stage(m)
+    up, down = (m[0] + e, m[1]), (m[0] - e, m[1])
+    reply = (stage(up)[1] - stage(down)[1]) / (2 * e)
+    harm = -d[0] * m[1] + q[0] * u[0] / (1 + u[1]) ** 2
+    assert 0 < min(u) and max(u) < 1 and reply > 0
+    assert (payoff(up) - payoff(down)) / (2 * e) == pytest.approx(a[0] * u[0] + harm * reply, rel=1e-6)
+    assert -harm * reply > a[0] * u[0]                                  # the controller gains from a more capable target
+
+
 def test_turning_table_prints_every_saved_column():
     saved = {r["case"]: r for r in rows("outputs/scenario/weak_response/turning.csv")}
     sign = lambda v, d: (f"${v:+.{d}f}$" if abs(v) >= 1 else f"${v:+.{d}f}$".replace("0.", "."))
