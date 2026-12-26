@@ -22,7 +22,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-Using a chokepoint can push its target to stop depending on it. We study a dynamic model in which two countries restrict each other and restriction may speed up the target's own capability. Leverage means pressure in use: restriction times what the target still lacks. Suppose first that neither restriction changes the other's marginal gain and that each side conditions only on its own target. Then, wherever play settles, a stronger nonnegative response lowers long-run leverage for all other parameter values, and play provably settles for responses up to a stated size. With quadratic cost, more than half of the difference, in logs, is the controller restricting less if its restriction starts below the upper limit. None is while it stays at the limit. The sign can turn when restriction is answered with restriction. A controller that suffers enough from its rival can want a more capable target. If that motive is strong enough it restricts more, and in our examples so does its rival. We certify exact equilibria in which a stronger response raises leverage. At a hypothetical baseline this does not happen: leverage erodes on a whole square of responses around zero, while both sides gain. When policy eases as the target catches up, data are biased against finding adaptation. Trade records of U.S. restrictions on chip-making machines and Chinese restrictions on rare-earth magnets show changed origin labels. They identify neither control, nor capability, nor the response, and they do not test the model. All parameters are hypothetical.
+Using a chokepoint can push its target to stop depending on it. We study a dynamic model in which two countries restrict each other and restriction may speed up the target's own capability. Leverage means pressure in use: restriction times what the target still lacks. Suppose first that neither restriction changes the other's marginal gain and that each side conditions only on its own target. Then, wherever play settles, a stronger nonnegative response lowers long-run leverage for all other parameter values, and play provably settles for responses up to a stated size. With quadratic cost, more than half of the difference, in logs, is the controller restricting less if its restriction starts below the upper limit. None is while it stays at the limit. The sign can turn when restriction is answered with restriction. A controller that suffers enough from its rival can want a more capable target. If that motive is strong enough it restricts more, and in our examples so does its rival. We certify exact equilibria in which a stronger response raises leverage, in one example over the whole range from 0 to .7. At a hypothetical baseline this does not happen: leverage erodes on a whole square of responses around zero, while both sides gain. When policy eases as the target catches up, data are biased against finding adaptation. Trade records of U.S. restrictions on chip-making machines and Chinese restrictions on rare-earth magnets show changed origin labels. They identify neither control, nor capability, nor the response, and they do not test the model. All parameters are hypothetical.
 \end{abstract}
 \textbf{Keywords:} economic coercion; weaponized interdependence; export controls; dynamic games; partial identification; rare earths; semiconductor equipment.
 
@@ -35,19 +35,19 @@ A chokepoint is valuable while others depend on it. Using it gives them a reason
 
 That much is the expected direction. We show how general it is, what it takes to reverse it, and why data hide it.
 \begin{enumerate}
-\item \emph{Without interaction a stronger response erodes leverage.} Suppose that neither restriction changes the other's marginal gain, that each side conditions only on its own target, and that play settles. Then this holds for all other parameters (Theorem~\ref{thm:erosion}). It also holds for other growth, gain and cost functions as long as the response does not run out (Theorem~\ref{thm:forms}).
-\item \emph{Retaliation can reverse this.} A controller that suffers enough from its rival's restriction can want a more capable target. If that motive outweighs the usual easing, it restricts more to get one, and in our examples the rival then does too (Theorem~\ref{thm:weak}, Corollary~\ref{cor:turn}). We certify three examples. At our baseline it does not happen (Theorem~\ref{thm:baseline}).
+\item \emph{Without interaction a stronger response erodes leverage.} Suppose that neither restriction changes the other's marginal gain, that each side conditions only on its own target, and that play settles. Then this holds for all other parameters (Theorem~\ref{thm:erosion}). It also holds for other growth, gain and cost functions as long as the marginal response does not fade (Theorem~\ref{thm:forms}).
+\item \emph{Retaliation can reverse this.} A controller that suffers enough from its rival's restriction can want a more capable target. If that motive outweighs the usual easing, it restricts more to get one, and in our examples the rival then does too (Theorem~\ref{thm:weak}, Corollary~\ref{cor:turn}). We certify four examples, one of them for every response from 0 to .7. At our baseline it does not happen (Theorem~\ref{thm:baseline}).
 \item \emph{Losing leverage need not mean losing.} At the baseline both sides' values rise when both responses rise, because each restricts less and suffers less (Section~\ref{sec:baseline}).
 \item \emph{Data hide adaptation.} A controller that eases as its target catches up leaves the same trace with and without adaptation (Section~\ref{sec:identify}).
 \item \emph{Neither case can settle it.} The records show changed labels. They do not show changed control or capability (Section~\ref{sec:data}).
 \end{enumerate}
 
 \begin{table}[tbp]\centering\small
-\caption{What is claimed and on what basis. No row has been checked by a human specialist. The supplement (S7) says which AI system checked what.}\label{tab:claims}
+\caption{What is claimed and on what basis. To our knowledge no human has checked any row. The supplement (S7) says which AI system checked what.}\label{tab:claims}
 \begin{tabular}{>{\raggedright\arraybackslash}p{.36\textwidth}>{\raggedright\arraybackslash}p{.31\textwidth}>{\raggedright\arraybackslash}p{.24\textwidth}}\toprule
 Result & Holds for & How shown\\\midrule
-Without interaction play settles, and a stronger response lowers leverage (Theorems~\ref{thm:separate} to \ref{thm:forms}) & All other parameters. Each side uses only the state of its own target. Settling: responses up to a stated size & By hand\\\addlinespace
-With interaction the sign can turn (Theorem~\ref{thm:weak}, Corollary~\ref{cor:turn}) & Responses near zero & By hand. Three examples certified by computer\\\addlinespace
+Without interaction play settles, and a stronger response lowers leverage (Theorems~\ref{thm:separate} to \ref{thm:forms}) & All other parameters. Each side uses only the state of its own target. Settling: responses up to a stated size (Theorem~\ref{thm:separate}), small ones (Theorem~\ref{thm:forms}) & By hand\\\addlinespace
+With interaction the sign can turn (Theorem~\ref{thm:weak}, Corollary~\ref{cor:turn}) & Responses near zero. In three examples also ranges from 0 to .3, .4 and .7 & By hand. Four examples certified by computer\\\addlinespace
 Erosion at the baseline (Theorem~\ref{thm:baseline}) & Table~\ref{tab:base} only, responses up to .7 in size & Computer-assisted\\\addlinespace
 Easing hides adaptation (Proposition~\ref{thm:endogenous}) & Targets at rest, policy eases with capability & By hand, known argument\\\addlinespace
 Trade shares fix neither control nor the response (Propositions~\ref{prop:label}, \ref{prop:flow}) & The two cases & Accounting on archived records\\\bottomrule
@@ -158,13 +158,13 @@ In \eqref{eq:law} replace $e^{\beta_is_i}$ by $\Phi(\beta_is_i)$. In \eqref{eq:p
 \]
 Then the only possible rest state solves
 \[
- u_i=\min\bigl\{1,\bigl[\tfrac{a_i}{k_i}m_i^\gamma\bigl(1-\gamma N_i(\beta_iu_i)\bigr)\bigr]^{1/\varepsilon}\bigr\},
+ u_i=\min\bigl\{1,\bigl[\tfrac{a_i}{k_i}m_i^\gamma\bigl(1-\gamma N_i(\beta_iu_i)\bigr)\bigr]_+^{1/\varepsilon}\bigr\},\qquad[v]_+=\max(v,0),
 \]
-which has one solution, and Theorem~\ref{thm:erosion}(b), (d) and (f) hold. In (c) ``more than half'' becomes ``at least the part $\gamma/(\gamma+\varepsilon)$''. For all small enough $\beta_i\ge0$ every own-target equilibrium path settles.
+which has one solution, and Theorem~\ref{thm:erosion}(b), (d) and (f) hold. In (c) ``more than half'' becomes ``at least the part $\gamma/(\gamma+\varepsilon)$''. For all small enough $\beta_i\ge0$ there is exactly one equilibrium in continuous own-target strategies on every box $r_i\le\bar r_i<1$ with $\bar r_i\ge g_i\Phi(\beta_i)/(\delta_i+g_i\Phi(\beta_i))$ and $s_i\le1$, and every own-target equilibrium path settles.
 \end{theorem}
-The condition holds for the exponential, for $1+x^p$ with $p=1$ or $p\ge2$, and for every $\Phi$ whose logarithm is convex. So the direction is robust, and the half is not. If marginal cost rises with the square of the restriction, the bound is one third. With the other U.S. values of Table~\ref{tab:base} and $q=0$ the lower restriction then makes up 42\% of the difference between responses 0 and .7, against 58\% with quadratic cost.
+The condition holds for the exponential, for $1+x^p$ with $p=1$ or $p\ge2$, and for every $\Phi$ whose logarithm is convex. So the direction is robust, and the half is not. If marginal cost rises with the square of the restriction, the bound is one third. With the other U.S. values of Table~\ref{tab:base} and $q=0$ the lower restriction then makes up 42\% of the difference between responses 0 and .7, against 58\% with quadratic cost. (These are rest states. That play settles at .7 is proved for quadratic cost only.)
 
-\textbf{When the response runs out.} The condition fails if the marginal response dies away. Take $\Phi(x)=1+2x^4/(1+x^4)$ and $g=\delta=.3$. As the response rises from 8 to 25, capability comes close to the most it can reach, and holding back no longer buys anything. The restriction rises from .17 to .20, and leverage by 3\%. (The rest states are exact. That play settles there is a numerical finding.) A controller whose target has little left to gain has no reason for restraint.
+\textbf{When the response fades.} The condition fails if the marginal response dies away, even over a range only. Take $\Phi(x)=1+2x^4/(1+x^4)$ and $g=\delta=.3$. As the response rises from 8 to 25, capability comes close to the most it can reach, and holding back no longer buys anything. The restriction rises from .17 to .20, and leverage by 3\%. (The rest states are exact. That play settles there is a numerical finding.) Leverage is then still only a quarter of its level without a response, so this reversal is local. A controller whose target has little left to gain has no reason for restraint.
 
 \section{When a controller wants a stronger target}\label{sec:turn}
 Now let the restrictions interact, $q_i\ge0$. Let $V_i$ be $i$'s value and $\Delta=k_1k_2-q_1q_2>0$. Below its limits the best response is
@@ -187,16 +187,16 @@ The direct part is the change in $\ln m_i$. It is always negative, so \emph{pote
 \begin{corollary}[When the sign can turn]\label{cor:turn}
 In Theorem~\ref{thm:weak}:
 \begin{enumerate}
-\item[(a)] \emph{Wanting a stronger target.} At the zero-response rest state $i$'s value rises in its target's capability $r_i$ exactly if $-q_j\Gamma_i>\Delta u_i$. This requires $d_iL_j+h_iu_j^2>a_iL_i$: at the margin $i$ loses more to its rival's restriction than it gains from its own.
+\item[(a)] \emph{Wanting a stronger target.} At the zero-response rest state $i$'s value rises in its target's capability $r_i$ exactly if $-q_j\Gamma_i>\Delta u_i$. This requires $d_iL_j+h_iu_j^2>a_iL_i$: one percent more restriction by the rival does $i$ more harm than one percent more of its own brings in gross gain.
 \item[(b)] \emph{Safe range.} Leverage falls in the response if $q_j=0$. It also falls if more restriction by $i$ hurts $j$, $\Gamma_j\le0$, and $d_iL_j+h_iu_j^2\le\frac94a_iL_i$.
 \item[(c)] \emph{Exact rule.} If $q_i=h_i=0$ and $q_j>0$, the derivative \eqref{eq:weak} is positive exactly if
 \[
  \frac{d_i}{a_i}>\frac{m_ik_j}{m_jq_j}\Bigl(1+\frac2{\phi_i}\Bigr),\qquad \phi_i=\frac{\kappa_i(g_i+\delta_i)}{(\rho_i+\kappa_i)(\rho_i+g_i+\delta_i)}<1 .
 \]
-\item[(d)] \emph{Both restrict more.} Where the derivative is positive, $i$'s long-run restriction rises in the response. If $h_i=0$, then its rival's does too, and $i$ wants a stronger target.
+\item[(d)] \emph{Both restrict more.} Where the derivative is positive, $i$'s long-run restriction rises in the response. Its rival's does too if $h_i=0$ or $\Gamma_j\ge0$. And $i$ wants a stronger target if $h_i=0$ or $\Gamma_j\le0$.
 \end{enumerate}
 \end{corollary}
-The logic has a twist. With $q_j>0$ the rival restricts more when $i$ does. A controller that suffers much from its rival's restriction would like calmer play. A more capable target would give it that, because $i$ would then gain less from restricting and its rival would answer less. With a positive response, the way to a more capable target is to restrict \emph{more}. If this motive outweighs the reaction, $i$ restricts more in the long run. Its rival then does too, by (d) or, with pipeline damage, in the examples below. \emph{The wish for calm produces more restriction on both sides.}
+The logic has a twist. With $q_j>0$ the rival restricts more when $i$ does. A controller that suffers much from its rival's restriction would like calmer play. A more capable target would give it that, because $i$ would then gain less from restricting and its rival would answer less. With a positive response, the way to a more capable target is to restrict \emph{more}. But a stronger target also lowers what $i$ gains from restricting, which works the other way. So the motive has to be strong. Raise only the harm $d_1$ in Example 1 below. The controller wants a stronger target once its loss exceeds 7 times its gain, restricts more once it exceeds 15 times, and has more leverage once it exceeds 25 times. In all four examples the rival restricts more as well. \emph{The wish for calm can produce more restriction on both sides.} Outside the conditions in (d) either half can fail (Supplement S4).
 
 The motive does not depend on the printed form of retaliation. Take any smooth payoffs $\pi_i(u_i,u_j,m_i,m_j)$ without pipeline damage. At zero response play is then a static game at each date. If its equilibrium is interior and regular, $i$ gains from a more capable target at rest exactly if
 \[
@@ -205,17 +205,22 @@ The motive does not depend on the printed form of retaliation. Take any smooth p
 by the envelope theorem. It is enough that the rival restricts more when $i$ has more to gain, and that this hurts $i$ by more than the gain is worth. Whether leverage then rises was worked out only for \eqref{eq:payoff}.
 
 \begin{table}[tbp]\centering\small
-\caption{Four parameter sets at small responses. ``Loss over gain'' is $(d_1L_2+h_1u_2^2)/(a_1L_1)$, in brackets the value at which the sign turns. The next four columns are effects of one unit of $\beta_1$, or for $V_1$ of $r_1$, at zero response. The last column gives the range on which exact equilibria are certified, with $\beta_2=0$ and capabilities within .01 of the rest state, and the certified rise in $\ln L_1$ per unit of $\beta_1$.}\label{tab:turn}
-\begin{tabular}{lrrrrrl}\toprule
- & Loss over gain & $\ln L_1$ & $u_1$ & $u_2$ & $V_1$ in $r_1$ & Certified\\\midrule
-Baseline & .72 (55) & $-.489$ & $-.099$ & $-.015$ & $-.71$ & Theorem~\ref{thm:baseline}\\
-Example 1 & 40 (25) & $+.142$ & $+.025$ & $+.020$ & $+.65$ & $\beta_1\le.005$: at least $.074$\\
-Example 2 & 30 (18) & $+.198$ & $+.043$ & $+.032$ & $+1.36$ & $\beta_1\le.005$: at least $.048$\\
-Example 3 & 39 (28) & $+.246$ & $+.306$ & $+.122$ & $+10.5$ & $\beta_1\le.00025$: at least $.18$\\\bottomrule
+\caption{Five parameter sets. ``Loss over gain'' is $(d_1L_2+h_1u_2^2)/(a_1L_1)$, in brackets the value at which the sign turns. The next four columns are effects of one unit of $\beta_1$, or for $V_1$ of $r_1$, at zero response. The last two give the range of $\beta_1$ on which exact equilibria are certified, with $\beta_2=0$, and by how much $\ln L_1$ then exceeds its level without a response at the end of the range.}\label{tab:turn}
+\begin{tabular}{lrrrrrrl}\toprule
+ & Loss over gain & $\ln L_1$ & $u_1$ & $u_2$ & $V_1$ in $r_1$ & Certified to & Rise in $\ln L_1$\\\midrule
+Baseline & .72 (55) & $-.489$ & $-.099$ & $-.015$ & $-.71$ & .7 & falls (Theorem~\ref{thm:baseline})\\
+Example 1 & 40 (25) & $+.142$ & $+.025$ & $+.020$ & $+.65$ & .4 & at least .047\\
+Example 2 & 30 (18) & $+.198$ & $+.043$ & $+.032$ & $+1.36$ & .3 & at least .047\\
+Example 3 & 39 (28) & $+.246$ & $+.306$ & $+.122$ & $+10.5$ & .00025 & at least .00004\\
+Example 4 & 145 (45) & $+.154$ & $+.005$ & $+.003$ & $+.15$ & .7 & at least .097\\\bottomrule
 \end{tabular}
 \end{table}
 
-Table~\ref{tab:turn} shows that this happens in exact equilibria. Example 1 has $a=(.5,.5)$, $d=(1,.5)$, $q=(.05,.8)$, $g=(.3,.05)$, $\delta=(.06,.15)$, $\kappa_i=1$, $\rho=(.05,.2)$ and $k$, $h$, $b$ as in Table~\ref{tab:base}. Example 2 is in Supplement S4. Example 3 is the baseline with $q_i=.4$ and $d_1=30$. The parameters need not be extreme. In Example 1 the harm $d_1$ is only twice $a_1$. But the target is nearly independent, the controller is not, and the rival answers strongly, so the loss is 40 times the gain. The bound $\frac94$ in (b) is sufficient and far from the point where the sign turns. In Examples 1 and 2 China gains at the margin from more U.S. restriction, so (b) does not apply there. At the baseline the ratio is .72 for the U.S. and .65 for China. The certified responses are very small. Larger ones are open.
+Table~\ref{tab:turn} shows that this happens in exact equilibria, and not only near zero. Example 1 has $a=(.5,.5)$, $d=(1,.5)$, $q=(.05,.8)$, $g=(.3,.05)$, $\delta=(.06,.15)$, $\kappa_i=1$, $\rho=(.05,.2)$ and $k$, $h$, $b$ as in Table~\ref{tab:base}. Example 3 is the baseline with $q_i=.4$ and $d_1=30$. Examples 2 and 4 are in Supplement S4. In Examples 1, 2 and 4 every response from 0 to the stated size is covered. On each range the equilibria form one real-analytic family, each has one rest state that attracts every path in its box, and at rest both restrictions and both leverages rise strictly with the response (Theorem~S2 in the supplement). In Example 4 leverage at a response of .7 is at least 10\% higher than without a response.
+
+\textbf{The reversal need not last.} By numerical solution leverage goes on rising up to .7 in Examples 1 and 2. In Example 3 it peaks near a response of .1, and from .3 on it is below its level without a response.
+
+The parameters need not be extreme. In Example 1 the harm $d_1$ is only twice $a_1$. But the target is nearly independent, the controller is not, and the rival answers strongly, so the loss is 40 times the gain. In Example 4 it is 145 times. The bound $\frac94$ in (b) is sufficient and far from the point where the sign turns. In Examples 1, 2 and 4 China gains at the margin from more U.S. restriction, so (b) does not apply there. At the baseline the ratio is .72 for the U.S. and .65 for China.
 
 \section{At the baseline leverage erodes}\label{sec:baseline}
 At the baseline the loss is well inside the safe range of Corollary~\ref{cor:turn}(b), so near zero response leverage falls. The next result extends this to a whole square of responses.
@@ -391,7 +396,7 @@ These statements follow from the model under its assumptions. The cases illustra
 
 \textbf{Limits.}
 \begin{itemize}
-\item \textbf{The general result needs restrictions that do not interact} and strategies that use only the own target. With interaction the signs are proved for Table~\ref{tab:base} and near zero response only.
+\item \textbf{The general result needs restrictions that do not interact} and strategies that use only the own target. With interaction the signs are proved for Table~\ref{tab:base}, near zero response, and along one response in three examples.
 \item \textbf{Parameters are hypothetical.} The sign in Theorem~\ref{thm:erosion} does not depend on them. Whether play settles does for large responses, and so do all sizes.
 \item \textbf{Other equilibria exist.} Without interaction we give one that rests on a threat, in which leverage is zero whatever the response.
 \item \textbf{The law of motion is assumed.} Capability is one number and there is no uncertainty. With interaction we have results for an exponential response only.
@@ -404,7 +409,7 @@ These statements follow from the model under its assumptions. The cases illustra
 \section{Conclusion}
 When can using a chokepoint erode the controller's future leverage? In the model it does so whenever four things hold: restriction speeds up the target, neither restriction changes the other's marginal gain, each side conditions only on its own target, and play settles. The parameter values then change the size and not the sign. With quadratic cost, and below the upper limit, more than half of the difference is the controller restricting less, because the gain from restricting shrinks with what the target still lacks.
 
-Retaliation can turn this around. A controller that loses more to its rival's restriction than it gains from its own can want a more capable target. Because restriction builds that capability, a strong enough motive makes it restrict more, its rival answers, and both end up restricting more. At our baseline this does not happen. Leverage erodes, and both sides are better off.
+Retaliation can turn this around. A controller that loses more to its rival's restriction than it gains from its own can want a more capable target. Because restriction builds that capability, a strong enough motive makes it restrict more, and in our examples its rival then does too. Leverage rises with the response, in one example over the whole range from 0 to .7. At our baseline this does not happen. Leverage erodes, and both sides are better off.
 
 The mechanism hides itself. The data record a controller who eases off as its target catches up, which happens with or without adaptation. The two active cases show this gap in practice. Over the periods we compare first, the controller's recorded share fell, one other origin rose, and the fall vanishes if about two thirds of that rise stayed under the original control. In other periods and units the answer differs, and in some the share did not fall. Each record fits every response we study. So the evidence supports a measured shift in labels, a bound on what it can mean and a list of what is missing.
 
@@ -478,17 +483,19 @@ The part of the lower restriction, $(r+c)/(2r+c)$, exceeds one half. At $x=0$ we
 \subsection*{Theorem~\ref{thm:forms}}
 The separation argument does not change. In the first-order condition $p$ now has the integrand $a\gamma um^{\gamma-1}$ and the discount rate $\rho+\delta+g\Phi(\beta s)$, and $w$ has the integrand $\beta g\Phi'(\beta s)mp$. An interior optimum satisfies $am^\gamma-ku^\varepsilon-\kappa w=0$.
 
-\emph{Rest state.} If $u(t)\to u$, then $\kappa w\to\gamma am^\gamma N(\beta u)$. A limit $u=0$ is impossible, since then $w\to0$ while $am^\gamma$ stays positive. So $u=\min\{1,[\frac akm^\gamma(1-\gamma N)]^{1/\varepsilon}\}$. The right side is positive at $u=0$, where $N=0$, and never rises in $u$ where it is positive. So there is one solution.
+\emph{Rest state.} If $u(t)\to u$, then $\kappa w\to\gamma am^\gamma N(\beta u)$. A limit $u=0$ is impossible, since then $w\to0$ while $am^\gamma$ stays positive. So $u=\min\{1,[\frac akm^\gamma(1-\gamma N)]_+^{1/\varepsilon}\}$. The right side is positive at $u=0$, where $N=0$, and never rises in $u$ where it is positive. So there is one solution.
 
 \emph{Signs and shares.} Below the limit use $x=\beta u$ as parameter. Since $m$ falls strictly and $N$ never falls, $u(x)$ falls strictly and $\beta(x)=x/u(x)$ rises strictly. At the limit $x=\beta$. This gives (b). Between two rest states below the limit
 \[
  \varepsilon|\Delta\ln u|=\gamma|\Delta\ln m|+|\Delta\ln(1-\gamma N)|\ge\gamma|\Delta\ln m| ,
 \]
-so the lower restriction makes up at least $\gamma/(\gamma+\varepsilon)$ of $|\Delta\ln u|+|\Delta\ln m|=|\Delta\ln L|$. For (d), $N$ falls strictly in $\rho$ where $\Phi'>0$. This holds at every $x>0$, because $\Phi'(x)=0$ would give $N=0$ on $[0,x]$ and a constant $\Phi$ there. The proof of (f) is the one above.
+so the lower restriction makes up at least $\gamma/(\gamma+\varepsilon)$ of $|\Delta\ln u|+|\Delta\ln m|=|\Delta\ln L|$. For (d), $N$ falls strictly in $\rho$ where $\Phi'>0$. This holds at every $x>0$, because $\Phi'(x)=0$ would give $N=0$ on $[0,x]$ and a constant $\Phi$ there. If $N$ never falls at one discount rate, it never falls at a higher one, so in (d) the condition is needed at the lower rate only. The proof of (f) is the one above.
 
 \emph{Settling.} Let $\ell\le h$ be the lower and upper limits of $u$ on an optimal path and $D=h-\ell$. For $\beta\le1$, $m$ is bounded away from zero from some date on. The limits of $\beta s$ then differ by at most $\beta D$, those of $m$ by at most $C\beta D$ and those of $p$ by at most $CD$. As $\Phi'$ is locally Lipschitz and $w$ carries the factor $\beta$, the limits of $\kappa w$ differ by at most $C\beta D$. For small $\beta$ the bracket $am^\gamma-\kappa w$ stays above a positive number, where the power $1/\varepsilon$ is Lipschitz. So $D\le C'\beta D$, and $D=0$ for $\beta<1/C'$.
 
-\emph{Examples.} $N(x)$ is $\frac\kappa{\rho+\kappa}$ times $x\Phi'/\Phi$ times $g\Phi/(\rho+\delta+g\Phi)$. The last factor rises. The middle one never falls if $\ln\Phi$ is convex. For $\Phi=1+x^p$, $N$ is a constant times $x^p/(\rho+\delta+g+gx^p)$. For the $\Phi$ that runs out, a program compares the two rest states at $x=\frac{11}8$ and $x=5$ in rational arithmetic. A direct numerical optimization settles at both. \hfill$\square$
+\emph{Existence.} The box is invariant, and on it $m\ge1-\bar r>0$ for every control. If two controls from one start differ by at most $e$, then $m$ differs by at most $C\beta e$, $p$ by $Ce$ and $\kappa w\le C\beta$ by $C\beta e$. For small $\beta$ the bracket is again bounded away from zero, so the right side of the first-order condition is a contraction. The proof that an optimum exists is the one above. It is therefore the only fixed point and Lipschitz in the start, and its tail is the optimum of the later state. So it is a continuous feedback. Any other continuous optimal strategy equals it, as in the proof of Theorem~\ref{thm:separate}(a).
+
+\emph{Examples.} $N(x)$ is $\frac\kappa{\rho+\kappa}$ times $x\Phi'/\Phi$ times $g\Phi/(\rho+\delta+g\Phi)$. The last factor rises. The middle one never falls if $\ln\Phi$ is convex. For $\Phi=1+x^p$, $N$ is a constant times $x^p/(\rho+\delta+g+gx^p)$. For the $\Phi$ that fades, a program compares the two rest states at $x=\frac{11}8$ and $x=5$ in rational arithmetic. A direct numerical optimization settles at both. \hfill$\square$
 
 \section{Proofs for Section~\ref{sec:turn}}\label{app:weak}
 \subsection*{The method, also used in Supplement S1}
@@ -542,9 +549,9 @@ Put $H_i=-\Gamma_i$, $z_i=q_ia_jm_j/(k_ja_im_i)$ and $\epsilon_i=\frac{\varphi_i
 \end{equation}
 with $e_i\ge0$, and $e_i=0$ if $q_iq_jh_i=0$.
 
-(a) The first part is \eqref{eq:slopes}. If $q_jH_i>\Delta u_i$, multiply by $u_j$. At rest $k_ju_j=a_jm_j+q_ju_i\ge q_ju_i$ and $\Delta u_i\ge k_ja_im_i$, so $q_ju_jH_i>k_ju_ja_im_i\ge q_ja_iL_i$. Since $H_i\le d_im_j+h_iu_j$, the left side is at most $q_j(d_iL_j+h_iu_j^2)$. (b) If $q_j=0$, the braces are at least 2. Now let the sign turn and $H_j\ge0$. Then $(1+\epsilon_i)q_jH_i>\Delta u_i(1+\frac{2+z_i}{\phi_i})>3\Delta u_i$, and as before $(1+\epsilon_i)u_jH_i>3a_iL_i$. The condition of the theorem gives $\chi_1\chi_2k_1k_2<\Delta^2$, so $\varphi_i\varphi_j<\frac14$ and $\epsilon_i<\frac13$. (c) Here $\epsilon_i=z_i=e_i=0$, $H_i=d_im_j$ and $u_i=a_im_i/k_i$. (d) The direct part is negative, so $\partial_{\beta_i}\ln u_i>0$ where the sum is positive. If $h_i=0$, then $A_i=B_i=0$, so $Q=0$ at rest. Then $j$'s first-order condition gives $k_j\dot u_j=q_j\dot u_i$ at the rest state, where $q_j>0$ by (b). Also $\epsilon_i=e_i=0$, and \eqref{eq:signrule} is positive only if $q_jH_i>\Delta u_i$, which is the condition in (a).
+(a) The first part is \eqref{eq:slopes}. If $q_jH_i>\Delta u_i$, multiply by $u_j$. At rest $k_ju_j=a_jm_j+q_ju_i\ge q_ju_i$ and $\Delta u_i\ge k_ja_im_i$, so $q_ju_jH_i>k_ju_ja_im_i\ge q_ja_iL_i$. Since $H_i\le d_im_j+h_iu_j$, the left side is at most $q_j(d_iL_j+h_iu_j^2)$. (b) If $q_j=0$, the braces are at least 2. Now let the sign turn and $H_j\ge0$. Then $(1+\epsilon_i)q_jH_i>\Delta u_i(1+\frac{2+z_i}{\phi_i})>3\Delta u_i$, and as before $(1+\epsilon_i)u_jH_i>3a_iL_i$. The condition of the theorem gives $\chi_1\chi_2k_1k_2<\Delta^2$, so $\varphi_i\varphi_j<\frac14$ and $\epsilon_i<\frac13$. (c) Here $\epsilon_i=z_i=e_i=0$, $H_i=d_im_j$ and $u_i=a_im_i/k_i$. (d) The direct part is negative, so $\partial_{\beta_i}\ln u_i>0$ where the sum is positive. $V_j^0$ is free of $s_j$, so $j$'s first-order condition at the moving rest state gives $k_j\,du_j=q_j\,du_i+\kappa_jQ$ with $Q=\Gamma_jk_j\kappa_iA_i/(\Delta(\rho_j+\kappa_j))$. Here $q_j>0$ by (b), and $A_i\ge0$ with $A_i=0$ if $h_i=0$. So $Q\ge0$ if $h_i=0$ or $\Gamma_j\ge0$, and then $u_j$ rises. If $h_i=0$, then $\epsilon_i=e_i=0$ and \eqref{eq:signrule} is positive only if $q_jH_i>\Delta u_i$. If $\Gamma_j\le0$, the proof of (b) gives $q_jH_i>\frac94\Delta u_i$. Either is the condition in (a).
 
-The printed formulas agree in rational arithmetic with a direct solution of the linearized equations. The three certified cases use the argument for existence with explicit constants (Supplement S4). \hfill$\square$
+The printed formulas agree in rational arithmetic with a direct solution of the linearized equations. Example 3 is certified by the argument for existence with explicit constants, the ranges of the other three by the method of Supplement S1 and S2 (Supplement S4). \hfill$\square$
 
 \section{Proofs for Sections~\ref{sec:baseline} to \ref{sec:data}}\label{app:short}
 \textbf{Theorem~\ref{thm:baseline}} is proved in Supplement S1 and S2.

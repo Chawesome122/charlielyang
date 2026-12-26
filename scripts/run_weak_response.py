@@ -21,11 +21,17 @@ CHANGES = [("baseline", {}), ("cost 1.5", dict(cost=("3/2",) * 2)), ("harm 0", d
 
 
 HALF, SMALL = Q(1, 2), Q(1, 20)
-# Parameters at which the sign turns. Names match certificates/reversal.json.
+# Parameters at which the sign turns: Examples 1 to 4 of the paper after the first two rows. Names match certificates/reversal.json.
 TURNS = [("baseline", {}), ("complementarity .4", dict(q=("2/5",) * 2)),
          ("harm twice the gain", dict(a=(HALF, HALF), damage=("1", HALF), q=(SMALL, "4/5"), growth=("3/10", SMALL), delta=("3/50", "3/20"), kappa=("1", "1"), discount=(SMALL, "1/5"))),
          ("baseline pipeline speeds", dict(a=("3/5", "2/5"), damage=("2", HALF), q=(SMALL, "3/4"), growth=("6/25", SMALL), delta=("3/50", "1/10"), discount=("1/10", "1/5"))),
-         ("baseline with complementarity .4 and harm 30", dict(q=("2/5", "2/5"), damage=("30", HALF)))]
+         ("baseline with complementarity .4 and harm 30", dict(q=("2/5", "2/5"), damage=("30", HALF))),
+         ("little gain and strong retaliation", dict(a=("1/5", "3/10"), damage=("4/5", "1/10"), q=("0", "3/5"), growth=("3/10", SMALL), delta=(SMALL, "1/10"), discount=(SMALL, "3/10")))]
+
+
+def own_shift(w):
+    """Change of the first restriction at rest per unit of its target's response."""
+    return w.action_slope(0, 0, w.rest) + at(diff(w.u[0], 0), w.rest) * w.rest[0] * (1 - w.rest[0]) * w.rest[2]
 
 
 def turning():
@@ -43,9 +49,12 @@ def turning():
             raise ValueError("the sign rule disagrees with the linear solution")
         r, u = w.rest[:2], w.rest[2:]
         flows = lambda harm: (harm * u[1] * (1 - r[1]) + p["h"][0] * u[1] ** 2) / rule["gain_flow"]      # left side of Corollary 1 over the gain
+        ends = [Weak(p | dict(damage=(Q(x), p["damage"][1]))) for x in (0, 1)]                            # all three slopes are affine in the harm
+        zero = lambda f: f(ends[0]) / (f(ends[0]) - f(ends[1]))
+        wants, more = zero(lambda e: at(diff(e.V[0], 0), e.rest)), zero(lambda e: own_shift(e))
         moved = [w.action_slope(i, 0, w.rest) + at(diff(w.u[i], 0), w.rest) * r[0] * (1 - r[0]) * u[0] for i in (0, 1)]      # at the new rest state
         row = dict(case=name, effect_on_own_leverage=rule["total"], harm=p["damage"][0], gain=p["a"][0], harm_at_which_the_sign_turns=rule["turning_damage"], turning_harm_over_gain=rule["turning_damage"] / p["a"][0],
-                   harm_flow_over_gain_flow=rule["harm_flow"] / rule["gain_flow"], loss_over_gain=flows(p["damage"][0]), loss_over_gain_where_the_sign_turns=flows(rule["turning_damage"]), own_value_slope_in_target_capability=at(diff(w.V[0], 0), w.rest), effect_on_own_restriction=moved[0], effect_on_rival_restriction=moved[1], marginal_effect_of_own_restriction_on_rival=at(w.G[1], w.rest), existence_gap=gap, certified_up_to_response="", certified_rise_per_unit_at_least="", certified_least_action="", certified_largest_action="")
+                   harm_flow_over_gain_flow=rule["harm_flow"] / rule["gain_flow"], loss_over_gain=flows(p["damage"][0]), loss_over_gain_where_the_sign_turns=flows(rule["turning_damage"]), loss_over_gain_where_a_stronger_target_is_wanted=flows(wants), loss_over_gain_where_own_restriction_rises=flows(more), own_value_slope_in_target_capability=at(diff(w.V[0], 0), w.rest), effect_on_own_restriction=moved[0], effect_on_rival_restriction=moved[1], marginal_effect_of_own_restriction_on_rival=at(w.G[1], w.rest), existence_gap=gap, certified_up_to_response="", certified_rise_per_unit_at_least="", certified_least_action="", certified_largest_action="")
         if name in cases:
             c = cases[name]
             if any(tuple(Q(x) for x in c["primitives"][x_]) != tuple(p[names.get(x_, x_)]) for x_ in KEYS):

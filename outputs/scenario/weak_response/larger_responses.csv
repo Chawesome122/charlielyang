@@ -1,0 +1,37 @@
+example,response,solved,change_in_log_leverage,change_in_rival_log_leverage,restriction,rival_restriction,target_capability,largest_residual
+Example 1,0.0,True,0.0000,0.0000,0.1063,0.4601,0.8333,below 1e-12
+Example 1,0.05,True,0.0069,0.0021,0.1076,0.4610,0.8341,below 1e-12
+Example 1,0.1,True,0.0136,0.0042,0.1088,0.4620,0.8348,below 1e-12
+Example 1,0.2,True,0.0260,0.0084,0.1112,0.4640,0.8364,below 1e-12
+Example 1,0.3,True,0.0371,0.0125,0.1135,0.4658,0.8380,below 1e-11
+Example 1,0.4,True,0.0471,0.0165,0.1159,0.4677,0.8397,below 1e-10
+Example 1,0.5,True,0.0559,0.0204,0.1182,0.4695,0.8414,below 1e-10
+Example 1,0.6,True,0.0635,0.0242,0.1204,0.4713,0.8431,below 1e-09
+Example 1,0.7,True,0.0699,0.0279,0.1226,0.4731,0.8449,below 1e-08
+Example 2,0.0,True,0.0000,0.0000,0.1385,0.3706,0.8000,below 1e-12
+Example 2,0.05,True,0.0096,0.0043,0.1407,0.3722,0.8011,below 1e-12
+Example 2,0.1,True,0.0186,0.0085,0.1427,0.3737,0.8023,below 1e-12
+Example 2,0.2,True,0.0347,0.0167,0.1468,0.3768,0.8047,below 1e-12
+Example 2,0.3,True,0.0486,0.0246,0.1508,0.3798,0.8071,below 1e-11
+Example 2,0.4,True,0.0601,0.0321,0.1546,0.3826,0.8097,below 1e-10
+Example 2,0.5,True,0.0695,0.0392,0.1583,0.3854,0.8124,below 1e-09
+Example 2,0.6,True,0.0767,0.0460,0.1618,0.3880,0.8151,below 1e-08
+Example 2,0.7,True,0.0819,0.0524,0.1651,0.3905,0.8179,below 1e-08
+Example 3,0.0,True,0.0000,0.0000,0.5378,0.5445,0.6000,below 1e-12
+Example 3,0.05,True,0.0093,0.0103,0.5520,0.5502,0.6066,below 1e-12
+Example 3,0.1,True,0.0130,0.0189,0.5638,0.5549,0.6135,below 1e-12
+Example 3,0.2,True,0.0060,0.0313,0.5811,0.5618,0.6275,below 1e-12
+Example 3,0.3,True,-0.0154,0.0385,0.5912,0.5659,0.6417,below 1e-10
+Example 3,0.4,True,-0.0461,0.0423,0.5967,0.5681,0.6557,below 1e-09
+Example 3,0.5,True,-0.0812,0.0447,0.6000,0.5694,0.6694,below 1e-08
+Example 3,0.6,True,-0.1231,0.0439,0.5989,0.5689,0.6824,below 1e-07
+Example 3,0.7,False,,,,,,
+Example 4,0.0,True,0.0000,0.0000,0.0286,0.2171,0.8571,below 1e-12
+Example 4,0.05,True,0.0076,0.0007,0.0288,0.2173,0.8573,below 1e-12
+Example 4,0.1,True,0.0152,0.0014,0.0291,0.2174,0.8575,below 1e-12
+Example 4,0.2,True,0.0301,0.0028,0.0296,0.2178,0.8579,below 1e-12
+Example 4,0.3,True,0.0446,0.0042,0.0301,0.2181,0.8582,below 1e-11
+Example 4,0.4,True,0.0588,0.0057,0.0306,0.2184,0.8586,below 1e-10
+Example 4,0.5,True,0.0726,0.0071,0.0311,0.2187,0.8590,below 1e-10
+Example 4,0.6,True,0.0861,0.0085,0.0317,0.2190,0.8595,below 1e-09
+Example 4,0.7,True,0.0992,0.0099,0.0322,0.2193,0.8599,below 1e-08

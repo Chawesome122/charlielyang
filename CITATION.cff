@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Cite the working research package with its run manifest; empirical publication readiness is not claimed."
-title: "Weaponizing Interdependence: A Dynamic Game of U.S. Semiconductor Controls and Chinese Critical-Mineral Restrictions"
+message: "Working research package. Cite it with its commit and run manifest. The paper is not submitted, not peer reviewed and not cleared for publication. AI systems wrote and checked it. A responsible human author is still to be named."
+title: "When Restrictions Erode Their Own Leverage: A dynamic theory, read against semiconductor and rare-earth chokepoints (Weaponizing Interdependence)"
 type: software
 version: 0.1.0
-date-released: 2026-10-18
-abstract: "Source-traceable descriptive evidence and validated computational methods, with explicit empirical and equilibrium limitations."
+date-released: 2026-12-26
+abstract: "A dynamic game of two countries that restrict each other, computer-assisted equilibrium proofs at hypothetical parameters, and trade evidence on semiconductor equipment and rare-earth magnets. The evidence does not test or calibrate the game."
 license: MIT

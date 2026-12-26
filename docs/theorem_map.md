@@ -14,12 +14,13 @@ The paper was renumbered on December 26, 2026. Older documents use the old names
 | Theorem 2 | Theorem B |
 | **Theorem 3** | New: other growth, gain and cost functions |
 | Theorem 4, Corollary 1(b), (c) | Theorem 4, Corollary 1(a) to (c) |
-| **Corollary 1(a), (d)** | New: wanting a stronger target, both restrict more |
+| **Corollary 1(a), (d)** | New: wanting a stronger target, both restrict more. The conditions in (d) were widened the same day |
 | Theorem 5(a), (b), (c) and (d) | Theorems 1, 2 and 5 |
 | Proposition 6 | Proposition 6 |
 | Propositions 7, 8, 9 | Theorems 7, 8, 9 |
 | Propositions 10, 11 | Propositions 10, 11 |
 | Theorem S1, in the supplement | Theorem 3, binding limits |
+| **Theorem S2**, in the supplement | New: rising leverage on a range of responses |
 
 ## Three tiers
 
@@ -27,7 +28,7 @@ The paper was renumbered on December 26, 2026. Older documents use the old names
 |---|---|---|
 | **1. The paper's answer** | Theorems 1 and 2 (no interaction), Theorem 5 (baseline), Propositions 6 to 11 | The answer changes |
 | **2. Sharpens the answer** | Theorem 3 (other functions). Theorem 4 and Corollary 1 (when the sign can turn) | Without Theorem 3 the direction would be tied to the printed functions. Without the other two the sign with interaction would be known at the baseline only. Tier 1 stays |
-| **3. Separate** | Theorem S1 (binding limits). Numerical checks | One section of the supplement and one sentence of the paper go. Nothing else uses it |
+| **3. Separate** | Theorem S1 (binding limits). Theorem S2 (rising leverage on a range). Numerical checks | Without S1 one section of the supplement and one sentence of the paper go. Without S2 the reversal is certified near zero response only. Nothing else uses either |
 
 ## Dependencies
 
@@ -44,7 +45,8 @@ flowchart TD
   T5["Theorem 5(c), (d). Signs on the square"]
   T4["Theorem 4. Small responses:<br/>existence and formula"]
   C1["Corollary 1. When a controller<br/>wants a stronger target"]
-  R["Three certified reversals"]
+  R["Three certified reversals<br/>near zero response"]
+  S2["Theorem S2. Leverage rises<br/>on a range of responses"]
   T3["Theorem S1. Binding upper limits"]
   T6["Prop. 6. Eroding is not backfiring"]
   ID["Props. 7, 8, 9. What data reveal"]
@@ -56,6 +58,8 @@ flowchart TD
   opt --> T1 --> T2 --> T5
   opt --> T4 --> C1
   T4 --> R
+  opt --> S2
+  T4 -- "value at zero" --> S2
   T1 -- "operator bounds" --> T4
   opt --> T3
   T1 -- "analytic core" --> T3
@@ -65,7 +69,7 @@ flowchart TD
 ```
 
 - **Theorem 2 needs little from Theorem 1.** It needs that a path settles. Theorem 1 gives this for $0\le\beta\le k/a$. Part (f) of Theorem 2 needs nothing from it.
-- **Theorem 3 repeats the argument of Theorem 2** and does not use its result. It gives settling for small responses only.
+- **Theorem 3 repeats the argument of Theorem 2** and does not use its result. It gives existence and settling for small responses only.
 - **Theorem 5(c) and (d) need (a), (b) and a program.** A second program repeats everything and alone settles the *difference* of retained shares, the effect of a side's own response and the signs of the values.
 - **Propositions 10 and 11 use no equilibrium.** 11 uses the law of motion.
 - **No case study supports a theorem, and no theorem is fitted to a case study.**
@@ -76,9 +80,10 @@ flowchart TD
 |---|---|---|---|---|
 | **Theorem 1** | $q=0$, $0\le\beta\le k/a$, or $\Lambda<1$ | [Appendix A](../manuscript/revised_paper.pdf), [note](uncoupled_theorem.md) | [`verify_benchmark.py`](../certificates/verify_benchmark.py) for two constants | Three workers. One found the second equilibrium |
 | **Theorem 2** | $q=0$, play settles, $\beta\ge0$ | Same | Same program for three examples | Three workers. "Always more than half" was false at the upper limit |
-| **Theorem 3** | $q=0$, play settles, $N$ never falls | Appendix A, [note](uncoupled_theorem.md#theorem-3-other-growth-gain-and-cost-functions) | Same program for two examples | See the [response](internal_review_response.md) |
+| **Theorem 3** | $q=0$, play settles, $N$ never falls | Appendix A, [note](uncoupled_theorem.md#theorem-3-other-growth-gain-and-cost-functions) | Same program for two examples | See the [response](internal_review_response.md#later-checks) |
 | **Theorem 4** | $\beta$ near 0, $(q_1+\chi_1)(q_2+\chi_2)<k_1k_2$, actions below one | Appendix B, [note](weak_response_theorem.md) | [`verify_reversal.py`](../certificates/verify_reversal.py) for three cases with stated sizes of $\beta$ | Derived five times inside the project. The formula published before missed a term, as an outside AI referee had said |
-| **Corollary 1** | Same | Same | Same | (b), (c): three workers. (a), (d): see the response |
+| **Corollary 1** | Same | Same | Same | (b), (c): three workers. (a), (d): see the [response](internal_review_response.md#later-checks) |
+| **Theorem S2** | $\beta_2=0$, the printed parameters, start in the box | Supplement S4, with the arguments of S1 and S2 | [`verify_ray.py`](../certificates/verify_ray.py), which runs two programs without shared code on each cell | See the [response](internal_review_response.md#later-checks) |
 | **Theorem 5(a)** | Baseline values (Table 3) | Appendix B and Supplement S1, [review](feedback_certificates_review.md) | [`verify_certificate.py`](../certificates/verify_certificate.py), [`verify_connection.py`](../certificates/verify_connection.py), again by [`verify_difference.py`](../certificates/verify_difference.py) | One outside AI referee, two workers |
 | **Theorem 5(b) to (d)** | Baseline values, start in the box | Supplement S2, [review](equilibrium_branch_review.md#one-rest-state-and-signs-on-the-whole-square) | [`verify_rest.py`](../certificates/verify_rest.py), again by `verify_difference.py`. Near zero response also on a box of parameters by [`verify_region.py`](../certificates/verify_region.py) | The 32-equation search was withdrawn. Two workers |
 | **Proposition 6** | Constant restriction, $\beta>0$ | Appendix C | None needed | One outside AI referee, one worker |

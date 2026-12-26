@@ -18,9 +18,10 @@ def main():
     container=json.loads(containerpath.read_text()) if containerpath.exists() else {}
     extensionpath=ROOT/"outputs/diagnostics/container_extension_validation.json"
     extension=json.loads(extensionpath.read_text()) if extensionpath.exists() else {}
-    info=subprocess.run(["pdfinfo",str(ROOT/"manuscript/main.pdf")],capture_output=True,text=True)
-    match=re.search(r"^Pages:\s+(\d+)",info.stdout,re.M)
-    pages=int(match[1]) if match else "unknown"
+    def page_count(name):
+        info=subprocess.run(["pdfinfo",str(ROOT/f"manuscript/{name}.pdf")],capture_output=True,text=True)
+        match=re.search(r"^Pages:\s+(\d+)",info.stdout,re.M)
+        return int(match[1]) if match else "unknown"
     audit=pd.read_csv(ROOT/"audit/blueprint_requirements.csv").fillna("")
     marker=" Final current-instance verification:"
     for i,row in audit.iterrows():
@@ -32,7 +33,7 @@ def main():
             raise ValueError(f"Audit identifier/requirement mismatch:{key}")
         audit.loc[mask,["status","evidence_paths","executed_evidence","remaining_requirement"]]=[status,paths,evidence,remaining]
     update("C39","VERIFIED","manuscript/main.tex;manuscript/main.pdf;manuscript/claims.json;outputs/diagnostics/manuscript_build.log;outputs/diagnostics/manuscript_convergence.json;outputs/diagnostics/final_release_validation.json",
-           f"Prescribed sections and technical appendices written; {pages}-page PDF compiled. Evidence-limited draft, explicitly not publication-ready.",
+           f"Prescribed sections and technical appendices written; {page_count('main')}-page PDF compiled. Evidence-limited draft, explicitly not publication-ready.",
            "Empirical gaps and specialist review still block publication under14-25/14-O5, rather than being fabricated in results sections.")
     update("C37","VERIFIED","outputs/run_manifest.json;metadata/claims_to_sources.csv;manuscript/claims.json;scripts/report.py",
            "Machine-readable source/config/code/output hashes and principal manuscript claim links generated from actual files.",
@@ -383,8 +384,8 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - [Australian model challenge](docs/australian_stage_challenge_review.md): target dates explain most held-out completion skill. Stage adds an unresolved gain.
 - [Exact feedback for every response pair](docs/feedback_certificates_review.md) between -.7 and .7, on printed boxes, with a [standalone verifier](certificates/README.md). This corrects a gap in the [first-iteration proof](docs/response_continuation_review.md) and settles -.7. The 139 cells form [one connected branch](docs/equilibrium_branch_review.md). Each policy has one attracting rest state, a stronger target response lowers long-run leverage everywhere on the square, and the retention ties form one increasing curve.
 - [Equilibria with a binding limit](docs/binding_action_theorem.md) are certified at complementarity .4 for every response pair between -.2 and .2, at larger and unequal responses up to .4 from capability zero, and at .5 from capability .1. The written proof was rebuilt after an independent AI referee found a gap, repaired again after two internal reviews, and awaits outside review. The registered complementarity scenario is certified too. Its limits do not bind, which corrects the second iteration.
-- [A formula for how adaptation changes leverage](docs/weak_response_theorem.md): direct, reaction and restraint in advance. More than half is the actor's own withdrawal at the baseline. If the rival's answer hurts the actor much more than its own restriction gains, the actor can want a stronger target. If that motive is strong enough the sign turns, and in the examples both sides restrict more. [Certified equilibria](certificates/reversal.json) show it.
-- [Erosion without complementarity](docs/uncoupled_theorem.md): wherever play settles, a stronger positive response lowers long-run leverage. More than half of the loss, in logs, is the controller's own withdrawal if its restriction starts below the limit, and none while it stays at the limit. Play settles for responses up to cost over gain. The direction also holds for other growth, gain and cost functions unless the response runs out. The half needs quadratic cost. A second equilibrium with a threat shows that equilibrium is not unique in general.
+- [A formula for how adaptation changes leverage](docs/weak_response_theorem.md): direct, reaction and restraint in advance. More than half is the actor's own withdrawal at the baseline. If the rival's answer hurts the actor much more than its own restriction gains, the actor can want a stronger target. If that motive is strong enough the sign turns, and in the examples both sides restrict more. [Certified equilibria](certificates/stronger_response.json.gz) show it for every response up to .4, .3 and .7 in three examples. In a fourth it does not last.
+- [Erosion without complementarity](docs/uncoupled_theorem.md): wherever play settles, a stronger positive response lowers long-run leverage. More than half of the loss, in logs, is the controller's own withdrawal if its restriction starts below the limit, and none while it stays at the limit. Play settles for responses up to cost over gain. The direction also holds for other growth, gain and cost functions unless the marginal response dies away. The half needs quadratic cost. A second equilibrium with a threat shows that equilibrium is not unique in general.
 - [Independent checks](certificates/README.md) of the new theorem claims and trade corrections run with one command and refuse false variants. They were written by AI agents inside the project. The [theorem map](docs/theorem_map.md) shows what depends on what.
 - [Which magnet conclusion needs which assumption](docs/magnet_assumption_ladder.md): labels changed. Supply shares, routes and independence are not established.
 - [What could reveal adaptation](docs/response_design_theorem.md): if policy reacts to capability, the raw relation is biased against finding it.
@@ -460,7 +461,7 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 - Reciprocal constant-commitment benchmark: **{summary['constant_commitment_scenarios']} hypothetical scenarios / {summary['constant_commitment_starts']} starts** satisfy sufficient concavity/contraction bounds within the constant-path strategy class. Full original four-state payoff crosschecks: {summary['constant_commitment_full_payoff_crosschecks']}; maximum refined gradient KKT residual {summary['constant_commitment_max_kkt_error']:.3g}. Not feedback or unrestricted open-loop equilibrium; ordinary numerical ODE integration is not interval certified.
 - Fixed-opponent dynamic audit: **{summary['dynamic_deviation_audits']} unilateral discounted-control solves / {summary['dynamic_deviation_sources']} original archives**, all converged. Ordinary floating-point comparison bounds leave positive17/21 regret below 5.35e-10 and show explicit gains for failed negative17 policies, maximizing over model grid states, not empirical probabilities.
 - Safeguarded negative-response iteration: **{summary['safeguarded_attempts']} registered attempts**, {summary['safeguarded_coarse_candidates']} accepted coarse candidates, {summary['safeguarded_fine_candidates']} accepted fine candidates and {summary['safeguarded_not_solved']} fine failures. Original gain/action/linear conditions preserved; source-hashed archives separately audited.
-- Strongest supported academic draft written and compiled: **manuscript/main.pdf ({pages} pages)**; bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
+- Current paper: **manuscript/revised_paper.pdf ({page_count('revised_paper')} pages)** with **manuscript/revised_supplement.pdf ({page_count('revised_supplement')} pages)**. Full record, partly superseded: manuscript/main.pdf ({page_count('main')} pages). Bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
 - Latest suite: **{summary['tests']} tests passed; {summary['test_failures']} failures**. Evidence:`outputs/diagnostics/pytest.xml`.
 
 ## Replication outcome
@@ -528,7 +529,7 @@ Information freeze: **2026-10-11**. Research execution date: {execution_date} (U
 
 ## Unresolved scientific requirements
 
-**No empirical China-free magnet-service series or2028/2031/2035probabilities; no population completion hazards; no causal semiconductor substitution effect; no coverage-valid historical SPOI; no identified national utility coefficients; feedback existence beyond responses of .7 or with binding actions, and global feedback uniqueness, remain open.**
+**No empirical China-free magnet-service series or2028/2031/2035probabilities; no population completion hazards; no causal semiconductor substitution effect; no coverage-valid historical SPOI; no identified national utility coefficients; feedback existence beyond responses of .7, and with binding actions beyond the certified cases, remain open. Feedback equilibrium is not unique in general.**
 
 Full requirements:`audit/remaining_requirements.md`. The85-row acceptance ledger currently records:{counts}. A VERIFIED mathematical item is not empirical validation. The manuscript is **not publication-ready**.
 
@@ -538,7 +539,7 @@ No action is required simply to prompt another continuation. All eleven requeste
 
 ## Exact next milestone
 
-1. Obtain specialist review of the corrected existence proof and its verifier. Then study policies that reach an action bound, starting with the complementarity scenario.
+1. Obtain a differential-games reading of Theorems 1 to 4 and of the existence argument behind Theorem 5. Theorem S1 on binding limits comes last, because nothing depends on it. No human specialist has read any proof.
 2. Match one grade-specific lot, origin ledger, operating yield and buyer acceptance with demand. Preserve zero empirical service cells until the forecast scope is identified. Seek archived weight vintages only for genuine historical evaluation.
 3. Extend administrative comparisons into a second post-redesign interval where a compatible 2023 roster is available. Seek physical surveillance with independently dated adverse outcomes. No physical commissioning probability follows from a roster alone.
 4. Reconcile product-level equipment clearance, installation and operating evidence with ASML sales bounds. Obtain independent engineering review and blinded disclosure coding before national or causal claims.

@@ -99,7 +99,33 @@ This reviewer rederived Theorems 1, 2 and 4, Corollary 1(b) and (c), and Proposi
 
 ### Later checks
 
-The reviewers above did not see Theorem 3, Corollary 1(a) and (d) and the new text of (H4). One more worker is attacking them. The outcome is recorded here when it is in.
+**A fourth reviewer** attacked Theorem 3, Corollary 1(a) and (d) and the new text of (H4) and (H5) at commit `7483d80`. The three results stand. Six passages around them did not.
+
+| Finding | Answer |
+|---|---|
+| **"Wanting a stronger target" does not imply more restriction.** The abstract and four other places said so. In Example 1 with $d_1=.3$ the controller wants a stronger target, both sides restrict less and leverage falls | **Correct.** All five places now say *strongly enough*. The paper prints the three thresholds, and the example is a test |
+| **"The rival restricts more too" is false in general if the controller bears pipeline damage** | **Correct.** Corollary 1(d) now states a wider condition under which it holds, with a proof, and the supplement prints a case outside it |
+| In rare cases leverage rises although the controller does not want a stronger target | Printed as the second case outside (d) |
+| Two certificates do not meet the printed (H4), because the program drops a ratio whose rate is not positive | (H4) says so. No certificate is lost |
+| Theorem 3 did not say that an equilibrium exists | Stated and proved for small responses |
+| "Unless the response runs out" is narrower than the condition | Now: unless the marginal response dies away, even over a range only |
+| Wording of the formula in Theorem 3, of Corollary 1(a), of Step 3 and of the argument about boxes | Adopted, also in the longer note |
+
+They checked Theorem 3 on random games and by direct optimization, Corollary 1 on 500,000 random parameter sets, and every ratio in the 24 binding certificates.
+
+**A release reviewer** read commit `d031d11` as an outsider would. PDFs and ten scripts reproduced, no historical file had disappeared, and the audit grades hold. They found these faults.
+
+| Finding | Answer |
+|---|---|
+| Claims were labelled "author checked" | Renamed to *checked by AI only* |
+| The run manifest did not list the certificates, and the check on it exempted whole folders | It now lists every tracked file except logs and older manifests, and the check allows no other exception |
+| The long record (`main.pdf`) still printed the formula without the rival's reply, with the wrong reason, and called uniqueness open | Corrected there, with a dated box on its first page |
+| The README said that only R02 is missing from Git | 41 originals are. Said there and in the [notices](../THIRD_PARTY_NOTICES.md) |
+| Two pages said that all claims of the last release matched. The container's check against the *committed* claims file had failed | Added on both pages |
+| 17 printed table numbers could be changed at once without a failing test | [Every numeric table](../tests/test_printed_tables.py) is now rebuilt from saved data and compared |
+| Stale statements in the status page, the audit, the reviewer packet and the citation file | Updated |
+
+The certificates of Theorem S2, the wider Corollary 1(d) and the existence part of Theorem 3 came after these two reviews. A fifth reviewer is attacking them.
 
 ## 5. What failed
 
@@ -109,4 +135,5 @@ The reviewers above did not see Theorem 3, Corollary 1(a) and (d) and the new te
 - Monthly weights by air and sea from the U.S. Census. The host is closed to this environment.
 - The effect of a side's own response on the share it keeps. Open on part of the square.
 - A proof that play settles for other functions at responses of a stated size. Theorem 3 gives small responses only.
+- A certificate for Example 3 beyond a response of 1/4000. The method that covers ranges in the other three examples did not work there.
 - A foundation for the retaliation term. The wish for a stronger target needs only that the rival answers strongly. The reversal itself was worked out for one term.

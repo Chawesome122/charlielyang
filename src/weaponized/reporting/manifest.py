@@ -5,20 +5,19 @@ import subprocess
 import shutil
 from pathlib import Path
 from weaponized.io.archive import sha256_file
+from weaponized.reporting.committed_claims import left_out
 
 
 def create_manifest(root: Path) -> dict:
     commit = subprocess.run(["git", "rev-parse", "--verify", "HEAD"], cwd=root, capture_output=True, text=True) if shutil.which("git") else None
-    roots = ["src", "scripts", "configs", "codebooks", "metadata", "data", "tests", "references", "manuscript", "outputs", "docs", "audit"]
+    roots = ["src", "scripts", "configs", "codebooks", "metadata", "data", "tests", "references", "manuscript", "outputs", "docs", "audit", "certificates"]
     files = []
     for directory in roots:
         for path in sorted((root/directory).rglob("*")):
-            if not path.is_file() or "__pycache__" in path.parts or path.name == "run_manifest.json":
-                continue
-            if path.suffix in {".aux", ".log", ".out", ".fls", ".fdb_latexmk", ".blg"}:
+            if not path.is_file() or "__pycache__" in path.parts or left_out(str(path)):
                 continue
             files.append(path)
-    files += [root/f for f in ["pyproject.toml", "uv.lock", "Dockerfile", "README.md", "AGENTS.md", "PLANS.md", "RESEARCH_STATUS.md", "ACTION_REQUIRED.md", "RESEARCH_HANDOFF.md", "CLAUDE_HANDOFF.md", "Makefile", "LICENSE", "CITATION.cff", "THIRD_PARTY_NOTICES.md"] if (root/f).is_file()]
+    files += [root/f for f in ["pyproject.toml", "uv.lock", "Dockerfile", "README.md", "AGENTS.md", "PLANS.md", "RESEARCH_STATUS.md", "ACTION_REQUIRED.md", "RESEARCH_HANDOFF.md", "CLAUDE_HANDOFF.md", "Makefile", "LICENSE", "CITATION.cff", "THIRD_PARTY_NOTICES.md", "RESPONSE_TO_REFEREE.md", "matplotlibrc", ".gitignore", ".dockerignore"] if (root/f).is_file()]
     return dict(research_freeze="2026-10-11", git_commit=commit.stdout.strip() if commit is not None and commit.returncode == 0 else None,
                 git_state_note="git_commit records HEAD at generation time; file digests identify the exact working files, including uncommitted changes",
                 python=platform.python_version(), platform=platform.platform(),
@@ -30,7 +29,7 @@ def create_manifest(root: Path) -> dict:
                 publication_clock_audit="data/processed/finance_material/publication_clock_audit.csv",
                 seeds={"parameters":101,"projects":202,"process_yields":303,"common_shocks":404,"graphics":505},
                 limitations=["Current-host and clean-container results are not an independent second-machine replication",
-                             "Exact feedback equilibria are certified at one hypothetical parameter set and small boxes around it. The proofs are author-checked and have no specialist review",
+                             "Exact feedback equilibria are certified at hypothetical parameters only: the baseline, small boxes around it and four examples. AI systems wrote and checked the proofs. To our knowledge no human has",
                              "Real-world service threshold probabilities remain unestimated"])
 
 

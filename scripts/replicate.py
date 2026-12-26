@@ -161,6 +161,7 @@ def main():
         ["scripts/run_binding_actions.py"],
         ["scripts/run_erosion_theorem.py"],
         ["scripts/run_weak_response.py"],
+        ["scripts/run_larger_responses.py"],
         ["scripts/run_uncoupled.py"],
         ["scripts/run_rest_state.py"],
         ["scripts/run_parameter_directions.py"],

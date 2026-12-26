@@ -56,7 +56,7 @@ $N\ge0$ has one eigenvalue $\ge0$ and one $\le0$. The larger one is below one ex
 5. **Equilibrium.** $\|w\|\to0$, so actions stay inside $(0,1)$ on a box on which $u^0$ does. For small $\beta$ capability drift points inward at its faces whatever the actions. The Hamiltonian is concave in the own action, so no measurable deviation gains.
 6. **Rest state.** At $\beta=0$ the closed loop is linear and triangular with negative rates, so it contracts in a weighted norm. A small $C^1$ change keeps this. ∎
 
-*What it does not give.* The size of "small enough". Equilibria on all capabilities in $[0,1]$. That the stage equilibrium is the only equilibrium at $\beta=0$. Uniqueness beyond this space. One worker reports that the linearized equations have other solutions near the rest state that break down inside the box. The author has not checked that example.
+*What it does not give.* The size of "small enough". Equilibria on all capabilities in $[0,1]$. That the stage equilibrium is the only equilibrium at $\beta=0$. Uniqueness beyond this space. One worker reports that the linearized equations have other solutions near the rest state that break down inside the box. The lead has not checked that example.
 
 ### Proof of the formula
 
@@ -97,12 +97,12 @@ Compare two flows at rest: what the actor gains from its own restriction, $a_iL_
 - **(c) Exact rule.** No condition on $d_i/a_i$ alone is enough. With $q_i=h_i=0<q_j$ leverage *rises* exactly if
 $$\frac{d_i}{a_i}>\frac{m_ik_j}{m_jq_j}\Bigl(1+\frac2{\Phi_i}\Bigr),\qquad\Phi_i=\frac{\kappa_i(g_i+\delta_i)}{(\rho_i+\kappa_i)(\rho_i+g_i+\delta_i)}<1 .$$
 
-- **(d) Both restrict more.** Where leverage rises, $i$'s long-run restriction rises. If $h_i=0$, its rival's does too, and $i$ wants a stronger target.
+- **(d) Both restrict more.** Where leverage rises, $i$'s long-run restriction rises. Its rival's does too if $h_i=0$ or $G_j\ge0$. And $i$ wants a stronger target if $h_i=0$ or $G_j\le0$. Outside these conditions [either half can fail](#two-cases-outside-the-conditions-of-d).
 
 *Proof.* (a) is the slope $\partial_{r_i}V_i^0$ above. If $-q_jG_i>\Delta u_i$, multiply by $u_j$ and use $k_ju_j\ge q_ju_i$, $\Delta u_i\ge k_ja_im_i$ and $-G_i\le d_im_j+h_iu_j$. For the rest put $N_i=-G_i$, $z_i=q_ia_jm_j/(k_ja_im_i)$ and $\epsilon_i=\frac{\varphi_i\varphi_j}{1-\varphi_i\varphi_j}\cdot\frac{\rho_i+g_i+\delta_i}{\rho_i+\kappa_j+g_i+\delta_i}$. The formula is the same as
 $$\frac{\partial\ln L_i}{\partial\beta_i}\Big|_0=-\frac{r_iu_i}{1+z_i}\Bigl\{2+z_i+\Phi_i\Bigl[1-(1+\epsilon_i)\frac{q_jN_i}{\Delta u_i}\Bigr]+\frac{e_iN_j}{u_i}\Bigr\},$$
 $$e_i=\frac{q_iq_j\kappa_i\kappa_j^2h_i(g_i+\delta_i)}{\Delta^2(\rho_j+\kappa_j)(\rho_i+\kappa_j+g_i+\delta_i)(\rho_i+2\kappa_j)\,\sigma_i(1-\varphi_i\varphi_j)}\ge0 .$$
-(b) If $q_j=0$, the bracket is at least $2$. If the sign turns and $N_j\ge0$, then $(1+\epsilon_i)q_jN_i>\Delta u_i\bigl(1+\frac{2+z_i}{\Phi_i}\bigr)>3\Delta u_i\ge3k_ja_im_i$. Multiply by $u_i$ and use $q_ju_i\le k_ju_j$ to get $(1+\epsilon_i)\,u_jN_i>3a_iL_i$. Here $u_jN_i\le d_iL_j+h_iu_j^2$, and $\varphi_i\varphi_j<\frac14$ gives $\epsilon_i<\frac13$. (c) $\epsilon_i=z_i=e_i=0$, $N_i=d_im_j$ and $u_i=a_im_i/k_i$. (d) The direct part is negative, so $\ln u_i$ rises where $\ln L_i$ does. If $h_i=0$, then $A=B=0$, and the rival's first-order condition gives $k_j\dot u_j=q_j\dot u_i$ at rest. Also $\epsilon_i=e_i=0$, so the bracket is negative only if $q_jN_i>\Delta u_i$. ∎
+(b) If $q_j=0$, the bracket is at least $2$. If the sign turns and $N_j\ge0$, then $(1+\epsilon_i)q_jN_i>\Delta u_i\bigl(1+\frac{2+z_i}{\Phi_i}\bigr)>3\Delta u_i\ge3k_ja_im_i$. Multiply by $u_i$ and use $q_ju_i\le k_ju_j$ to get $(1+\epsilon_i)\,u_jN_i>3a_iL_i$. Here $u_jN_i\le d_iL_j+h_iu_j^2$, and $\varphi_i\varphi_j<\frac14$ gives $\epsilon_i<\frac13$. (c) $\epsilon_i=z_i=e_i=0$, $N_i=d_im_j$ and $u_i=a_im_i/k_i$. (d) The direct part is negative, so $\ln u_i$ rises where $\ln L_i$ does. *The rival.* Its first-order condition at rest is $k_j\dot u_j=q_j\dot u_i+\kappa_jQ$, and $Q$ at rest is $G_jA/(\rho_j+\kappa_j)$ with $A\ge0$. If $h_i=0$ then $A=0$. In both cases $Q\ge0$. *The wish.* If $G_j\le0$ or $h_i=0$ then $e_iN_j\ge0$, so the bracket is negative only if $(1+\epsilon_i)q_jN_i>\Delta u_i(1+(2+z_i)/\Phi_i)$. With $\epsilon_i<\frac13$ this gives $q_jN_i>\Delta u_i$. ∎
 
 The condition is linear in $d_i$, so there is one threshold.
 
@@ -110,19 +110,31 @@ The condition is linear in $d_i$, so there is one threshold.
 |---|---:|---:|---:|---|
 | Baseline | .6 | 53 | −.489 | |
 | Baseline, complementarity .4 | .6 | 27 | −.632 | |
-| Harm twice the gain | 2 | **1.2** | **+.142** | $\beta_1\le1/200$, rises at least $.074\,\beta_1$ |
-| Baseline pipeline speeds | 3.3 | 1.9 | +.198 | $\beta_1\le1/200$, at least $.048\,\beta_1$ |
-| Baseline, complementarity .4, harm 30 | 37.5 | 27 | +.246 | $\beta_1\le1/4000$, at least $.18\,\beta_1$ |
+| Example 1, harm twice the gain | 2 | **1.2** | **+.142** | All of $0\le\beta_1\le.4$. At .4 log leverage is at least .047 higher |
+| Example 2, baseline pipeline speeds | 3.3 | 1.9 | +.198 | All of $0\le\beta_1\le.3$. At .3 at least .047 higher |
+| Example 3, baseline with complementarity .4 and harm 30 | 37.5 | 27 | +.246 | $\beta_1\le1/4000$ only, rises at least $.18\,\beta_1$ |
+| Example 4, little gain and strong retaliation | 4 | 1.2 | +.154 | All of $0\le\beta_1\le.7$. At .7 at least .097 higher |
 
-[Table](../outputs/scenario/weak_response/turning.csv) · [Parameters](../certificates/reversal.json) · [Standalone verifier](../certificates/verify_reversal.py)
+[Table](../outputs/scenario/weak_response/turning.csv) · Near zero: [parameters](../certificates/reversal.json), [verifier](../certificates/verify_reversal.py) · Ranges: [28 cells](../certificates/stronger_response.json.gz), [verifier](../certificates/verify_ray.py)
 
 - **The thresholds 53 and 27 describe the baseline and not the model.** An earlier version read them as "only extreme harm reverses the sign". That was too strong.
-- **What the reversing cases share.** The loss is large: $d_1L_2+h_1u_2^2$ is 40, 30 and 39 times $a_1L_1$. The sign turns at 25, 18 and 28. At the baseline the ratio is .72 and .65, and the sign would turn at 55. In the first case the target is already nearly independent, the actor is not, and the rival answers strongly. The third is the baseline with large harm.
-- **Both sides restrict more.** Per unit of $\beta_1$ the long-run restrictions change by $+.025$ and $+.020$, by $+.043$ and $+.032$, and by $+.306$ and $+.122$.
+- **What the reversing cases share.** The loss is large: $d_1L_2+h_1u_2^2$ is 40, 30, 39 and 145 times $a_1L_1$. The sign turns at 25, 18, 28 and 45. At the baseline the ratio is .72 and .65, and the sign would turn at 55. In the first case the target is already nearly independent, the actor is not, and the rival answers strongly. The third is the baseline with large harm.
+- **The wish comes well before the turn.** Move the harm $d_1$ alone. The controller wants a stronger target, then restricts more, then has more leverage once its loss exceeds its gain 7, 15 and 25 times (Example 1), 4, 11 and 18 times (Example 2), 4, 14 and 28 times (Example 3) and 13, 29 and 45 times (Example 4). A stronger target also lowers what it gains from restricting, which works against the motive.
+- **Both sides restrict more in these examples.** Per unit of $\beta_1$ the long-run restrictions change by $+.025$ and $+.020$, by $+.043$ and $+.032$, by $+.306$ and $+.122$, and by $+.005$ and $+.003$.
 - **The motive is not tied to the printed retaliation term.** Take smooth payoffs $\pi_i(u_i,u_j,m_i,m_j)$ without pipeline damage. At $\beta=0$ capabilities move on their own, so play is a static game at each date. By the envelope theorem $d\pi_i/dm_i=\partial_{m_i}\pi_i+\partial_{u_j}\pi_i\,du_j/dm_i$. A small change of $m_i$ at rest decays at rate $g_i+\delta_i$, so $V_i$ falls in $m_i$ exactly if this is negative. Only the motive is general. That leverage then rises was worked out for the printed payoff only.
 - **The bound $\frac94$ is not sharp.** A reviewer's search found no reversal below about 2.6. Leaving pipeline damage out of the loss gives a false rule: with $h_1=1.2$ leverage can rise although $d_1L_2$ is only .14 of $a_1L_1$.
-- **What the certificate says.** For every $\beta_1$ up to the stated size and $\beta_2=0$ there is an exact equilibrium with interior actions on a box of capabilities of half-width .01 and all pipelines in $[0,1]$. Leverage at its rest state is above the zero-response level by at least the stated amount. The program uses rational arithmetic and shares no code with the project. It makes the existence proof above explicit.
-- **Larger responses.** Numerical solutions by one worker keep leverage above its zero-response level up to .7 in the first two cases. That is not certified.
+- **What the ranges say (Theorem S2).** For every $\beta_1$ in the range and $\beta_2=0$ there is an exact feedback equilibrium with interior actions on a box with all pipelines in $[0,1]$ and all capabilities from a printed lower corner up. The equilibria of one range form one analytic family. Each has one rest state in the box, and every path in the box converges to it. There both restrictions and both leverages rise strictly in $\beta_1$. Two programs that share no code check each of the 28 cells, and one shows that the 25 pairs of neighbours carry the same equilibrium. The parameters of Example 4 were searched for so that the proof works up to .7.
+- **What the first certificate says.** For every $\beta_1$ up to 1/200 (Examples 1 and 2) or 1/4000 (Example 3) and $\beta_2=0$ there is an exact equilibrium with interior actions on a box of capabilities of half-width .01 and all pipelines in $[0,1]$. Leverage at its rest state is above the zero-response level by at least the stated amount. The program uses rational arithmetic and shares no code with the project. It makes the existence proof above explicit.
+- **Beyond the certified ranges** there are [numerical solutions](../outputs/scenario/weak_response/larger_responses.csv) only. In Examples 1 and 2 leverage rises up to .7. **In Example 3 the reversal does not last:** log leverage peaks near a response of .1, .013 above its level without a response, and is .015 below it at .3 and .123 below it at .6. At .7 the method did not converge.
+
+### Two cases outside the conditions of (d)
+
+Both have pipeline damage to the controller. Both are [tests](../tests/test_publication_candidate.py).
+
+- **The rival restricts less while leverage rises.** $a=(.5,.5)$, $d=(1,20)$, $q=(0,.5)$, $g=(.3,.1)$, $\delta=(.06,.1)$, $\kappa=(1,.5)$, $\rho=(.05,.2)$, $k_i=1$, $h=(1,.05)$. Per unit of $\beta_1$: $\ln L_1$ $+.070$, $u_1$ $+.012$, $u_2$ $-.004$.
+- **Leverage rises although the controller does not want a stronger target.** $a=(.05,.1)$, $d=(.025,.005)$, $q=(.2,4)$, $g=(1,.5)$, $\delta=(1,1)$, $\kappa=(5,.5)$, $\rho=(.02,.02)$, $k_i=1$, $h=(.03,.001)$. $\ln L_1$ $+.016$, and the slope of $V_1$ in $r_1$ is $-.0036$. The rise comes from $R_1$ alone. A random search met no such case.
+
+**Wanting a stronger target is not enough.** In Example 1 with $d_1=.3$ the controller wants one, and yet both sides restrict less and leverage falls.
 
 ## How far the signs extend
 

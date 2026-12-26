@@ -33,7 +33,7 @@ Section & Content\\\midrule
 \ref{sec:Sexist} & Exact equilibria on the square: Theorem~\ref{thm:baseline}(a)\\
 \ref{sec:Srest} & One rest state and signs: Theorem~\ref{thm:baseline}(b) to (d), values\\
 \ref{sec:Sbinding} & Equilibria at an upper limit: Theorem~\ref{thm:Sbinding}. Nothing in the paper uses it\\
-\ref{sec:Ssmall} & Small responses: the three examples, a box of parameters, 52 further cases\\
+\ref{sec:Ssmall} & Four examples in which leverage rises, and cases near the baseline\\
 \ref{sec:Sdesign} & How precise readings of capability would have to be\\
 \ref{sec:Sevidence} & The evidence in detail\\
 \ref{sec:Scheck} & Who checked what, corrections, and how much of each source was read\\\bottomrule
@@ -85,8 +85,8 @@ The pair $w_j$ of the free player will turn out to be the gradient of $V_j$ in i
 \item[(H1)] $X$ is forward invariant for all admissible actions.
 \item[(H2)] $u^*>0$ on $X$. If $x\in D$ and $u_i^*(x)=1$, then $F(x,u^*)\cdot\nabla u_i^*<0$.
 \item[(H3)] $\dot\psi\ge c_0>0$ on the closure of $X\setminus D$. Capability drift does not depend on current actions.
-\item[(H4)] For each $S_i$ there is a closed box $Q_i$ for the pair $w_j$, its first derivatives, $\nabla V_i$, and the ratios of $\partial_{s_j}V_j$ and $\partial_{s_i}V_i$ to $(1-r)e^{\beta s}$ of the same player. It contains their exit values where $u_i^*=1$. Write $y'=\gamma y-f$ along the flow for each of these numbers. At all states with $\mu_i\ge0$ and $0\le y_j\le1$ and all arguments in $Q_i$, $\gamma>0$ and $f/\gamma$ lies in $Q_i$. For each player $k$ there is a closed box $R_k$ for a pair and the ratio of its first entry to $(1-r_k)e^{\beta_ks_k}$. It contains $w_k^*$ where $u_k^*=1$, and the values that the boxes $Q$ allow for $w_k$ and for $(\partial_{s_k},\partial_{r_k})V_k$. It has the same property for \eqref{eq:Sclosed} at all states where the tentative action formed from the pair is at least one.
-\item[(H5)] Where $Q_i$ was checked, $y_j>0$ and $\mu_i$ falls along the flow. Where $R_k$ was checked, the tentative action of $k$ falls along the flow. Only values that agree with their ratios count here.
+\item[(H4)] For each $S_i$ there is a closed box $Q_i$ for the pair $w_j$, its first derivatives, $\nabla V_i$, and, where they are used, the ratios of $\partial_{s_j}V_j$ and $\partial_{s_i}V_i$ to $(1-r)e^{\beta s}$ of the same player. It contains their exit values where $u_i^*=1$. Write $y'=\gamma y-f$ along the flow for each of these numbers. At all states with $\mu_i\ge0$ and $0\le y_j\le1$ and for all arguments in $Q_i$, whether or not a value agrees with its ratio, $\gamma>0$ and $f/\gamma$ lies in $Q_i$. A ratio whose $\gamma$ is not shown to be positive is left out. (This happens for $\beta_1\in[.1,.2]$ with $\beta_2\in[-.2,0]$, where no ratio is needed.) For each player $k$ there is a closed box $R_k$ for a pair and the ratio of its first entry to $(1-r_k)e^{\beta_ks_k}$. It contains $w_k^*$ where $u_k^*=1$, and the values that the boxes $Q$ allow for $w_k$ and for $(\partial_{s_k},\partial_{r_k})V_k$. If a ratio is left out of a box $Q$ that feeds $R_k$, it is left out of $R_k$. $R_k$ has the same property for \eqref{eq:Sclosed} at all states where the tentative action formed from the pair is at least one.
+\item[(H5)] Where $Q_i$ was checked, $y_j>0$ for all values in $Q_i$, and $\mu_i$ falls along the flow for all values in $Q_i$ that agree with their ratios. Where $R_k$ was checked, the tentative action of $k$ falls along the flow for all values in $R_k$ that agree with their ratio. A value $p$ agrees with a ratio $\omega$ at a state if $p=\omega(1-r)e^{\beta s}$. (The program divides the states into cells. On each it cuts the range of $p$ down to the products of $\omega$ and $(1-r)e^{\beta s}$ that occur there.)
 \end{enumerate}
 \emph{Claim. \eqref{eq:Sclosed} has exactly one Lipschitz solution on $X$. The payoffs of $\hat u$ are $C^1$, and $\hat u$ is an equilibrium against every measurable deviation, from every start in $X$.}
 
@@ -96,13 +96,13 @@ The pair $w_j$ of the free player will turn out to be the gradient of $V_j$ in i
 
 \emph{Step 2. Entry times.} Let $\hat u$ be a given Lipschitz field with constant $\Lambda$ that equals $u^*$ on $D$. By (H2) and compactness, close to $x'\in\partial D$ each $u_k^*$ that is at least one falls at a rate of at least some $\nu>0$. So a path from $y'$ enters $D$ within time $C_1|x'-y'|$ if $|x'-y'|\le r_0(\Lambda)$, with $C_1$ independent of $\Lambda$. The surfaces $\{u_k^*=1\}$ may cross, touch or coincide.
 
-\emph{Step 3. One step down.} Suppose a solution on $Y_c$ has $|w|\le M$ and Lipschitz constant at most $M$ on $P_c$. There is $\varepsilon(M)>0$ such that it extends in exactly one way to $Y_{c-\varepsilon}$. The known data are Lipschitz on $P_{c-\varepsilon}\cap Y_c$ with a constant that depends on $M$ only. (Take $x\in P_c\setminus D$ and a nearby $z\in D$ with $\psi(z)<c$. By (H3) the path from $z$ stays in $D$ and reaches $P_c$ at some $z'$ within $C|x-z|$ of $z$. Compare $x$ with $z'$ in $P_c$ and $z'$ with $z$ in $D$.) Take functions $w$ on $P_{c-\varepsilon}$ that equal these data on $Y_c$, with $|w|\le M+1$ and Lipschitz constant at most $M'$. Follow the field of $w$ to the first time $\theta\le\varepsilon/c_0$ in $Y_c$ and set
+\emph{Step 3. One step down.} Suppose a solution on $Y_c$ has $|w|\le M$ and Lipschitz constant at most $M$ on $P_c$. There is $\varepsilon(M)>0$ such that it extends in exactly one way to $Y_{c-\varepsilon}$. The known data are Lipschitz on $P_{c-\varepsilon}\cap Y_c$ with a constant that depends on $M$ only. (Take $x\in P_c\setminus D$ and a nearby $z\in D$ with $\psi(z)<c$. By (H2) the path from $z$ stays in $D$. By (H3) and continuity $\psi$ rises at a rate of at least $c_0/2$ in $D$ near the closure of $X\setminus D$, so the path reaches $P_c$ at some $z'$ within $C|x-z|$ of $z$. Compare $x$ with $z'$ in $P_c$, and $z'$ with $z$ through $w^*$, which is smooth on $X$.) Take functions $w$ on $P_{c-\varepsilon}$ that equal these data on $Y_c$, with $|w|\le M+1$ and Lipschitz constant at most $M'$. Follow the field of $w$ to the first time $\theta\le\varepsilon/c_0$ in $Y_c$ and set
 \[
  (\mathcal Tw)(x)=w(\phi_\theta(x))-\int_0^\theta N(\phi_t(x),w(\phi_t(x)))\,dt,
 \]
 with $N$ the right side of \eqref{eq:Sclosed}, which on this class has a bound that depends on $M$ only. Two starts at distance $d$ arrive within $Cd$ of each other in time, by (H3) at the level and by Step 2 at $\partial D$. So $\mathcal Tw$ has constant at most $C_2(M)+C_3(M')\varepsilon$. Two fields that differ by $e$ give results that differ by at most $C_4(M')\varepsilon e$. Choose first $M'$ above $C_2+1$ and above the constant of a Lipschitz extension of the data, then $\varepsilon$. Then $\mathcal T$ is a contraction of a nonempty class. The field is one function from the start and not a union of swept sheets, so gaps and overlaps cannot arise.
 
-\emph{Boxes.} Steps 4 to 7 use one fact. Let $y'=\gamma y-f$ start in a closed box backward in time, let $h$ be a function with $h\ge0$ at the start, and suppose that $\gamma>0$ and $f/\gamma$ lies in the box whenever $y$ is in the box and $h\ge0$, and that $h$ falls forward whenever in addition the ratios in $y$ agree with their values, as they do along the path. Then, backward, $y$ stays in the box and $h>0$. To see this, let $e$ be the distance of $y$ from the box after a time at which both still hold. Backward $h$ grows at a positive rate, so $h\ge0$ also at the projection of $y$ on the box as long as $e$ is small against the elapsed time, and there the field does not point outward up to $O(e)$. So $e'\le Le$ with $e=0$ at the start, and $e=0$.
+\emph{Boxes.} Steps 4 to 7 use one fact. Let $y'=\gamma y-f$ start in a closed box backward in time, let $h$ be a function with $h\ge0$ at the start, and suppose that $\gamma>0$ and $f/\gamma$ lies in the box whenever $y$ is in the box and $h\ge0$, and that $h$ falls forward whenever in addition the ratios in $y$ agree with their values, as they do along the path. Then, backward, $y$ stays in the box and $h>0$. To see this, take the last time $t^*$ up to which both hold, and let $e$ be the distance of $y$ from the box a time $t$ further back. At $t^*$ the values agree with their ratios, so $h$ grows backward at a positive rate there, and $h\ge ct$ for small $t$. The field at $t^*$ does not point out of the box, so $e=o(t)$. While $C_he\le ct$, with $C_h$ a Lipschitz constant of $h$, also $h\ge0$ at the projection of $y$ on the box, where values and ratios need not agree. There the field does not point outward, so $e'\le Le$ with $e=0$ at $t^*$, and $e=0$. So $C_he\le ct$ never fails, and $t^*$ was not the last such time. (For $Q_i$ the path is in $O_i$, where $0<y_j<1$ strictly. So this also holds at the projection for small $t$.)
 
 \emph{Step 4. The limited player.} By (H3) each path outside $D$ enters $D$, once, after at most $\tau_{\max}=(\max_X\psi-\min_X\psi)/c_0$. Let $x'$ be the entry point and $u_i^*(x')=1$. Then $w_i(x')=w_i^*(x')\in R_i$ and $y_i(x')=1+q_i(1-u_j^*)\ge1$. While $y_i\ge1$ the pair $w_i$ solves \eqref{eq:Sclosed} with $\hat u_i=1$, which does not involve $j$. With $h=y_i-1$ we get $y_i>1$ at all earlier times. So \emph{$i$ is at the limit on the whole path before $x'$.}
 
@@ -123,17 +123,39 @@ Hence $\rho_kV_k=\pi_k+F\cdot\nabla V_k$ on $O_i$. Since the path crosses the ex
 
 \textbf{What the program checks.} It checks (H1)--(H5), $\tau_{\max}$ (11 to 149 model years) and the analytic core in exact arithmetic for the 24 certificates behind Theorem~\ref{thm:Sbinding}. Steps 0 to 9 are a written argument, and no program tests them. The certificates for $(-.3,-.3)$, $(.3,-.3)$, $(-.3,.3)$ and $(.4,-.4)$ need the ratios in (H4). For responses of .4 and .5 the core uses a weighted coefficient norm. The method fails at $(.7,.7)$ from low capability because transport alone expands the coefficient norm there by a factor of 1.2.
 
-\section{Small responses}\label{sec:Ssmall}
-\textbf{The three examples of Table~\ref{tab:turn}.} All have $k_i=1$, $h_i=.05$, $b_i=.2$ and $\beta_2=0$.
+\section{Cases in which leverage rises, and cases near the baseline}\label{sec:Ssmall}
+\textbf{The four examples of Table~\ref{tab:turn}.} All have $k_i=1$, $h_i=.05$, $b_i=.2$ and $\beta_2=0$.
 \begin{center}\small
 \begin{tabular}{lrrrrrrr}\toprule
  & $a$ & $d$ & $q$ & $g$ & $\delta$ & $\kappa$ & $\rho$\\\midrule
 Example 1 & .5, .5 & 1, .5 & .05, .8 & .3, .05 & .06, .15 & 1, 1 & .05, .2\\
 Example 2 & .6, .4 & 2, .5 & .05, .75 & .24, .05 & .06, .1 & .5, .5 & .1, .2\\
-Example 3 & .8, .8 & 30, .5 & .4, .4 & .12, .1 & .08, .07 & .5, .5 & .2, .2\\\bottomrule
+Example 3 & .8, .8 & 30, .5 & .4, .4 & .12, .1 & .08, .07 & .5, .5 & .2, .2\\
+Example 4 & .2, .3 & .8, .1 & 0, .6 & .3, .05 & .05, .1 & .5, .5 & .05, .3\\\bottomrule
 \end{tabular}
 \end{center}
-A standalone program makes the existence proof of Theorem~\ref{thm:weak} explicit in rational arithmetic. For every $\beta_1$ up to the size in Table~\ref{tab:turn} there is an exact equilibrium with restrictions strictly between their limits on the box of capabilities within .01 of the rest state and all pipelines in $[0,1]$. Leverage at its rest state exceeds the zero-response level by at least the stated amount. In coefficients the sign turns at $d_1/a_1=1.2$, $1.9$ and $27$. At the baseline it turns at 53, and at 27 with $q_i=.4$. By numerical solution leverage stays above its zero-response level up to responses of .7 in the first two examples. That is not certified.
+\begin{theorem}[Rising leverage on a range, computer-assisted]\label{thm:Srange}
+Let $\beta_2=0$. Take Example 1 with $\beta_1\in[0,.4]$, Example 2 with $\beta_1\in[0,.3]$, or Example 4 with $\beta_1\in[0,.7]$. For each such $\beta_1$ there is an exact feedback equilibrium with analytic values and restrictions strictly between their limits, on a box that no admissible play leaves. The box holds all pipelines in $[0,1]$ and all capabilities from $(.82,.24)$, $(.79,.32)$ or $(.85,.33)$ up to the rest points at full pipelines. On each range these equilibria form one real-analytic family. Each has one rest state in the box, and every path in the box converges to it. There both restrictions and both leverages rise strictly in $\beta_1$. At the end of the range $\ln L_1$ exceeds its value at zero response by at least $.047$, $.047$ and $.097$.
+\end{theorem}
+The proof is that of Sections~\ref{sec:Sexist} and \ref{sec:Srest}, with 28 cells along the three ranges. Two programs without shared code check each cell: existence, the single rest state and the four signs. One program shows that the 25 pairs of neighbouring cells carry the same equilibrium. The value at zero response is the closed form of Section~\ref{sec:turn}. The parameters of Example 4 were searched for so that the proof works up to .7, which is why its loss is so large against its gain. The smallest certified slope of $\ln L_1$ in $\beta_1$ is $.085$, $.082$ and $.028$. \hfill$\square$
+
+For Example 3 a separate program makes the existence proof of Theorem~\ref{thm:weak} explicit in rational arithmetic, on the box of capabilities within .01 of the rest state. It covers $\beta_1\le.00025$ only. The method of Theorem~\ref{thm:Srange} did not work there.
+
+\textbf{Beyond the certified ranges} we have numerical solutions only (collocation, residuals below $10^{-6}$). In Examples 1 and 2 leverage and both restrictions rise up to .7. In Example 3 $\ln L_1$ peaks near $\beta_1=.1$, .013 above its level without a response, and is .015 below it at .3 and .123 below it at .6. At .7 the method did not converge.
+
+\textbf{Where the sign turns.} In coefficients, moving $d_1$ alone, leverage rises in the response once $d_1/a_1$ exceeds $1.2$, $1.9$, $27$ and $1.2$. At the baseline that takes 53, and 27 with $q_i=.4$. The controller wants a stronger target much earlier:
+\begin{center}\small
+\begin{tabular}{lrrr}\toprule
+Loss over gain at which & it wants a stronger target & it restricts more & $\ln L_1$ rises\\\midrule
+Baseline & 8.1 & 30.1 & 55.5\\
+Example 1 & 7.0 & 14.9 & 24.6\\
+Example 2 & 4.2 & 10.5 & 17.6\\
+Example 3 & 4.3 & 14.3 & 28.4\\
+Example 4 & 12.9 & 28.9 & 44.8\\\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{The conditions in Corollary~\ref{cor:turn}(d) are needed.} With pipeline damage the rival can restrict \emph{less} while leverage rises. Take $a=(.5,.5)$, $d=(1,20)$, $q=(0,.5)$, $g=(.3,.1)$, $\delta=(.06,.1)$, $\kappa=(1,.5)$, $\rho=(.05,.2)$, $k_i=1$ and $h=(1,.05)$. Per unit of $\beta_1$, $\ln L_1$ changes by $+.070$, $u_1$ by $+.012$ and $u_2$ by $-.004$. Leverage can also rise although the controller does \emph{not} want a stronger target. Take $a=(.05,.1)$, $d=(.025,.005)$, $q=(.2,4)$, $g=(1,.5)$, $\delta=(1,1)$, $\kappa=(5,.5)$, $\rho=(.02,.02)$, $k_i=1$ and $h=(.03,.001)$. Then $\ln L_1$ changes by $+.016$, and the slope of $V_1$ in $r_1$ is $-.0036$. The rise comes from $R_1$ alone. A random search met no such case.
 
 \textbf{A box of parameters around the baseline.} If all twenty numbers of Table~\ref{tab:base} move independently by up to 2.5\%, or gains, harms, costs, retaliation and discounting by up to 5\%, then for all responses up to .11 in size an exact equilibrium exists, has one attracting rest state and shows erosion for both sides. One program shows this, and it has not been repeated.
 
@@ -200,31 +222,32 @@ Under the rule fixed in advance, which we applied to sales, the first row is lab
 
 No effect of licensing can be read from this. NVIDIA's revenue from customers based in China and Hong Kong was \usd{}3.9 billion above a year earlier in one quarter and 9\% below over the half-year. Its new licensed programme accounts for less than \usd{}0.9 billion of the quarter \citep{NvidiaQ22027Access}. Chinese authorities publish totals of licensing decisions without sector or outcome \citep{MOFCOMDisclosure2025}.
 
-\textbf{Physical ceilings.} In the second quarter of 2026 the separated output reported by two named producers outside China, Lynas and Mountain Pass, could support at most 1{,}810 tonnes of magnets if a quarter of them were of grade SH, a high-temperature grade \citep{MPQ22026,LynasHeavy2026Jun}. That figure counts the mass of oxide as metal. Once oxide is converted without loss it is 1{,}580. Both assume free pooling of the two outputs and published recipes. Dysprosium binds once grade SH exceeds 4.9\% of the mix, and of the two only Lynas reports heavy output. Without that one owner the pair's ceiling for this mix is zero. Assumed processing losses lower the ceiling to 577 tonnes, and an assumed cap on qualified capacity sets it at 440. All reported heavy output is counted as dysprosium, which makes these ceilings generous. They are conditional bounds and not forecasts. For the added Japanese flow the binding quarter is the first of 2026. If all of it were of grade UH it would need 8.1 tonnes of dysprosium oxide, against 8 tonnes of combined dysprosium and terbium from Lynas in that quarter. Three quarters of that output, the share that a March 2026 agreement offers Japanese industry across \emph{all} heavy oxides, would be 6 tonnes, which falls short. Earlier stocks could close the gap, and nobody reports them.
+\textbf{Physical ceilings.} In the second quarter of 2026 the separated output reported by two named producers outside China, Lynas and Mountain Pass, could support at most 1{,}810 tonnes of magnets if a quarter of them were of grade SH, a high-temperature grade \citep{MPQ22026,LynasHeavy2026Jun}. That figure counts the mass of oxide as metal. Once oxide is converted to metal without loss it is 1{,}580. Both assume free pooling of the two outputs and published recipes. Dysprosium binds once grade SH exceeds 4.9\% of the mix, and of the two only Lynas reports heavy output. Without that one owner the pair's ceiling for this mix is zero. Assumed processing losses lower the ceiling to 577 tonnes, and an assumed cap on qualified capacity sets it at 440. All reported heavy output is counted as dysprosium, which makes these ceilings generous. They are conditional bounds and not forecasts. For the added Japanese flow the binding quarter is the first of 2026. If all of it were of grade UH it would need 8.1 tonnes of dysprosium oxide, against 8 tonnes of combined dysprosium and terbium from Lynas in that quarter. Three quarters of that output, the share that a March 2026 agreement offers Japanese industry across \emph{all} heavy oxides, would be 6 tonnes, which falls short. Earlier stocks could close the gap, and nobody reports them.
 
 \textbf{Projects} \citep{AUSREMP2024,AUSREMP2025}. New supply is slow. In the Australian roster of 2024, 59 resource and energy projects had an exact date up to 2025. We leave out five hydrogen projects. Of the other 54, 14 were reported complete in the roster of October 31, 2025 and four could not be linked, so 26--33\% were complete two months before the end of the period. Among 14 critical-mineral projects two were complete. A plan that needs two average projects both complete holds with probability at most one third, whatever their dependence. Completion is an administrative label and not qualified output.
 
 \textbf{Left out.} The longer record also contains an index of policy opacity without admitted observations, forecasts of producer output, and grid approximations of the game. None is needed for the claims here. Its twelve planned national forecasts remain empty, because the inputs in Table~\ref{tab:map} are missing.
 
 \section{Who checked what}\label{sec:Scheck}
-All text, proofs and programs were written by AI systems. A supervisor outside the project has checked one counterexample. ``Outside AI'' is an AI referee that is not part of this project. ``Workers'' are AI agents inside it that derived a result again or tried to break it in separate folders. That is self-review.
+All text, proofs and programs were written by AI systems. A supervisor who works through another AI system has checked one counterexample. ``Outside AI'' is an AI referee that is not part of this project. ``Workers'' are AI agents inside it that derived a result again or tried to break it in separate folders. That is self-review.
 \begin{table}[tbp]\centering\small
 \caption{Checks of each result.}\label{tab:Scheck}
 \begin{tabular}{>{\raggedright\arraybackslash}p{.27\textwidth}>{\raggedright\arraybackslash}p{.24\textwidth}>{\raggedright\arraybackslash}p{.41\textwidth}}\toprule
 Result & Program & Read or attacked by\\\midrule
 Theorem~\ref{thm:separate} & Two constants & Four workers. One found the second equilibrium\\\addlinespace
-Theorem~\ref{thm:erosion} & Three examples & Outside supervisor (one counterexample to an earlier (c)), four workers\\\addlinespace
-Theorem~\ref{thm:forms} & One example, a random search & Written on December 26, 2026. Not yet attacked by anyone else\\\addlinespace
+Theorem~\ref{thm:erosion} & Three examples & Supervisor (one counterexample to an earlier (c)), four workers\\\addlinespace
+Theorem~\ref{thm:forms} & One example, a random search & One worker. It found no false statement, but existence was missing\\\addlinespace
 Theorem~\ref{thm:weak} & Direct solution of the linear equations & Outside AI (found a missing term), four workers. One solved the linearized game at 400 random parameter sets\\\addlinespace
-Corollary~\ref{cor:turn} & Exact arithmetic on random parameters, three certified examples & (b), (c): three workers. (a), (d): proposed by one worker, proved by the lead\\\addlinespace
+Corollary~\ref{cor:turn} & Exact arithmetic on random parameters, four certified examples & (b), (c): three workers. (a), (d): one worker proposed them, the lead proved them, another attacked them. It found the text drawn from (d) too wide and proved the present (d)\\\addlinespace
+Theorem~\ref{thm:Srange} & Two programs without shared code for each cell, one for the joins & Not attacked when this version was fixed\\\addlinespace
 Theorem~\ref{thm:baseline} & Two programs without shared code & Outside AI on an earlier version, two workers\\\addlinespace
 Propositions~\ref{prop:backfire} to \ref{thm:endogenous} & None needed & Outside AI on an earlier version, one worker\\\addlinespace
 Propositions~\ref{prop:label}, \ref{prop:flow} & Recomputed from the raw files & Two workers\\\addlinespace
-Theorem~\ref{thm:Sbinding} & Conditions (H1) to (H5) only & Outside AI on an earlier proof, three workers\\\bottomrule
+Theorem~\ref{thm:Sbinding} & Conditions (H1) to (H5) only & Outside AI on an earlier proof, four workers\\\bottomrule
 \end{tabular}
 \end{table}
 
-\textbf{The programs} are in the folder \texttt{certificates}. None imports the code that found the certificates. They use integers and outward-rounded rationals, except the second program of Section~\ref{sec:Srest}. One command runs them and records the digest of each program and input. Each check comes with false claims that it must refuse.
+\textbf{The programs} are in the folder \texttt{certificates}. None imports the code that found the certificates. They use integers and outward-rounded rationals, except the second program of Section~\ref{sec:Srest}, which Section~\ref{sec:Ssmall} also uses. One command runs them and records the digest of each program and input. Each check comes with false claims that it must refuse.
 
 \textbf{Corrections to earlier versions.}
 \begin{itemize}
@@ -235,12 +258,14 @@ Theorem~\ref{thm:Sbinding} & Conditions (H1) to (H5) only & Outside AI on an ear
 \item A search for rest states with a system of 32 equations left out the curvature of policies. It is withdrawn, with every statement on stability or the number of rest states drawn from it.
 \item The reversal was first said to need extreme harm. That holds at the baseline only.
 \item It was said that a reversal needs a loss of more than twice the gain, without counting pipeline damage. With large damage leverage can rise although the plain loss is .14 of the gain. Corollary~\ref{cor:turn} counts it.
+\item It was said that a controller that wants a stronger target restricts more, and that its rival then does too. The first needs a strong enough motive, the second a condition (Corollary~\ref{cor:turn}(d)).
+\item Leverage was said to erode under every response that does not run out. A response can fail the condition of Theorem~\ref{thm:forms} without running out.
 \item Two thirds was first presented as common to both cases. It describes two periods.
 \end{itemize}
 
 \textbf{How much of each source was read.}
 \begin{itemize}
-\item \emph{Read, proofs not checked:} \citet{BeckoOConnor2024}, \citet{BertinelliPoncinZou2019}, \citet{Poncin2020} (Chapters 3 and 4), \citet{BressanPriuli2006} and \citet{BressanNguyen2018} (preprints). Statements only: \citet{Priuli2006}, \citet{HamadeneMannucci2018}, \citet{Varga2026}. In part: \citet{BaiJinLu2025} (working paper of September 2023), \citet{R02}.
+\item \emph{Read, proofs not checked:} \citet{BertinelliPoncinZou2019}, \citet{Poncin2020} (Chapters 3 and 4). In part: \citet{BeckoOConnor2024}, \citet{BressanPriuli2006} and \citet{BressanNguyen2018} (introduction and selected theorems, the last two as preprints), \citet{BaiJinLu2025} (working paper of September 2023), \citet{R02}. Statements only: \citet{Priuli2006}, \citet{HamadeneMannucci2018}, \citet{Varga2026}.
 \item \emph{Abstract only:} \citet{R01}, \citet{R05}, \citet{R06}, \citet{R07}, \citet{R36}, \citet{HarrisVickers1995}, \citet{GerlaghLiski2011}, \citet{BressanShen2004}, \citet{Rowat2007}, \citet{EatonEngers1992}. \citet{CardosoSalantDaubanes2025}: abstract and passages reported to us.
 \item \emph{Bibliographic record only:} \citet{R04}, \citet{Hirschman1945}, \citet{Haavelmo1943}, \citet{Manski2003}.
 \end{itemize}

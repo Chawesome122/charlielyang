@@ -47,8 +47,8 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 - **Status:** established for gains and costs that are powers and growth functions that meet a printed condition.
 - **Statement:** Theorem 3. The part of the loss that is the lower restriction is at least $\gamma/(\gamma+\varepsilon)$, one half in the baseline model and one third if marginal cost rises with the square of the restriction.
 - **Support:** [proof and cases](uncoupled_theorem.md#theorem-3-other-growth-gain-and-cost-functions), [numbers](../outputs/scenario/uncoupled/functional_forms.csv), [rational example](../certificates/verify_benchmark.py), [tests at random parameters](../tests/test_publication_candidate.py).
-- **Against it:** if the response runs out the result fails. In a printed example leverage rises by 3%.
-- **Checked by:** see the [response to the reviews](internal_review_response.md).
+- **Against it:** if the marginal response dies away the result fails, even if that happens over a range only. In a printed example leverage rises by 3%.
+- **Checked by:** see the [response to the reviews](internal_review_response.md#later-checks).
 
 ### 1. Exact feedback equilibria exist for every response pair up to .7 in size
 - **Status:** established, by computer-assisted proof.
@@ -84,11 +84,13 @@ One record per conclusion of the [integrated paper](../manuscript/revised_paper.
 - **Corrected:** the published formula left out the rival's reply to the controller's pipeline. At the baseline that term is −.000002. At other parameters it can turn the sign.
 
 ### 4b. The sign can turn when the restrictions interact
-- **Status:** established near zero response.
-- **Statement:** Corollary 1. (a) At the margin of the zero-response rest state the controller gains from a stronger target only if it loses more to its rival's restriction than it gains from its own. (b) If more restriction by the controller hurts the rival, erosion is safe while $d_iL_j+h_iu_j^2\le\frac94a_iL_i$. At the baseline the left side is .72 and .65 times $a_iL_i$. (d) Where leverage rises, the controller restricts more in the long run, and so does its rival if there is no pipeline damage to the controller.
-- **Certified cases:** three families of exact equilibria in which leverage *rises* with the response. In one the harm is only twice the gain. [Certificates](../certificates/reversal.json), [program](../certificates/verify_reversal.py), [table](../outputs/scenario/weak_response/turning.csv).
+- **Status:** established near zero response by a formula, and on ranges of the response in three examples by computer-assisted proof.
+- **Statement:** Corollary 1 and Theorem S2. (a) At the margin of the zero-response rest state the controller gains from a stronger target only if it loses more to its rival's restriction than it gains from its own. (b) If more restriction by the controller hurts the rival, erosion is safe while $d_iL_j+h_iu_j^2\le\frac94a_iL_i$. At the baseline the left side is .72 and .65 times $a_iL_i$. (d) Where leverage rises, the controller restricts more in the long run. Its rival does too if the controller bears no pipeline damage or the rival gains at the margin from the controller's restriction.
+- **Certified on a range:** leverage *rises* with every response from 0 to .4, .3 and .7 in Examples 1, 2 and 4. In Example 4 it is then at least 10% higher. [28 cells](../certificates/stronger_response.json.gz), [program](../certificates/verify_ray.py).
+- **Certified near zero:** three families, among them Example 3. In Example 1 the harm coefficient is only twice the gain. [Certificates](../certificates/reversal.json), [program](../certificates/verify_reversal.py), [table](../outputs/scenario/weak_response/turning.csv).
+- **Against it:** the losses in these examples are 30 to 145 times the gains. In Example 3 the reversal does not last: by numerical solution leverage is below its starting level from a response of .3 on. Outside the conditions in (d) the rival can restrict less.
 - **Corrected:** an earlier version read the baseline thresholds of 53 and 27 as "only extreme harm reverses the sign". Another said that the controller must lose more than twice what it gains, without counting pipeline damage. That is false: a reviewer found a reversal at .14.
-- **Open:** how far from zero response the reversal lasts. Numerical solutions reach .7.
+- **Open:** a rule for responses that are not small. [Numerical solutions](../outputs/scenario/weak_response/larger_responses.csv) reach .7 in three examples and .6 in one.
 
 ### 5. Each certified policy leads to one long-run state
 - **Status:** established for starts in the printed box.

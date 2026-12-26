@@ -81,13 +81,16 @@ def committed_files(root: Path, revision: str = "HEAD") -> dict:
     return out
 
 
+def left_out(path: str) -> bool:
+    """What the release manifest does not list: logs, leftovers of LaTeX, and manifests, of which the current one cannot hold its own digest."""
+    return Path(path).name == Path(MANIFEST).name or Path(path).suffix in {".aux", ".log", ".out", ".fls", ".fdb_latexmk", ".blg"}
+
+
 def check_manifest(registered: dict, found: dict) -> dict:
-    """Compare the release manifest with files as they are. A file that is listed and not present is reported, never assumed."""
+    """Compare the release manifest with every file of the release. A file that is listed and not present is reported, never assumed."""
     changed = sorted(p for p, digest in registered.items() if p in found and found[p] != digest)
     absent = sorted(p for p in registered if p not in found)
-    covered = {p.split("/", 1)[0] for p in registered if "/" in p}
-    unlisted = sorted(p for p in found if p not in registered and p.split("/", 1)[0] in covered and Path(p).name != Path(MANIFEST).name
-                      and Path(p).suffix not in {".aux", ".log", ".out", ".fls", ".fdb_latexmk", ".blg"})
+    unlisted = sorted(p for p in found if p not in registered and not left_out(p))
     return dict(passed=bool(registered) and not changed and not unlisted, listed=len(registered), matched=len(registered) - len(changed) - len(absent),
                 changed=changed, listed_but_not_in_release=absent, unlisted=unlisted)
 

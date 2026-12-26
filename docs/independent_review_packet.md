@@ -8,7 +8,7 @@ Two to three hours are enough for the first part. No human reviewer has been con
 
 1. Two countries restrict each other. A restriction may speed up its target's capability.
 2. If the restrictions do not interact, a stronger response lowers long-run leverage wherever play settles (Theorem 2, and Theorem 3 for other functions). It settles for responses up to $k/a$ (Theorem 1).
-3. If they interact, the sign can turn. A controller that suffers enough from its rival can want a stronger target. If that motive is strong enough, both restrict more (Theorem 4, Corollary 1). At the baseline this does not happen (Theorem 5). Exact equilibria on both sides are certified.
+3. If they interact, the sign can turn. A controller that suffers enough from its rival can want a stronger target. If that motive is strong enough, its leverage rises with the target's response, and in our examples both restrict more (Theorem 4, Corollary 1, Theorem S2). At the baseline this does not happen (Theorem 5). Exact equilibria on both sides are certified.
 4. The controller's own easing hides the effect in data (Proposition 9).
 5. Two active cases show recorded shares falling. The records do not show who controls the goods, or any adaptation.
 
@@ -22,9 +22,10 @@ Two to three hours are enough for the first part. No human reviewer has been con
 | 2 | Theorem 4 and Corollary 1 | Section 6 | Appendix B | [Note](weak_response_theorem.md) |
 | 3 | Theorem 5(a) | Section 7 | Appendix B, Supplement S1 | [Note](feedback_certificates_review.md) |
 | 4 | Theorem 5(b) to (d) | Section 7 | Supplement S2 | [Note](equilibrium_branch_review.md#one-rest-state-and-signs-on-the-whole-square) |
-| 5 | Theorem S1 | Supplement S3 | Supplement S3 | [Note](binding_action_theorem.md) |
+| 5 | Theorem S2 | Supplement S4 | Same argument as rows 3 and 4 | [Note](weak_response_theorem.md#the-total-can-turn-as-well) |
+| 6 | Theorem S1 | Supplement S3 | Supplement S3 | [Note](binding_action_theorem.md) |
 
-**The questions**, in order of how much depends on the answer, are in the [theorem map](theorem_map.md#questions-for-a-specialist-in-differential-games). Rows 1 and 2 carry the paper. Row 5 has the longest proof and nothing else depends on it.
+**The questions**, in order of how much depends on the answer, are in the [theorem map](theorem_map.md#questions-for-a-specialist-in-differential-games). Rows 1 and 2 carry the paper. Row 6 has the longest proof and nothing else depends on it.
 
 **Where errors were found before.** Knowing this may save time.
 
@@ -39,6 +40,8 @@ Two to three hours are enough for the first part. No human reviewer has been con
 | "More than half" was false at the upper limit | Theorem 2 | Supervisor |
 | "Loses more than twice what it gains", without pipeline damage | Text around Corollary 1 | Internal worker, by a counterexample |
 | Uniqueness was called open. A second equilibrium exists | Theorem 1 | One internal worker |
+| Existence was used and not stated, and a formula could take the root of a negative number | Theorem 3 | One internal worker |
+| "Both restrict more" was stated without the conditions under which it is proved | Text around Corollary 1 | One internal worker |
 
 ## Economics
 
@@ -56,19 +59,20 @@ Two to three hours are enough for the first part. No human reviewer has been con
 
 ## Run the certificates
 
-Python 3.10 or later is enough for the first four commands. The last one needs NumPy.
+Python 3.10 or later is enough, except where NumPy is named.
 
 | Command | Covers | Time |
 |---|---|---|
 | `python3 -I certificates/verify_benchmark.py` | Constants in the proof of Theorem 1, withdrawal shares, two examples for Theorem 3, second equilibrium | 1 s |
-| `python3 -I certificates/verify_reversal.py certificates/reversal.json` | Three equilibria in which leverage rises | 1 s |
+| `python3 -I certificates/verify_reversal.py certificates/reversal.json` | Three equilibria near zero response in which leverage rises | 1 s |
+| `python3 -I certificates/verify_ray.py` | Theorem S2: leverage rises on three ranges, 28 cells, two programs each. Needs NumPy | 2 min |
 | `python3 -I certificates/verify_attribution.py` | Attribution and shipping bounds | 1 s |
 | `python3 -I certificates/verify_certificate.py certificates/response_square.json.gz` | Theorem 5(a) on 139 cells, integer arithmetic | Long |
-| `python3 certificates/verify_difference.py certificates/response_square.json.gz` | Theorem 5 on 139 cells, second program | 3 min |
+| `python3 certificates/verify_difference.py certificates/response_square.json.gz` | Theorem 5 on 139 cells, second program. Needs NumPy | 3 min |
 
 [All programs, files and what a pass means](../certificates/README.md). The programs check inequalities. The step from these to an equilibrium is a written argument.
 
-The full run takes about 45 minutes on four cores. It ends with exit code 1, because one licensed original (R02) is not distributed.
+The full run takes 45 to 75 minutes on four cores. It ends with exit code 1, because one licensed original (R02) is not distributed.
 
 ```bash
 python scripts/replicate.py
@@ -80,7 +84,7 @@ python scripts/replicate.py
 |---|---|
 | Game parameters, `configs/game.yaml` | SHA256 `8c36ca06ed22e8ca42516c2b677cadea4b0a82e21065b77c103538cc2e0c0d3b` |
 | Locked Australian predictions | SHA256 `2e5c80545ce488dcba83020ebd58f3635fa47e3948b066277459ddee96ec6b5a` |
-| All code, inputs and outputs | [Run manifest](../outputs/run_manifest.json) |
+| All code, inputs, certificates and outputs | [Run manifest](../outputs/run_manifest.json). It lists every tracked file except those it [names as left out](../src/weaponized/reporting/committed_claims.py) |
 | Information cutoff | October 11, 2026 |
 
 ## What to return

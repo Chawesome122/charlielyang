@@ -164,7 +164,7 @@ This was the supervisor's request and not a referee finding.
 | Tests passed / failed | 862 / 0 | 862 / 0 |
 | Validation checks / failed | 15,972 / 1 | 15,972 / 1 |
 
-All 586 compared outputs and all 164 claims match between the two. The one failure is the absent R02 original, so neither run is a full pass. Tests check code, numbers and the listed assumptions. They do not check the written proof.
+All 586 compared outputs and all 164 regenerated claims match between the two. *Added December 26, 2026:* the container's own comparison with the **committed** claims file failed in that release, because commit `a8442c4` held an outdated digest for `metadata/empirical_state_bridge.csv`. The referee found it. The record said so and this page did not. The one failure is the absent R02 original, so neither run is a full pass. Tests check code, numbers and the listed assumptions. They do not check the written proof.
 
 ## Still needs independent review
 

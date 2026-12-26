@@ -1,6 +1,7 @@
 """Run every standalone check of a new theorem claim or empirical correction and write one manifest.
 
-Each program below was written apart from the code whose result it checks and does not import it. All were written by AI
+Each program below was written apart from the code whose result it checks and does not import it, except verify_ray.py,
+which runs two such programs on new certificates. All were written by AI
 agents inside this project. That is independence of code, not outside review.
 """
 
@@ -29,6 +30,10 @@ CHECKS = [
          claims="Theorem 4 and Corollary 1, Table 4: exact equilibria in which a stronger response raises long-run leverage.",
          assumptions="The argument in the program's header. One response varies, the other is zero.", expected="three cases certified with a positive slope",
          negative_tests="tests/test_standalone_theory_checks.py: seven altered cases are refused"),
+    dict(name="reversal along a range", program="certificates/verify_ray.py", inputs=["certificates/stronger_response.json.gz"], arithmetic="each cell twice: exact integers, and double precision with outward rounding. The join of cells and the implicit differentiation once",
+         claims="Theorem S2, Table 4: in Examples 1, 2 and 4 exact equilibria for every response from 0 to .4, .3 and .7, one attracting rest state each, and both restrictions and both leverages rise there with the response.",
+         assumptions="One response varies, the other is zero. Written argument in Appendix B and Supplement S1 and S2. The two cell programs share no code, this one imports both.", expected="all 28 cells accepted by both programs, 25 pairs joined, every slope positive",
+         negative_tests="tests/test_second_verifier.py: altered cells, missing cells and an example without a reversal are refused"),
     dict(name="second verifier of the square", program="certificates/verify_difference.py", inputs=[SQUARE], arithmetic="double precision with rounding bounds added to every error term, NumPy",
          claims="Theorem 5(a) to (d) on all 139 cells, with the ordinary difference of the two retained shares, which the project's own program leaves undecided on four cells.",
          assumptions="Baseline values (Table 3). The candidate polynomials come from the certificate file; everything else is recomputed. Written argument in Appendix B and Supplement S1 and S2.", expected="all cells accepted without subdivision",
@@ -103,6 +108,8 @@ def main():
             except json.JSONDecodeError:
                 passed, found = False, dict(error=(done.stderr or done.stdout)[-300:])
             passed = passed and found.pop("passed", False)
+            for r in [x for ray in found.get("rays", []) for x in ray["routes"]]:
+                r.update({k: [outward(x, -1) for x in v] if isinstance(v, list) else outward(v, 1 if k == "largest_contraction" else -1) for k, v in r.items() if k != "arithmetic"})
             for r in found.get("regions", []):                   # last digits may differ between linear-algebra libraries
                 r.update(contraction=outward(r["contraction"], 1), action_margin=outward(r["action_margin"], -1), contraction_rate=outward(r["contraction_rate"], -1), erosion={k: [outward(a, -1), outward(b, 1)] for k, (a, b) in r["erosion"].items()})
         rows.append(check | dict(program_sha256=digest(check["program"]), inputs=[dict(path=p, sha256=digest(p)) for p in check["inputs"]], passed=bool(passed), found=found))

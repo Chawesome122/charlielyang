@@ -1,6 +1,7 @@
 """Results added in the publication candidate, and the supplement's numbers against the saved outputs."""
 
 import csv
+import gzip
 import json
 import random
 import re
@@ -12,7 +13,7 @@ import mpmath as mp
 import pytest
 
 from weaponized.game import functional_forms as forms
-from weaponized.game.weak_response import Weak, baseline
+from weaponized.game.weak_response import Weak, at, baseline, diff
 
 ROOT = Path(__file__).resolve().parents[1]
 PAPER, SUPPLEMENT = ((ROOT / f"manuscript/{name}.tex").read_text().replace("U.S.\\ ", "U.S. ") for name in ("revised_paper", "revised_supplement"))
@@ -178,7 +179,7 @@ def test_a_controller_can_want_a_stronger_target_under_another_form_of_retaliati
 def test_turning_table_prints_every_saved_column():
     saved = {r["case"]: r for r in rows("outputs/scenario/weak_response/turning.csv")}
     sign = lambda v, d: (f"${v:+.{d}f}$" if abs(v) >= 1 else f"${v:+.{d}f}$".replace("0.", "."))
-    for printed, case, digits in (("Baseline", "baseline", 2), ("Example 1", "harm twice the gain", 2), ("Example 2", "baseline pipeline speeds", 2), ("Example 3", "baseline with complementarity .4 and harm 30", 1)):
+    for printed, case, digits in (("Baseline", "baseline", 2), ("Example 1", "harm twice the gain", 2), ("Example 2", "baseline pipeline speeds", 2), ("Example 3", "baseline with complementarity .4 and harm 30", 1), ("Example 4", "little gain and strong retaliation", 2)):
         r = {k: float(v) for k, v in saved[case].items() if k != "case" and v}
         ratio = f"{r['loss_over_gain']:.0f}" if r["loss_over_gain"] > 1 else f"{r['loss_over_gain']:.2f}"[1:]
         cells = [f"{ratio} ({r['loss_over_gain_where_the_sign_turns']:.0f})", *(sign(r[k], 3) for k in ("effect_on_own_leverage", "effect_on_own_restriction", "effect_on_rival_restriction")), sign(r["own_value_slope_in_target_capability"], digits)]
@@ -191,7 +192,7 @@ def test_every_supplement_section_the_paper_names_exists():
     named = {int(x) for x in re.findall(r"\bS(\d)\b", PAPER)}
     titles = re.findall(r"\\section\{([^}]+)\}", SUPPLEMENT)
     assert named == set(range(1, 8)) and len(titles) == 7
-    for number, word in ((1, "Exact equilibria on the square"), (2, "One rest state and signs"), (3, "Equilibria at an upper limit"), (4, "Small responses"), (5, "How precise readings"), (6, "The evidence in detail"), (7, "Who checked what")):
+    for number, word in ((1, "Exact equilibria on the square"), (2, "One rest state and signs"), (3, "Equilibria at an upper limit"), (4, "Cases in which leverage rises"), (5, "How precise readings"), (6, "The evidence in detail"), (7, "Who checked what")):
         assert titles[number - 1].startswith(word)
 
 
@@ -203,9 +204,16 @@ def test_no_reference_is_open_in_the_built_files(name):
 
 def test_examples_are_the_certified_ones():
     cases = json.loads((ROOT / "certificates/reversal.json").read_text())["cases"]
-    show = lambda v: f"{float(Q(v)):.2f}".rstrip("0").rstrip(".").removeprefix("0")
+    with gzip.open(ROOT / "certificates/stronger_response.json.gz", "rt") as f:
+        rays = {c["ray"]: c["parameters"] for c in json.load(f)["certificates"]}
+    names = dict(a="a", d="damage", k="cost", q="q", h="h", b="b", g="growth", delta="delta", kappa="kappa", rho="discount")
+    along = {ray: {short: p[long] for short, long in names.items()} for ray, p in rays.items()}
+    assert all(along[f"example {n}"] == {k: cases[n - 1]["primitives"][k] for k in names} for n in (1, 2))          # one game under both certificates
+    cases = cases + [dict(name="example 4", primitives=along["example 4"])]
+    show = lambda v: f"{float(Q(v)):.2f}".rstrip("0").rstrip(".").removeprefix("0") or "0"
     lines = [x for x in SUPPLEMENT.splitlines() if re.match(r"Example \d &", x)]
-    assert len(lines) == len(cases) == 3
+    lines = [x for x in lines if x.count("&") == 7]
+    assert len(lines) == len(cases) == 4
     for line, case in zip(lines, cases):
         cells = [c.strip().removesuffix("\\\\\\bottomrule").removesuffix("\\\\") for c in line.split("&")[1:]]
         assert cells == [", ".join(show(v) for v in case["primitives"][k]) for k in ("a", "d", "q", "g", "delta", "kappa", "rho")], case["name"]
@@ -268,3 +276,68 @@ def test_the_ratio_bounds_are_named_where_the_program_uses_them():
     assert "w_pi" in program                                                          # bounds on p / [(1-r) exp(beta s)]
     for text in (SUPPLEMENT, (ROOT / "docs/binding_action_theorem.md").read_text()):
         assert re.search(r"ratios? of", text) and re.search(r"\(-\.3,-\.3\)|\(−\.3, −\.3\)", text)
+
+
+def test_thresholds_of_the_supplement_and_the_two_failures_of_corollary_1d():
+    saved = {r["case"]: r for r in rows("outputs/scenario/weak_response/turning.csv")}
+    for name, case in (("Baseline", "baseline"), ("Example 1", "harm twice the gain"), ("Example 2", "baseline pipeline speeds"), ("Example 3", "baseline with complementarity .4 and harm 30"), ("Example 4", "little gain and strong retaliation")):
+        r = saved[case]
+        assert f"{name} & " + " & ".join(f"{float(r[k]):.1f}" for k in ("loss_over_gain_where_a_stronger_target_is_wanted", "loss_over_gain_where_own_restriction_rises", "loss_over_gain_where_the_sign_turns")) in SUPPLEMENT
+    first = saved["harm twice the gain"]
+    assert [round(float(first[k])) for k in ("loss_over_gain_where_a_stronger_target_is_wanted", "loss_over_gain_where_own_restriction_rises", "loss_over_gain_where_the_sign_turns")] == [7, 15, 25] and "exceeds 7 times its gain, restricts more once it exceeds 15 times, and has more leverage once it exceeds 25 times" in PAPER
+    half, one = ("1/2", "1/2"), ("1", "1")
+    less = Weak(baseline(a=half, damage=("1", "20"), q=("0", "1/2"), growth=("3/10", "1/10"), delta=("3/50", "1/10"), kappa=("1", "1/2"), discount=("1/20", "1/5"), cost=one, h=("1", "1/20")))
+    calm = Weak(baseline(a=("1/20", "1/10"), damage=("1/40", "1/200"), q=("1/5", "4"), growth=("1", "1/2"), delta=one, kappa=("5", "1/2"), discount=("1/50", "1/50"), cost=one, h=("3/100", "1/1000")))
+    move = lambda w, i: w.action_slope(i, 0, w.rest) + at(diff(w.u[i], 0), w.rest) * w.rest[0] * (1 - w.rest[0]) * w.rest[2]
+    assert min(less.existence_gap(), calm.existence_gap()) > 0 and max(less.rest[2:] + calm.rest[2:]) < 1
+    assert [round(float(v), 3) for v in (less.long_run(0, 0), move(less, 0), move(less, 1))] == [.07, .012, -.004] and at(less.G[1], less.rest) < 0
+    assert round(float(calm.long_run(0, 0)), 3) == .016 and round(float(at(diff(calm.V[0], 0), calm.rest)), 4) == -.0036 and at(calm.G[1], calm.rest) > 0
+    assert "changes by $+.070$, $u_1$ by $+.012$ and $u_2$ by $-.004$" in SUPPLEMENT and "is $-.0036$" in SUPPLEMENT
+
+
+def test_wider_corollary_1d_on_random_games_with_pipeline_damage():
+    rng, seen = random.Random(26), [0, 0]
+    pick = lambda *v: (rng.choice(v), rng.choice(v))
+    while min(seen) < 12:
+        w = Weak(baseline(a=pick("1/20", "1/5", "1/2"), damage=pick("1/10", "1", "5", "20"), q=pick("1/20", "2/5", "4/5"), growth=pick("1/20", "3/10", "1"), delta=pick("1/20", "1/5"), kappa=pick("1/2", "1", "5"), discount=pick("1/50", "1/5"), h=pick("1/20", "1/2", "1")))
+        if not (w.p["cost"][0] * w.p["cost"][1] > w.p["q"][0] * w.p["q"][1] and w.existence_gap() > 0 and 0 < min(w.rest[2:]) and w.rest[2] < 1) or w.long_run(0, 0) <= 0:
+            continue
+        move = [w.action_slope(i, 0, w.rest) + at(diff(w.u[i], 0), w.rest) * w.rest[0] * (1 - w.rest[0]) * w.rest[2] for i in (0, 1)]
+        side = at(w.G[1], w.rest)
+        assert move[0] > 0 and (side < 0 or move[1] > 0) and (side > 0 or at(diff(w.V[0], 0), w.rest) > 0)
+        seen[side < 0] += 1
+
+
+def test_the_reversal_beyond_the_certified_ranges_is_reported_as_numerical():
+    found = json.loads((ROOT / "outputs/scenario/weak_response/larger_responses.json").read_text())["examples"]
+    assert all(found[f"Example {n}"]["leverage_rises_throughout"] and found[f"Example {n}"]["solved_up_to"] == .7 for n in (1, 2, 4))
+    third = {float(r["response"]): r for r in rows("outputs/scenario/weak_response/larger_responses.csv") if r["example"] == "Example 3"}
+    change = {b: float(r["change_in_log_leverage"]) for b, r in third.items() if r["solved"] == "True"}
+    assert found["Example 3"]["highest_at"] == .1 and found["Example 3"]["first_response_below_the_start"] == .3 and third[.7]["solved"] == "False"
+    assert [round(change[b], 3) for b in (.1, .3, .6)] == [.013, -.015, -.123]
+    assert ".013 above its level without a response, and is .015 below it at .3 and .123 below it at .6" in SUPPLEMENT and "it peaks near a response of .1, and from .3 on it is below" in PAPER
+
+
+def test_a_response_that_fades_without_running_out_can_still_fail_the_condition():
+    """Phi = 1 + 2x^4/(1+x^4) + x^2/500 is unbounded and strictly increasing, and leverage rises between two responses."""
+    g = d = .3
+    grow = lambda x: 1 + 2 * x ** 4 / (1 + x ** 4) + .002 * x ** 2
+    slope = lambda x: 8 * x ** 3 / (1 + x ** 4) ** 2 + .004 * x
+
+    def rest(beta):
+        low, high = 0., 1.
+        for _ in range(200):
+            u = (low + high) / 2
+            x = beta * u
+            m = d / (d + g * grow(x))
+            n = .5 / .7 * g * x * slope(x) / (.2 + d + g * grow(x))
+            low, high = (u, high) if .8 * m * (1 - n) > u else (low, u)
+        return u * m
+    assert rest(12.9) > rest(8.) * 1.015 and rest(12.9) < rest(0.) / 3
+
+
+def test_wanting_a_stronger_target_is_not_enough():
+    """Example 1 with less harm: the controller gains from a stronger target, both restrict less and leverage falls."""
+    w = Weak(baseline(a=("1/2", "1/2"), damage=("3/10", "1/2"), q=("1/20", "4/5"), growth=("3/10", "1/20"), delta=("3/50", "3/20"), kappa=("1", "1"), discount=("1/20", "1/5"), cost=("1", "1"), h=("1/20", "1/20")))
+    move = [w.action_slope(i, 0, w.rest) + at(diff(w.u[i], 0), w.rest) * w.rest[0] * (1 - w.rest[0]) * w.rest[2] for i in (0, 1)]
+    assert at(diff(w.V[0], 0), w.rest) > .11 and [round(float(v), 4) for v in move] == [-.0019, -.0015] and round(float(w.long_run(0, 0)), 3) == -.107

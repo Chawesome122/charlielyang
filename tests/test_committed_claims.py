@@ -135,6 +135,8 @@ def test_release_manifest_is_compared_with_committed_bytes(tmp_path):
     assert result("clean", {})["passed"]
     assert result("stale", {"outputs/a.csv": "2\n"})["changed"] == ["outputs/a.csv"]
     assert result("added", {"outputs/b.csv": "2\n"})["unlisted"] == ["outputs/b.csv"]
+    outside = result("outside", {"certificates/c.json": "{}\n", "NOTES.md": "x\n", "outputs/run.log": "x\n", "outputs/old/run_manifest.json": "{}\n"})
+    assert outside["unlisted"] == ["NOTES.md", "certificates/c.json"] and not outside["passed"]        # no folder is exempt. Logs and older manifests are
     gone = result("absent", {}, digest | {"data/raw/x.pdf": "0" * 64})
     assert gone["listed_but_not_in_release"] == ["data/raw/x.pdf"] and gone["passed"]
     assert not result("empty", {}, {})["passed"]

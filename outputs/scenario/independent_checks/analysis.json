@@ -167,6 +167,315 @@
    }
   },
   {
+   "name": "reversal along a range",
+   "program": "certificates/verify_ray.py",
+   "inputs": [
+    {
+     "path": "certificates/stronger_response.json.gz",
+     "sha256": "5716686c8a66d7c8461f46d7e464c1d33262330a4e227eb312d12773c035d1eb"
+    }
+   ],
+   "arithmetic": "each cell twice: exact integers, and double precision with outward rounding. The join of cells and the implicit differentiation once",
+   "claims": "Theorem S2, Table 4: in Examples 1, 2 and 4 exact equilibria for every response from 0 to .4, .3 and .7, one attracting rest state each, and both restrictions and both leverages rise there with the response.",
+   "assumptions": "One response varies, the other is zero. Written argument in Appendix B and Supplement S1 and S2. The two cell programs share no code, this one imports both.",
+   "expected": "all 28 cells accepted by both programs, 25 pairs joined, every slope positive",
+   "negative_tests": "tests/test_second_verifier.py: altered cells, missing cells and an example without a reversal are refused",
+   "program_sha256": "d914dc4ccc4846b59256d7767c8b0c014ecb318e4ef839f54c1bd07fecbb62f8",
+   "passed": true,
+   "found": {
+    "rays": [
+     {
+      "name": "example 1",
+      "parameters": {
+       "cost": [
+        "1",
+        "1"
+       ],
+       "h": [
+        "1/20",
+        "1/20"
+       ],
+       "b": [
+        "1/5",
+        "1/5"
+       ],
+       "a": [
+        "1/2",
+        "1/2"
+       ],
+       "damage": [
+        "1",
+        "1/2"
+       ],
+       "q": [
+        "1/20",
+        "4/5"
+       ],
+       "growth": [
+        "3/10",
+        "1/20"
+       ],
+       "delta": [
+        "3/50",
+        "3/20"
+       ],
+       "kappa": [
+        "1",
+        "1"
+       ],
+       "discount": [
+        "1/20",
+        "1/5"
+       ]
+      },
+      "largest_response": "2/5",
+      "box_lower_corner": [
+       "41/50",
+       "6/25",
+       "0",
+       "0"
+      ],
+      "cells": 8,
+      "links": 7,
+      "leverage_without_response": [
+       0.017722800925925927,
+       0.3450520833333333
+      ],
+      "routes": [
+       {
+        "arithmetic": "exact integers",
+        "log_leverage_rise_at_top_at_least": [
+         0.047,
+         0.0164
+        ],
+        "least_log_leverage_slope": [
+         0.0858,
+         0.0373
+        ],
+        "least_restriction_slope": [
+         0.0222,
+         0.0174
+        ],
+        "largest_contraction": 0.000506,
+        "least_action_margin": 0.0886,
+        "least_rate": 0.199
+       },
+       {
+        "arithmetic": "double precision with outward rounding",
+        "log_leverage_rise_at_top_at_least": [
+         0.047,
+         0.0164
+        ],
+        "least_log_leverage_slope": [
+         0.0886,
+         0.0381
+        ],
+        "least_restriction_slope": [
+         0.0225,
+         0.0178
+        ],
+        "largest_contraction": 0.000473,
+        "least_action_margin": 0.0886,
+        "least_rate": 0.199
+       }
+      ]
+     },
+     {
+      "name": "example 2",
+      "parameters": {
+       "cost": [
+        "1",
+        "1"
+       ],
+       "h": [
+        "1/20",
+        "1/20"
+       ],
+       "b": [
+        "1/5",
+        "1/5"
+       ],
+       "a": [
+        "3/5",
+        "2/5"
+       ],
+       "damage": [
+        "2",
+        "1/2"
+       ],
+       "q": [
+        "1/20",
+        "3/4"
+       ],
+       "growth": [
+        "6/25",
+        "1/20"
+       ],
+       "delta": [
+        "3/50",
+        "1/10"
+       ],
+       "kappa": [
+        "1/2",
+        "1/2"
+       ],
+       "discount": [
+        "1/10",
+        "1/5"
+       ]
+      },
+      "largest_response": "3/10",
+      "box_lower_corner": [
+       "79/100",
+       "8/25",
+       "0",
+       "0"
+      ],
+      "cells": 6,
+      "links": 5,
+      "leverage_without_response": [
+       0.027705627705627706,
+       0.24704184704184703
+      ],
+      "routes": [
+       {
+        "arithmetic": "exact integers",
+        "log_leverage_rise_at_top_at_least": [
+         0.0479,
+         0.0243
+        ],
+        "least_log_leverage_slope": [
+         0.0822,
+         0.0598
+        ],
+        "least_restriction_slope": [
+         0.0323,
+         0.0227
+        ],
+        "largest_contraction": 0.00386,
+        "least_action_margin": 0.121,
+        "least_rate": 0.149
+       },
+       {
+        "arithmetic": "double precision with outward rounding",
+        "log_leverage_rise_at_top_at_least": [
+         0.0483,
+         0.0244
+        ],
+        "least_log_leverage_slope": [
+         0.108,
+         0.07
+        ],
+        "least_restriction_slope": [
+         0.0363,
+         0.0266
+        ],
+        "largest_contraction": 0.00317,
+        "least_action_margin": 0.121,
+        "least_rate": 0.149
+       }
+      ]
+     },
+     {
+      "name": "example 4",
+      "parameters": {
+       "cost": [
+        "1",
+        "1"
+       ],
+       "h": [
+        "1/20",
+        "1/20"
+       ],
+       "b": [
+        "1/5",
+        "1/5"
+       ],
+       "a": [
+        "1/5",
+        "3/10"
+       ],
+       "damage": [
+        "4/5",
+        "1/10"
+       ],
+       "q": [
+        "0",
+        "3/5"
+       ],
+       "growth": [
+        "3/10",
+        "1/20"
+       ],
+       "delta": [
+        "1/20",
+        "1/10"
+       ],
+       "kappa": [
+        "1/2",
+        "1/2"
+       ],
+       "discount": [
+        "1/20",
+        "3/10"
+       ]
+      },
+      "largest_response": "7/10",
+      "box_lower_corner": [
+       "17/20",
+       "33/100",
+       "0",
+       "0"
+      ],
+      "cells": 14,
+      "links": 13,
+      "leverage_without_response": [
+       0.004081632653061225,
+       0.14476190476190476
+      ],
+      "routes": [
+       {
+        "arithmetic": "exact integers",
+        "log_leverage_rise_at_top_at_least": [
+         0.0976,
+         0.00975
+        ],
+        "least_log_leverage_slope": [
+         0.0289,
+         0.00409
+        ],
+        "least_restriction_slope": [
+         0.00186,
+         0.000898
+        ],
+        "largest_contraction": 0.00224,
+        "least_action_margin": 0.0176,
+        "least_rate": 0.149
+       },
+       {
+        "arithmetic": "double precision with outward rounding",
+        "log_leverage_rise_at_top_at_least": [
+         0.0985,
+         0.00983
+        ],
+        "least_log_leverage_slope": [
+         0.0837,
+         0.00957
+        ],
+        "least_restriction_slope": [
+         0.00366,
+         0.00209
+        ],
+        "largest_contraction": 0.00222,
+        "least_action_margin": 0.0176,
+        "least_rate": 0.149
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
    "name": "second verifier of the square",
    "program": "certificates/verify_difference.py",
    "inputs": [

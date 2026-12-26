@@ -1,0 +1,35 @@
+{
+ "classification": "hypothetical_scenario",
+ "method": "numerical approximation, no equilibrium proved",
+ "parameters_empirical": false,
+ "examples": {
+  "Example 1": {
+   "solved_up_to": 0.7,
+   "leverage_rises_throughout": true,
+   "highest_at": 0.7,
+   "first_response_below_the_start": null,
+   "both_restrict_more_throughout": true
+  },
+  "Example 2": {
+   "solved_up_to": 0.7,
+   "leverage_rises_throughout": true,
+   "highest_at": 0.7,
+   "first_response_below_the_start": null,
+   "both_restrict_more_throughout": true
+  },
+  "Example 3": {
+   "solved_up_to": 0.6,
+   "leverage_rises_throughout": false,
+   "highest_at": 0.1,
+   "first_response_below_the_start": 0.3,
+   "both_restrict_more_throughout": false
+  },
+  "Example 4": {
+   "solved_up_to": 0.7,
+   "leverage_rises_throughout": true,
+   "highest_at": 0.7,
+   "first_response_below_the_start": null,
+   "both_restrict_more_throughout": true
+  }
+ }
+}

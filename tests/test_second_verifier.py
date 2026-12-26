@@ -16,7 +16,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "certificates"))
 
 import verify_attribution as trade  # noqa: E402
+import verify_connection as connection  # noqa: E402
 import verify_difference as second  # noqa: E402
+import verify_ray as ray  # noqa: E402
 import verify_region as wide  # noqa: E402
 
 CELLS = second.load(str(ROOT / "certificates/response_square.json.gz"))["certificates"]
@@ -55,10 +57,10 @@ def spoiled(change):
     return cert
 
 
-def bump(cert):
+def bump(cert, by=1.2):
     row = cert["value"][0]
     k = max(range(len(row)), key=lambda n: abs(int(row[n])))
-    row[k] = str(int(int(row[k]) * 1.2)) if isinstance(row[k], str) else int(row[k] * 1.2)
+    row[k] = str(int(int(row[k]) * by)) if isinstance(row[k], str) else int(row[k] * by)
 
 
 def damage(cert):
@@ -91,7 +93,7 @@ def test_region_of_primitives_is_refused_when_too_wide():
 
 
 def test_manifest_names_the_files_it_checked():
-    assert MANIFEST["passed"] and [c["name"] for c in MANIFEST["checks"]] == ["benchmark", "reversal", "second verifier of the square", "region of primitives", "attribution"]
+    assert MANIFEST["passed"] and [c["name"] for c in MANIFEST["checks"]] == ["benchmark", "reversal", "reversal along a range", "second verifier of the square", "region of primitives", "attribution"]
     assert not MANIFEST["external_specialist_review"] and not MANIFEST["reviewed_outside_the_project"]
     for check in MANIFEST["checks"]:
         assert hashlib.sha256((ROOT / check["program"]).read_bytes()).hexdigest() == check["program_sha256"]
@@ -106,6 +108,76 @@ def test_second_verifier_agrees_with_the_first_on_the_long_run_signs():
         a, b = first[key], named[name]
         assert b["sign"] == "falls" and float(a["lowest"]) <= float(b["highest"]) and float(b["lowest"]) <= float(a["highest"])      # both enclose the same range
     assert all(r["cells"] == "139" and r["sign"] != "undecided" for r in SIGNS)
+
+
+# --- leverage that rises along a range of responses ---------------------------------------------------------------
+
+RAYS = ray.exact.load(ROOT / "certificates/stronger_response.json.gz")["certificates"]
+
+
+def test_first_cell_of_a_ray_passes_both_programs_and_gives_the_closed_form():
+    found = ray.study(copy.deepcopy(RAYS[0]))
+    assert found["ok"] and all(v.lo > 0 for r in found["routes"] for k in ("du", "dl") for v in r[k])
+    assert found["routes"][0]["dl"][0].hi < .15 and found["routes"][0]["dl"][0].hi > .141                    # .142 at zero by Theorem 4, smaller later
+    from weaponized.game.weak_response import Weak, baseline
+    game = {k: v for k, v in RAYS[0]["parameters"].items() if k != "beta"}
+    w = Weak(baseline(**{k: tuple(v) for k, v in game.items()}))
+    assert ray.without_response(game) == [w.rest[2 + i] * (1 - w.rest[i]) for i in (0, 1)]
+
+
+@pytest.mark.parametrize("change,word", [
+    (lambda c: bump(c), ""), (lambda c: c["parameters"].update(damage=["11/10", "1/2"]), ""), (lambda c: c["parameters"].update(q=["1/20", "1/20"]), ""), (lambda c: c["box"].__setitem__(0, ["41/50", "42/50"]), ""),
+    (lambda c: c.update(tile=["1/40", "1/10", "1/40"]), "ray"), (lambda c: c.update(tile=["1/40", "0", "1/10"]), "")], ids=["altered polynomial", "other harm", "no strong retaliation", "box that paths can leave", "off the ray", "wider than its proof"])
+def test_ray_verifier_refuses_an_altered_cell(change, word):
+    cell = copy.deepcopy(RAYS[0])
+    change(cell)
+    found = ray.study(cell)
+    assert not found["ok"] and word in found["reason"]
+
+
+def test_ray_verifier_refuses_gaps_and_mixed_games():
+    interval = [ray.Q(x) for x in ("0", "1/20", "1/10")]
+    cells = copy.deepcopy(RAYS[:2])
+    end = [ray.other.I(1.05 * float(v), 1.06 * float(v)) for v in ray.without_response({k: v for k, v in RAYS[0]["parameters"].items() if k != "beta"})]
+    route = dict(contraction=.1, action_margin=.1, rate=.1, du=[ray.other.I(1., 1.)] * 2, dl=[ray.other.I(1., 1.)] * 2, end=end)
+    found = [dict(interval=(interval[n], interval[n + 1]), routes=[route, route]) for n in (0, 1)]
+    linked = [dict(linked=True, cells=["a", "b"])]
+    assert ray.join(cells, found, linked)["largest_response"] == "1/10"
+    with pytest.raises(ray.exact.Refused, match="fill"):
+        ray.join(cells, [found[0], found[1] | dict(interval=(ray.Q(3, 50), interval[2]))], linked)
+    with pytest.raises(ray.exact.Refused, match="fill"):
+        ray.join(cells[1:], found[1:], [])
+    with pytest.raises(ray.exact.Refused, match="a"):
+        ray.join(cells, found, [dict(linked=False, cells=["a", "b"], reason="not shown")])
+    with pytest.raises(ray.exact.Refused, match="different games"):
+        ray.join([cells[0], copy.deepcopy(RAYS[-1])], found, linked)
+    with pytest.raises(ray.exact.Refused, match="exceed"):
+        ray.log_ratio_low(ray.Q(9, 10), ray.Q(1))
+
+
+def test_neighbouring_cells_of_a_ray_are_joined_only_with_their_own_solution():
+    a, b = copy.deepcopy(RAYS[0]), copy.deepcopy(RAYS[1])
+    for c in (a, b):
+        c["_bounds"] = connection.bounds(c)
+    assert connection.link((a, b))["linked"]
+    far = copy.deepcopy(a)
+    bump(far, 50)                                               # outside the ball in which the solution is unique
+    assert not connection.link((far, b))["linked"]
+    with pytest.raises(ray.exact.Refused, match="residual"):
+        connection.bounds(far)
+
+
+def test_ray_file_covers_the_printed_ranges():
+    rays = next(c for c in MANIFEST["checks"] if c["name"] == "reversal along a range")["found"]["rays"]
+    assert [(r["name"], r["largest_response"], r["cells"], r["links"]) for r in rays] == [("example 1", "2/5", 8, 7), ("example 2", "3/10", 6, 5), ("example 4", "7/10", 14, 13)]
+    for r in rays:
+        for route in r["routes"]:
+            assert min(route["least_log_leverage_slope"] + route["least_restriction_slope"] + [route["least_action_margin"], route["least_rate"]]) > 0 and route["largest_contraction"] < 1
+    supplement = (ROOT / "manuscript/revised_supplement.tex").read_text()
+    slopes = [min(route["least_log_leverage_slope"][0] for route in r["routes"]) for r in rays]
+    assert "is $" + "$, $".join(f"{int(v * 1000) / 1000:.3f}"[1:] for v in slopes[:2]) + f"$ and ${int(slopes[2] * 1000) / 1000:.3f}$".replace("0.", ".") in supplement
+    corners = ", ".join(f"$({','.join(f'{float(second.Q(x)):.2f}'[1:] for x in r['box_lower_corner'][:2])})$" for r in rays[:2])
+    assert corners in supplement and "$(.85,.33)$" in supplement
 
 
 def copy_tables(folder):
