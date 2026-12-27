@@ -115,7 +115,7 @@ def assemble(paper, supplement):
     proofs_a = between(paper, r"\section{Proofs for Section~\ref{sec:separate}}", r"\emph{Convex growth.}")
     proofs_b = between(paper, r"\section{Proofs for Section~\ref{sec:turn}}", r"\section{Proofs for Sections~\ref{sec:baseline}")
     one = between(supplement, r"\textbf{One controller's equation.}", r"The mechanism in (b) is the wish for calm.")
-    choice = between(supplement, r"\textbf{Which one is followed.}", r"\emph{Without promotion.}")
+    choice = between(supplement, r"\textbf{Which one is followed.}", r"\emph{Without promotion}")
     jumps = between(supplement, r"\textbf{Small jumps.}", r"\textbf{Sizes, by numerical solution.}")
     s_theorem = r"\renewcommand{\thetheorem}{S\arabic{theorem}}\renewcommand{\theequation}{S\arabic{equation}}" + "\n"
     drop = lambda t: t.replace(r"\section{", r"\section*{")
