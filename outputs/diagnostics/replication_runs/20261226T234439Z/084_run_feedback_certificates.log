@@ -1,0 +1,19 @@
+{"points.json": {"total": 30, "verified": 30}, "first_iteration.json.gz": {"total": 15, "verified": 15}, "response_square.json.gz": {"total": 139, "verified": 139}, "parameter_regions.json.gz": {"total": 4, "verified": 4}} {'low': -0.7, 'high': 0.7, 'cells': 139, 'all_verified': True, 'largest_contraction': 0.692865179667327, 'smallest_action_margin': 0.211860065019}
+{'quantity': 'action_china', 'direction': 'beta_target_china', 'sign': 'negative', 'share_of_square': 0.59375}
+{'quantity': 'action_china', 'direction': 'beta_target_china', 'sign': 'open', 'share_of_square': 0.40625}
+{'quantity': 'action_china', 'direction': 'beta_target_us', 'sign': 'negative', 'share_of_square': 1.0}
+{'quantity': 'action_china', 'direction': 'both', 'sign': 'negative', 'share_of_square': 1.0}
+{'quantity': 'action_us', 'direction': 'beta_target_china', 'sign': 'negative', 'share_of_square': 1.0}
+{'quantity': 'action_us', 'direction': 'beta_target_us', 'sign': 'negative', 'share_of_square': 0.592529}
+{'quantity': 'action_us', 'direction': 'beta_target_us', 'sign': 'open', 'share_of_square': 0.407471}
+{'quantity': 'action_us', 'direction': 'both', 'sign': 'negative', 'share_of_square': 1.0}
+{'quantity': 'value_china', 'direction': 'beta_target_china', 'sign': 'positive', 'share_of_square': 1.0}
+{'quantity': 'value_china', 'direction': 'beta_target_us', 'sign': 'negative', 'share_of_square': 0.9375}
+{'quantity': 'value_china', 'direction': 'beta_target_us', 'sign': 'open', 'share_of_square': 0.0625}
+{'quantity': 'value_china', 'direction': 'both', 'sign': 'open', 'share_of_square': 0.329834}
+{'quantity': 'value_china', 'direction': 'both', 'sign': 'positive', 'share_of_square': 0.670166}
+{'quantity': 'value_us', 'direction': 'beta_target_china', 'sign': 'negative', 'share_of_square': 0.9375}
+{'quantity': 'value_us', 'direction': 'beta_target_china', 'sign': 'open', 'share_of_square': 0.0625}
+{'quantity': 'value_us', 'direction': 'beta_target_us', 'sign': 'positive', 'share_of_square': 1.0}
+{'quantity': 'value_us', 'direction': 'both', 'sign': 'open', 'share_of_square': 0.302002}
+{'quantity': 'value_us', 'direction': 'both', 'sign': 'positive', 'share_of_square': 0.697998}

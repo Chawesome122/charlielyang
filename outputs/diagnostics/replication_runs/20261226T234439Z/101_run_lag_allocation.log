@@ -1,0 +1,49 @@
+{'unit_value_low_usd_per_kg': 10, 'unit_value_high_usd_per_kg': 175, 'shipping': 'both routes one or two months', 'arrivals': 'January to December', 'status': 'infeasible, certified'} -3465.580047321275
+{'unit_value_low_usd_per_kg': 10, 'unit_value_high_usd_per_kg': 175, 'shipping': 'both routes one or two months', 'arrivals': 'August to December', 'status': 'infeasible, certified'} -3465.580047321275
+{'unit_value_low_usd_per_kg': 10, 'unit_value_high_usd_per_kg': 175, 'shipping': 'direct one or two, onward two', 'arrivals': 'January to December', 'status': 'infeasible, certified'} -13886.274164875445
+{'unit_value_low_usd_per_kg': 10, 'unit_value_high_usd_per_kg': 175, 'shipping': 'direct one or two, onward two', 'arrivals': 'August to December', 'status': 'infeasible, certified'} -13886.274164875445
+{'unit_value_low_usd_per_kg': 10, 'unit_value_high_usd_per_kg': 175, 'shipping': 'direct zero to two, onward one or two', 'arrivals': 'January to December', 'status': 'feasible'} None
+{'unit_value_low_usd_per_kg': 10, 'unit_value_high_usd_per_kg': 175, 'shipping': 'direct zero to two, onward one or two', 'arrivals': 'August to December', 'status': 'feasible'} None
+{'unit_value_low_usd_per_kg': 20, 'unit_value_high_usd_per_kg': 100, 'shipping': 'both routes one or two months', 'arrivals': 'January to December', 'status': 'infeasible, certified'} -14017.015105048544
+{'unit_value_low_usd_per_kg': 20, 'unit_value_high_usd_per_kg': 100, 'shipping': 'both routes one or two months', 'arrivals': 'August to December', 'status': 'infeasible, certified'} -14017.015105048544
+{'unit_value_low_usd_per_kg': 20, 'unit_value_high_usd_per_kg': 100, 'shipping': 'direct one or two, onward two', 'arrivals': 'January to December', 'status': 'infeasible, certified'} -21127.79281481767
+{'unit_value_low_usd_per_kg': 20, 'unit_value_high_usd_per_kg': 100, 'shipping': 'direct one or two, onward two', 'arrivals': 'August to December', 'status': 'infeasible, certified'} -21127.79281481767
+{'unit_value_low_usd_per_kg': 20, 'unit_value_high_usd_per_kg': 100, 'shipping': 'direct zero to two, onward one or two', 'arrivals': 'January to December', 'status': 'infeasible, certified'} -7103.359444897634
+{'unit_value_low_usd_per_kg': 20, 'unit_value_high_usd_per_kg': 100, 'shipping': 'direct zero to two, onward one or two', 'arrivals': 'August to December', 'status': 'infeasible, certified'} -7103.359444897634
+{
+ "classification": "empirical_feasibility_of_totals",
+ "passed": true,
+ "information_cutoff": "2026-10-11",
+ "window_chosen_after_seeing_the_step": true,
+ "one_common_lag_covers_the_line": false,
+ "mixed_lags_of_one_and_two_months_cover_the_line": true,
+ "part_of_the_exports_used_that_must_be_sintered": 0.9503059303420144,
+ "whole_heading_2025_covered": true,
+ "onward_kg_at_least": 92889.86,
+ "joint_mass_and_value_cases": 12,
+ "joint_cases_feasible": 2,
+ "joint_cases_certified_infeasible": 10,
+ "found_by": "independent AI referee, review of commit 78773f8",
+ "actual_route_identified": false,
+ "displacement_modelled": false,
+ "stocks_before_the_window_modelled": false,
+ "misdeclaration_shown": false
+}
+['0', '0', 'True', 193832.0, 147302.0, 46530.0, 'False']
+['1', '1', 'True', 193832.0, 163454.0, 30378.0, 'False']
+['2', '2', 'True', 193832.0, 161049.0, 32783.0, 'False']
+['0', '1', 'False', 193832.0, 193832.0, 0.0, 'True']
+['1', '2', 'False', 193832.0, 193832.0, 0.0, 'True']
+['0', '2', 'False', 193832.0, 193832.0, 0.0, 'True']
+['sintered line, August to December 2025', 'direct', '202506', '202508', 'sintered', 27842.0]
+['sintered line, August to December 2025', 'direct', '202507', '202508', 'sintered', 18153.0]
+['sintered line, August to December 2025', 'direct', '202507', '202509', 'sintered', 24030.0]
+['sintered line, August to December 2025', 'direct', '202508', '202509', 'sintered', 10527.0]
+['sintered line, August to December 2025', 'direct', '202508', '202510', 'sintered', 28775.0]
+['sintered line, August to December 2025', 'direct', '202509', '202510', 'sintered', 8576.0]
+['sintered line, August to December 2025', 'direct', '202509', '202511', 'sintered', 16400.0]
+['sintered line, August to December 2025', 'direct', '202510', '202511', 'sintered', 23206.0]
+['sintered line, August to December 2025', 'direct', '202510', '202512', 'sintered', 24327.0]
+['sintered line, August to December 2025', 'direct', '202511', '202512', 'sintered', 11996.0]
+['whole heading, every month of 2025', 'direct', '202411', '202501', 'other', 20389.177]
+['whole heading, every month of 2025', 'direct', '202411', '202501', 'sintered', 16605.0]

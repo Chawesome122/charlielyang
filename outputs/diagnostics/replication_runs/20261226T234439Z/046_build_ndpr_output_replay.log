@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "information_cutoff": "2026-10-11",
+  "evidence_class": "empirical_descriptive_issuer_output_replay",
+  "shared_calendar_targets": 7,
+  "forecast_issuers": 2,
+  "point_predictions": 56,
+  "scored_probability_rows": 80,
+  "scored_distribution_target_quarters": 5,
+  "finite_80_intervals": 32,
+  "finite_95_intervals": 0,
+  "first_exit_spells_admitted": 0,
+  "distribution_free_coverage_claimed": false,
+  "empirical_service_forecasts": false,
+  "pooled_value_definition": "last-released-scale signed errors from complete common quarter blocks",
+  "paired_interval_definition": "rank on maximum absolute scaled error of the two issuers in each complete quarter block"
+}

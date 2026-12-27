@@ -1,0 +1,13 @@
+{
+ "what": "Games with short periods and a last date, solved backwards. Hypothetical parameters, ordinary numerics, no proof for responses of this size.",
+ "years_to_the_end": 40,
+ "largest_gap_without_pipeline_damage_to_country_1": 0.0001,
+ "largest_gap_at_the_end_of_the_certified_ranges": 0.0,
+ "other_end_values_move_example_1_by_less_than": 1e-06,
+ "kink": {
+  "size": 1e-06,
+  "width": 0.03,
+  "sharper_width": 0.002,
+  "period": 0.1
+ }
+}

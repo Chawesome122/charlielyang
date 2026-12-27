@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "native_granularity": "Monthly",
+  "source_sha256": "f012c75be098c93c56560de8d2106d55fb8424ff3c32187e07c19d7dc23e41f1",
+  "months": 31,
+  "quarters_complete": 10,
+  "quarters_partial": 1,
+  "country_month_rows": 724,
+  "countries": 47,
+  "native_amount_rows": 2172,
+  "nonzero_suppression_flags": 0,
+  "quantity_suppression_flags": 1448,
+  "national_printed_customs_grand_total_usd": 629984330,
+  "annual_or_ytd_exact_country_matches": 141,
+  "annual_or_ytd_country_comparisons": 141,
+  "annual_or_ytd_periods_compared": 3,
+  "national_period_totals_tied": 3,
+  "printed_monthly_national_totals": 0,
+  "zero_value_mass_and_count_rows": 4,
+  "safe_un_months": 25,
+  "exact_un_national_items_and_fob_months": 7,
+  "exact_un_national_items_and_fob_month_keys": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07"
+  ],
+  "exact_un_national_weight_months": 0,
+  "observed_monthly_yoy_pairs": 19,
+  "observed_quarterly_yoy_pairs": 6,
+  "china_exclusion_or_n_minus_1_recorded_origin_scenarios": 252,
+  "q2_2025_single_other_origin_sign_reversals": [
+    "Germany"
+  ],
+  "historical_usitc_monthly_mass_admitted_rows": 0,
+  "causal_timing_effect_identified": false,
+  "eligible_grade_demand_rows": 0,
+  "qualified_supply_routes_identified": false,
+  "empirical_service_cells_filled": 0
+}

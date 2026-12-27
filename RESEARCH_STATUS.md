@@ -1,6 +1,6 @@
 # Research status — resumable execution ledger
 
-Information freeze: **2026-10-11**. Research execution date: 2026-12-26 (UTC). Methodological attachment: 49 pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
+Information freeze: **2026-10-11**. Research execution date: 2026-12-27 (UTC). Methodological attachment: 49 pages. The task began from an empty, unborn Git checkout. The continuation request authorizes Git push; no journal submission has occurred.
 
 ## Implemented and executed
 
@@ -91,7 +91,7 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-26 (UTC). M
 - Fixed-opponent dynamic audit: **8 unilateral discounted-control solves / 4 original archives**, all converged. Ordinary floating-point comparison bounds leave positive17/21 regret below 5.35e-10 and show explicit gains for failed negative17 policies, maximizing over model grid states, not empirical probabilities.
 - Safeguarded negative-response iteration: **12 registered attempts**, 3 accepted coarse candidates, 0 accepted fine candidates and 9 fine failures. Original gain/action/linear conditions preserved; source-hashed archives separately audited.
 - Current paper: **manuscript/revised_paper.pdf (27 pages)** with **manuscript/revised_supplement.pdf (18 pages)**. Full record, partly superseded: manuscript/main.pdf (99 pages). Bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
-- Suite of the last full pipeline run: **862 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
+- Suite of the last full pipeline run: **1041 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
 
 ## Replication outcome
 

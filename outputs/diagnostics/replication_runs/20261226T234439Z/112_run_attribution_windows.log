@@ -1,0 +1,99 @@
+{
+ "classification": "retrospective_partial_identification",
+ "passed": true,
+ "exploratory": true,
+ "registered_before_data": false,
+ "control_observed": false,
+ "mislabelling_shown": false,
+ "policy_effect_identified": false,
+ "found_by": "internal AI audit of commit b57db04, recomputed by the lead",
+ "single_label_threshold": {
+  "magnets_late_2025_mass": 0.6367163182245109,
+  "magnets_january_july_value": 2.3640757149802507,
+  "machines_from_2024": 0.6682272329186799,
+  "machines_from_2021": 1.3047337833747965
+ },
+ "malaysian_label_alone_can_undo_the_fall_since_2021": false,
+ "part_of_all_other_labels_that_cancels": [
+  0.03523343499846761,
+  0.5209174051326042
+ ],
+ "month_runs_2024_to_2025": {
+  "mass_kg": {
+   "runs": 78,
+   "share_fell": 30,
+   "label_rose_too": 30,
+   "threshold_least": 0.053616227363738486,
+   "threshold_largest": 2.020262652156714,
+   "threshold_between_half_and_three_quarters": 9,
+   "label_alone_cannot_undo": 7
+  },
+  "mass_kg, without two German records": {
+   "runs": 78,
+   "share_fell": 69,
+   "label_rose_too": 69,
+   "threshold_least": 0.23659058740676545,
+   "threshold_largest": 3.1950056511481306,
+   "threshold_between_half_and_three_quarters": 8,
+   "label_alone_cannot_undo": 51
+  },
+  "customs_value_usd": {
+   "runs": 78,
+   "share_fell": 69,
+   "label_rose_too": 54,
+   "threshold_least": 0.14115452477923315,
+   "threshold_largest": 151.55131109060284,
+   "threshold_between_half_and_three_quarters": 4,
+   "label_alone_cannot_undo": 55
+  },
+  "customs_value_usd, without two German records": {
+   "runs": 78,
+   "share_fell": 70,
+   "label_rose_too": 54,
+   "threshold_least": 0.14115452477923315,
+   "threshold_largest": 151.55131109060284,
+   "threshold_between_half_and_three_quarters": 4,
+   "label_alone_cannot_undo": 56
+  }
+ },
+ "late_2025_threshold_by_mass_if": {
+  "without the Japanese record of August 2024": 0.7594167745134691,
+  "September to December": 0.9853934818115523
+ },
+ "sintered_part_like_for_like_2024": 0.5113372188206018,
+ "sintered_part_highest_before_the_step": 0.6156880666477565,
+ "least_value_gap_percent": [
+  4.705354171003404,
+  6.812420717188952
+ ]
+}
+['magnets to the United States', 'August to December', '2024', '2025', 'mass_kg', 'Japan', False, 91.3053, 89.1979, 61702.905, 0.6367, 0.3183, 0.1951, False, True, -10.8021, 8.6947]
+['magnets to the United States', 'August to December', '2024', '2025', 'customs_value_usd', 'Japan', False, 82.3587, 81.7144, 725465.3759, 0.1714, 0.0801, 0.0352, False, True, -18.2856, 17.6413]
+['magnets to the United States', 'January to July', '2024', '2026', 'mass_kg', 'Japan', False, 87.4295, 81.9742, 200964.9274, 0.7075, 0.5515, 0.3026, False, True, -18.0258, 12.5705]
+['magnets to the United States', 'January to July', '2024', '2026', 'mass_kg', 'Japan', True, 93.2508, 81.9742, 415414.835, 1.4625, 1.14, 0.6256, True, True, -18.0258, 6.7492]
+['magnets to the United States', 'January to July', '2024', '2026', 'customs_value_usd', 'Japan', False, 84.9155, 72.7847, 19191706.1347, 2.3641, 1.2365, 0.4457, True, True, -27.2153, 15.0845]
+['magnets to the United States', 'January to July', '2024', '2026', 'customs_value_usd', 'Japan', True, 85.3556, 72.7847, 19887914.3782, 2.4498, 1.2813, 0.4619, True, True, -27.2153, 14.6444]
+['magnets to the United States', 'January to July', '2025', '2026', 'mass_kg', 'Japan', False, 91.3641, 81.9742, 345914.161, 1.3993, 0.9492, 0.5209, False, True, -18.0258, 8.6359]
+['magnets to the United States', 'January to July', '2025', '2026', 'customs_value_usd', 'Japan', False, 80.7839, 72.7847, 12655241.7808, 1.4446, 0.8153, 0.2939, False, True, -27.2153, 19.2161]
+['magnets to the United States', 'January to December', '2024', '2025', 'mass_kg', 'Japan', False, 88.9262, 90.3314, -86296.1678, -0.6452, -0.2774, -0.1453, False, False, -9.6686, 11.0738]
+['magnets to the United States', 'January to December', '2024', '2025', 'mass_kg', 'Japan', True, 92.4696, 90.3314, 131311.4907, 0.9817, 0.4222, 0.2211, False, True, -9.6686, 7.5304]
+['magnets to the United States', 'January to December', '2024', '2025', 'customs_value_usd', 'Japan', False, 83.9695, 81.2494, 6123203.237, 1.7052, 0.387, 0.1451, False, True, -18.7506, 16.0305]
+['magnets to the United States', 'January to December', '2024', '2025', 'customs_value_usd', 'Japan', True, 84.2431, 81.2494, 6739159.3576, 1.8767, 0.426, 0.1597, False, True, -18.7506, 15.7569]
+['machines to China', 'January to December', '2019', '2025', 'usd_million', 'Malaysia', '', 22.0639, 5.9766, 5576.7894, 1.6682, 1.6183, 0.1711, True, True, -94.0234, 77.9361]
+['machines to China', 'January to December', '2019', '2025', 'usd_million', 'Malaysia and Singapore', '', 22.0639, 5.9766, 5576.7894, 0.6844, 0.6098, 0.1711, False, True, -94.0234, 77.9361]
+['machines to China', 'January to December', '2020', '2025', 'usd_million', 'Malaysia', '', 17.793, 5.9766, 4096.2383, 1.2584, 1.1887, 0.1257, True, True, -94.0234, 82.207]
+['machines to China', 'January to December', '2020', '2025', 'usd_million', 'Malaysia and Singapore', '', 17.793, 5.9766, 4096.2383, 0.5496, 0.4479, 0.1257, False, True, -94.0234, 82.207]
+['machines to China', 'January to December', '2021', '2025', 'usd_million', 'Malaysia', '', 17.4327, 5.9766, 3971.3268, 1.3047, 1.1524, 0.1218, True, True, -94.0234, 82.5673]
+['machines to China', 'January to December', '2021', '2025', 'usd_million', 'Malaysia and Singapore', '', 17.4327, 5.9766, 3971.3268, 0.6388, 0.4343, 0.1218, False, True, -94.0234, 82.5673]
+['machines to China', 'January to December', '2022', '2025', 'usd_million', 'Malaysia', '', 15.8791, 5.9766, 3432.7796, 1.4407, 0.9961, 0.1053, False, True, -94.0234, 84.1209]
+['machines to China', 'January to December', '2022', '2025', 'usd_million', 'Malaysia and Singapore', '', 15.8791, 5.9766, 3432.7796, 0.61, 0.3754, 0.1053, False, True, -94.0234, 84.1209]
+['machines to China', 'January to December', '2023', '2025', 'usd_million', 'Malaysia', '', 10.4142, 5.9766, 1538.3306, 0.8397, 0.4464, 0.0472, False, True, -94.0234, 89.5858]
+['machines to China', 'January to December', '2023', '2025', 'usd_million', 'Malaysia and Singapore', '', 10.4142, 5.9766, 1538.3306, 0.4626, 0.1682, 0.0472, False, True, -94.0234, 89.5858]
+['machines to China', 'January to December', '2024', '2025', 'usd_million', 'Malaysia', '', 9.5047, 5.9766, 1223.029, 0.6682, 0.3549, 0.0375, False, True, -94.0234, 90.4953]
+['machines to China', 'January to December', '2024', '2025', 'usd_million', 'Malaysia and Singapore', '', 9.5047, 5.9766, 1223.029, 0.4593, 0.1337, 0.0375, False, True, -94.0234, 90.4953]
+['August to December 2025', 'no limit on the product mix', 1.0, 193832.0, 203968.0, 193832.0, 0.0, 0.0]
+['August to December 2025', 'mix no higher than June to November 2024 allows', 0.5113, 193832.0, 203968.0, 104296.4298, 89535.5702, 46.1924]
+['August to December 2025', 'mix no higher than any six months before the step allow', 0.6157, 193832.0, 203968.0, 125580.6636, 68251.3364, 35.2116]
+['August 2025 to January 2026', 'no limit on the product mix', 1.0, 230758.0, 227509.0, 227509.0, 3249.0, 1.408]
+['August 2025 to January 2026', 'mix no higher than June to November 2024 allows', 0.5113, 230758.0, 227509.0, 116333.8193, 114424.1807, 49.5862]
+['August 2025 to January 2026', 'mix no higher than any six months before the step allow', 0.6157, 230758.0, 227509.0, 140074.5764, 90683.4236, 39.2981]
