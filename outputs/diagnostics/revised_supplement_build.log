@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.22)  27 DEC 2026 01:11
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.22)  27 DEC 2026 05:59
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -414,6 +414,10 @@ Package natbib Warning: Citation `BressanPriuli2006' multiply defined.
 Package natbib Warning: Citation `BressanShen2004' multiply defined.
 
 
+Package natbib Warning: Citation `BulowGeanakoplosKlemperer1985' multiply defin
+ed.
+
+
 Package natbib Warning: Citation `CardosoSalantDaubanes2025' multiply defined.
 
 
@@ -453,6 +457,12 @@ Package natbib Warning: Citation `Hirschman1945' multiply defined.
 Package natbib Warning: Citation `R06' multiply defined.
 
 
+Package natbib Warning: Citation `ILC2001' multiply defined.
+
+
+Package natbib Warning: Citation `Lambotte2025' multiply defined.
+
+
 Package natbib Warning: Citation `R36' multiply defined.
 
 
@@ -475,6 +485,9 @@ Package natbib Warning: Citation `UNComtradeEquipment' multiply defined.
 
 
 Package natbib Warning: Citation `USITCMonthly' multiply defined.
+
+
+Package natbib Warning: Citation `UshchevZenou2020' multiply defined.
 
 
 Package natbib Warning: Citation `Varga2026' multiply defined.
@@ -607,26 +620,26 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 ) [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] [2] [3] [4] [5] [6] [7] [8
-] [9]
-<../outputs/scenario/response_design/designs.pdf, id=157, 476.98201pt x 209.583
+] [9] [10]
+<../outputs/scenario/response_design/designs.pdf, id=164, 476.98201pt x 209.583
 01pt>
 File: ../outputs/scenario/response_design/designs.pdf Graphic file (type pdf)
 <use ../outputs/scenario/response_design/designs.pdf>
 Package pdftex.def Info: ../outputs/scenario/response_design/designs.pdf  used 
-on input line 243.
+on input line 252.
 (pdftex.def)             Requested size: 394.59248pt x 173.3846pt.
- [10]
-[11 <../outputs/scenario/response_design/designs.pdf>] [12] [13]
+
+[11] [12 <../outputs/scenario/response_design/designs.pdf>] [13] [14]
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `cmtt' (encoding: OT1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
- [14] [15]
-(./revised_supplement.bbl [16] [17])
+ [15]
+[16] (./revised_supplement.bbl [17] [18] [19])
 
 Package natbib Warning: There were multiply defined citations.
 
-[18] (./revised_supplement.aux)
+[20] (./revised_supplement.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -635,13 +648,13 @@ Package rerunfilecheck Info: File `revised_supplement.out' has not changed.
 (rerunfilecheck)             Checksum: 1145BE559EBAAB0EBEEA6D17038B757F;1568.
  ) 
 Here is how much of TeX's memory you used:
- 13603 strings out of 476106
- 208163 string characters out of 5793932
- 1955975 words of memory out of 5000000
- 35133 multiletter control sequences out of 15000+600000
- 575946 words of font info for 192 fonts, out of 8000000 for 9000
+ 13626 strings out of 476106
+ 208597 string characters out of 5793932
+ 1958975 words of memory out of 5000000
+ 35148 multiletter control sequences out of 15000+600000
+ 575997 words of font info for 193 fonts, out of 8000000 for 9000
  59 hyphenation exceptions out of 8191
- 75i,12n,79p,2273b,699s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,12n,79p,2257b,706s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texl
@@ -659,10 +672,10 @@ live/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/te
 xmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-di
 st/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-dist/fon
 ts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on revised_supplement.pdf (18 pages, 365044 bytes).
+Output written on revised_supplement.pdf (20 pages, 372174 bytes).
 PDF statistics:
- 552 PDF objects out of 1000 (max. 8388607)
- 448 compressed objects within 5 object streams
- 81 named destinations out of 1000 (max. 500000)
+ 585 PDF objects out of 1000 (max. 8388607)
+ 479 compressed objects within 5 object streams
+ 87 named destinations out of 1000 (max. 500000)
  27710 words of extra memory for PDF output out of 29859 (max. 10000000)
 

@@ -158,4 +158,4 @@ def test_the_selection_is_never_stated_without_its_limits():
     for text in (PAPER, SUPPLEMENT):
         assert "fragile" in text and "continuous time" in text and "kink" in text
     abstract = PAPER.split("\\begin{abstract}")[1].split("\\end{abstract}")[0]
-    assert "fragile" in abstract
+    assert "select" not in abstract and "the model alone need not fix the sign" in abstract      # it mentions no selection, only that the sign depends on the equilibrium

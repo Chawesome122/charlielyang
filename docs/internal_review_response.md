@@ -187,15 +187,21 @@ They derived both recursions again, computed exact power series in the response 
 
 They checked the step formula symbolically, both derivative bounds term by term, the limits, the construction in continuous time and the kink recursion.
 
+### December 27: consolidation
+
+**One more internal worker** read the rewritten proofs of Theorems 1 and 4, the second equilibrium, the new Corollary 2 and the stronger Theorem S3, and wrote its own programs. No theorem or proof failed. Three sentences did, and the lead repeated each counterexample. The [ledger](checkpoints/2026-12-27_consolidation.md#the-internal-check) lists them. The most important: "a reversal takes a loss many times the gain" is true of our examples and false in general. Without pipeline damage the bound is three, and it is sharp.
+
+This is self-review. It does not replace the external AI review that was interrupted, or a human one.
+
 ## 5. What failed
 
 - The first full runs of the candidate. Four references had been added by hand to a file that the pipeline regenerates, so the rebuilt papers lacked them. [Record](../outputs/diagnostics/release_attempts/2026-12-26_04e05f3_failed.json). Fixed, with a test, and both runs were repeated.
 - A general sign rule for the interaction case at larger responses. None was found.
 - A certified equilibrium with a binding limit at responses of .7 from low capability. The method cannot reach it.
 - A box of primitives that covers the whole response square. The certified box is small and near zero response.
-- Monthly weights by air and sea from the U.S. Census. The host is closed to this environment.
+- Monthly weights by air and sea from the U.S. Census. The host was closed to this environment. It is open since December 27, and the series was not collected, because that session added no evidence.
 - The effect of a side's own response on the share it keeps. Open on part of the square.
 - A proof that play settles for other functions at responses of a stated size. Theorem 3 gives small responses only.
 - A certificate for Example 3 beyond a response of 1/4000. The method that covers ranges in the other three examples did not work there.
-- A robust selection among the equilibria of Theorem S3. Backward induction from a distant end selects ours (Theorem S4), but small irregularities can undo it and it fails in continuous time.
-- A foundation for the retaliation term. The wish for a stronger target needs only that the rival answers strongly. The reversal itself was worked out for one term.
+- A robust selection among the equilibria of Theorem S3. Backward induction from a distant end selects ours (Theorem S4), but small irregularities can undo it and it fails in continuous time. Room for promoting trade selects ours among smooth equilibria (Theorem S3(c)), but not among strategies that jump.
+- A foundation for the retaliation term. The wish for a stronger target needs only that the rival answers strongly. The reversal itself was worked out for two readings of one quadratic form (Corollary 2). The strength of retaliation is still assumed.

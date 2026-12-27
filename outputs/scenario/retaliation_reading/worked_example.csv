@@ -1,0 +1,8 @@
+quantity,exact,value
+direct,-1/4,-0.25
+reaction,-1/4,-0.25
+restraint,9/16,0.5625
+total,1/16,0.0625
+harm_at_which_it_wants_a_stronger_target,2,2
+harm_at_which_it_restricts_more,10,10
+harm_at_which_it_has_more_leverage,18,18

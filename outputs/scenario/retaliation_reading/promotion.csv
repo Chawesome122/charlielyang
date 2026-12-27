@@ -1,0 +1,7 @@
+example,steered_to,over_restriction_in_use,promotion_needed,effect_on_log_leverage
+Baseline,0.35502046,0.93941918,0,-0.48906841
+Example 1,-0.51423249,-4.8358844,0.51423249,0.13157878
+Example 2,-0.8950357,-6.461039,0.8950357,0.19220329
+Example 3,-5.2420968,-9.7470238,5.2420968,0.24441491
+Example 4,-0.29142857,-10.2,0.29142857,0.14972171
+Worked example,-4.5,-9,4.5,0.0625

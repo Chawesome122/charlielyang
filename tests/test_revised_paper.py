@@ -13,7 +13,8 @@ PAPER, SUPPLEMENT = ((ROOT / f"manuscript/{name}.tex").read_text() for name in (
 TEX = (PAPER + SUPPLEMENT).replace("U.S.\\ ", "U.S. ")
 DOCS = ["theorem_map", "two_channels_review", "evidence_closure_table", "evidence_to_claims", "independent_review_packet", "literature_comparison", "publication_path_assessment", "schedule_risk_review",
         "equipment_trade_review", "weak_response_theorem", "response_design_theorem", "binding_action_theorem", "equilibrium_branch_review", "japan_exports_review", "japan_attribution_review", "japan_mechanism_review", "equipment_peer_panel_review",
-        "identification_map_review", "leverage_erosion_theorem", "adaptation_signal_review", "lynas_heavy_supply_review", "feedback_certificates_review", "uncoupled_theorem", "magnet_assumption_ladder"]
+        "identification_map_review", "leverage_erosion_theorem", "adaptation_signal_review", "lynas_heavy_supply_review", "feedback_certificates_review", "uncoupled_theorem", "magnet_assumption_ladder",
+        "codex_verification_checklist", "economics_reader_overview", "submission_statements_template"]
 
 
 def rows(path):

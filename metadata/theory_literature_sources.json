@@ -2,7 +2,8 @@
  "attempted_on": [
   "2026-12-23",
   "2026-12-24",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
  "read": [
   {
@@ -152,6 +153,57 @@
    "reading_level": "Introduction, assumptions and statements of the theorems. Proofs not checked",
    "note": "",
    "cutoff_basis": "The document or its record is dated by year or month before the cutoff. The exact first public day is not established."
+  },
+  {
+   "source_id": "BAI-JIN-LU-2023-12",
+   "title": "Technological Rivalry and Optimal Dynamic Policy in an Open Economy",
+   "source_url": "https://conference.nber.org/conf_papers/f192658/f192658.pdf",
+   "archive_path": null,
+   "sha256": "0f9d6bf7046cc10d03501e6c2dbf2b5f12f215662ed41b1bef930628c322e563",
+   "size": 1386718,
+   "document_version": "NBER conference version, file created December 1, 2023",
+   "first_public_date": null,
+   "retrieved_utc": "2026-12-27T05:35:00+00:00",
+   "published_by_cutoff_verified": true,
+   "original_at_vintage_bytes_certified": false,
+   "redistribution": "Copyrighted text. Not stored in Git.",
+   "reading_level": "Introduction, one-sector and multi-sector model, propositions 1, 2, 7 and 8. Proofs not checked",
+   "note": "The later NBER and journal versions stay unread.",
+   "cutoff_basis": "The document or its record is dated by year or month before the cutoff. The exact first public day is not established."
+  },
+  {
+   "source_id": "CARDOSO-SALANT-DAUBANES-2025-08",
+   "title": "The Dynamics of Evasion: The Price Cap on Russian Oil Exports and the Amassing of the Shadow Fleet",
+   "source_url": "https://ceepr.mit.edu/wp-content/uploads/2025/03/MIT-CEEPR-WP-2025-05.pdf",
+   "archive_path": null,
+   "sha256": "081623ebd3761f061786874c68aaa23182446dfe6c53038635bea19a4c1bb7a8",
+   "size": 2141561,
+   "document_version": "MIT CEEPR working paper 2025-05, manuscript dated August 6, 2025",
+   "first_public_date": null,
+   "retrieved_utc": "2026-12-27T05:35:00+00:00",
+   "published_by_cutoff_verified": true,
+   "original_at_vintage_bytes_certified": false,
+   "redistribution": "Copyrighted text. Not stored in Git.",
+   "reading_level": "Introduction, model, results on present values. Appendices and calibration not checked",
+   "note": "",
+   "cutoff_basis": "The document or its record is dated by year or month before the cutoff. The exact first public day is not established."
+  },
+  {
+   "source_id": "LAMBOTTE-2025",
+   "title": "Heterogeneity in peer effects for binary outcomes",
+   "source_url": "https://arxiv.org/pdf/2511.15891v2",
+   "archive_path": null,
+   "sha256": "4c7b3e6af7fc0e282e9b106546d767a09bb5bc6fe0db7794c2f104781d66ee6d",
+   "size": 1458792,
+   "document_version": "arXiv v2, November 21, 2025",
+   "first_public_date": null,
+   "retrieved_utc": "2026-12-27T05:46:00+00:00",
+   "published_by_cutoff_verified": true,
+   "original_at_vintage_bytes_certified": false,
+   "redistribution": "Copyrighted text. Not stored in Git.",
+   "reading_level": "Introduction only",
+   "note": "Cited for one statement: a cost of departing from a norm and a direct spillover can give the same replies and different welfare.",
+   "cutoff_basis": "The document or its record is dated by year or month before the cutoff. The exact first public day is not established."
   }
  ],
  "not_read": [
@@ -249,6 +301,48 @@
    "title": "Tsutsui and Mino 1990",
    "source_url": "https://doi.org/10.1016/0022-0531(90)90071-Q",
    "result": "Bibliographic record (MaRDI portal) and descriptions in later papers seen in search results on 2026-12-26 only",
+   "read": false
+  },
+  {
+   "title": "Bai, Jin and Lu, 2025 draft",
+   "source_url": "https://www.keyujin.co/pdf/draft_BJL_2025.pdf",
+   "result": "HTTP 404 on 2026-12-27, one attempt",
+   "read": false
+  },
+  {
+   "title": "Bai, Jin and Lu, LSE repository record",
+   "source_url": "https://researchonline.lse.ac.uk/id/eprint/129088",
+   "result": "Record opened on 2026-12-27. It says that the full text is not available",
+   "read": false
+  },
+  {
+   "title": "Cardoso, Salant and Daubanes, CESifo 11618",
+   "source_url": "https://www.ifo.de/sites/default/files/docbase/docs/cesifo1_wp11618.pdf",
+   "result": "An HTML page instead of the PDF on 2026-12-27, one attempt. The MIT edition was read instead",
+   "read": false
+  },
+  {
+   "title": "de Frutos and Martin-Herran 2018",
+   "source_url": "https://uvadoc.uva.es/bitstream/10324/31974/1/DeFrutos_MartinHerran_revised.pdf",
+   "result": "A page against automated access on 2026-12-27, one attempt",
+   "read": false
+  },
+  {
+   "title": "Ushchev and Zenou 2020",
+   "source_url": "https://docs.iza.org/dp12752.pdf",
+   "result": "Host outside this environment's network on 2026-12-27. Abstract seen in search results only",
+   "read": false
+  },
+  {
+   "title": "Bulow, Geanakoplos and Klemperer 1985",
+   "source_url": "https://doi.org/10.1086/261312",
+   "result": "Abstract and record seen in search results on 2026-12-27 only",
+   "read": false
+  },
+  {
+   "title": "International Law Commission 2001, Article 51",
+   "source_url": "https://legal.un.org/legislativeseries/pdfs/chapters/book25/english/book25_part3_ch2_art51.pdf",
+   "result": "Host outside this environment's network on 2026-12-27. Wording seen in search results only",
    "read": false
   }
  ],

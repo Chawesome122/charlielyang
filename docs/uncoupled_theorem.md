@@ -25,7 +25,7 @@ $n$ is the part of each unit of response that a restrictor with discount rate $\
 Let $q_1=q_2=0$ and let all other parameters be positive. Write $\xi=\delta/(\delta+g)$ for what the target lacks at rest without a response.
 
 1. **Moderate responses.** If $0\le\beta\le k/a$ for both countries, there is exactly one equilibrium in *continuous* own-target strategies on the box $m\le\xi$, $s\le\min(1,a\xi/k)$. Each strategy is a Lipschitz feedback, and it is a best response to the other among *all* measurable action paths.
-2. **Settling.** Under the same condition every own-target equilibrium path, from every state in $[0,1]^4$, enters every neighbourhood of that box and converges to one rest state.
+2. **Settling.** Under the same condition take any start in $[0,1]^4$ and any path on which each side is optimal against an own-target strategy, as on every own-target equilibrium path. It enters every neighbourhood of that box and converges to one rest state, the same for all of them. This does not say that there is only one path from outside the box, or a continuous strategy there. Part 3 does.
 3. **Either sign.** Let $\bar u=\min(1,a/k)$ if $\beta\ge0$ and $\bar u=1$ if $\beta<0$. Put $\tilde g=g\max(1,e^\beta)$, $D=\rho+\delta+g\min(1,e^{\beta})$, $\theta(y)=\tilde g/(y+\tilde g)$ and
 $$\Lambda=\frac ak\Bigl[|\beta|\theta(\delta)+\frac{\kappa|\beta|\tilde g}{(\rho+\kappa)D}\Bigl(1+\bar u|\beta|\theta(\rho+\delta)+\bar u|\beta|\theta(\delta)+\bar u|\beta|\Bigr)\Bigr].$$
 If $\Lambda<1$ for both countries, 1 and 2 hold on all of $[0,1]^4$.
@@ -42,7 +42,8 @@ Put $\beta=0$ and $q=0$ at the baseline. Start at capability .25 with empty pipe
 - **Why nobody deviates.** A pipeline that has been used is never empty again, because $s(t)\ge e^{-\kappa t}s(0)$. So the first restriction ends restraint for good. From then on the deviator gets at most its value in Theorem 1.
 - **Why restraint pays.** Without a response, restricting does not change capabilities. Theorem 1's strategies then give $i$ an extra $\frac{a_i^2}{2k_i}m_i^2-\frac{d_ia_j}{k_j}m_j^2$ per year, less pipeline damage. The discounted integral is negative for both at every date along the path. The margins are at least .083 for the U.S. and .041 for China. [Rational check](../certificates/verify_benchmark.py)
 - **At other responses.** By numerical solution the margins stay positive at .35 and .7 (smallest .0071) and fail for China at 1 at later dates. [Table](../outputs/scenario/uncoupled/second_equilibrium.csv)
-- **What it means.** The state records whether restriction has ever begun, so a Markov strategy can carry a threat. It must jump at empty pipelines. The differential equation then has a second solution that starts to restrict at once. Outcomes are therefore those of play with short decision periods.
+- **The convention it needs.** The rule jumps at empty pipelines, so the differential equation has a second solution, which starts to restrict at once. We take the limit of play in which both look at the state at dates $\tau$ apart, act on it until the next date, and $\tau\to0$. Along the other solution the same rules give the outcome of Theorem 1.
+- **What it means, and what not.** The state records whether restriction has ever begun, so a Markov strategy can carry a threat. This shows one thing: the results are about own-target strategies. It does not show that such an equilibrium exists at every response, that continuous strategies allow it, or that it is likely. With decision periods it does not survive a last date (Theorem S4(a)). In continuous time it does, because restraint beats the play of Theorem 1 in each year's flow.
 
 So uniqueness holds among continuous strategies that use the own target only. Whether other *continuous* strategies are equilibria is open.
 
@@ -120,7 +121,7 @@ At the margin at $\beta=0$ with $u<1$ the share is between one half and two thir
 5. **Negative responses.** On any interval $[-c,c]$ with $c\le3$ on which $\Lambda<1$, long-run leverage is strictly decreasing in the response.
 6. **Without settling.** For *all* positive parameters and from every start, the most that the restrictor can earn from its own chokepoint, $\max_uJ$, falls strictly in $\beta\ge0$.
 
-**Example with zero share.** $a/k=3$ and $g=\delta=\rho=\kappa=1$. At responses .05 and .10 the action is one, and leverage falls from .4875 to .4750. $\Lambda\le.23$, so Theorem 1 applies and paths do settle. A supervisor who works through another AI system found this case. [Comparisons](../outputs/scenario/uncoupled/comparisons.csv)
+**Example with zero share.** $a/k=3$ and $g=\delta=\rho=\kappa=1$. At responses .05 and .10 the action is one, and leverage falls from .4875 to .4750. The action leaves its limit at a response of .505. Between .05 and .515 lower restriction explains 2.4% of the loss, and between .05 and 3 it explains 53% (rest states only, since settling is proved up to 1/3). $\Lambda\le.23$, so Theorem 1 applies and paths do settle. A supervisor who works through another AI system found this case. [Comparisons](../outputs/scenario/uncoupled/comparisons.csv)
 
 ### Proof
 

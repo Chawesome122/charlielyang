@@ -924,6 +924,18 @@
     "sha256": "5217e58b861063e181b0d9150c821ac0e508097d70475e5acbec388b3e423786"
   },
   {
+    "claim": "If retaliation is read as the cost of departing from an answer in proportion to the rival's restriction, best replies stay and only the harm of being restricted grows. The first-order effect of the response keeps its formula with the changed marginal effect of the rival's restriction, and at the baseline and in four examples its sign is the same.",
+    "classification": "theoretical_written_proof_checked_by_ai_only",
+    "evidence": "outputs/scenario/retaliation_reading/readings.csv",
+    "sha256": "ffcf030739812621d4fd91d851cc426fc072fc0ee0345f564c370cbbf87ac652"
+  },
+  {
+    "claim": "If trade could also be promoted far enough, the equilibrium of Theorem 4 is, for small responses, the only one nearby on the wider range with continuously differentiable values that ignore the rival's pipeline and steer inward at both ends. This needs one responding target and no pipeline damage to its controller, and it fails for strategies that may jump.",
+    "classification": "theoretical_written_proof_checked_by_ai_only",
+    "evidence": "outputs/scenario/retaliation_reading/promotion.csv",
+    "sha256": "8152664c975e2011bc8e0650e7ccc3f608962b611c85c8f097e43a3e4dbc9502"
+  },
+  {
     "claim": "With short decision periods and a last date after which nothing is earned, the static equilibrium is the only one at zero response. If only one target responds, its controller bears no pipeline damage and the response is small, there is one equilibrium, and as the end recedes and the periods shrink its long-run leverage tends to that of Theorem 4.",
     "classification": "theoretical_written_proof_checked_by_ai_only",
     "evidence": "outputs/scenario/weak_response/last_slope.csv",

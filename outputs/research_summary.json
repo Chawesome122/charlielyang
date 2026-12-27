@@ -2522,6 +2522,33 @@
       ],
       "parameters_empirical": false
     },
+    "retaliation_reading": {
+      "classification": "hypothetical_scenario",
+      "passed": true,
+      "closed_form_equals_linear_solution": true,
+      "sign_of_the_effect_is_the_same_under_both_readings": true,
+      "promotion_needed_without_pipeline_damage": {
+        "Baseline": 0.0,
+        "Example 1": 0.5142,
+        "Example 2": 0.895,
+        "Example 3": 5.2421,
+        "Example 4": 0.2914,
+        "Worked example": 4.5
+      },
+      "worked_example": {
+        "direct": "-1/4",
+        "reaction": "-1/4",
+        "restraint": "9/16",
+        "total": "1/16",
+        "harm_at_which_it_wants_a_stronger_target": "2",
+        "harm_at_which_it_restricts_more": "10",
+        "harm_at_which_it_has_more_leverage": "18"
+      },
+      "parameters_empirical": false,
+      "other_forms_of_retaliation_covered": false,
+      "selection_covers_strategies_that_jump": false,
+      "specialist_review": false
+    },
     "uncoupled": {
       "classification": "hypothetical_scenario",
       "parameters_empirical": false,

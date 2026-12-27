@@ -56,11 +56,17 @@ The filings establish some H200 and MI308 shipments and selected grants, revenue
 
 ### AR-13 · U.S. Census weights by air and sea
 
-The Census trade API at `api.census.gov` publishes monthly weights by country of origin and transport mode for the tariff line of sintered magnets. Air freight takes days and not months, so the split would tighten the shipping bounds for the added Japanese-origin magnets. The host is outside this environment's network. Allowing it is enough. Only months released by October 11, 2026 would be used.
+The Census trade API at `api.census.gov` publishes monthly weights by country of origin and transport mode for the tariff line of sintered magnets. Air freight takes days and not months, so the split would tighten the shipping bounds for the added Japanese-origin magnets. The host is open since December 27, 2026, so nothing is needed from you. The series was not collected in the consolidation of that day, which adds no evidence. Only months released by October 11, 2026 would be used.
 
 ### AR-12 · Two texts for the literature check
 
-Two texts are still unread. Bai, Jin and Lu (July 2024 and the 2025 journal version) sit on sites that refuse automated access, so a person must open them in a browser. Zou, Poncin and Bertinelli (2022) is offered by its [repository](https://orbilu.uni.lu/handle/10993/50252) on request to the author. We read their 2019 preprint and the related dissertation instead. [Comparison and access record](docs/literature_comparison.md)
+Two texts are still unread. Bai, Jin and Lu (July 2024 and the 2025 journal version) sit on sites that refuse automated access, so a person must open them in a browser. The version of December 2023 is open and was read in part. Zou, Poncin and Bertinelli (2022) is offered by its [repository](https://orbilu.uni.lu/handle/10993/50252) on request to the author. We read their 2019 preprint and the related dissertation instead. [Comparison and access record](docs/literature_comparison.md)
+
+## Only you can complete
+
+### AR-14 · Author statements
+
+Names, contributions, competing interests, funding and the statement on AI are blank in the [template](docs/submission_statements_template.md). Nobody can fill them in for you. They must say what a person has read and checked. As far as we know, no person has checked a proof.
 
 ## Independent validation before publication
 
@@ -76,4 +82,4 @@ Give an independent operator access to the pinned final commit on a separate mac
 
 ### AR-07 · Independent specialist challenge
 
-Before submission, arrange independent written reviews from specialists in economics, materials processing or operations research, and semiconductor engineering or controls. Give reviewers the pinned paper, claims and source manifest, and acceptance rows. Ask each to identify conclusions that exceed the evidence and the specific tests or revisions needed. Return dated written reports and a clearance record for any resource or data they supply. A journal or institutional pre-submission review that separately covers those disciplines can serve the same purpose. Internal computational and source cross-review has run and independent specialist assessments remain outstanding. A [packet for reviewers](docs/independent_review_packet.md) is ready, with questions by specialist. The first priority is a differential-games reading of Theorems 1 to 4 and of the existence argument behind Theorem 5. The binding theorem (S1) comes last, because nothing else depends on it. This action is essential for **C40, 14-O2 and 14-O5** and would challenge measurement, numerical scope and empirical claims before submission. [Independent review record](audit/independent_review.md)
+Before submission, arrange independent written reviews from specialists in economics, materials processing or operations research, and semiconductor engineering or controls. Give reviewers the pinned paper, claims and source manifest, and acceptance rows. Ask each to identify conclusions that exceed the evidence and the specific tests or revisions needed. Return dated written reports and a clearance record for any resource or data they supply. A journal or institutional pre-submission review that separately covers those disciplines can serve the same purpose. Internal computational and source cross-review has run and independent specialist assessments remain outstanding. A [proof packet](manuscript/proof_packet.pdf) for a mathematical reader, an [overview for economists](docs/economics_reader_overview.md) and an [entry page](docs/independent_review_packet.md) are ready. The first priority is a differential-games reading of Theorems 1 to 4 and of the existence argument behind Theorem 5. The binding theorem (S1) comes last, because nothing else depends on it. This action is essential for **C40, 14-O2 and 14-O5** and would challenge measurement, numerical scope and empirical claims before submission. [Independent review record](audit/independent_review.md)
