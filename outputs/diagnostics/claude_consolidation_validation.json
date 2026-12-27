@@ -1,0 +1,141 @@
+{
+ "scope": "Consolidation of December 27, 2026. Separate from the records of earlier releases, which stay as they are",
+ "started_from": "dd1c95affb5b45444f5a990330b94af559ad9a16",
+ "code_commit": "ccfe3b171f54ad3f4080d8c2c0fe1b698690801d",
+ "committed_evidence_checked_before_the_run": {
+  "passed": true,
+  "claims": 186,
+  "distinct_evidence_files": 180,
+  "revision": "ccfe3b171f54ad3f4080d8c2c0fe1b698690801d",
+  "manifest_passed": true,
+  "manifest_listed": 3137,
+  "manifest_matched": 3097,
+  "manifest_changed": 0,
+  "manifest_listed_but_not_in_release": 40,
+  "manifest_unlisted": 0,
+  "manifest_revision": "ccfe3b171f54ad3f4080d8c2c0fe1b698690801d"
+ },
+ "complete_validation_passed": false,
+ "only_failure_is_the_absent_original": true,
+ "host": {
+  "command": "python scripts/replicate.py",
+  "network": "not used by the pipeline",
+  "steps": 134,
+  "failed_steps": [
+   "scripts/validate.py"
+  ],
+  "tests": 1062,
+  "test_failures": 0,
+  "test_skips": 0,
+  "validation_checks": 15991,
+  "validation_failures": [
+   "Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"
+  ]
+ },
+ "container": {
+  "command": "python scripts/container_extension_check.py",
+  "network": "none",
+  "image_built_from": "git archive of ccfe3b1, project Dockerfile, pinned base image",
+  "image": "sha256:bcd662eabc1769ac15d20e9efce84c40821b1d289ba1b41efa0d6a0848213cca",
+  "exit_code": 1,
+  "started_utc": "2026-12-27T06:07:11.21514182Z",
+  "finished_utc": "2026-12-27T07:39:27.930992646Z",
+  "steps": 134,
+  "failed_steps": [
+   "scripts/validate.py"
+  ],
+  "tests": 1062,
+  "test_failures": 0,
+  "test_skips": 4,
+  "validation_checks": 15991,
+  "validation_failures": [
+   "Registered original absent, not verified:data/raw/literature/R02_pdf.pdf"
+  ],
+  "own_report": {
+   "passed": false
+  },
+  "artifacts_compared": 606,
+  "artifacts_identical": 606,
+  "artifacts_that_differ": [],
+  "claims_compared_with_host": 186,
+  "claims_scientifically_identical": true,
+  "report": "outputs/diagnostics/claude_consolidation_container_replay.json"
+ },
+ "wider_comparison": {
+  "folders": [
+   "outputs/empirical",
+   "outputs/scenario",
+   "outputs/conditional"
+  ],
+  "files": 728,
+  "identical": 718,
+  "differ": [
+   "outputs/empirical/opacity/module_manifest.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_negative_n17_mid_player0.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_negative_n17_mid_player1.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_negative_n17_zero_player0.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_negative_n17_zero_player1.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_positive_n17_zero_player0.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_positive_n17_zero_player1.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_positive_n21_zero_player0.json",
+   "outputs/scenario/dynamic_deviation_audit/adaptation_positive_n21_zero_player1.json",
+   "outputs/scenario/game/independent_saved_candidate_audit.json"
+  ],
+  "fields_that_differ": {
+   "outputs/empirical/opacity/module_manifest.json": [
+    "python_version"
+   ],
+   "outputs/scenario/dynamic_deviation_audit/adaptation_negative_n17_mid_player0.json": [
+    "elapsed_seconds"
+   ],
+   "outputs/scenario/dynamic_deviation_audit/adaptation_negative_n17_mid_player1.json": [
+    "elapsed_seconds"
+   ],
+   "outputs/scenario/dynamic_deviation_audit/adaptation_negative_n17_zero_player0.json": [
+    "elapsed_seconds"
+   ],
+   "outputs/scenario/dynamic_deviation_audit/adaptation_negative_n17_zero_player1.json": [
+    "elapsed_seconds"
+   ],
+   "outputs/scenario/dynamic_deviation_audit/adaptation_positive_n17_zero_player0.json": [
+    "elapsed_seconds"
+   ],
+   "outputs/scenario/dynamic_deviation_audit/adaptation_positive_n17_zero_player1.json": [
+    "elapsed_seconds"
+   ],
+   "outputs/scenario/dynamic_deviation_audit/adaptation_positive_n21_zero_player0.json": [
+    "elapsed_seconds"
+   ],
+   "outputs/scenario/dynamic_deviation_audit/adaptation_positive_n21_zero_player1.json": [
+    "elapsed_seconds"
+   ],
+   "outputs/scenario/game/independent_saved_candidate_audit.json": [
+    "grid_refinement[].heldout_policy_evaluation.elapsed_seconds"
+   ]
+  },
+  "in_one_run_only": []
+ },
+ "manuscripts": {
+  "main": 99,
+  "revised_paper": 31,
+  "revised_supplement": 20,
+  "proof_packet": 18,
+  "unresolved_citations": {
+   "main": 0,
+   "revised_paper": 0,
+   "revised_supplement": 0,
+   "proof_packet": 0
+  },
+  "same_text_in_both": {
+   "main": true,
+   "revised_paper": true,
+   "revised_supplement": true,
+   "proof_packet": true
+  }
+ },
+ "large_games_recomputed": false,
+ "same_machine": true,
+ "second_machine_reproduction": false,
+ "external_specialist_review": false,
+ "meaning_of_tests": "Tests check code, printed numbers and stated assumptions. They do not check a written proof."
+}

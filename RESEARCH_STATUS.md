@@ -91,7 +91,7 @@ Information freeze: **2026-10-11**. Research execution date: 2026-12-27 (UTC). M
 - Fixed-opponent dynamic audit: **8 unilateral discounted-control solves / 4 original archives**, all converged. Ordinary floating-point comparison bounds leave positive17/21 regret below 5.35e-10 and show explicit gains for failed negative17 policies, maximizing over model grid states, not empirical probabilities.
 - Safeguarded negative-response iteration: **12 registered attempts**, 3 accepted coarse candidates, 0 accepted fine candidates and 9 fine failures. Original gain/action/linear conditions preserved; source-hashed archives separately audited.
 - Current paper: **manuscript/revised_paper.pdf (31 pages)** with **manuscript/revised_supplement.pdf (20 pages)**. Full record, partly superseded: manuscript/main.pdf (99 pages). Bibliography, claims-to-source links, reproducible empirical/scenario figures and requirement audit exist.
-- Suite of the last full pipeline run: **1041 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
+- Suite of the last full pipeline run: **1062 tests passed; 0 failures**. Evidence:`outputs/diagnostics/pytest.xml`.
 
 ## Replication outcome
 

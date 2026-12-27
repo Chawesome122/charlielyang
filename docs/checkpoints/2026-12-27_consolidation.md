@@ -35,3 +35,13 @@ One AI worker read the rewritten proofs, wrote its own programs and tried to bre
 | Jumps defeat the selection by promotion at zero response only, as far as shown | Added |
 
 Not checked by it: the certificates of Theorems 5 and S2, the estimates of Theorem S4, and Theorem S3(b) beyond reading.
+
+## Release runs
+
+Both full runs used `ccfe3b171f54ad3f4080d8c2c0fe1b698690801d`: the pipeline on the host and an offline container built from that commit. A first pair, on `fef272f`, was stopped after ten minutes to correct two unclear sentences. No step had failed.
+
+- Host: 1,062 tests passed. Container: 1,058 passed and 4 that need Git history were skipped.
+- 606 of 606 compared outputs and 186 of 186 claims are identical.
+- **Validation did not fully pass.** Its one failure in both runs is the missing R02 original.
+
+Records: [validation](../../outputs/diagnostics/claude_consolidation_validation.json) and [container report](../../outputs/diagnostics/claude_consolidation_container_replay.json).

@@ -1,0 +1,17 @@
+{
+ "passed": true,
+ "classification": "hypothetical_equilibrium_signal_against_measured_ambiguity",
+ "two_year_signal_us": {
+  "-0.7": 0.04441280997542407,
+  "0.7": -0.051683083190888546
+ },
+ "two_year_adaptation_share_of_erosion_us": 0.15516695837364747,
+ "largest_signal_any_horizon": {
+  "-0.7": 0.15878402399573432,
+  "0.7": 0.11111651345843193
+ },
+ "magnet_retention_spread_across_treatments": 0.14043105110673537,
+ "asml_retention_width": 0.042465258226280556,
+ "response_estimated_from_data": false,
+ "common_unit_claimed": false
+}
