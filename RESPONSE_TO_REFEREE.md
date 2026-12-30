@@ -22,7 +22,7 @@ Dated December 30, 2026. The review covers commit [`094d6b2`](https://github.com
 | 10 | S1 and S2 certificates not rerun by the reviewer | All rerun here. One command was broken and is repaired | **Replayed by us. Independent check outstanding** |
 | 11 | Points of the full report that the summary left out | Six small changes to the text, listed in Section 11 | **Resolved** |
 
-**None of this changes Theorems 1 to 5, Corollary 1, Theorem S3 or any printed number of the certified results.** Corollary 2(c) names a condition that it had left unsaid.
+**None of this changes the content of Theorems 1 to 5, Corollary 1, Theorem S3 or any printed number of the certified results.** Corollary 2(c) names a condition that it had left unsaid, and Theorem 5(d) is worded more exactly.
 
 ## 1. The second equilibrium
 
