@@ -40,6 +40,8 @@ About 1 second, 2 minutes and 12 minutes. Exit code 0 each. What the author's si
 3. `verify_weighted.weighted_bound`: the operator bound with weights. Three of the 24 binding certificates use it. The author's side derived it again on December 30.
 4. `verify_certificate.column_bounds`: the bound for all exponents beyond the table, by a quadratic form on the simplex. The author's side derived it again on December 30 and found that it needs $\rho_i+\mathrm{reach}>\mu_l$, which no program checked. All of them do now. A second derivation is welcome, because Theorems 5, S1 and S2 use it.
 
+**Thinnest margins.** In two of the 24 binding certificates one multiplier is shown to fall by very little: at least .0000497 for `wide[1/2,1/2]` and .0000833 for `wide[2/5,-2/5]`. The command prints both as `0.0000`. The program works in exact arithmetic and refuses unless the fall is positive. If the enclosure logic has a small gap, these two would show it first.
+
 ## Not in scope
 
 Results you confirmed and that did not change. New cases, a broader theorem, a selection model, and the national forecasts, which stay unestimated.

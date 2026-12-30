@@ -37,6 +37,8 @@ The branch and its remote were at `97eb6b7`, main at `4abbae7`, and the tree was
 
 The last two were read after the release code was fixed. Nothing had to be changed.
 
+The three registered commands were run once more on the release code, after the last change to the programs. All exit with 0, with 28 of 28 cells and 24 of 24 certificates. The two thinnest margins are multiplier falls of at least .0000497 (`wide[1/2,1/2]`) and .0000833 (`wide[2/5,-2/5]`). Both are printed as `0.0000` and both are positive.
+
 **Bound beyond the table.** Let $a\in[0,\omega]$ be the one-step ratio at exponent $e$. After one step the exponent is $e+m-1_l$, and the ratio is at most
 $$a+\frac{(L_m-a\mu_m)^++(a\mu_l-L_l)^+}{\rho_i+\mathrm{reach}-\mu_l}.$$
 Summed over $m$ with the coefficients as weights, this is convex in $a$, so it lies below its chord. In the shares $\mu_le_l/(\rho_k+\mu\cdot e)$, which sum to less than one, the column is then a quadratic form with nonnegative coefficients. Pólya's coefficients bound it on the simplex. **This needs a positive denominator, which no program tested.** The speeds are at most 1.73 in all 210 certificates and the table reaches at least 4. Three programs now refuse otherwise. `verify_weighted.py` already asked for more.

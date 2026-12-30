@@ -1,6 +1,6 @@
 # For a mathematical reader: where to start
 
-**Read the [proof packet](../manuscript/proof_packet.pdf).** It is one document of about 18 pages with the model, the assumptions, the statements and the core proofs in the order in which they depend on each other. A program copies them from the paper, so the two cannot differ. Two to three hours should be enough.
+**Read the [proof packet](../manuscript/proof_packet.pdf).** It is one document of 20 pages with the model, the assumptions, the statements and the core proofs in the order in which they depend on each other. A program copies them from the paper, so the two cannot differ. Two to three hours should be enough.
 
 **To our knowledge no human has checked any proof.** AI systems wrote them, and AI systems inside the project attacked them. That is self-review. On December 28, 2026 an AI referee outside the project confirmed the core and refuted two constructions around it ([response](../RESPONSE_TO_REFEREE.md)). **No review has covered the repairs.** No one has been contacted.
 
