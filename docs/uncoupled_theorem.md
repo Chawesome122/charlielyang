@@ -53,7 +53,7 @@ Let $\mathcal A$ be the capabilities from which $\mathcal G_1\ge0$ and $\mathcal
 
 Until December 30, 2026 the rule asked for $\mathcal G_i>0$ *without* the damage term. An outside AI review of December 28 found a start where it fails: $r=(.947148395429387,\,1)$ with empty pipelines. There the U.S. value without the damage term is zero, so the rule calls for restriction. If the U.S. waits one period, no pipeline fills, because China's target lacks nothing, and the next state calls for restraint. The gain tends to the damage avoided, exactly $\frac{679}{260739}=.0026$. [Reproduced from the primitives](../tests/test_review_corrections.py), [values](../outputs/scenario/review_corrections/restraint_failure.csv)
 
-Asking for $\ge$ instead of $>$ is not enough for a bound that holds for all starts. For each period there are then starts just outside the set where waiting still gains about .0025. [Values](../outputs/scenario/review_corrections/restraint_edge.csv) With the damage term it does not.
+Asking for $\ge$ instead of $>$, as the review proposed, is enough start by start, and so by the paper's definition. It is not enough for a bound that holds for all starts. For each period there are then starts just outside the set where waiting still gains about .0025. [Values](../outputs/scenario/review_corrections/restraint_edge.csv) With the damage term it does not.
 
 So uniqueness holds among continuous strategies that use the own target only. Whether other *continuous* strategies are equilibria is open.
 
@@ -86,7 +86,7 @@ Together $d^2J\le-k(1-H)\|v\|^2$ with $H=\frac{2\chi\xi\zeta}{\sqrt{\xi+\zeta}}+
 $$\psi_+=\frac{hG_+\delta}{(\delta+G_-)(\rho+\delta+G_-)},\qquad\psi_-=\frac{\ell G_-\delta}{(\delta+G_+)(\rho+\delta+G_+)} .$$
 The first-order condition gives $h\le\chi t\le t$ and $D\le[t-\frac{\delta}{\delta+G_+}]+[\psi_+-\psi_-]$. The first bracket is at most $D/4$, since the logistic function has slope at most $\frac14$. For the second take $\psi(y)=\frac{(\ell+y)G_-e^y\delta}{(\delta+G')(\rho+\delta+G')}$, $G'=G_-e^{D-y}$, which runs from $\psi_-$ to $\psi_+$. Its slope is at most $t(1-t)e^y[1+3(\ell+y)]$. With $\ell\le t-D$,
 $$D\le D\Bigl[\tfrac14+t(1-t)\int_0^1e^{Dy}\bigl(1+3t-3D(1-y)\bigr)dy\Bigr],\qquad0\le D\le t\le1 .$$
-The bracket is below $.95$, so $D=0$ and $u$ converges, and then so do $s$, $m$, $p$ and $w$. The limit solves the rest equation of Theorem 2, which has one solution. [Rational check of .97 and .95](../certificates/verify_benchmark.py) ∎
+The bracket is below $.93$. (With $A=(e^D-1)/D\in[1,e-1]$ the integral is $3+(3t-2)A$. For $t\le\frac23$ use $A\ge1$, above it $A<1.72$. This shorter bound is from the outside AI review of December 28.) So $D=0$ and $u$ converges, and then so do $s$, $m$, $p$ and $w$. The limit solves the rest equation of Theorem 2, which has one solution. [Rational check of .97 and .95](../certificates/verify_benchmark.py) ∎
 
 **3. $T$ is a contraction.** $T$ maps into $[0,\bar u]$, because $m\le1$ and $w\ge0$ when $\beta\ge0$. Compare two controls with values in $[0,\bar u]$ and the same start. Write $\epsilon=\sup|u_1-u_2|$. Three facts are used.
 

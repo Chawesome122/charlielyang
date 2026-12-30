@@ -147,7 +147,7 @@ $$k_i=c_i+t_i,\qquad q_i=t_i\theta_i,\qquad\text{less }\tfrac{\lambda_i}2u_j^2,\
 
 - **(a)** Theorem 4 and Corollary 1 hold with $G_i-\lambda_iu_j$ in place of $G_i$ and $h_iu_j^2+\lambda_iu_j^2$ in place of $h_iu_j^2$. Part (c) of Corollary 1 is for $\lambda_i=0$.
 - **(b)** The derivative rises in $\lambda_i$ if $q_j>0$. It never rises in $\lambda_j$. Together the two can undo a reversal.
-- **(c)** If $j$ answers in proportion and $q_i=h_i=\lambda_i=0$, a reversal needs $d_im_j>\frac3{\theta_j}a_im_i$.
+- **(c)** If $j$ answers in proportion with $t_j,\theta_j>0$ and $q_i=h_i=\lambda_i=0$, a reversal needs $d_im_j>\frac3{\theta_j}a_im_i$.
 
 If all of the cost is that of departing from proportion ($c_i=0$), the effect on $\ln L_1$ is $-.488$ at the baseline and $+.143$, $+.198$, $+.252$ and $+.154$ in Examples 1 to 4. The printed payoff gives $-.489$, $+.142$, $+.198$, $+.246$ and $+.154$. [Values](../outputs/scenario/retaliation_reading/readings.csv)
 

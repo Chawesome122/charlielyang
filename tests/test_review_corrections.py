@@ -2,6 +2,7 @@
 
 import csv
 import json
+import math
 import subprocess
 import sys
 from fractions import Fraction as Q
@@ -148,6 +149,27 @@ def test_caps_versions_and_the_index():
     assert "determined up to a set of dates of measure zero" in PAPER and "need not equal the gradient of $V_i$" in SUPPLEMENT
     a, k, xi = Q(3), Q(1), Q(1, 2)                # the old bound: a m / k = 3/2 is not below min(1, a xi / k) = 1
     assert a * xi / k > min(Q(1), a * xi / k) == 1
+
+
+def test_hand_bound_on_the_bracket_in_theorem_1b():
+    """The outside AI's shorter bound: with A = (e^D - 1)/D in [1, e - 1] the integral in Step 3 is 3 + (3t - 2) A."""
+    for t, D in ((.2, .1), (.7, .65), (1., .9)):
+        y = (np.arange(4000) + .5) / 4000
+        assert np.mean(np.exp(D * y) * (1 + 3 * t - 3 * D * (1 - y))) == pytest.approx(3 + (3 * t - 2) * np.expm1(D) / D, abs=1e-6)
+    low = max(Q(1, 4) + t * (1 - t) * (1 + 3 * t) for t in (Q(n, 1000) for n in range(668)))
+    high = max(Q(1, 4) + t * (1 - t) * (Q(516, 100) * t - Q(44, 100)) for t in (Q(n, 1000) for n in range(666, 1001)))
+    assert low + Q(2, 1000) < Q(93, 100) and high + Q(1, 1000) < Q(92, 100)      # the first has slope below 2, the second is concave there
+    assert sum(Q(1, math.factorial(n)) for n in range(1, 12)) + Q(1, 10 ** 6) < Q(172, 100)
+
+
+def test_the_weak_inequality_works_start_by_start_and_not_uniformly():
+    """The outside AI's own repair meets the paper's definition. The state (r_1, r_2) = (1, .9) still gains at period .05 and no longer at .01."""
+    game = Restraint()
+    state = (0., .1)
+    assert not game.in_set(state, "inclusive") and game.margin(1, (Q(0), Q(1, 10))) < 0
+    assert game.best_gain(1, state, "inclusive", .05) > .002
+    assert game.best_gain(1, state, "inclusive", .01, dates=8000) < 1e-9
+    assert game.best_gain(1, state, "corrected", .05) < 1e-9
 
 
 def test_a_feasible_allocation_attains_the_bound_on_sintered_magnets():

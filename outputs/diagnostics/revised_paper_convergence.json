@@ -25,13 +25,13 @@
       "phase": "convergence_verification",
       "stable_auxiliary_files": true,
       "before_sha256": {
-        "revised_paper.aux": "e94d755f7c67105427c17f026a9a0b23bf442f93226d130dbde11bdd927ea1a8",
+        "revised_paper.aux": "b1668271589c33d6ee431d8d15bc1f9e9deaaf815ea1891e30bb6c2fc9c5fae6",
         "revised_paper.toc": null,
         "revised_paper.out": "159c5705230e897b75f37cec05b96d2c9d612148fa5bc66920d1a8fabc3e4708",
         "revised_paper.bbl": "2e0d461654ddcfaadeb13369cdc9cc1b91e8310783e3668c7a2d48b332245d39"
       },
       "after_sha256": {
-        "revised_paper.aux": "e94d755f7c67105427c17f026a9a0b23bf442f93226d130dbde11bdd927ea1a8",
+        "revised_paper.aux": "b1668271589c33d6ee431d8d15bc1f9e9deaaf815ea1891e30bb6c2fc9c5fae6",
         "revised_paper.toc": null,
         "revised_paper.out": "159c5705230e897b75f37cec05b96d2c9d612148fa5bc66920d1a8fabc3e4708",
         "revised_paper.bbl": "2e0d461654ddcfaadeb13369cdc9cc1b91e8310783e3668c7a2d48b332245d39"

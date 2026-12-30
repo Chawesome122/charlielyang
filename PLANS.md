@@ -283,7 +283,7 @@ Next in order: a specialist reading of Theorems 1 to 4, then entry-level records
 
 - **Done.** Answered an [outside AI review](RESPONSE_TO_REFEREE.md) of commit `094d6b2`. New rule and proof for the second equilibrium at zero response. No such claim at positive responses. A condition for the small jumps. The difference operator behind Theorem S4(b). Caps in the proof of Theorem 1. The certificate programs now test one condition that they had taken for granted.
 - **Confirmed by that review.** Theorems 1 to 5 within their stated scope, Corollaries 1 and 2, Theorem S3(a) and (c).
-- **Open.** A reader for the three repairs. The full enclosures of Theorems S1 and S2 by someone else. The minor points of a report that reached us as a summary only. A human specialist. The R02 original. A selection among equilibria.
+- **Open.** A reader for the three repairs. The full enclosures of Theorems S1 and S2 by someone else. A human specialist. The R02 original. A selection among equilibria.
 - **Unchanged.** All 12 original empirical forecast cells are unestimated.
 
 Next in order: Codex on the [short list](docs/codex_verification_checklist.md), then a human specialist in differential games.

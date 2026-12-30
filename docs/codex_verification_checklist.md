@@ -2,7 +2,7 @@
 
 Prepared December 30, 2026. **Only what changed after your report of December 28, and the enclosure logic you could not run.** The commit is named in [CLAUDE_HANDOFF.md](../CLAUDE_HANDOFF.md). The [list of December 27](superseded/codex_verification_checklist_before_20261230.md) is kept. No review of the items below has taken place.
 
-**First, one request.** Your report reached us as a summary. Please send its full text, or at least every minor point. We answered the points in the summary only ([response](../RESPONSE_TO_REFEREE.md)).
+Your full report has reached us and every point is answered ([response](../RESPONSE_TO_REFEREE.md)). Section 11 there lists six small changes that it led to.
 
 ## Part 1. Three repairs
 
@@ -12,12 +12,13 @@ Prepared December 30, 2026. **Only what changed after your report of December 28
 | 2 | **Theorem S4(b).** $dF_n(w)[D]=\hat\rho D(z')+\tau A\,\partial_yD(z')$ exactly, and $\lVert F_n(w)-F_n(\tilde w)\rVert\le(1-\rho_1\tau)\lVert w-\tilde w\rVert$ on $\mathcal K$ for all $n$ and short $\tau$ | Supplement S4 | A term missing from $A$. A constant that depends on $n$ or $\tau$. A circular choice of $Y,\eta,R,v_0,\bar\tau,\bar\beta$. A truncation error above $C\tau^2$ |
 | 3 | **Small jumps.** With $\kappa_1\ne g_l+\delta_l$ where $b_l\ne0$ the affine function exists, and a deviation gains at most $C\tau$ | Supplement S4, "Small jumps" | A deviation that uses the kink. Another assumption that is needed and not stated |
 
-## Part 2. Two small checks
+## Part 2. Three small checks
 
 | # | Item | Expected |
 |---:|---|---|
 | 4 | Caps in the proof of Theorem 1: $u\le\min\{1,am/k\}\le\hat u$, twice | No later step uses the bound without the cap |
 | 5 | June to November 2024: 124,934 of 244,328 kg, 51.2% as an upper bound | An allocation and a cut of the same size, in the [test](../tests/test_review_corrections.py) |
+| 6 | Six small changes to the text | [Response](../RESPONSE_TO_REFEREE.md#11-what-the-full-report-adds), Section 11 |
 
 ## Part 3. Enclosure logic, if your environment runs
 

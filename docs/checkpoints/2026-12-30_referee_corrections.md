@@ -18,10 +18,11 @@ The branch and its remote were at `97eb6b7`, main at `4abbae7`, and the tree was
 | Theorem S1, proof | Index "is not" the derivative | Need not equal it |
 | Magnets, June to November 2024 | 51% | 51.2%, with its assumptions |
 | Commands | One without its argument, one that failed under `-I` | Both run |
+| After the full report arrived, later on the same day | Answered from a summary | Six small changes to the text ([response, Section 11](../../RESPONSE_TO_REFEREE.md#11-what-the-full-report-adds)). No statement was weakened except Corollary 2(c), which now asks for $t_j,\theta_j>0$. No program or saved result changed, so the full runs were not repeated |
 
 ## Tried and dropped
 
-1. **Only changing the inequality.** Works at each start as periods shrink, not for all starts at once.
+1. **Only changing the inequality.** Works at each start as periods shrink, which meets the paper's definition. Not for all starts at once, so a stronger rule was chosen.
 2. **The second equilibrium at positive responses.** The step "the rival restricts at once" fails there. Not pursued, and the claim is withdrawn.
 
 ## Certificates

@@ -2,7 +2,7 @@
 
 Dated December 30, 2026. The review covers commit [`094d6b2`](https://github.com/Chawesome122/charlielyang/tree/094d6b214c8efc47345bbc5d5f467285cb3bd09c). The [response to the review of December 23](docs/superseded/RESPONSE_TO_REFEREE_before_20261230.md) is kept.
 
-**The report itself did not reach us.** We answer a summary of it, passed on by the project's owner. Minor points that the summary leaves out are **outstanding**. We do not know what they are.
+**We first answered a summary.** The full report reached us later the same day, from the project's owner. Section 11 answers what the summary had left out. Nothing in the report contradicts the summary. The report is not in this repository. Its text has SHA256 `42cdeb098ea9c68a00119846da57fb20b4a7baf08bae113e13125cae98f17c3f`.
 
 **The repairs below are the author side's own.** The reviewer is an AI system outside this project and has not seen them. No human has checked any proof.
 
@@ -20,9 +20,9 @@ Dated December 30, 2026. The review covers commit [`094d6b2`](https://github.com
 | 8 | A command in the proof packet lacks its argument | Correct | **Resolved** |
 | 9 | Theorem 2's three cases, and the rival-policy term | Confirmed by the reviewer. Kept as they are | No change |
 | 10 | S1 and S2 certificates not rerun by the reviewer | All rerun here. One command was broken and is repaired | **Replayed by us. Independent check outstanding** |
-| 11 | Minor points of the report that the summary does not list | Not available to us | **Outstanding** |
+| 11 | Points of the full report that the summary left out | Six small changes to the text, listed in Section 11 | **Resolved** |
 
-**None of this changes Theorems 1 to 5, Corollaries 1 and 2, Theorem S3 or any printed number of the certified results.**
+**None of this changes Theorems 1 to 5, Corollary 1, Theorem S3 or any printed number of the certified results.** Corollary 2(c) names a condition that it had left unsaid.
 
 ## 1. The second equilibrium
 
@@ -32,7 +32,7 @@ Dated December 30, 2026. The review covers commit [`094d6b2`](https://github.com
 $$\tfrac{679}{260739}=.002604136\ldots$$
 We derived this number again from the payoffs in rational arithmetic. [Periods .2 to .025](outputs/scenario/review_corrections/restraint_failure.csv) give .0016 to .0025.
 
-**Is a weak inequality enough? No.** With $\ge$ and the same values the gain vanishes at each fixed start. But for each period there are starts just outside the set where waiting still gains about .0025 ([values](outputs/scenario/review_corrections/restraint_edge.csv)). So no bound holds for all starts.
+**Is the weak inequality you propose enough? Yes, start by start.** With $\ge$ and the same values the gain vanishes at each fixed start as periods shrink, because the complement of the set is open. That meets the paper's definition of an equilibrium. It does not give one bound for all starts: for each period some starts just outside the set still gain about .0025 ([values](outputs/scenario/review_corrections/restraint_edge.csv)). We chose a rule that gives one.
 
 **Correction.** The comparison uses full values, damage included:
 $$\mathcal G_i=\int_0^\infty e^{-\rho_it}\Bigl[\tfrac{d_ia_j}{k_j}m_j^2+\tfrac{h_i}2s_j^2-\tfrac{a_i^2}{2k_i}m_i^2\Bigr]dt,\qquad \mathcal A=\{\mathcal G_1\ge0,\ \mathcal G_2\ge0\text{ now and at every later date}\}.$$
@@ -96,6 +96,32 @@ What we reconstructed, replayed, only sampled, and did not check is in the [ledg
 
 These are author-side checks. **They do not replace yours.** The [checklist](docs/codex_verification_checklist.md) names what is left.
 
-## 11. What we could not answer
+## 11. What the full report adds
 
-Any minor point in the full report that the summary leaves out. Please send the text.
+**Changed in the text**
+
+| Point of the report | Change |
+|---|---|
+| Theorem 1(b): your closed form of the last bracket | Used, with thanks. The bound is now shown by hand: below .93 for $t\le\frac23$ and below .92 above. Before, only a program showed it was below .95. A test repeats yours |
+| Theorem 4: the order of the choices | $R\le1$ is fixed first, so that no constant in $O(1/Y)$ depends on $R$. Then the weights, $Y$, $R$ and last $\beta$ |
+| Theorem 5(d): the curve of equal shares exists on part of the square only | Said in the theorem: within the square, and each given response of one side is met at most once |
+| Corollary 2(c) presumes retaliation | $t_j,\theta_j>0$ is now a condition. Without it $q_j=0$, and leverage falls |
+| Theorem S3(a): the maximum argument | Added as a second proof of one step |
+| The weak inequality | The paper now says that this rule too is an equilibrium by its definition. Our first answer said no |
+
+**Already as the report asks**
+
+| Point | Where |
+|---|---|
+| The difference operator of S4(b) | Yours and ours are the same expression. The estimates you asked for are in Section 3 above |
+| Theorem 3 needs the qualification at the limit | Part (b) takes over all of Theorem 2(c), with the cases at and across the limit |
+| Start with $m=0$ in Theorem 1(a), and concavity on the reduced set only | Steps 1 and 2 of the proof |
+| The later comparison for Japan, 117,211 of 190,374 kg | 61.57%, printed as 62%, which is rounded outward |
+| A feasible allocation does not show what was shipped | Said next to the number |
+| Restraint at responses .7 and 1, at several dates | Your values and [ours](outputs/scenario/uncoupled/second_equilibrium.csv) differ by less than .0003 at the start. At 1 both find that China stops preferring restraint |
+
+**What the report does not cover, in its own words "not checked"**
+
+- **Theorem S1.** The earlier objection is resolved. The 24 certificates were not rerun.
+- **Theorem S2.** 84 sampled evaluations agree with every claim. The enclosures on whole cells were not checked.
+- **Theorem 5** is confirmed as stated. That rests on the saved intervals and on your earlier recomputation, because your programs could not run. The signs of the ordinary difference of shares hold in the four cells that were open. The report does not confirm the larger minimum slopes of our second program, and we do not say that it does.
