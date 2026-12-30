@@ -167,6 +167,7 @@ def main():
         ["scripts/run_last_date.py"],
         ["scripts/run_uncoupled.py"],
         ["scripts/run_review_corrections.py"],
+        ["scripts/sample_enclosures.py"],
         ["scripts/run_rest_state.py"],
         ["scripts/run_parameter_directions.py"],
         ["scripts/run_response_design.py"],

@@ -873,7 +873,7 @@
     "claim": "Without complementarity and for responses between zero and cost over gain there is exactly one equilibrium in continuous own-target strategies, and all its paths settle.",
     "classification": "theoretical_written_proof_checked_by_ai_only",
     "evidence": "outputs/scenario/independent_checks/analysis.json",
-    "sha256": "d72b80d60ff1ca93e379fb31be6a87aa1cad87cd9dc497a6726c1405e29fea12"
+    "sha256": "8b63b8101e70422c56bba02128f9f710d425ed9d894e062e63b528f94b58ee43"
   },
   {
     "claim": "Without complementarity the direction of erosion holds for other growth, gain and cost functions if the foresight term never falls in the response. At least gamma/(gamma+epsilon) of the log loss is then the lower restriction. If the marginal response fades, even over a range, leverage can rise.",
@@ -888,10 +888,10 @@
     "sha256": "3ef269488b5497319651d0d97b93e8f6b822c936cbb1ca4d3124282c122c609c"
   },
   {
-    "claim": "Without complementarity a second equilibrium exists in discontinuous Markov strategies, in which both sides refrain while no pipeline has been used.",
-    "classification": "theoretical_written_proof_checked_by_ai_only",
-    "evidence": "outputs/scenario/uncoupled/second_equilibrium.csv",
-    "sha256": "0783f1529c0e7a066e08c5edaa6ad05dcdd102fd30fecf1759da889da6879d9b"
+    "claim": "At the baseline with zero response and no complementarity a second equilibrium exists in discontinuous Markov strategies, in play with short decision periods: both sides refrain while no pipeline is in use and full values favour restraint for both from then on. No deviation gains more than a constant times the period, from any start. The rule printed until December 27, 2026 is refuted.",
+    "classification": "theoretical_written_proof_by_the_lead_after_an_outside_ai_refuted_the_first_rule",
+    "evidence": "outputs/scenario/review_corrections/restraint_failure.csv",
+    "sha256": "7d8b152650dd114e480bf5a7cbb6f71df242f64232ad296e80921b7df0a38cbe"
   },
   {
     "claim": "Near zero response exact interior equilibria exist under a stated bound on the interaction, and leverage falls in the response if the loss flow to the rival is at most 9/4 of the own gain flow and the rival is hurt at the margin.",
@@ -903,13 +903,13 @@
     "claim": "In three certified families of exact equilibria near zero response a stronger response by the target raises long-run leverage against it.",
     "classification": "theoretical_computer_assisted_counterexample",
     "evidence": "outputs/scenario/independent_checks/analysis.json",
-    "sha256": "d72b80d60ff1ca93e379fb31be6a87aa1cad87cd9dc497a6726c1405e29fea12"
+    "sha256": "8b63b8101e70422c56bba02128f9f710d425ed9d894e062e63b528f94b58ee43"
   },
   {
     "claim": "In three hypothetical games exact equilibria exist for every response from 0 to .4, .3 and .7. In each, long-run leverage and both restrictions rise strictly with the response, and log leverage ends at least .047, .047 and .097 above its level without a response.",
     "classification": "theoretical_computer_assisted_counterexample",
     "evidence": "outputs/scenario/independent_checks/analysis.json",
-    "sha256": "d72b80d60ff1ca93e379fb31be6a87aa1cad87cd9dc497a6726c1405e29fea12"
+    "sha256": "8b63b8101e70422c56bba02128f9f710d425ed9d894e062e63b528f94b58ee43"
   },
   {
     "claim": "By numerical solution along the analytic family, without pipeline damage to the controller, leverage goes on rising up to a response of .7 in Examples 1, 2 and 4. In Example 3 it peaks near .1 and is below its level without a response from .25 on.",
@@ -937,9 +937,9 @@
   },
   {
     "claim": "With short decision periods and a last date after which nothing is earned, the static equilibrium is the only one at zero response. If only one target responds, its controller bears no pipeline damage and the response is small, there is one equilibrium, and as the end recedes and the periods shrink its long-run leverage tends to that of Theorem 4.",
-    "classification": "theoretical_written_proof_checked_by_ai_only",
-    "evidence": "outputs/scenario/weak_response/last_slope.csv",
-    "sha256": "e57c90f30f7a292b584ca00bcbc2cd8d1daaf557c4fd8204d361bb0a4df4709b"
+    "classification": "theoretical_written_proof_last_step_rewritten_by_the_lead_and_not_yet_checked_by_others",
+    "evidence": "outputs/scenario/review_corrections/backward_step.csv",
+    "sha256": "983e80465b35cec14d276675c6d62b44265357f6be7ddd64f3f0a344c9d1fda0"
   },
   {
     "claim": "Solved backwards numerically with an end 40 years away, such games come within .0001 of the family of Theorem 4 in long-run log leverage, extrapolated to short periods, in four examples and at the baseline up to a response of .7, without pipeline damage to the controller.",
@@ -957,7 +957,7 @@
     "claim": "If all twenty primitives move independently by up to 2.5 percent around the baseline and responses are at most .1125 in size, exact equilibria with one attracting rest state exist and a stronger target response lowers long-run leverage.",
     "classification": "theoretical_computer_assisted_robustness",
     "evidence": "outputs/scenario/independent_checks/analysis.json",
-    "sha256": "d72b80d60ff1ca93e379fb31be6a87aa1cad87cd9dc497a6726c1405e29fea12"
+    "sha256": "8b63b8101e70422c56bba02128f9f710d425ed9d894e062e63b528f94b58ee43"
   },
   {
     "claim": "On the whole response square each side's value at the start falls in its target's response, rises in its own, and rises when both responses rise together.",

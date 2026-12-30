@@ -266,6 +266,7 @@ class Cell:
                     s, a, z = item; w = float(a.sum())*UP
                     st = max(1.0, (rho[k]+reach)/(rho[i]+reach)*UP)
                     d = rho[i]+reach-mu[l]
+                    assert d > 0, 'the table of exponents is too short for the bound beyond it'
                     V0 = float(a@(s@L[i]))*UP; V1 = w*max(0.0, om[i]*mu[l]-L[i][l]*(1-1e-12))*UP
                     c[l] += (V0/d + z*om[i])/mu[l]*UP
                     slope = w + max(0.0, V1-V0)/(om[i]*d)*UP if V1 >= V0 else max(0.0, w*UP - (V0-V1)/(om[i]*d)*(1-1e-9))

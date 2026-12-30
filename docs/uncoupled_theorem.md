@@ -35,15 +35,25 @@ If $\Lambda<1$ for both countries, 1 and 2 hold on all of $[0,1]^4$.
 
 ### Not unique among all strategies
 
-Put $\beta=0$ and $q=0$ at the baseline. Start at capability .25 with empty pipelines. This is a second equilibrium:
+**Corrected on December 30, 2026.** The rule printed here until then is [refuted](#the-refuted-rule).
 
-> Refrain while both pipelines are empty and refraining is worth more to both from here on. Otherwise play the strategy of Theorem 1.
+Take the baseline with $\beta=0$ and $q=0$. From empty pipelines let $\mathcal G_i(m)$ be what refraining for good is worth to $i$ less what the strategies of Theorem 1 are worth to it, pipeline damage included:
+$$\mathcal G_i=\int_0^\infty e^{-\rho_it}\Bigl[\tfrac{d_ia_j}{k_j}m_j^2+\tfrac{h_i}2s_j^2-\tfrac{a_i^2}{2k_i}m_i^2\Bigr]dt .$$
+Let $\mathcal A$ be the capabilities from which $\mathcal G_1\ge0$ and $\mathcal G_2\ge0$, now and at every later date. This is a second equilibrium, from every start in $[0,1]^4$:
 
-- **Why nobody deviates.** A pipeline that has been used is never empty again, because $s(t)\ge e^{-\kappa t}s(0)$. So the first restriction ends restraint for good. From then on the deviator gets at most its value in Theorem 1.
-- **Why restraint pays.** Without a response, restricting does not change capabilities. Theorem 1's strategies then give $i$ an extra $\frac{a_i^2}{2k_i}m_i^2-\frac{d_ia_j}{k_j}m_j^2$ per year, less pipeline damage. The discounted integral is negative for both at every date along the path. The margins are at least .083 for the U.S. and .041 for China. [Rational check](../certificates/verify_benchmark.py)
-- **At other responses.** By numerical solution the margins stay positive at .35 and .7 (smallest .0071) and fail for China at 1 at later dates. [Table](../outputs/scenario/uncoupled/second_equilibrium.csv)
-- **The convention it needs.** The rule jumps at empty pipelines, so the differential equation has a second solution, which starts to restrict at once. We take the limit of play in which both look at the state at dates $\tau$ apart, act on it until the next date, and $\tau\to0$. Along the other solution the same rules give the outcome of Theorem 1.
-- **What it means, and what not.** The state records whether restriction has ever begun, so a Markov strategy can carry a threat. This shows one thing: the results are about own-target strategies. It does not show that such an equilibrium exists at every response, that continuous strategies allow it, or that it is likely. With decision periods it does not survive a last date (Theorem S4(a)). In continuous time it does, because restraint beats the play of Theorem 1 in each year's flow.
+> Refrain while both pipelines are empty and capabilities lie in $\mathcal A$. Otherwise play the strategy of Theorem 1.
+
+- **What equilibrium means here.** The rule jumps at empty pipelines, so the differential equation has a second solution, which starts to restrict at once. We take play in which both look at the state at dates $\tau$ apart and act on it until the next date. Then no measurable deviation gains more than $C\tau$, with one $C$ for all starts. For a fixed $\tau$ this is an approximate equilibrium. Along the other solution the same rules give the outcome of Theorem 1.
+- **Proof.** Four cases: a pipeline in use, both empty inside $\mathcal A$, both empty outside it with the rival's target lacking something, and with it lacking nothing. The last one is where the old rule failed. It uses that a side whose own target lacks nothing always prefers restraint, by at least 500909/32592375 for the U.S. and 16264/524475 for China. [Appendix A](../manuscript/revised_paper.pdf), [constants](../certificates/verify_benchmark.py), [best deviations by state](../outputs/scenario/review_corrections/restraint_states.csv)
+- **From capability .25** both sides refrain for good. The values are at least .083 for the U.S. and .041 for China at every later date, even without the damage term.
+- **At other responses there is a comparison along one path only.** From capability .25, by numerical solution, refraining is worth more to both at every later date at .35 and .7 (smallest .0071) and not to China at 1. [Table](../outputs/scenario/uncoupled/second_equilibrium.csv) **We do not claim an equilibrium there.** The proof needs that each side restricts whenever its target lacks something. At positive responses it may wait for a while when its target lacks little.
+- **What it means, and what not.** The state records whether restriction has ever begun, so a Markov strategy can carry a threat. This shows one thing: the results are about own-target strategies. It does not show that such an equilibrium exists at other responses, that continuous strategies allow it, or that it is likely. With decision periods it does not survive exact backward induction from a last date (Theorem S4(a)). In continuous time it does.
+
+#### The refuted rule
+
+Until December 30, 2026 the rule asked for $\mathcal G_i>0$ *without* the damage term. An outside AI review of December 28 found a start where it fails: $r=(.947148395429387,\,1)$ with empty pipelines. There the U.S. value without the damage term is zero, so the rule calls for restriction. If the U.S. waits one period, no pipeline fills, because China's target lacks nothing, and the next state calls for restraint. The gain tends to the damage avoided, exactly $\frac{679}{260739}=.0026$. [Reproduced from the primitives](../tests/test_review_corrections.py), [values](../outputs/scenario/review_corrections/restraint_failure.csv)
+
+Asking for $\ge$ instead of $>$ is not enough for a bound that holds for all starts. For each period there are then starts just outside the set where waiting still gains about .0025. [Values](../outputs/scenario/review_corrections/restraint_edge.csv) With the damage term it does not.
 
 So uniqueness holds among continuous strategies that use the own target only. Whether other *continuous* strategies are equilibria is open.
 
@@ -59,8 +69,9 @@ $p$ is the value of a little more lack, and $w$ is the cost of a little more pip
 $$dJ=\int_0^\infty e^{-\rho t}\,(am-ku-\kappa w)(v-u)\,dt .$$
 At an optimum this is $\le0$ for every $v$, so for almost every $t$
 $$u=T(u):=\Pi_{[0,1]}\bigl[(am-\kappa w)/k\bigr].$$
+The control is determined up to a set of dates of measure zero. The right side is continuous in $t$, so one version of $u$ is continuous. Values and limits of $u(t)$ below are those of this version. States and payoffs are the same for every version.
 
-**1. The payoff is strictly concave for moderate responses.** Let $\chi=a\beta/k\le1$ and $\hat u=\min(1,a\xi/k)$, and start with $m\le\xi$, $s\le\hat u$. Every control keeps $m\le\xi$, because growth is at least $g$. So the first-order condition gives $u\le am/k\le\hat u$ at an optimum. Take the convex set of controls with $0\le u\le\hat u$ and a direction $v$. With $\sigma=ds$, $\mu=-dm$, $G=ge^{\beta s}$ and $z=\mu/m$,
+**1. The payoff is strictly concave for moderate responses.** Let $\chi=a\beta/k\le1$ and $\hat u=\min(1,a\xi/k)$, and start with $m\le\xi$, $s\le\hat u$. Every control keeps $m\le\xi$, because growth is at least $g$. So the first-order condition gives $u\le\min(1,am/k)\le\hat u$ at an optimum. (Printed as $u\le am/k$ until December 30, 2026, which fails as a bound by $\hat u$ where $am/k>1$.) Take the convex set of controls with $0\le u\le\hat u$ and a direction $v$. With $\sigma=ds$, $\mu=-dm$, $G=ge^{\beta s}$ and $z=\mu/m$,
 $$\dot\sigma=\kappa(v-\sigma),\qquad\dot\mu=-(\delta+G)\mu+\beta Gm\sigma,\qquad\dot z=\beta G\sigma-\tfrac\delta mz,$$
 $$d^2J=\int_0^\infty e^{-\rho t}\bigl[-kv^2-2av\mu+pGm\,(2\beta\sigma z-\beta^2\sigma^2)\bigr]dt,\qquad2\beta\sigma z-\beta^2\sigma^2\le z^2 .$$
 Write $\|f\|^2=\int e^{-\rho t}f^2$ and $\zeta=(1-\xi)e^{\chi\xi}$. On these paths $\beta s\le\chi\xi$, so $G\le(\delta+g)\zeta$, and $\delta/m\ge\delta+g$.
@@ -205,5 +216,7 @@ The separation, the contraction argument and the first-order condition are stand
 | 2,234 of 172,824 random draws did not attract, smallest response 1.8 | No script, ranges or seed were kept, and the count depends on the ranges | Withdrawn |
 | A patient restrictor never settles where a weaker restriction leaves more | False for every fixed discount rate | Restated |
 | Equilibrium uniqueness is open | A second equilibrium exists in discontinuous strategies | Shown above |
+| The second equilibrium's rule compares values without pipeline damage | A deviation pays from some starts (outside AI, December 28, 2026) | Full values and a closed set. Proof for every start |
+| The second equilibrium exists at responses of .7 | Shown along one path only | A comparison of values, no equilibrium claimed |
 | Settling needs a bound on $\Lambda$ | True as a method, but not needed for $0\le\beta\le k/a$ | Theorem 1, 1 and 2 |
 | Patience lowers leverage if $xr<1$ | At whose rest state was not said, and it matters | The less patient one's |

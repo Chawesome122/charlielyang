@@ -1,177 +1,101 @@
-# Response to the independent AI referee
+# Response to the outside AI review of December 28, 2026
 
-Dated December 23, 2026. The report covers commit `78773f8`. **It does not cover this version.** The referee has not seen any change below. "Codex" in this project is an AI system, so none of this is a specialist review.
+Dated December 30, 2026. The review covers commit [`094d6b2`](https://github.com/Chawesome122/charlielyang/tree/094d6b214c8efc47345bbc5d5f467285cb3bd09c). The [response to the review of December 23](docs/superseded/RESPONSE_TO_REFEREE_before_20261230.md) is kept.
 
-*Added December 26, 2026.* The paper was rewritten since. Its Appendix C is now Supplement S3, its Section 3 on the literature is Section 2, and the binding theorem is Theorem S1. Two texts listed below as unread have since been read. The current record is the [response to the later reviews](docs/internal_review_response.md) and the [literature comparison](docs/literature_comparison.md).
+**The report itself did not reach us.** We answer a summary of it, passed on by the project's owner. Minor points that the summary leaves out are **outstanding**. We do not know what they are.
 
-| Severity | Finding | Status now |
-|---|---|---|
-| Critical | 1. The binding-limit proof assumed the global field it was building | **Corrected by a new proof.** Needs outside review |
-| Major | 2. Step 6 of that proof used a wrong bound | Fixed before this pass, and again in the new proof |
-| Minor | 3. Symbol of the interior system stated for zero complementarity only | Corrected |
-| Major | 4. The 32-equation rest-state system leaves out policy curvature | **Withdrawn** |
-| Suggestion | 5. A contraction proof for the rest state | A separate proof was already in place. Both now reported |
-| Major | 6. "Only when" and one-intensity statements too broad | Narrowed |
-| Minor | 7. Inward rounding in two tables | Corrected and tested |
-| Major | 8. Equipment: sales or share | Both reported. Rule not refitted |
-| Major | 9. Equipment: "common shock" claim | **Withdrawn** |
-| Major | 10. Equipment provenance flags | Corrected |
-| Minor | 11. Peer rounding, contrast count, nearest gap | Corrected |
-| Major | 12. Magnets: a bound used in the wrong direction | **Corrected** |
-| Major | 13. Magnets: mixed shipping times | **Corrected.** Earlier exclusion withdrawn |
-| Major | 14. Lynas feed screen | **Corrected** quarter by quarter |
-| Minor | 15. Routes, clocks and labels | Corrected |
-| Minor | 16. Australian calibration wording and forecast lock | Corrected |
-| Major | 17. Release scope and resumed runs | Obsolete for this release. Resume check tightened |
-| Audit | 18. Items 14-17 and T15 | **Lowered to partial** |
-| Supervisor | 19. Position in the literature | Rewritten after reading three of the papers. Two texts still open |
+**The repairs below are the author side's own.** The reviewer is an AI system outside this project and has not seen them. No human has checked any proof.
 
-## Theory
+## Summary
 
-### 1. Critical: global construction for binding limits
+| # | Objection | Our answer | Status |
+|---:|---|---|---|
+| 1 | The second equilibrium's rule fails at a boundary state | Correct. Reproduced exactly. New rule, new proof for every start | **Resolved at zero response** with a proof, unreviewed. **Withdrawn** at positive responses |
+| 2 | The affine function behind the small jumps need not exist | Correct. Reproduced exactly. Condition added | **Narrowed** |
+| 3 | The end of the proof of Theorem S4(b) is incomplete | Correct. The difference operator is derived and its contraction proved | **Resolved**, unreviewed. The statement is unchanged |
+| 4 | Two bounds in the proof of Theorem 1 ignore the cap | Correct. The cap is written | **Resolved** |
+| 5 | Convergence of measurable optimal controls | Correct. Stated for the continuous version | **Resolved** |
+| 6 | S1: "the index is not the payoff derivative" | Too strong. It need not equal it | **Resolved** |
+| 7 | Japan: the 48% ceiling | Refuted, as the reviewer says. 51.2% as an upper bound | **Resolved** |
+| 8 | A command in the proof packet lacks its argument | Correct | **Resolved** |
+| 9 | Theorem 2's three cases, and the rival-policy term | Confirmed by the reviewer. Kept as they are | No change |
+| 10 | S1 and S2 certificates not rerun by the reviewer | All rerun here. One command was broken and is repaired | **Replayed by us. Independent check outstanding** |
+| 11 | Minor points of the report that the summary does not list | Not available to us | **Outstanding** |
 
-- **Finding accepted.** Regions were defined by hitting times of a field whose existence was the thing to prove. "The angle does not matter" was no argument for simultaneous switches.
-- **Change.** Outside the core the policies now solve a closed system that contains no derivative of the rival's policy, equation (C). Its solution is built first, as one Lipschitz function. Which limits bind is read off afterwards. [Theorem and proof](docs/binding_action_theorem.md#theorem), and Appendix C of the [paper](manuscript/revised_paper.pdf).
+**None of this changes Theorems 1 to 5, Corollaries 1 and 2, Theorem S3 or any printed number of the certified results.**
 
-| What was asked for | Where |
+## 1. The second equilibrium
+
+**Original claim.** At the baseline with $q=\beta=0$: both refrain while both pipelines are empty and refraining for good is worth *strictly more* to both, without counting pipeline damage. Otherwise both play Theorem 1. This was called an equilibrium.
+
+**Counterexample.** At $(r_1,r_2,s_1,s_2)=(.947148395429387,\,1,\,0,\,0)$ the U.S. value of restraint is zero, so the rule calls for restriction. China's target lacks nothing, so China restricts nothing. If the U.S. waits one period, both pipelines are still empty and the next state calls for restraint. It gains, in the limit of short periods, the pipeline damage it avoids:
+$$\tfrac{679}{260739}=.002604136\ldots$$
+We derived this number again from the payoffs in rational arithmetic. [Periods .2 to .025](outputs/scenario/review_corrections/restraint_failure.csv) give .0016 to .0025.
+
+**Is a weak inequality enough? No.** With $\ge$ and the same values the gain vanishes at each fixed start. But for each period there are starts just outside the set where waiting still gains about .0025 ([values](outputs/scenario/review_corrections/restraint_edge.csv)). So no bound holds for all starts.
+
+**Correction.** The comparison uses full values, damage included:
+$$\mathcal G_i=\int_0^\infty e^{-\rho_it}\Bigl[\tfrac{d_ia_j}{k_j}m_j^2+\tfrac{h_i}2s_j^2-\tfrac{a_i^2}{2k_i}m_i^2\Bigr]dt,\qquad \mathcal A=\{\mathcal G_1\ge0,\ \mathcal G_2\ge0\text{ now and at every later date}\}.$$
+
+| You asked for | Answer |
 |---|---|
-| Local construction and uniqueness | Step 3: contraction for one step down in $r_1+r_2$ |
-| Coverage, no gaps or overlaps | Step 3: the field is one function from the start |
-| Single and simultaneous switches, tangent surfaces, corners | Steps 2 and 4: entry times are Lipschitz without any assumption on the two normals. The entry point alone decides the order |
-| Faces of the box | Steps 1 to 3 on convex slices, with invariance from (H1) |
-| Projection invertible | Step 5: from the Lipschitz solution, not assumed |
-| Gradient continuity and jumps | Step 5: rank-one Hessian jump, derived from (C) alone |
-| Global field before hitting times | Steps 1 to 3 and 8 |
-| Horizon per case | 11 to 149 model years. The referee also found 149 |
-| All measurable deviations | Step 9 |
+| Existence and consistency of the path | With decisions $\tau$ apart the path is unique for every $\tau$. $\mathcal A$ is closed, and play that starts in it stays in it. The continuous-time equation has other solutions, and we say so |
+| Starts inside and on the edge of $\mathcal A$ | A deviation that starts a pipeline leads to Theorem 1. It is worth less by $\mathcal G_i\ge0$, up to $C\tau$ |
+| Starts outside, delayed entry, empty pipelines | If the rival's target lacks something, the rival restricts at once, and its pipeline is in use from the next date on. If it lacks nothing, the rival is idle for one period, and waiting can lead into $\mathcal A$. Then one of the two values is negative at the start. It is not the rival's: a side whose own target lacks nothing has $\mathcal G\ge$ 500909/32592375 (U.S.) or 16264/524475 (China). So it is the deviator's own, and what waiting earns is at most $\mathcal G_i+C\tau\le C\tau$ |
+| Payoffs as $\tau\to0$ | Every gain is at most $C\tau$, with one $C$ for all starts in $[0,1]^4$ |
+| All states, or one path? | **All states**, at $q=\beta=0$ and in the sense of short periods. At a fixed $\tau$ it is an approximate equilibrium |
 
-- **Evidence.** [Verifier](certificates/verify_binding.py): all 24 certificates pass, with one added check that the limited player's index is covered. [Backward-field cross-check](outputs/scenario/binding_actions/field_crosscheck.csv) on six cases found no violation. Tests: `tests/test_binding_actions.py`.
-- **Not verified by any program:** Steps 0 to 9. **This needs a specialist more than anything else here.** No parameter range was added.
+**Revised claim.** At the baseline with $q=\beta=0$ the corrected rule is an equilibrium in play with short decision periods, from every start. At positive responses we report only that restraint is worth more along one path at .35 and .7, and not at 1. **No equilibrium is claimed there.** The proof does not extend, because at a positive response a side may wait when its target lacks little.
 
-### 2. Major: derivative under an infinite horizon
+**Files.** [Paper](manuscript/revised_paper.pdf), Section 4 and Appendix A · [note](docs/uncoupled_theorem.md#not-unique-among-all-strategies) · [code](src/weaponized/game/mutual_restraint.py) · [tests](tests/test_review_corrections.py). `verify_benchmark.py` checks one path and two constants, and its text now says so.
 
-Fixed in commit `a3785ed` by our own review, after the reviewed version and before this pass. Values are now an integral over one fixed finite horizon plus the core value. No infinite-horizon integral and no switching time is differentiated (Step 6).
+## 2. Small jumps
 
-### 3. Minor: symbol
+**Original claim.** At zero response and without pipeline damage there are equilibria whose restrictions drop a little at a pipeline level $\zeta(r)$, an affine function of capabilities.
 
-The quadratic with the complementarity terms now stands in the [note](docs/binding_action_theorem.md#the-interior-symbol). Test: `test_symbol_of_the_interior_system`.
+**Counterexample.** Its coefficients must solve $(\kappa_1-g_l-\delta_l)c_l=\kappa_1b_l$. In our worked example with $d_1=20$ this reads $0\cdot c_1=-1$. Reproduced in exact arithmetic.
 
-### 4. Major: closed rest-state system
+**Correction.** The condition $\kappa_1\ne g_l+\delta_l$ for every $l$ with $b_l\ne0$. It holds at the baseline and in Examples 1 to 4 ([values](outputs/scenario/review_corrections/affine.csv)). It is not needed if capabilities start at rest. The construction also needs $q_2\Gamma_1<0$, $h_1=0$ and a small box, as before, and "equilibrium" in the sense of short periods, which was not said. A deviation gains at most of order $\tau^2$ per period.
 
-- **Reproduced independently.** The missing term lies in [.0101908, .0102791]. The referee had [.0101904, .0102796]. It changes 15 or 16 of the 20 second-order equations at four response pairs and none at zero. [Program](certificates/verify_curvature.py) · [Table](outputs/scenario/feedback_certificates/omitted_curvature.csv)
-- **Withdrawn.** The 32-equation search, its 4 to 15 roots, and every statement on stability or multiplicity drawn from it. The files stay, [listed as superseded](outputs/scenario/feedback_certificates/superseded.json). No claim, table or script reads them. Test: `test_no_current_result_uses_the_withdrawn_search`.
-- **Kept, because it never used that system.** One attracting rest state per certified policy and the signs on all 139 cells. We reran the verifier and re-derived its argument, including why results on neighbouring cells describe one function. [Argument](docs/equilibrium_branch_review.md#one-rest-state-and-signs-on-the-whole-square)
-- **Not covered by the referee.** The signs on all 139 cells came later, in `a3785ed`.
-- **Also kept.** Lower retention can go with higher payoff. The referee confirmed that example.
+**Kept apart.** These values have a kink. Theorem S3(a) and (c) are about continuously differentiable values and do not use the construction. The supplement now says so. Nothing is claimed at positive responses.
 
-### 5. Suggestion: second contraction bound
+## 3. Theorem S4(b)
 
-We reran the referee's calculation: row sum .5844, rate at most −.07. It agrees with ours, which uses another set and norm. Both are described in the note.
+**Objection.** The proof bounded the iterates and then used that bound as a contraction of their differences.
 
-### 6. Major: overgeneralized economic statements
+**Derivation.** With $p=\partial_yw(z')$ and $y'$ containing $p$, the derivative of one step in the direction $D$ is exactly
+$$dF_n(w)[D]=\hat\rho\,D(z')+\tau A\,\partial_yD(z'),\qquad A=\frac{\gamma+(\hat\rho\kappa_1c+2e)\,p}{1-\tau\kappa_1c\,\partial_y^2w(z')},\qquad\hat\rho=1-\rho_1\tau.$$
+The denominator is the implicit policy. The numerator is the rival's reply and the change of the next state.
 
-- "Only when" is gone from the [erosion note](docs/leverage_erosion_theorem.md). The direction can change away from the free rest point.
-- One intensity fails to identify the response only if it is constant, set from outside, with a settled pipeline and unknown growth.
-- Withdrawal is the largest part in 25 of 50 cases and catch-up in the other 25. Adaptation is the smallest in all 50.
-- The bias under reacting policy is labelled as a model result at hypothetical parameters. Proposition 11 now states that demand is unrestricted and unobserved.
+- **Domains.** The step maps the polydisc of radii $(R,Y)$ into one with radii $(1-\tau\eta)R$ and $Y-\tau(b+\eta)$. This room pays for $\tau A\,\partial_yD$, since $\lVert A\rVert\le\hat\rho(b+\eta)$. It is used within a step and is there again in the next.
+- **Differences.** $\lVert F_n(w)-F_n(\tilde w)\rVert\le(1-\rho_1\tau)\lVert w-\tilde w\rVert$ on the convex set $\lVert\partial_yw\rVert\le v_0$, for all $n$, $\tau\le\bar\tau$ and $|\beta_1|\le\bar\beta$. The factor $1-\frac12\rho_1\tau$ printed before belongs to the separate bound on the iterates.
+- **Horizon and truncation.** $\lVert w_N-w^*\rVert\le C(1+N\tau)(1-\rho_1\tau)^N+C\tau$, with $C$ independent of $N$ and $\tau$. The one-step error is $C\tau^2$.
+- **Order of the constants.** $Y$, $\eta$, $R$ and $v_0$, $\bar\tau$, $\bar\beta$.
 
-### 7. Minor: outward rounding
+**Revised claim.** The theorem's statement is unchanged. A [program](outputs/scenario/review_corrections/backward_step.csv) compares the formula with difference quotients and finds no larger ratio. That is an illustration. **General equilibrium selection stays unresolved,** and the paper says so in the same places as before.
 
-The certificate table, the 50 decomposition rows and the long-run ranges are rounded outward by script. The long-run ranges widen slightly, for example to −.76 to −.27. Tests in `tests/test_referee_corrections.py` recompute each one, including $\ln(8/15)$.
+## 4 to 8. Smaller points
 
-## Equipment
+- **4. Caps.** $u\le\min\{1,am/k\}\le\hat u$ replaces $u\le am/k\le\hat u$ in both places. The bound that follows uses $\hat u=\min(1,a\xi/k)$ only. So the statement and the constants .97 and .95 hold as printed.
+- **5. Versions.** A measurable optimal control equals $T(u)$ for almost every date, and $T(u)$ is continuous. Limits of $u(t)$ are those of this version. States, payoffs and their limits do not depend on the choice.
+- **6. Index in S1.** "Need not equal the derivative of the payoff. The two can agree." The proof uses it as an index only.
+- **7. Japan.** From June to November 2024 at most 124,934 of 244,328 kg of direct exports can have been sintered magnets, 51.1337…%, printed as **51.2%** because it is an upper bound. A test builds an allocation of this size and a cut that no allocation exceeds. It assumes complete files, one or two months at sea, no kilogram used twice, and that the label's arrivals from July to January could all come from these months. It says nothing about what the exports were made of. The 48% figure was withdrawn on December 26 and stays listed as an error.
+- **8. Command.** `python3 -I certificates/verify_ray.py certificates/stronger_response.json.gz` in the packet and in every other list.
 
-### 8. Major: which quantity
+## 9. Confirmed and kept
 
-The registered text named both a share and sums. We applied the rule to sales and keep its label. China's share of revenue is now printed beside it.
+Theorem 2's three cases: inside the limit, at it, and across it. The rival-policy term of Theorem 4. A test holds its sign-changing case: $+.04323751214236-.07803408952977=-.03479657738742$.
 
-| China's share of revenue | ASML | Applied | Lam | KLA | Tokyo Electron |
-|---|---:|---:|---:|---:|---:|
-| 2025 H1 | 26.5–27.5% | 30.0% | 33.4% | 28.1% | 36.2–36.3% |
-| 2026 H1 | 15.9–17.0% | 27.0% | 29.6% | 25.3% | 28.6–28.7% |
+## 10. Certificates
 
-[Shares](outputs/empirical/equipment_peer_panel/revenue_shares.csv) · [Note](docs/equipment_peer_panel_review.md). The six missing contrasts are filled in a [separate extension](outputs/empirical/equipment_peer_panel/extension_contrasts.csv) from the referee's readings.
+What we reconstructed, replayed, only sampled, and did not check is in the [ledger](docs/checkpoints/2026-12-30_referee_corrections.md#certificates). In short:
 
-### 9. Major: common factor
+- **All three registered commands pass.** 28 of 28 cells for Theorem S2, 24 of 24 certificates for Theorem S1.
+- **The third one was broken as registered.** With `-I` it stopped at an import error before it checked anything. The certificates were not at fault.
+- **One hidden condition.** The bound for all exponents beyond a table needs $\rho_i+\mathrm{reach}>\mu_l$. No program tested it. It holds with a wide margin in all 210 certificates, and the programs now refuse without it.
 
-Withdrawn: "a common shock cannot explain it" and "own factor". Ratios give relative retention only, .58 to .77. With $G=.70$ all of ASML's fall is common. No licensing effect is identified. [Map](docs/identification_map_review.md#what-comparing-suppliers-can-and-cannot-show)
+These are author-side checks. **They do not replace yours.** The [checklist](docs/codex_verification_checklist.md) names what is left.
 
-The statement that foreign access did not shrink is also withdrawn. Recorded value of the whole heading rose. The 61% (dollars) and 67% (share) are kept apart.
+## 11. What we could not answer
 
-### 10. Major: provenance
-
-First extraction, original bytes in Git, and what one run read again are now three separate records. Applied Materials and Lam stay marked as transcribed without original bytes. The referee's agreement with rendered pages is recorded as that. Filing dates are filled in.
-
-### 11. Minor items
-
-All firms are widened by a full unit. The label survives. One ratio, to Tokyo Electron in 2026 Q1, reaches 1.011. ASML inputs are no longer rounded first. Three registered secondary contrasts, not four.
-
-## Magnets
-
-### 12. Major: reversed bound
-
-The unmatched mass was a least value and had been read as a most. The fall in China's share is secure only if **more than 132.1 t** is matched to direct shipments that were not Chinese-made. The 62 t, 64% and 67% are unchanged. [Note](docs/japan_attribution_review.md) · [Code](src/weaponized/rare_earths/japan_attribution.py)
-
-### 13. Major: mixed shipping times
-
-- Both counterexamples are reproduced by our own exact program: 193,832 kg from June–November exports, and the whole heading in every month of 2025 with at least 92.9 t through Canada or Mexico.
-- "Shipping time is ruled out" is withdrawn. Only a single common lag is.
-- **Added:** exact certificates for the 10 of 12 mass-and-value cases that are infeasible. The referee's run was numerical.
-- A feasible allocation is arithmetic and shows no route. [Section](docs/japan_exports_review.md#mixed-shipping-times)
-
-### 14. Major: Lynas
-
-At grade UH the first quarter of 2026 needs 8.1 t of dysprosium oxide. Output was 8 t of combined Dy and Tb, and three quarters of it is 6 t. The pooled half year hid this. The 75% covers all heavy oxides together, so applying it to Dy and Tb is an assumption. Needed opening stock is 2.1 to 16.8 t by lead time and loss. [Balance](docs/japan_mechanism_review.md#feed-requirement-by-grade)
-
-### 15. Minor: routes and clocks
-
-"Other Asia, not elsewhere specified" is named as the proxy for Taiwan. Vietnam's small direct exports in 2023 were already shown. Monthly U.S. weights stay retrospective, with none admitted as historical vintages.
-
-## Australia, release and audits
-
-### 16. Calibration and lock
-
-Weak calibration needs a zero intercept and a unit slope together. The ranges leave out refitting. The locked file is unchanged and its digest is now [pinned in a test](tests/test_referee_corrections.py), apart from the script that made it.
-
-### 17. Release scope
-
-- The missing offline replay was completed for later releases. This release has its own [record](outputs/diagnostics/claude_referee_validation.json).
-- A resumed run now also requires data, metadata and outputs to be untouched since the last finished step.
-- **Still open:** the R02 original. Validation therefore reports one failure.
-
-### 18. Audits
-
-| | Before | Now |
-|---|---|---|
-| 14-17, existence and multiplicity labelled honestly | Verified | **Partial**, until someone else reads the corrected proofs |
-| T15, every exhibit from a clean container | Verified | **Partial.** Holds in full for an earlier release only |
-| All 85 criteria: verified / partial / blocked / not attempted | 22 / 58 / 4 / 1 | **20 / 60 / 4 / 1** |
-
-Revised gate R5 no longer counts the binding-limit proof. National forecast cells stay at 0 of 12.
-
-### 19. Literature
-
-This was the supervisor's request and not a referee finding.
-
-- **Read:** Bai, Jin and Lu in the September 2023 working paper, Bressan and Priuli in the 2005 preprint, Bressan and Nguyen in the 2016 preprint. Proofs were not checked.
-- **Not read:** the July 2024 and journal versions of Bai, Jin and Lu, because both sites answer 403. Zou, Poncin and Bertinelli and the related dissertation, because the repository's certificate could not be verified here.
-- **Changed.** That policy can shape foreign technology is credited to Bai, Jin and Lu, as is the comparison of Ramsey and Markov policy. Our game at zero response is linear-quadratic, so Bressan and Nguyen's one-state stability question is the closest precedent. One-state games can have infinitely many equilibria, which is why we claim no count. The heading "What appears to be new" is gone.
-- [Comparison](docs/literature_comparison.md) · [Source record](metadata/theory_literature_sources.json) · Section 3 of the [paper](manuscript/revised_paper.pdf)
-
-## Tests and replay of this release
-
-| | Host | Container without network |
-|---|---:|---:|
-| Pipeline steps | 125 | 125 |
-| Tests passed / failed | 862 / 0 | 862 / 0 |
-| Validation checks / failed | 15,972 / 1 | 15,972 / 1 |
-
-All 586 compared outputs and all 164 regenerated claims match between the two. *Added December 26, 2026:* the container's own comparison with the **committed** claims file failed in that release, because commit `a8442c4` held an outdated digest for `metadata/empirical_state_bridge.csv`. The referee found it. The record said so and this page did not. The one failure is the absent R02 original, so neither run is a full pass. Tests check code, numbers and the listed assumptions. They do not check the written proof.
-
-## Still needs independent review
-
-1. Steps 0 to 9 of the binding proof.
-2. The rederived argument for rest states and the signs on all 139 cells.
-3. The lag certificates and the quarterly feed balance.
-
-[Checklist for the next AI review](docs/codex_verification_checklist.md)
+Any minor point in the full report that the summary leaves out. Please send the text.

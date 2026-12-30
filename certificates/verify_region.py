@@ -190,6 +190,7 @@ class Setup:
                 for l in range(4):
                     for i, item in [(k, G[l])]+([(0, S[0][k]), (1, S[1][k])] if l == 2+k else []):
                         s, a, z = item; w = float(a.sum())*UP; st = max(1., (rho[k]+reach)/(rho[i]+reach)*UP); dd = rho[i]+reach-mu[l]
+                        assert dd > 0, 'the table of exponents is too short for the bound beyond it'
                         V0 = float(a@(s@L[i]))*UP; V1 = w*max(0., om[i]*mu[l]-L[i][l]*(1-1e-12))*UP
                         sl = w+(V1-V0)/(om[i]*dd)*UP if V1 >= V0 else max(0., w*UP-(V0-V1)/(om[i]*dd)*(1-1e-9))
                         c[l] += (V0/dd+z*om[i]+sl*r[i]/(rho[i]+reach))/mu[l]*UP; H[l] += sl/mu[l]*st*L[i]/mu*UP

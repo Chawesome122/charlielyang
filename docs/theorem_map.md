@@ -2,7 +2,7 @@
 
 One page for a reader who wants to know what falls if something is wrong. Statements and proofs are in the [paper](../manuscript/revised_paper.pdf) and its [supplement](../manuscript/revised_supplement.pdf). One record per conclusion is in [evidence to claims](evidence_to_claims.md).
 
-**Nobody outside the project has checked the present versions.** "Workers" are AI agents inside it. They derived each result again or tried to break it on December 26 and 27, 2026. For reading the proofs, take the [proof packet](../manuscript/proof_packet.pdf).
+**No human has checked anything.** An outside AI ("Codex") reviewed the version of December 27, 2026. It confirmed Theorems 1 to 5 within their stated scope, Corollaries 1 and 2, and S3(a) and (c), and it refuted two constructions around them ([response](../RESPONSE_TO_REFEREE.md)). **What was changed after that is checked by the lead only:** the second equilibrium, the small jumps and the proof of S4(b). "Workers" are AI agents inside the project. They derived each result again or tried to break it on December 26 and 27, 2026. For reading the proofs, take the [proof packet](../manuscript/proof_packet.pdf).
 
 ## Numbers in this version
 
@@ -41,7 +41,7 @@ flowchart TD
   law["Law of motion and payoffs<br/>(assumed)"]
   opt["Optimality of a feedback inside the limits<br/>concave Hamiltonian, HJB inequality"]
   A["Theorem 1. One equilibrium in continuous<br/>own-target strategies, paths settle"]
-  A2["Second equilibrium<br/>with a threat"]
+  A2["Second equilibrium with a threat<br/>(zero response, corrected Dec 30)"]
   B["Theorem 2. Erosion without interaction"]
   F["Theorem 3. Other functions"]
   T1["Theorem 5(a). Equilibria<br/>on the response square"]
@@ -86,7 +86,8 @@ flowchart TD
 
 | Result | Assumptions beyond the model | Written part | Program | Attempts to break it |
 |---|---|---|---|---|
-| **Theorem 1** | $q=0$, $0\le\beta\le k/a$, or $\Lambda<1$ | [Appendix A](../manuscript/revised_paper.pdf), [note](uncoupled_theorem.md) | [`verify_benchmark.py`](../certificates/verify_benchmark.py) for two constants | Four workers. One found the second equilibrium |
+| **Theorem 1** | $q=0$, $0\le\beta\le k/a$, or $\Lambda<1$ | [Appendix A](../manuscript/revised_paper.pdf), [note](uncoupled_theorem.md) | [`verify_benchmark.py`](../certificates/verify_benchmark.py) for two constants | Four workers, then outside AI, which confirmed it and asked for the cap in two bounds |
+| **Second equilibrium** | Baseline with $q=\beta=0$, short decision periods | Appendix A, [note](uncoupled_theorem.md#not-unique-among-all-strategies) | Same program for the constants. [`run_review_corrections.py`](../scripts/run_review_corrections.py) for the best deviation by state, numerical | Outside AI refuted the first rule. The present one: the lead only. Nothing uses it |
 | **Theorem 2** | $q=0$, play settles, $\beta\ge0$ | Same | Same program for three examples | Four workers. "Always more than half" was false at the upper limit |
 | **Theorem 3** | $q=0$, play settles, $N$ never falls | Appendix A, [note](uncoupled_theorem.md#theorem-3-other-growth-gain-and-cost-functions) | Same program for two rest states of one example and for linear growth | See the [response](internal_review_response.md#later-checks) |
 | **Theorem 4** | $\beta$ near 0, $(q_1+\chi_1)(q_2+\chi_2)<k_1k_2$, actions below one | Appendix B, [note](weak_response_theorem.md) | [`verify_reversal.py`](../certificates/verify_reversal.py) for three cases with stated sizes of $\beta$ | Derived five times inside the project. The formula published before missed a term, as an outside AI referee had said |
@@ -94,7 +95,7 @@ flowchart TD
 | **Corollary 2** | Same, with $\lambda_i\ge0$ | Appendix B, [note](weak_response_theorem.md#another-reading-of-retaliation-corollary-2) | None for the proof. [`run_retaliation_reading.py`](../scripts/run_retaliation_reading.py) in exact arithmetic | One worker, by 1,056 random games with a program of its own. The corollary held. A sentence drawn from it was false |
 | **Theorem S2** | $\beta_2=0$, the printed parameters, start in the box | Supplement S4, with the arguments of S1 and S2 | [`verify_ray.py`](../certificates/verify_ray.py), which runs two programs without shared code on each cell | See the [response](internal_review_response.md#later-checks) |
 | **Theorem S3** | $\beta_2=h_1=0$, small $\beta_1\ge0$, continuously differentiable values that do not depend on $s_2$. None of the certified examples has $h_1=0$ | Supplement S4, [note](weak_response_theorem.md#other-equilibria-theorem-s3) | None for the proof. [`run_many_equilibria.py`](../scripts/run_many_equilibria.py) shows sizes | See the [response](internal_review_response.md#later-checks) |
-| **Theorem S4** | (a) $\beta=0$. (b) $\beta_2=h_1=0$, small responses, short periods, nothing left at the end, start near the rest state | Supplement S4, [note](weak_response_theorem.md#a-last-date-selects-this-family-theorem-s4) | None for the proof. [`run_last_date.py`](../scripts/run_last_date.py) solves the games numerically | Two internal workers, see the [response](internal_review_response.md#later-checks) |
+| **Theorem S4** | (a) $\beta=0$. (b) $\beta_2=h_1=0$, small responses, short periods, nothing left at the end, start near the rest state | Supplement S4, [note](weak_response_theorem.md#a-last-date-selects-this-family-theorem-s4) | None for the proof. [`run_last_date.py`](../scripts/run_last_date.py) solves the games numerically | Two internal workers. Outside AI confirmed (a) and found the end of the proof of (b) incomplete. The completed proof: the lead only |
 | **Theorem 5(a)** | Baseline values (Table 3) | Appendix B and Supplement S1, [review](feedback_certificates_review.md) | [`verify_certificate.py`](../certificates/verify_certificate.py), [`verify_connection.py`](../certificates/verify_connection.py), again by [`verify_difference.py`](../certificates/verify_difference.py) | One outside AI referee, two workers |
 | **Theorem 5(b) to (d)** | Baseline values, start in the box | Supplement S2, [review](equilibrium_branch_review.md#one-rest-state-and-signs-on-the-whole-square) | [`verify_rest.py`](../certificates/verify_rest.py), again by `verify_difference.py`. Near zero response also on a box of parameters by [`verify_region.py`](../certificates/verify_region.py) | The 32-equation search was withdrawn. Two workers |
 | **Proposition 6** | Constant restriction, $\beta>0$ | Appendix C | None needed | One outside AI referee, one worker |
@@ -109,11 +110,12 @@ flowchart TD
 In order of how much depends on the answer.
 
 1. **Theorem 1(b).** Does the comparison of upper and lower limits at infinity hold for a general optimal path, before anything is known about convergence?
-2. **The second equilibrium.** Is a rule that jumps at empty pipelines acceptable as a Markov strategy here? The closed loop then has several solutions at the start, and we select one through play with short decision periods.
+2. **The second equilibrium.** Is a rule that jumps at empty pipelines acceptable as a Markov strategy here? The closed loop then has several solutions at the start, and we select one through play with decision periods $\tau$, in which deviations gain at most $C\tau$. Do the four cases of the present proof cover every start?
 3. **Theorem 1(a).** Is Schur's test applied correctly in the discounted norm? Is the resulting feedback Lipschitz up to the edge of the box?
 4. **Theorem 4.** Does $\|T\|<1$ follow for large $Y$ from the limit matrix $N$, in one norm for both players? Is the solution space right for the implicit function theorem?
-5. **Theorem S3.** Is there an accepted argument that selects one of these equilibria at a positive response? Does the method of characteristics give a smooth value on the whole box, as claimed?
-6. **Retaliation.** Without pipeline damage the motive holds for any payoff in which the rival answers strongly enough. Corollary 2 covers one other form, the cost of a disproportionate answer. Does leverage also rise under forms that are not quadratic?
-7. **Theorem 5(a).** Is the transport term bounded by $\|Aw\|/(R_l\mu_l)$ for every power series in the domain?
-8. **Theorem S1, Steps 2 to 6.** Two starting points may enter the core through different faces. Is one Lipschitz constant enough there? Is the order of steps free of circularity? Two workers found that an earlier order was not.
-9. **Novelty.** Is a sign result of this kind already known for games with state-dependent substitution? Our [literature reading](literature_comparison.md) is partial.
+5. **Theorem S4(b).** Is the bound for differences right, with one polydisc for all horizons and periods? The room between the two radii is used and restored in each step.
+6. **Theorem S3.** Is there an accepted argument that selects one of these equilibria at a positive response? Does the method of characteristics give a smooth value on the whole box, as claimed?
+7. **Retaliation.** Without pipeline damage the motive holds for any payoff in which the rival answers strongly enough. Corollary 2 covers one other form, the cost of a disproportionate answer. Does leverage also rise under forms that are not quadratic?
+8. **Theorem 5(a).** Is the transport term bounded by $\|Aw\|/(R_l\mu_l)$ for every power series in the domain?
+9. **Theorem S1, Steps 2 to 6.** Two starting points may enter the core through different faces. Is one Lipschitz constant enough there? Is the order of steps free of circularity? Two workers found that an earlier order was not.
+10. **Novelty.** Is a sign result of this kind already known for games with state-dependent substitution? Our [literature reading](literature_comparison.md) is partial.

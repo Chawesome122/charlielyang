@@ -179,6 +179,26 @@ def test_checkers_start_in_isolated_mode(command):
     assert done.returncode == 0, done.stderr
 
 
+def test_bound_beyond_the_table_needs_a_long_enough_table():
+    """The bound for all exponents beyond the table divides by rho + reach - mu. No program checked that this is positive until December 30, 2026."""
+    import verify_certificate as checker
+    unit = ({(1, 0, 0, 0): Q(1, 10)}, Q(0))
+    none = ({}, Q(0))
+    data = lambda speed: ((Q(1, 20), Q(1, 20)), (Q(1), Q(1), Q(1), Q(speed)), [unit] * 4, [[none, none], [none, none]])
+    one, two, _, _ = checker.column_bounds(*data(1))
+    assert one == Q(1, 10) and Q(1, 100) <= two < one            # the true norm of the square is 1/100
+    with pytest.raises(checker.Refused):
+        checker.column_bounds(*data(5))
+    for name in ("verify_difference.py", "verify_region.py"):
+        assert "the table of exponents is too short" in (ROOT / "certificates" / name).read_text()
+
+
+def test_sampled_enclosures():
+    a = json.loads((OUT / "enclosure_samples.json").read_text())
+    assert a["passed"] and not a["proof"] and not a["failed"] and a["cells"] == {"Theorem 5": 24, "Theorem S2": 28}
+    assert len(rows(OUT / "enclosure_samples.csv")) == 52 and max(a["largest_ratio_to_bound"].values()) <= 1
+
+
 def test_saved_results():
     a = json.loads((OUT / "analysis.json").read_text())
     assert a["passed"] and a["limiting_gain_under_the_refuted_rule"] == "679/260739" and not a["computer_assisted_proof"] and not a["specialist_review"] and not a["general_selection_among_equilibria_resolved"]

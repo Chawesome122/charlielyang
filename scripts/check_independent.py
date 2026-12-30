@@ -23,7 +23,7 @@ WORKERS = 4
 
 CHECKS = [
     dict(name="benchmark", program="certificates/verify_benchmark.py", inputs=[], arithmetic="rational, standard library",
-         claims="Theorem 1(a), (b): the two constants in the proofs. Theorem 2(c): shares at, across and below the limit. Theorem 3: linear growth, and a response that runs out, where leverage rises. The second equilibrium: restraint pays at every date.",
+         claims="Theorem 1(a), (b): the two constants in the proofs. Theorem 2(c): shares at, across and below the limit. Theorem 3: linear growth, and a response that runs out, where leverage rises. The second equilibrium: restraint from capability .25 pays at every later date, a side whose target lacks nothing prefers it, and the gain 679/260739 that refutes the earlier rule. That these numbers give an equilibrium from every start is a written proof.",
          assumptions="q = 0. The written proof turns the constants into the theorem.", expected="both constants below one; shares 0, below .05 and above .5; the lower action is the larger part under linear growth and leverage rises where the response runs out; both margins positive",
          negative_tests="tests/test_standalone_theory_checks.py: larger responses, less harm"),
     dict(name="reversal", program="certificates/verify_reversal.py", inputs=["certificates/reversal.json"], arithmetic="rational, standard library",

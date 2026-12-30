@@ -416,7 +416,8 @@ def column_bounds(rho, mu, transport, strategic, np=None, reach=Q(4), keep=6, li
         for l in range(4):
             for i, p in [(k, transport[l])] + ([(0, strategic[0][k]), (1, strategic[1][k])] if l == 2 + k else []):
                 weight = size(p) / mu[l]
-                d = rho[i] + reach - mu[l]
+                d = rho[i] + reach - mu[l]         # below every d - mu_l beyond the table
+                need(d > 0, "the table of exponents is too short for the bound beyond it")
                 at0 = moment(p, i) / mu[l] / d + p[1] / mu[l] * omega
                 atw = weight * (omega + max(Q(0), omega * mu[l] - L[i][l]) / d)
                 C[l] += at0

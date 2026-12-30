@@ -79,4 +79,5 @@ def test_second_equilibrium_numbers_match_the_rational_check():
     exact = [float(v) for v in bench.restraint()]                # leaves out pipeline damage, so it is lower
     assert rows[0., "us"] > exact[0] > .083 and rows[0., "china"] > exact[1] > .041 and rows[.7, "china"] > 0 > rows[1., "china"]
     tex = (ROOT / "manuscript/revised_paper.tex").read_text()
-    assert "margins of at least .083 for the United States and .041 for China" in tex and "By numerical solution it also exists at responses of .7. At 1 it fails" in tex
+    assert "both values are there at least .083 for the United States and .041 for China at every later date" in tex
+    assert "it also exists at responses of .7" not in tex        # withdrawn on December 30, 2026: only one path was compared

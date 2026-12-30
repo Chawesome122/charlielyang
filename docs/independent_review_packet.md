@@ -2,15 +2,25 @@
 
 **Read the [proof packet](../manuscript/proof_packet.pdf).** It is one document of about 18 pages with the model, the assumptions, the statements and the core proofs in the order in which they depend on each other. A program copies them from the paper, so the two cannot differ. Two to three hours should be enough.
 
-**To our knowledge no human has checked any proof.** AI systems wrote them, and AI systems inside the project attacked them. That is self-review. No one has been contacted.
+**To our knowledge no human has checked any proof.** AI systems wrote them, and AI systems inside the project attacked them. That is self-review. On December 28, 2026 an AI referee outside the project confirmed the core and refuted two constructions around it ([response](../RESPONSE_TO_REFEREE.md)). **No review has covered the repairs.** No one has been contacted.
 
-## The three steps that need an expert most
+## What changed on December 30, 2026 and needs fresh eyes
+
+In this order. None of the three carries Theorems 1 to 5.
+
+| Priority | New proof | The question | If it fails |
+|---:|---|---|---|
+| 1 | **Second equilibrium**, Appendix A | Do the four cases cover every start in $[0,1]^4$? Is the gain at most $C\tau$ with one $C$? Look at starts where one target lacks nothing, where the old rule failed | The example goes. Theorem 1 keeps the word *continuous*, and uniqueness among all strategies is open again |
+| 2 | **Theorem S4(b)**, Supplement S4 | Is the linear step exact, and is it a contraction of differences on one polydisc for all horizons and periods? Is the order of the constants free of circularity? | S4(a) stays. That backward induction selects our family would be numerical only |
+| 3 | **Small jumps**, Supplement S4 | With $\kappa_1\ne g_l+\delta_l$, does the one-period bound hold when play or a deviation crosses the jump? | One remark on jumps goes. S3(a) and (c) do not use it |
+
+## The three steps of the core that need an expert most
 
 | Step | The question | If it fails |
 |---|---|---|
 | **Theorem 1(b)** | The proof compares the upper and lower limits of an optimal path before it knows that the path converges. Is every bound valid for a path that never settles? | Theorem 2 stays, for paths that settle. It would no longer be known when they do, except near zero response (Theorem 3(c)) or under the constant in 1(c) |
 | **Theorem 4, one norm** | One norm has to make the linear operator small for both players at once, although one of its terms does not shrink with the box | The reversal would be certified in the examples only, by Theorem S2 and the certificates |
-| **Which equilibrium** | The rule in the second equilibrium jumps, and the state equation then has several solutions. Is the limit of play with short periods an acceptable choice? And is there an accepted way to select among the equilibria of Theorem S3? | The first affects one example. The second decides how much the reversal means |
+| **Which equilibrium** | Is there an accepted way to select among the equilibria of Theorem S3? | It decides how much the reversal means. **Selection is unresolved** |
 
 More questions, in order of how much depends on them, are in the [theorem map](theorem_map.md#questions-for-a-specialist-in-differential-games).
 
@@ -37,7 +47,7 @@ python3 -I certificates/verify_reversal.py certificates/reversal.json
 ```
 
 ```bash
-python3 -m pytest -q tests/test_weak_response.py tests/test_retaliation_reading.py
+python3 -m pytest -q tests/test_weak_response.py tests/test_retaliation_reading.py tests/test_review_corrections.py
 ```
 
 The [certificates page](../certificates/README.md) lists the longer ones. The full run is `python scripts/replicate.py`, 45 to 75 minutes on four cores. It ends with exit code 1, because one licensed original (R02) is not distributed.
@@ -54,10 +64,13 @@ Each was found by a reader and none by a program.
 | The rival's reply to the controller's pipeline was missing | Theorem 4 | AI referee, then three internal derivations |
 | "More than half" was false at the upper limit | Theorem 2 | A supervisor who works through another AI system |
 | Uniqueness was called open. A second equilibrium exists | Theorem 1 | Internal worker |
+| **The rule of that second equilibrium fails** where one target lacks nothing. The gain is 679/260739 | Around Theorem 1 | Outside AI, December 28 |
+| The affine function behind the small jumps need not exist | Supplement S4 | Outside AI, December 28 |
+| A bound for iterates was used as a contraction of differences | Theorem S4(b) | Outside AI, December 28 |
 | Existence was used and not stated. Then its bound was stated without its dependence on the box | Theorem 3 | Internal worker |
 | Equilibria with rising leverage were presented as if nothing else lay nearby | Theorem 4 at the examples | Internal worker |
 
-The [full list](superseded/independent_review_packet_before_20261227.md#differential-games-or-optimal-control-read-these-pages) is kept.
+The [page before December 30](superseded/independent_review_packet_before_20261230.md) and an older [full list](superseded/independent_review_packet_before_20261227.md#differential-games-or-optimal-control-read-these-pages) are kept.
 
 ## Readers from other fields
 

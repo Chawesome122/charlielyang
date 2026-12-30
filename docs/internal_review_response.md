@@ -5,10 +5,10 @@ Dated December 26, 2026. Three kinds of reader are kept apart here. Result numbe
 | Reader | What it is | Weight |
 |---|---|---|
 | **Supervisor**, who works through another AI system | Sent one counterexample against the headline of Theorem 2 (then B). Not counted as a human check | Outside the project's code |
-| **"Codex"** | An AI referee outside this project. Its second review, of `23490a9`, stopped before a final report. We know its interim points from the supervisor only | Outside, incomplete, not a specialist |
+| **"Codex"** | An AI referee outside this project. Its second review, of `23490a9`, stopped before a final report. We know its interim points from the supervisor only. Its third, of `094d6b2`, is [answered separately](../RESPONSE_TO_REFEREE.md) | Outside, incomplete, not a specialist |
 | **Workers** | AI agents started by the lead. They worked in separate folders from the same commit | **Self-review.** Independent code and derivations, same project |
 
-**No human specialist has checked anything.** The earlier [response](../RESPONSE_TO_REFEREE.md) covers the first review.
+**No human specialist has checked anything.** The earlier [response](superseded/RESPONSE_TO_REFEREE_before_20261230.md) covers the first review, and the [present one](../RESPONSE_TO_REFEREE.md) the outside AI review of December 28, 2026.
 
 ## 1. The supervisor's counterexample
 
@@ -192,6 +192,10 @@ They checked the step formula symbolically, both derivative bounds term by term,
 **One more internal worker** read the rewritten proofs of Theorems 1 and 4, the second equilibrium, the new Corollary 2 and the stronger Theorem S3, and wrote its own programs. No theorem or proof failed. Three sentences did, and the lead repeated each counterexample. The [ledger](checkpoints/2026-12-27_consolidation.md#the-internal-check) lists them. The most important: "a reversal takes a loss many times the gain" is true of our examples and false in general. Without pipeline damage the bound is three, and it is sharp.
 
 This is self-review. It does not replace the external AI review that was interrupted, or a human one.
+
+### The outside AI review of December 28
+
+An AI referee outside this project reviewed commit `094d6b2`. It confirmed Theorems 1 to 5 within their stated scope, Corollaries 1 and 2 and Theorem S3(a) and (c). It refuted the rule of the second equilibrium and the general form of the small jumps, and it found the end of the proof of Theorem S4(b) incomplete. Workers inside this project had read all three without seeing this. The [response](../RESPONSE_TO_REFEREE.md) goes point by point. **Its corrections were checked by the lead only.**
 
 ## 5. What failed
 

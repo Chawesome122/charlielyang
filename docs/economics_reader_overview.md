@@ -70,7 +70,7 @@ The United States restricts chip-making machines to China. China licenses export
 1. **The benchmark is simple.** Without interaction the game is two problems with one controller each. The doubling follows from a gain in proportion to what the target lacks.
 2. **The payoffs are assumed.** There are no households, prices or welfare. The strength of retaliation is a free parameter.
 3. **The reversal takes a loss of at least three times the gain,** and 30 times or more in our examples. It depends on the equilibrium.
-4. **A second equilibrium exists** in the benchmark too, once strategies may condition on whether the other side has ever restricted.
+4. **The benchmark is not unique among all strategies.** Without any response, both sides can also refrain for good as long as neither has started, if decisions are made in short periods. The first rule we printed for this failed at some starts. The present one has a proof that only the author's side has checked. We do not claim such an equilibrium when targets respond.
 5. **The cases do not test the theory.** A reader may ask why they belong in one paper. Our answer is that they show the problem is real and why data cannot yet settle it.
 
 ## Journal readiness

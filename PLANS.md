@@ -263,7 +263,7 @@ Next in order: a specialist reading of the binding proof, full texts of four pap
 
 ## Referee corrections, December 23
 
-- **Done.** Answered an [independent AI review](RESPONSE_TO_REFEREE.md) of commit `78773f8`. Rebuilt the proof for binding limits from a closed system. Withdrew the second-order rest-state search. Corrected a reversed bound for magnets, added mixed shipping times with exact certificates, and split the feed test by quarter. Reported China's share of revenue beside sales for five equipment firms. Limited the common-factor comparison to relative retention.
+- **Done.** Answered an [independent AI review](docs/superseded/RESPONSE_TO_REFEREE_before_20261230.md) of commit `78773f8`. Rebuilt the proof for binding limits from a closed system. Withdrew the second-order rest-state search. Corrected a reversed bound for magnets, added mixed shipping times with exact certificates, and split the feed test by quarter. Reported China's share of revenue beside sales for five equipment firms. Limited the common-factor comparison to relative retention.
 - **Lowered.** Audit items 14-17 and T15 go from verified to partial.
 - **Open.** The new proof has had no outside reader. The R02 original is still missing, and two papers are still unread. All 12 original empirical forecast cells are unestimated.
 - **Literature.** The [comparison](docs/literature_comparison.md) now rests on reading the three closest papers in earlier versions.
@@ -278,3 +278,12 @@ Next in order: a specialist reading of Theorems 1 to 4, then entry-level records
 - **Where to look.** [Theorem map](docs/theorem_map.md), [claims](docs/evidence_to_claims.md), [review packet](docs/independent_review_packet.md), [response to reviews](docs/internal_review_response.md), [gaps](docs/publication_path_assessment.md#what-stands-between-the-draft-and-submission).
 - **Open.** A human specialist. Census weights by air and sea. The R02 original. A sign rule at larger responses. A binding limit at (.7, .7) from low capability.
 - **Unchanged.** All 12 original empirical forecast cells are unestimated.
+
+## Corrections after the outside AI review, December 30
+
+- **Done.** Answered an [outside AI review](RESPONSE_TO_REFEREE.md) of commit `094d6b2`. New rule and proof for the second equilibrium at zero response. No such claim at positive responses. A condition for the small jumps. The difference operator behind Theorem S4(b). Caps in the proof of Theorem 1. The certificate programs now test one condition that they had taken for granted.
+- **Confirmed by that review.** Theorems 1 to 5 within their stated scope, Corollaries 1 and 2, Theorem S3(a) and (c).
+- **Open.** A reader for the three repairs. The full enclosures of Theorems S1 and S2 by someone else. The minor points of a report that reached us as a summary only. A human specialist. The R02 original. A selection among equilibria.
+- **Unchanged.** All 12 original empirical forecast cells are unestimated.
+
+Next in order: Codex on the [short list](docs/codex_verification_checklist.md), then a human specialist in differential games.
