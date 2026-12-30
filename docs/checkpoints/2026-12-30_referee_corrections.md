@@ -32,6 +32,10 @@ The branch and its remote were at `97eb6b7`, main at `4abbae7`, and the tree was
 - `verify_rest.py`: the squeeze of paths, the contraction, the implicit derivatives, the shares
 - `verify_ray.py`: the derivative along the ray, the joins of the cells, the start at zero response
 - `verify_binding.py`: the 15 differential equations where one limit binds, the jump of second derivatives at the exit, the falls of multiplier and free action, the part where both limits bind, and how the index covers the region
+- `verify_weighted.py`: the finite columns with raised weights, the least share of the rival's pipeline after one step at both ends of each band, the cells of shares, the direction of every rounding, and how the range of the weights enters the fixed-point ball. Three of the 24 certificates of Theorem S1 use it
+- `verify_difference.py`: the rounding terms of its polynomials, its operator bound and its smaller ball
+
+The last two were read after the release code was fixed. Nothing had to be changed.
 
 **Bound beyond the table.** Let $a\in[0,\omega]$ be the one-step ratio at exponent $e$. After one step the exponent is $e+m-1_l$, and the ratio is at most
 $$a+\frac{(L_m-a\mu_m)^++(a\mu_l-L_l)^+}{\rho_i+\mathrm{reach}-\mu_l}.$$
@@ -51,9 +55,8 @@ The 139 cells of Theorem 5 run in the release pipeline by both programs. See the
 
 **Not checked again by hand**
 
-- `verify_weighted.py`, the bound with weights. Three of the 24 certificates of Theorem S1 use it. Read and replayed
-- `verify_difference.py`: that every rounding error is in an error term. Its operator bound is the one above. Read in part and replayed
-- `verify_connection.py`, the joins of the 139 cells. Replayed
+- `verify_difference.py` from the box onward: the sensitivities and signs on a tile. Replayed, and compared with direct values by tests
+- `verify_connection.py`, the bounds behind the joins of the 139 cells. Its argument was read. Replayed
 
 **All of this is the author's side.** Nobody outside has checked the full enclosures.
 

@@ -71,6 +71,6 @@
       "generator_nnz": 417571
     }
   ],
-  "elapsed_seconds": 0.05116866799926356,
+  "elapsed_seconds": 0.05138191200057918,
   "qualification": "Exact-arithmetic finite-state inequalities applied to ordinary floating-point residuals; no interval or continuum certificate"
 }

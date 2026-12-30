@@ -1,0 +1,10 @@
+48 of 432 pairs, 47 linked
+96 of 432 pairs, 95 linked
+144 of 432 pairs, 143 linked
+192 of 432 pairs, 191 linked
+240 of 432 pairs, 239 linked
+288 of 432 pairs, 287 linked
+336 of 432 pairs, 335 linked
+384 of 432 pairs, 383 linked
+432 of 432 pairs, 431 linked
+{'cells': 139, 'touching_pairs': 432, 'directly_linked': 431, 'linked_pairs': 432, 'connected_components': 1}

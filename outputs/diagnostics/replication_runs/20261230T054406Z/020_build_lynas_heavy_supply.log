@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "production_sources": 4,
+  "native_cells": 20,
+  "displayed_dash_cells": 10,
+  "production_vintage_rows": 52,
+  "contract_claims": 6,
+  "fiscal_year_sum_native_tonnes": 62,
+  "quarter_tonnes": [
+    9,
+    26,
+    8,
+    19
+  ],
+  "independent_grade_split_identified": false,
+  "empirical_service_identified": false,
+  "actual_customer_dispatch_identified": false,
+  "contract_allocation_identified": false
+}

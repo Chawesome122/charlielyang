@@ -1,0 +1,20 @@
+{
+ "classification": "sampled_numerical_check",
+ "proof": false,
+ "independent_of_the_checker": "evaluation of the game, yes. The bounds under test come from it",
+ "cells": {
+  "Theorem 5": 24,
+  "Theorem S2": 28
+ },
+ "passed": true,
+ "failed": [],
+ "largest_ratio_to_bound": {
+  "residual": 0.797,
+  "one_step": 0.999,
+  "two_step": 0.977
+ },
+ "least_signed_slope": {
+  "Theorem 5": 0.025,
+  "Theorem S2": 0.00306
+ }
+}

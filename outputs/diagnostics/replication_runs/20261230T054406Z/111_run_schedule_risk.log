@@ -1,0 +1,11 @@
+{'group': 'all', 'projects': 54, 'completed': 14, 'unlinked': 4, 'share_low': 0.259, 'share_high': 0.333, 'interval_low': 0.15, 'interval_high': 0.475}
+{'group': 'critical minerals', 'projects': 14, 'completed': 2, 'unlinked': 1, 'share_low': 0.143, 'share_high': 0.214, 'interval_low': 0.018, 'interval_high': 0.508}
+{'group': 'rare earths', 'projects': 2, 'completed': 0, 'unlinked': 0, 'share_low': 0.0, 'share_high': 0.0, 'interval_low': 0.0, 'interval_high': 0.842}
+{'group': 'other', 'projects': 40, 'completed': 12, 'unlinked': 3, 'share_low': 0.3, 'share_high': 0.375, 'interval_low': 0.166, 'interval_high': 0.542}
+{'group': 'committed in 2024', 'projects': 31, 'completed': 10, 'unlinked': 2, 'share_low': 0.323, 'share_high': 0.387, 'interval_low': 0.167, 'interval_high': 0.578}
+{'group': 'not committed in 2024', 'projects': 23, 'completed': 4, 'unlinked': 2, 'share_low': 0.174, 'share_high': 0.261, 'interval_low': 0.05, 'interval_high': 0.484}
+{'needed': 1, 'all_low': 0.259, 'all_high': 0.333, 'any_low': 0.259, 'any_high': 0.333}
+{'needed': 2, 'all_low': 0.0, 'all_high': 0.333, 'any_low': 0.259, 'any_high': 0.667}
+{'needed': 3, 'all_low': 0.0, 'all_high': 0.333, 'any_low': 0.259, 'any_high': 1.0}
+{'needed': 5, 'all_low': 0.0, 'all_high': 0.333, 'any_low': 0.259, 'any_high': 1.0}
+no project: []

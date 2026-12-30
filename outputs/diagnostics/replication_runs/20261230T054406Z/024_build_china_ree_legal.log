@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "freeze": "2026-10-11",
+  "classification": "primary_legal_descriptive_selected_issued_instruments",
+  "source_snapshots": 11,
+  "source_clocks": 9,
+  "primary_quote_checks": 76,
+  "no18_code_buckets": 21,
+  "no18_magnet_subclauses": 3,
+  "catalog_tb_dy_rows": 16,
+  "issued_phase_count": 9,
+  "phase_replay_checks": 77,
+  "replay_origins": 12,
+  "freeze_phase_counts": {
+    "operative_under_selected_instruments": 2,
+    "suspended_before_scheduled_effect": 5,
+    "suspended_after_effect": 2
+  },
+  "license_outcome_observed": false,
+  "actual_access_identified": false,
+  "complete_current_law_verified": false,
+  "spoi_coverage_or_scores_changed": false,
+  "files": {
+    "data/processed/china_ree_legal/clauses.csv": "fd8401962920fb5d3629c435b7d6713395b005c43ee341d06f99160efe937d48",
+    "data/processed/china_ree_legal/no18_code_buckets.csv": "ad6813cc359ec3f89dc83b6ba52f9bde88b9db7e663cf5095a135a94da2ed4b3",
+    "data/processed/china_ree_legal/source_clocks.csv": "ea4d7c8702fe38156760a69f52de81db4329ade43898c72156664f6a2436d83e",
+    "data/processed/china_ree_legal/phases.csv": "d8ab124b895469847ed38fd17c8b467ed7ea052640c4f3c6a871225046055e0d",
+    "data/processed/china_ree_legal/phase_replay.csv": "883cc9631a9c93825d29314f55c75f688c7bb89a62ca458342ebfd576361c499",
+    "data/processed/china_ree_legal/catalog_tb_dy_rows.csv": "29514cadb9546875deab6b0b63e878eb7d341c4281f9e9099550b5a4ca058672"
+  }
+}

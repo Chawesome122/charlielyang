@@ -1,0 +1,105 @@
+{
+ "classification": "hypothetical_scenario",
+ "parameters_empirical": false,
+ "computer_assisted_proof": false,
+ "specialist_review": false,
+ "passed": true,
+ "checks": {
+  "refuted_rule_fails": true,
+  "corrected_rule_holds_there": true,
+  "corrected_rule_gains_vanish_with_the_period": true,
+  "inclusive_inequality_alone_fails_at_a_given_period": true,
+  "full_gap_repairs_it": true,
+  "idle_side_always_prefers_restraint": true,
+  "affine_function_missing_in_the_hand_example": true,
+  "jumps_pay_no_deviation": true,
+  "differences_shrink": true
+ },
+ "limiting_gain_under_the_refuted_rule": "679/260739",
+ "refuted_state_capability_us_target": 0.9471483954293864,
+ "values_at_capability_one_quarter": [
+  0.19580819133309554,
+  0.11674400591067258
+ ],
+ "found_by": "outside AI review of December 28, 2026, as reported by the user",
+ "least_gap_of_a_side_whose_target_lacks_nothing": {
+  "us": "500909/32592375",
+  "china": "16264/524475"
+ },
+ "backward_step": {
+  "damage_to_controller": 0.0,
+  "response": 0.002,
+  "capability_radius": 0.02,
+  "pipeline_radii": {
+   "Baseline": 2.0,
+   "Example 1": 3.0,
+   "Example 2": 4.0,
+   "Example 4": 3.0
+  }
+ },
+ "general_selection_among_equilibria_resolved": false,
+ "not_claimed": [
+  "an exact equilibrium at a fixed period length: gains are at most of the order of the period",
+  "small jumps at positive responses",
+  "that double precision proves Theorem S4(b)"
+ ]
+}
+{'period': 0.2, 'target_lacks_us': 0.052852, 'target_lacks_china': 0.0, 'in_refuted_set': False, 'in_refuted_set_a_moment_later': True, 'gain_of_us_under_refuted_rule': 0.00156, 'in_corrected_set': True, 'gain_of_us_under_corrected_rule': 0.0}
+{'period': 0.1, 'target_lacks_us': 0.052852, 'target_lacks_china': 0.0, 'in_refuted_set': False, 'in_refuted_set_a_moment_later': True, 'gain_of_us_under_refuted_rule': 0.002085, 'in_corrected_set': True, 'gain_of_us_under_corrected_rule': 0.0}
+{'period': 0.05, 'target_lacks_us': 0.052852, 'target_lacks_china': 0.0, 'in_refuted_set': False, 'in_refuted_set_a_moment_later': True, 'gain_of_us_under_refuted_rule': 0.002345, 'in_corrected_set': True, 'gain_of_us_under_corrected_rule': 0.0}
+{'period': 0.025, 'target_lacks_us': 0.052852, 'target_lacks_china': 0.0, 'in_refuted_set': False, 'in_refuted_set_a_moment_later': True, 'gain_of_us_under_refuted_rule': 0.002475, 'in_corrected_set': True, 'gain_of_us_under_corrected_rule': 0.0}
+{'rule': 'original', 'period': 0.2, 'states': 441, 'states_with_restraint': 76, 'largest_gain_where_both_refrain': 0.015628, 'largest_gain_elsewhere': 0.001524}
+{'rule': 'original', 'period': 0.1, 'states': 441, 'states_with_restraint': 76, 'largest_gain_where_both_refrain': 0.0, 'largest_gain_elsewhere': 0.002097}
+{'rule': 'original', 'period': 0.05, 'states': 441, 'states_with_restraint': 76, 'largest_gain_where_both_refrain': 0.0, 'largest_gain_elsewhere': 0.00238}
+{'rule': 'inclusive', 'period': 0.2, 'states': 441, 'states_with_restraint': 76, 'largest_gain_where_both_refrain': 0.015628, 'largest_gain_elsewhere': 0.001524}
+{'rule': 'inclusive', 'period': 0.1, 'states': 441, 'states_with_restraint': 76, 'largest_gain_where_both_refrain': 0.0, 'largest_gain_elsewhere': 0.002097}
+{'rule': 'inclusive', 'period': 0.05, 'states': 441, 'states_with_restraint': 76, 'largest_gain_where_both_refrain': 0.0, 'largest_gain_elsewhere': 0.00238}
+{'rule': 'corrected', 'period': 0.2, 'states': 441, 'states_with_restraint': 82, 'largest_gain_where_both_refrain': 0.046008, 'largest_gain_elsewhere': 0.0}
+{'rule': 'corrected', 'period': 0.1, 'states': 441, 'states_with_restraint': 82, 'largest_gain_where_both_refrain': 0.020233, 'largest_gain_elsewhere': 0.0}
+{'rule': 'corrected', 'period': 0.05, 'states': 441, 'states_with_restraint': 82, 'largest_gain_where_both_refrain': 0.008835, 'largest_gain_elsewhere': 0.0}
+{'rule': 'inclusive', 'distance_outside_the_set': 0.001, 'period': 0.1, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'inclusive', 'distance_outside_the_set': 0.001, 'period': 0.01, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'inclusive', 'distance_outside_the_set': 0.001, 'period': 0.001, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'inclusive', 'distance_outside_the_set': 0.0001, 'period': 0.1, 'in_set': False, 'gain_of_us': 0.002058}
+{'rule': 'inclusive', 'distance_outside_the_set': 0.0001, 'period': 0.01, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'inclusive', 'distance_outside_the_set': 0.0001, 'period': 0.001, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'inclusive', 'distance_outside_the_set': 1e-05, 'period': 0.1, 'in_set': False, 'gain_of_us': 0.002082}
+{'rule': 'inclusive', 'distance_outside_the_set': 1e-05, 'period': 0.01, 'in_set': False, 'gain_of_us': 0.00255}
+{'rule': 'inclusive', 'distance_outside_the_set': 1e-05, 'period': 0.001, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'inclusive', 'distance_outside_the_set': 1e-06, 'period': 0.1, 'in_set': False, 'gain_of_us': 0.002085}
+{'rule': 'inclusive', 'distance_outside_the_set': 1e-06, 'period': 0.01, 'in_set': False, 'gain_of_us': 0.002552}
+{'rule': 'inclusive', 'distance_outside_the_set': 1e-06, 'period': 0.001, 'in_set': False, 'gain_of_us': 0.002599}
+{'rule': 'corrected', 'distance_outside_the_set': 0.001, 'period': 0.1, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'corrected', 'distance_outside_the_set': 0.001, 'period': 0.01, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'corrected', 'distance_outside_the_set': 0.001, 'period': 0.001, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'corrected', 'distance_outside_the_set': 0.0001, 'period': 0.1, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'corrected', 'distance_outside_the_set': 0.0001, 'period': 0.01, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'corrected', 'distance_outside_the_set': 0.0001, 'period': 0.001, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'corrected', 'distance_outside_the_set': 1e-05, 'period': 0.1, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'corrected', 'distance_outside_the_set': 1e-05, 'period': 0.01, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'corrected', 'distance_outside_the_set': 1e-05, 'period': 0.001, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'corrected', 'distance_outside_the_set': 1e-06, 'period': 0.1, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'corrected', 'distance_outside_the_set': 1e-06, 'period': 0.01, 'in_set': False, 'gain_of_us': 0.0}
+{'rule': 'corrected', 'distance_outside_the_set': 1e-06, 'period': 0.001, 'in_set': False, 'gain_of_us': 0.0}
+{'case': 'Baseline', 'solvable': True, 'level': 0.35502, 'slope_1': -0.837253, 'slope_2': -0.048862, 'c_1': -1.395421, 'c_2': -0.074033, 'without_solution': ''}
+{'case': 'Hand example, harm 20', 'solvable': False, 'level': '', 'slope_1': '', 'slope_2': '', 'c_1': '', 'c_2': '', 'without_solution': '0 * c_1 = -1'}
+{'case': 'Example 1', 'solvable': True, 'level': -0.514232, 'slope_1': -0.542535, 'slope_2': 0.806207, 'c_1': -0.847711, 'c_2': 1.007758, 'without_solution': ''}
+{'case': 'Example 2', 'solvable': True, 'level': -0.895036, 'slope_1': -0.647664, 'slope_2': 1.536853, 'c_1': -1.61916, 'c_2': 2.195504, 'without_solution': ''}
+{'case': 'Example 3', 'solvable': True, 'level': -5.242097, 'slope_1': -1.133787, 'slope_2': 13.8322, 'c_1': -1.889645, 'c_2': 20.957878, 'without_solution': ''}
+{'case': 'Example 4', 'solvable': True, 'level': -0.291429, 'slope_1': -0.2, 'slope_2': 0.48, 'c_1': -0.666667, 'c_2': 0.685714, 'without_solution': ''}
+{'size_at_the_jump': 0.0001, 'period': 0.2, 'largest_excess': 6e-06, 'excess_over_period_squared': 0.000149, 'drop_of_us_restriction': 0.012649, 'rule_at_rest_us': 0.377601, 'static_us': 0.377915}
+{'size_at_the_jump': 0.0001, 'period': 0.1, 'largest_excess': 2e-06, 'excess_over_period_squared': 0.000185, 'drop_of_us_restriction': 0.012649, 'rule_at_rest_us': 0.377601, 'static_us': 0.377915}
+{'size_at_the_jump': 0.0001, 'period': 0.05, 'largest_excess': 1e-06, 'excess_over_period_squared': 0.000204, 'drop_of_us_restriction': 0.012649, 'rule_at_rest_us': 0.377601, 'static_us': 0.377915}
+{'size_at_the_jump': 0.0001, 'period': 0.025, 'largest_excess': 0.0, 'excess_over_period_squared': 0.000213, 'drop_of_us_restriction': 0.012649, 'rule_at_rest_us': 0.377601, 'static_us': 0.377915}
+{'size_at_the_jump': 0.001, 'period': 0.2, 'largest_excess': 1.1e-05, 'excess_over_period_squared': 0.000264, 'drop_of_us_restriction': 0.04, 'rule_at_rest_us': 0.373431, 'static_us': 0.377915}
+{'size_at_the_jump': 0.001, 'period': 0.1, 'largest_excess': 3e-06, 'excess_over_period_squared': 0.000292, 'drop_of_us_restriction': 0.04, 'rule_at_rest_us': 0.373431, 'static_us': 0.377915}
+{'size_at_the_jump': 0.001, 'period': 0.05, 'largest_excess': 1e-06, 'excess_over_period_squared': 0.000307, 'drop_of_us_restriction': 0.04, 'rule_at_rest_us': 0.373431, 'static_us': 0.377915}
+{'size_at_the_jump': 0.001, 'period': 0.025, 'largest_excess': 0.0, 'excess_over_period_squared': 0.000314, 'drop_of_us_restriction': 0.04, 'rule_at_rest_us': 0.373431, 'static_us': 0.377915}
+{'case': 'Baseline', 'period': 0.1, 'one_minus_discounting': np.float64(0.98), 'largest_ratio_of_differences': 0.820067, 'error_of_the_linear_step': 0.0, 'pipeline_room': 0.989874, 'room_needed': 0.011681, 'largest_slope_in_pipeline': np.float64(0.000104), 'largest_slope_in_capability': np.float64(0.001014), 'change_by_one_more_period_at_15_years': np.float64(3e-06), 'change_by_one_more_period_at_30_years': np.float64(0.0), 'rate_per_period': np.float64(0.979091)}
+{'case': 'Baseline', 'period': 0.05, 'one_minus_discounting': np.float64(0.99), 'largest_ratio_of_differences': 0.904827, 'error_of_the_linear_step': 0.0, 'pipeline_room': 0.989601, 'room_needed': 0.011687, 'largest_slope_in_pipeline': np.float64(0.000104), 'largest_slope_in_capability': np.float64(0.001011), 'change_by_one_more_period_at_15_years': np.float64(3e-06), 'change_by_one_more_period_at_30_years': np.float64(0.0), 'rate_per_period': np.float64(0.989537)}
+{'case': 'Example 1', 'period': 0.1, 'one_minus_discounting': np.float64(0.995), 'largest_ratio_of_differences': 0.711891, 'error_of_the_linear_step': 0.0, 'pipeline_room': 2.983265, 'room_needed': 0.62164, 'largest_slope_in_pipeline': np.float64(6.5e-05), 'largest_slope_in_capability': np.float64(0.000971), 'change_by_one_more_period_at_15_years': np.float64(1.7e-05), 'change_by_one_more_period_at_30_years': np.float64(8e-06), 'rate_per_period': np.float64(0.994938)}
+{'case': 'Example 1', 'period': 0.05, 'one_minus_discounting': np.float64(0.9975), 'largest_ratio_of_differences': 0.84101, 'error_of_the_linear_step': 0.0, 'pipeline_room': 2.981506, 'room_needed': 0.621515, 'largest_slope_in_pipeline': np.float64(6.5e-05), 'largest_slope_in_capability': np.float64(0.00096), 'change_by_one_more_period_at_15_years': np.float64(1.8e-05), 'change_by_one_more_period_at_30_years': np.float64(8e-06), 'rate_per_period': np.float64(0.997467)}
+{'case': 'Example 2', 'period': 0.1, 'one_minus_discounting': np.float64(0.99), 'largest_ratio_of_differences': 0.818962, 'error_of_the_linear_step': 0.0, 'pipeline_room': 1.991809, 'room_needed': 0.51716, 'largest_slope_in_pipeline': np.float64(0.00023), 'largest_slope_in_capability': np.float64(0.003211), 'change_by_one_more_period_at_15_years': np.float64(3.6e-05), 'change_by_one_more_period_at_30_years': np.float64(8e-06), 'rate_per_period': np.float64(0.989714)}
+{'case': 'Example 2', 'period': 0.05, 'one_minus_discounting': np.float64(0.995), 'largest_ratio_of_differences': 0.903884, 'error_of_the_linear_step': 0.0, 'pipeline_room': 1.991525, 'room_needed': 0.517136, 'largest_slope_in_pipeline': np.float64(0.000229), 'largest_slope_in_capability': np.float64(0.003182), 'change_by_one_more_period_at_15_years': np.float64(3.6e-05), 'change_by_one_more_period_at_30_years': np.float64(8e-06), 'rate_per_period': np.float64(0.994852)}
+{'case': 'Example 4', 'period': 0.1, 'one_minus_discounting': np.float64(0.995), 'largest_ratio_of_differences': 0.812872, 'error_of_the_linear_step': 0.0, 'pipeline_room': 1.496124, 'room_needed': 0.160042, 'largest_slope_in_pipeline': np.float64(2.5e-05), 'largest_slope_in_capability': np.float64(0.000312), 'change_by_one_more_period_at_15_years': np.float64(2e-06), 'change_by_one_more_period_at_30_years': np.float64(1e-06), 'rate_per_period': np.float64(0.994395)}
+{'case': 'Example 4', 'period': 0.05, 'one_minus_discounting': np.float64(0.9975), 'largest_ratio_of_differences': 0.900444, 'error_of_the_linear_step': 0.0, 'pipeline_room': 1.495848, 'room_needed': 0.160024, 'largest_slope_in_pipeline': np.float64(2.5e-05), 'largest_slope_in_capability': np.float64(0.000309), 'change_by_one_more_period_at_15_years': np.float64(2e-06), 'change_by_one_more_period_at_30_years': np.float64(1e-06), 'rate_per_period': np.float64(0.997186)}

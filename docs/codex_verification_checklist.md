@@ -35,9 +35,10 @@ python3 -I certificates/verify_binding.py certificates/binding.json.gz certifica
 
 About 1 second, 2 minutes and 12 minutes. Exit code 0 each. What the author's side did and did not reconstruct by hand is listed in the [ledger](checkpoints/2026-12-30_referee_corrections.md#certificates). The least checked parts are these.
 
-1. `verify_weighted.weighted_bound`: the operator bound with weights. Three of the 24 binding certificates use it. The author's side read it and did not derive it again.
-2. `verify_difference.py`: that every rounding error is in an error term. Same.
-3. `verify_certificate.column_bounds`: the bound for all exponents beyond the table, by a quadratic form on the simplex. The author's side derived it again on December 30 and found that it needs $\rho_i+\mathrm{reach}>\mu_l$, which no program checked. All of them do now. A second derivation is welcome, because Theorems 5, S1 and S2 use it.
+1. `verify_connection.py`: the bounds that join the 139 cells to one branch. The author's side read the argument and replayed it.
+2. `verify_difference.py` from the box onward: the sensitivities on a tile. Same.
+3. `verify_weighted.weighted_bound`: the operator bound with weights. Three of the 24 binding certificates use it. The author's side derived it again on December 30.
+4. `verify_certificate.column_bounds`: the bound for all exponents beyond the table, by a quadratic form on the simplex. The author's side derived it again on December 30 and found that it needs $\rho_i+\mathrm{reach}>\mu_l$, which no program checked. All of them do now. A second derivation is welcome, because Theorems 5, S1 and S2 use it.
 
 ## Not in scope
 

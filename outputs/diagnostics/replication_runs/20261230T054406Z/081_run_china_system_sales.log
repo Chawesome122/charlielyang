@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "quarters": 18,
+  "pairwise_rows": 918,
+  "relative_rows": 4752,
+  "controlled_tools_identified": false,
+  "installed_access_identified": false,
+  "domestic_capability_identified": false,
+  "adaptation_identified": false,
+  "causal_effect_identified": false
+}

@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "causal_effect_identified": false,
+  "qualified_independence_identified": false,
+  "historical_forecast_origin_eligible": false,
+  "reporting_error_established": false,
+  "original_cells_altered": 0,
+  "origin_months": 724,
+  "screened_origin_months": 642,
+  "cells_pointing_to_kilograms": [
+    "Denmark 2025-10",
+    "Denmark 2025-11",
+    "Denmark 2025-12",
+    "Germany 2024-04",
+    "Germany 2024-06"
+  ],
+  "un_line_months": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2025-08",
+    "2025-09",
+    "2025-10"
+  ],
+  "un_compared_origin_months": 128,
+  "un_kg_exact": 116,
+  "un_all_three_exact": 116,
+  "un_germany_kg_exact_months": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2025-08"
+  ],
+  "window_contrasts": 2412
+}

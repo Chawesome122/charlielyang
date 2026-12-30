@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "positive_origins": 41,
+  "exact_origin_matches": 41,
+  "ytd_kg": 3683874,
+  "analytical_endpoints_validated": 20,
+  "direct_import_excluding_china_ceiling_kg": 664048,
+  "additional_origin_removed": "Japan",
+  "direct_import_two_origin_ceiling_kg": 299638,
+  "postfreeze_copy": true,
+  "instant_vintage_eligible": false,
+  "measured_monthly_kg_series": false,
+  "supplier_owner_outage_identified": false,
+  "empirical_service_cells_filled": 0
+}
