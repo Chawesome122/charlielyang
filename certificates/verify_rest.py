@@ -27,12 +27,15 @@ import json
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from fractions import Fraction as Q
+from pathlib import Path
 
-import numpy as np
+sys.path.insert(0, str(Path(__file__).resolve().parent))      # so that python -I finds the neighbouring programs
 
-import verify_certificate as base
-from verify_binding import I, lift
-from verify_certificate import UNIT, exp_bounds, need, outward
+import numpy as np  # noqa: E402
+
+import verify_certificate as base  # noqa: E402
+from verify_binding import I, lift  # noqa: E402
+from verify_certificate import UNIT, exp_bounds, need, outward  # noqa: E402
 
 FINE = 24
 SLACK = Q(1, 1 << 24)

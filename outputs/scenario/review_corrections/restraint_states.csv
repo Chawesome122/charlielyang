@@ -1,0 +1,10 @@
+rule,period,states,states_with_restraint,largest_gain_where_both_refrain,largest_gain_elsewhere
+original,0.2,441,76,0.0156281,0.00152448
+original,0.1,441,76,0,0.00209661
+original,0.05,441,76,0,0.00238002
+inclusive,0.2,441,76,0.0156281,0.00152448
+inclusive,0.1,441,76,0,0.00209661
+inclusive,0.05,441,76,0,0.00238002
+corrected,0.2,441,82,0.0460076,0
+corrected,0.1,441,82,0.0202328,0
+corrected,0.05,441,82,0.00883473,0

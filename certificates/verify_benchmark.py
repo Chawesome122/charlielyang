@@ -9,7 +9,9 @@ It checks
   convergence   1/4 + t(1-t) A(t) < 1 on [0,1]                                 (every optimal path settles, same range)
   shares        withdrawal shares in three comparisons: cap to cap, below the cap, and across it
   other forms   linear growth: the share exceeds one half. A response that runs out: a stronger one raises restriction and leverage
-  restraint     a second equilibrium, in which both sides refrain while no restriction is in the pipeline
+  restraint     mutual restraint from capability .25 is worth more to both than the own-target strategies, at every later date
+  idle          a side whose target lacks nothing prefers restraint. The proof for all starts (Appendix A) uses this
+  refuted       the gain 679/260739 of a deviation from the rule printed until December 27, 2026
 
 The arguments that turn these numbers into theorems are written, not checked here.
 """
@@ -174,6 +176,40 @@ def restraint(harm=Q(1, 2), cells=4000):
     return least
 
 
+def idle_and_refuted():
+    """Baseline, zero response and complementarity, empty pipelines. All in terms of the value of restraint for ever less that of the
+    own-target strategies, G_i = int e^{-rho t}[d_i (a_j/k_j) m_j^2 + (h_i/2) s_j^2 - a_i^2/(2 k_i) m_i^2] dt.
+
+    Idle side: m_i = 0. G_i rises in m_j, so its least value is at m_j = 0. It must be positive.
+    Refuted rule: m_2 = 0 and G_1 without the term in h is zero. Country 2 then does not restrict in the first period, whatever
+    the rule says. If country 1 waits too, the next state admits restraint. Its gain is the damage avoided, the term in h.
+    """
+    a, c, h, rho, kappa = Q(4, 5), Q(1, 2), Q(1, 20), Q(1, 5), Q(1, 2)
+    d, e = (Q(8, 100), Q(7, 100)), (Q(20, 100), Q(17, 100))
+
+    def square(i, m):
+        x = d[i] / e[i]
+        return x * x / rho + 2 * x * (m - x) / (rho + e[i]) + (m - x) ** 2 / (rho + 2 * e[i])
+
+    def damage(j, m):                                                   # s = a[x + y e^{-et}(kappa/(kappa-e)) + rest e^{-kappa t}], s(0) = 0
+        x = d[j] / e[j]
+        parts = [(a * x, 0), (a * (m - x) * kappa / (kappa - e[j]), e[j])]
+        parts.append((-parts[0][0] - parts[1][0], kappa))
+        return h / 2 * sum(p * q / (rho + r + s) for p, r in parts for q, s in parts)
+
+    least = [c * a * square(1 - i, Q(0)) + damage(1 - i, Q(0)) - a * a / 2 * square(i, Q(0)) for i in (0, 1)]
+    need(min(least) > 0, "a side whose target lacks nothing does not prefer restraint")
+    margin = lambda m: c * a * square(1, Q(0)) - a * a / 2 * square(0, m)
+    low, high = Q(0), Q(1)
+    need(margin(low) > 0 > margin(high), "no state with margin zero")
+    for _ in range(40):
+        mid = (low + high) / 2
+        low, high = (mid, high) if margin(mid) > 0 else (low, mid)
+    gain = damage(1, Q(0))
+    need(gain == Q(679, 260739), "gain of the refuting deviation")
+    return dict(least_value_of_restraint_to_an_idle_side=[str(v) for v in least], refuting_state_r1=[float(1 - high), float(1 - low)], refuting_gain=str(gain))
+
+
 def main():
     H, D = concavity(), convergence()
     three = tuple(Q(x) for x in (3, 1, 1, 1, 1, 1))                            # a/k = 3, all rates one
@@ -187,7 +223,7 @@ def main():
     linear, late = other_forms()
     pair = lambda rows: [{k: round(float(v), 4) for k, v in r.items()} | dict(leverage=round(float(r["u"] * r["m"]), 4)) for r in rows]
     show = lambda r: dict(withdrawal_share=[float(v) for v in r["share"]], fall_in_log_leverage=[float(v) for v in r["fall"]])
-    out = dict(passed=True, concavity_bound=float(H), convergence_bound=float(D), limit_to_limit=show(capped), across_the_limit=show(across), below_the_limit=show(inside), least_gain_from_mutual_restraint=[float(v) for v in gain], linear_growth=pair(linear), response_that_runs_out=pair(late))
+    out = dict(passed=True, concavity_bound=float(H), convergence_bound=float(D), limit_to_limit=show(capped), across_the_limit=show(across), below_the_limit=show(inside), least_gain_from_mutual_restraint=[float(v) for v in gain], all_starts=idle_and_refuted(), linear_growth=pair(linear), response_that_runs_out=pair(late))
     print(json.dumps(out, indent=1))
     return out
 

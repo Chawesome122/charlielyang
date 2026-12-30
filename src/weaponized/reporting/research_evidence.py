@@ -109,6 +109,7 @@ ADDITIONAL_ANALYSIS_PATHS = {
     "outputs/scenario/weak_response": ("analysis.json", "decomposition.csv", "backfire.csv", "turning.csv", "larger_responses.csv", "larger_responses.json", "one_controller.csv", "many_equilibria.csv", "printed_games.csv", "many_equilibria.json", "last_date.csv", "last_slope.csv", "last_kink.csv", "last_date.json"),
     "outputs/scenario/retaliation_reading": ("analysis.json", "readings.csv", "promotion.csv", "worked_example.csv"),
     "outputs/scenario/uncoupled": ("analysis.json", "rest_states.csv", "contraction.csv", "numerical_checks.csv", "comparisons.csv", "unsettled.csv", "second_equilibrium.csv", "functional_forms.csv"),
+    "outputs/scenario/review_corrections": ("analysis.json", "restraint_failure.csv", "restraint_states.csv", "restraint_edge.csv", "affine.csv", "small_jumps.csv", "backward_step.csv"),
     "outputs/scenario/independent_checks": ("analysis.json", "second_verifier.csv"),
     "outputs/scenario/rest_state": ("analysis.json", "signs.csv", "tiles.json"),
     "outputs/scenario/parameter_directions": ("analysis.json", "cases.csv"),
@@ -199,7 +200,7 @@ CONTINUATION_DIAGNOSTICS = {
     "import_mass_allocation": "outputs/conditional/rare_earths/import_mass_allocation/analysis.json",
     **{module: f"outputs/scenario/{module}/analysis.json" for module in
        ("feedback_best_response", "stage_feedback_stability", "strategic_regimes", "joint_feedback_correction", "relative_leverage", "response_continuation",
-        "feedback_certificates", "adaptation_signal", "binding_actions", "erosion_theorem", "weak_response", "retaliation_reading", "uncoupled", "rest_state", "parameter_directions", "response_design", "flow_equivalence", "independent_checks")},
+        "feedback_certificates", "adaptation_signal", "binding_actions", "erosion_theorem", "weak_response", "retaliation_reading", "uncoupled", "rest_state", "parameter_directions", "response_design", "flow_equivalence", "independent_checks", "review_corrections")},
 }
 
 CONTINUATION_SOURCE_REGISTRIES = (

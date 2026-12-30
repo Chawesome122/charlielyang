@@ -21,7 +21,7 @@ from fractions import Fraction as Q
 from itertools import combinations_with_replacement
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+sys.path[:0] = [str(Path(__file__).resolve().parents[1] / "src"), str(Path(__file__).resolve().parent)]      # so that python -I finds them
 
 import verify_certificate as base
 from verify_binding import I, steepest

@@ -25,11 +25,14 @@ import sys
 from concurrent.futures import ProcessPoolExecutor
 from fractions import Fraction as Q
 from hashlib import sha256
+from pathlib import Path
 
-import numpy as np
+sys.path.insert(0, str(Path(__file__).resolve().parent))      # so that python -I finds the neighbouring programs
 
-import verify_certificate as base
-from verify_certificate import BITS, UNIT, Refused, need, outward
+import numpy as np  # noqa: E402
+
+import verify_certificate as base  # noqa: E402
+from verify_certificate import BITS, UNIT, Refused, need, outward  # noqa: E402
 
 FINE = 60
 

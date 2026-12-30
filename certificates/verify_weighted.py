@@ -31,11 +31,14 @@ import argparse
 import json
 import sys
 from fractions import Fraction as Q
+from pathlib import Path
 
-import numpy as np
+sys.path.insert(0, str(Path(__file__).resolve().parent))      # so that python -I finds the neighbouring programs
 
-import verify_certificate as base
-from verify_certificate import UNIT, ceil_div, need, outward, up
+import numpy as np  # noqa: E402
+
+import verify_certificate as base  # noqa: E402
+from verify_certificate import UNIT, ceil_div, need, outward, up  # noqa: E402
 
 W = 24                                                   # fixed-point bits of weights and coefficients
 ONE = 1 << W

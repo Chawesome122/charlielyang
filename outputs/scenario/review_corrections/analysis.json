@@ -1,0 +1,46 @@
+{
+ "classification": "hypothetical_scenario",
+ "parameters_empirical": false,
+ "computer_assisted_proof": false,
+ "specialist_review": false,
+ "passed": true,
+ "checks": {
+  "refuted_rule_fails": true,
+  "corrected_rule_holds_there": true,
+  "corrected_rule_gains_vanish_with_the_period": true,
+  "inclusive_inequality_alone_fails_at_a_given_period": true,
+  "full_gap_repairs_it": true,
+  "idle_side_always_prefers_restraint": true,
+  "affine_function_missing_in_the_hand_example": true,
+  "jumps_pay_no_deviation": true,
+  "differences_shrink": true
+ },
+ "limiting_gain_under_the_refuted_rule": "679/260739",
+ "refuted_state_capability_us_target": 0.9471483954293864,
+ "values_at_capability_one_quarter": [
+  0.19580819133309554,
+  0.11674400591067258
+ ],
+ "found_by": "outside AI review of December 28, 2026, as reported by the user",
+ "least_gap_of_a_side_whose_target_lacks_nothing": {
+  "us": "500909/32592375",
+  "china": "16264/524475"
+ },
+ "backward_step": {
+  "damage_to_controller": 0.0,
+  "response": 0.002,
+  "capability_radius": 0.02,
+  "pipeline_radii": {
+   "Baseline": 2.0,
+   "Example 1": 3.0,
+   "Example 2": 4.0,
+   "Example 4": 3.0
+  }
+ },
+ "general_selection_among_equilibria_resolved": false,
+ "not_claimed": [
+  "an exact equilibrium at a fixed period length: gains are at most of the order of the period",
+  "small jumps at positive responses",
+  "that double precision proves Theorem S4(b)"
+ ]
+}

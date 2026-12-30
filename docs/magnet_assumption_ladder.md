@@ -10,7 +10,7 @@ Other periods and units change the picture: see [windows](attribution_windows_re
 |---|---|
 | U.S. weights by label | Chinese-labelled share fell from 91.3% to 89.2%. If only the Japanese label is in doubt, in both years, the Chinese-made share changed by between −6.0 and +4.5 points |
 | U.S. weights by label, January to July of 2024 and 2026 | Chinese-labelled mass fell 457 t. All 364 t labelled Japanese in 2026 would not restore it. This assumes that no *other* label hides Chinese goods |
-| No export used twice, one or two months at sea | Direct exports from Japan could cover all 193.8 t. At least 95% of them would have to be sintered neodymium magnets, against at most 51% a year earlier and 62% in any six months before the step. With January 2026 added they cannot cover it: at least 3 t of 231 t came otherwise. With zero to two or one to three months at sea they can |
+| No export used twice, one or two months at sea | Direct exports from Japan could cover all 193.8 t. At least 95% of them would have to be sintered neodymium magnets, against at most 51.2% a year earlier and 62% in any six months before the step. With January 2026 added they cannot cover it: at least 3 t of 231 t came otherwise. With zero to two or one to three months at sea they can |
 
 ## 2. Assumptions that can be defended and not checked
 

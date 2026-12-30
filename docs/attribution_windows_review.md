@@ -49,9 +49,9 @@ The earlier figure of "at most 48%" for the year before used no shipping time, a
 
 | Six months of direct exports | Largest sintered share the arrivals allow |
 |---|---:|
-| June to November 2024 | 51% |
-| December 2024 to May 2025, the highest before the step | 62% |
-| June to November 2025, needed to cover the label | 95% |
+| June to November 2024 | at most 51.2% |
+| December 2024 to May 2025, the highest before the step | at most 62% |
+| June to November 2025, needed to cover the label | at least 95% |
 
 | Arrivals labelled Japanese | Assumption | Not shipped directly, at least |
 |---|---|---:|
@@ -61,6 +61,8 @@ The earlier figure of "at most 48%" for the year before used no shipping time, a
 | | mix at most 62% | 91 t (39%) |
 
 The first and third rows need only that no export is used twice and that ships take one or two months. With zero to two or one to three months the 3 t become zero. The 62% rows assume that the product mix did not move beyond its earlier ceiling. That can be defended and not checked. None of this shows who made the goods or which way they came.
+
+**How the first row is computed.** 124,934 of 244,328 kg, or 51.1337…%, printed as 51.2% because it is an upper bound (before December 30, 2026 it was rounded down to 51%). It is the largest amount for which an allocation exists, and a [test](../tests/test_review_corrections.py) builds one and shows with a cut that no larger one does. It assumes that every kilogram arrives one or two months after the month of export, that no kilogram counts twice, and that all arrivals under the U.S. magnet code labelled Japanese from July 2024 to January 2025 could have come from these six months. Shipments from other months would only lower it. Feasible is not actual: the figure says nothing about what the shipments contained.
 
 ## What it changes
 

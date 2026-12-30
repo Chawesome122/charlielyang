@@ -37,7 +37,7 @@ Accepted. With $q=0$, $a/k=3$, all rates 1 and the response raised from .05 to .
 | Theorem 1 | For very large responses no optimal path settles | Proved in Appendix A |
 | Theorem 2 | Ranges of response with three more cases. A sharp range $c\le3$ for negative responses | Restated |
 | Theorem 5(c) | Both signs of a country's own response were open on 40% of the square | Now certified on all of it |
-| Magnets | "At most 48% sintered" compared a year without shipping time to one with it | Corrected to 51% and 62% on one rule |
+| Magnets | "At most 48% sintered" compared a year without shipping time to one with it | Corrected to 51.2% and 62% on one rule (51% until December 30, 2026, rounded the wrong way for a bound) |
 | Magnets | The January to July threshold depends on two odd German records: 71% with them, 146% without | Both printed |
 | Both cases | "About two thirds" describes two windows only. Others give 17% to 236% | Every window printed. The likeness of the two cases is withdrawn |
 | Machines | Since 2021 the Malaysian label alone cannot undo the fall | Added |
